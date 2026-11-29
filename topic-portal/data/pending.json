@@ -3,6 +3,74 @@
   "items": [
     {
       "kind": "visual",
+      "baseScore": 58,
+      "multiplier": 1.1958,
+      "score": 69.4,
+      "reason": "分数达上墙线但作者、许可与做法均未公开（只有页面和 HN 帖），不满足溯源/可复现",
+      "run": "2026-11-29-0840-shanghai",
+      "record": {
+        "title": "一座在浏览器里实时运转的微缩旧金山机场：飞机按真实 ADS-B 位置起降、广播里是真实塔台通话、AirTrain 和 BART 按时刻表跑——Eliot Hertenstein 花约 100 小时做的「Tiny SFO」",
+        "category": "frontend",
+        "styleFamily": "other",
+        "source": "https://tinysfo.com/",
+        "previewUrl": "https://blog.maequeen.top/topic-portal/covers/20261129a-sfo.jpg",
+        "previewType": "image",
+        "description": "事实（页面与 HN 帖，本轮读取）：这是一个「小型实时模型」，飞机、火车、空管通话大多是实时的，还藏了很多彩蛋；有电视模式跟随航班；AirTrain 的「实时」只是时刻表与真实一致（作者回复：机场站内本来就只写「每 2 分钟一班」）；Caltrain 是估算位置而非实时跟踪；作者在优化性能，评论里有人反馈 iPhone 13 反复刷新、直升机降落像鹞式机。可借鉴点：①用户点赞过「可交互微缩街角」这一类——这是同类的「活的微缩场景」；②数据→画面的做法（公开 ADS-B、OSM、时刻表）可以拿来讲「晶圆厂也有这样一块实时大屏：每个 Lot 在哪台机台」，对「数字 Fab」愿景有启发。缺点：没有源码/许可证/做法，不能复用；因此仅供参考，不上墙。",
+        "tool": "浏览器网页；数据源页面署名：OpenStreetMap 地图、adsb.fi 飞机位置、flysfo.com 航班、atis.info、FAA NASR 跑道灯光、BART API、Caltrain GTFS 时刻表（估算位置）；渲染技术栈作者未说明（页面源码里出现 three 字样，未核实）",
+        "prompt": "",
+        "promptProvenance": "missing",
+        "provenanceNote": "作者在 Hacker News 发帖 Show HN（2026-11-28 20:19Z，本轮约 240 分、93 条评论），自述 Eliot Hertenstein（eiiot），学艺术史，花约 100 小时做了几周，「I grew up in the bay area」。有人问提示词/技术栈，作者只回了一句「如果你觉得 Claude 能一次做出来，欢迎试试」，没有公开 prompt、源码或许可证；是否用了 AI 编程未明确。本轮因此只进待定区。",
+        "attribution": "Eliot Hertenstein（HN eiiot）",
+        "sourceAuthor": "eiiot",
+        "tags": [
+          "微缩场景",
+          "实时数据",
+          "交互",
+          "数字孪生"
+        ],
+        "publishedAt": "2026-11-28",
+        "collectionIds": [],
+        "collectedAt": "2026-11-29T00:32:48.000Z",
+        "updatedAt": "2026-11-29T00:32:48.000Z",
+        "verification": {
+          "checked_at": "2026-11-29T00:32:48.000Z",
+          "visually_checked": true,
+          "preview_check": "封面为站点官方 og:image（tinysfo.com/og-takeoff.jpg），本轮目视核验：俯视的机场地图，跑道、滑行道和停机坪建筑清晰，非头像。",
+          "video_check": "未打开交互页面实时运行；只读取了页面文字、og 图和 HN 帖。"
+        },
+        "curation": {
+          "baseScore": 58,
+          "baseBreakdown": {
+            "实体": 22,
+            "科普": 10,
+            "溯源": 9,
+            "复现": 2,
+            "风格": 7,
+            "新颖": 8,
+            "案例做法": 0,
+            "dbskill": 0
+          },
+          "multiplier": 1.1958,
+          "finalScore": 69.4,
+          "threshold": 65,
+          "run": "2026-11-29-0840-shanghai"
+        },
+        "is3d": false,
+        "videoUrl": "",
+        "userFeedback": {
+          "liked": false,
+          "favorite": false,
+          "notInterested": false,
+          "updatedAt": null
+        },
+        "relatedLinks": [
+          "https://news.ycombinator.com/item?id=50681616"
+        ],
+        "aiGen": false
+      }
+    },
+    {
+      "kind": "visual",
       "baseScore": 60,
       "multiplier": 1.1979,
       "score": 71.9,
@@ -10115,6 +10183,6 @@
       }
     }
   ],
-  "updatedAt": "2026-11-28T00:39:17.000Z",
+  "updatedAt": "2026-11-29T00:32:48.000Z",
   "note": "55–(阈值-1) 分待定条目，不上墙；每天清掉7天未被点的条目。uniqueKey: news=record.url, visual=record.source。"
 }
