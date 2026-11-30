@@ -1,7 +1,56 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-29T00:32:48.000Z",
+  "updatedAt": "2026-11-30T00:34:00.000Z",
   "topics": [
+    {
+      "url": "https://submissions.mirasmart.com/ISSCC2027/PDF/ISSCC2027AdvanceProgram.pdf",
+      "title": "HBM 都在往更高叠，为什么华为的自研 HBM 论文只叠 5 层，却把数据线做到 4096 根？ISSCC 2027 同一场（Session 22）里，华为、三星、长鑫、SK 海力士四家一起晒「晶圆对晶圆」键合",
+      "category": "半导体",
+      "source": "ISSCC 2027 官方 Advance Program 议程 PDF（IEEE SSCS 主办，2026-11-23 发布；本轮下载并读取第 22 场 22.5–22.9 条目）；X 上的讨论见 @DrFrederickChen（2026-11-29）",
+      "publishedAt": "2026-11-23",
+      "eventAt": "2026-11-29",
+      "collectedAt": "2026-11-30T00:34:00.000Z",
+      "updatedAt": "2026-11-30T00:34:00.000Z",
+      "description": "事实（议程原文，本轮读取）：2027 年 2 月 16 日（周二）下午的 Session 22，同一个下午排了五篇存储论文——22.5 三星「48GB、17Gb/s/pin 的 HBM4E」；22.6 华为深圳团队「64 通道、4096-DQ 的定制 HBM，带内存控制器，5 层晶圆对晶圆（Wafer-on-Wafer）混合键合」；22.7 三星「4nm 全数字 3D-DRAM PHY，直连核心 die，服务定制 HBM」；22.8 长鑫（CXMT）「32Gb 9.2Gb/s/pin DDR5，竖直环栅晶体管 + 晶圆对晶圆混合铜键合」；22.9 SK 海力士「16Gb DDR5，竖直栅单元 + 外围置于单元之上，晶圆对晶圆熔融键合 + 深硅通孔」。议程只有标题，没有速率、带宽、容量、良率。\n为什么值得拍：①反直觉：行业都在比「叠几层」（16 层、20 层），华为的标题却是「只有 5 层，但数据线 4096 根」——X 上的分析者（@DrFrederickChen，约 139 赞、57 收藏）解读为「不追容量，追通道数」（这是他的推断，不是议程说明）；对照：HBM4 标准接口是 2048 位（JEDEC，非本议程内容）。②更有意思的是 22.6–22.9 四篇都在讲「晶圆对晶圆键合」——把两整片晶圆脸贴脸粘起来，再切成颗粒，省掉一颗颗对位的麻烦，代价是好坏晶粒会被一起粘在一起，对良率要求极高（一般性机理，非议程内容）。这能接住库里已有的混合键合系列（5 微米以下的空洞检测、铜垫凹陷 1–10 纳米）。③对大陆观众有关系：华为、长鑫都是国产名字，且是可核验的「会议议程」而不是传闻。\n可拍角度：0 秒画面放议程这一页，圈出「5-Layer」与「4096-DQ」两个数；然后用 AI 动画画「HBM 像一栋楼：叠高 = 层数，数据线 = 电梯门数」；结尾坦白「论文只到标题，能不能量产要等 2 月公布数据」。",
+      "caveat": "①议程仅列标题和作者单位，所有性能、容量、良率、是否量产均未公布，不能据此说「华为 HBM 追上/超过」谁；X 上「超越 HBM4」「9.6 TB/s」等说法（如 @livefortrade）无出处，不要采信。②「5 层是否含内存控制器那一层」是媒体推测（EE Times 称「可能指 4 层 DRAM + 控制器」），议程没写。③HBM4 接口 2048 位为 JEDEC 公开标准，非本议程内容，拍摄时请自行核对。④晶圆对晶圆键合的良率代价是通行机理说明，不是这几篇论文的结论。⑤本题与出口管制/制裁话题无关，拍摄时不要引入政治站队。⑥议程为草案，后续可能调整。封面为议程 PDF 第 53 页（Session 22 后半）截图。",
+      "imageUrl": "https://blog.maequeen.top/topic-portal/covers/20261130a-isscc.jpg",
+      "previewUrl": "https://blog.maequeen.top/topic-portal/covers/20261130a-isscc.jpg",
+      "imageAlt": "ISSCC 2027 议程 PDF 截图：Session 22 的 22.5 至 22.9，含三星 HBM4E、华为 64 通道 4096-DQ 定制 HBM、三星 3D-DRAM PHY、长鑫 DDR5、SK 海力士 DDR5",
+      "tags": [
+        "先进封装",
+        "混合键合",
+        "HBM",
+        "ISSCC",
+        "国产芯片",
+        "晶圆对晶圆",
+        "观众问题"
+      ],
+      "tagSource": "provided",
+      "curation": {
+        "baseScore": 85,
+        "baseBreakdown": {
+          "主线": 25,
+          "钩子": 16,
+          "画面": 7,
+          "来源": 12,
+          "时效": 4,
+          "大陆": 8,
+          "新颖": 5,
+          "dbskill": 8
+        },
+        "multiplier": 1.0924,
+        "finalScore": 92.9,
+        "threshold": 65,
+        "run": "2026-11-30-0840-shanghai"
+      },
+      "aiGen": false,
+      "relatedLinks": [
+        "https://www.isscc.org/program-overview",
+        "https://x.com/DrFrederickChen/status/2127014678463447352",
+        "https://www.eetimes.com/huawei-next-big-ai-move-hbm-workaround/",
+        "https://www.ithome.com/1/032/090.htm"
+      ]
+    },
     {
       "url": "https://github.com/chenwei810/Semiconductor_Manufacturing_Introduction/blob/master/zh-CN/2-process-modules/10-cleaning/README.md",
       "title": "晶圆刚洗干净，为什么还会「过期」？晶圆厂里那句「这批 Q-Time 快到了，先跑它」：洗完的硅片会慢慢长出原生氧化层、吸附空气里的污染，所以两道工序之间只准等一段时间，系统自动倒计时，超时就被挡下来重洗——开源《半导体制造概论》把这些厂里的现场行话讲透了",
