@@ -2,6 +2,55 @@
   "schemaVersion": 1,
   "items": [
     {
+      "kind": "news",
+      "baseScore": 64,
+      "multiplier": 1.0743,
+      "score": 68.8,
+      "reason": "分数达上墙线但新闻稿以政治/投资宣传为主，无工艺数据，机理部分只有 First Light 的定义",
+      "run": "2026-12-01-0840-shanghai",
+      "record": {
+        "url": "https://www.governor.ny.gov/news/governor-hochul-announces-grand-opening-ny-creates-high-na-euv-lithography-center-advancing",
+        "title": "High-NA EUV 机器装好之后，第一件事为什么只是「出光」和「跑第一批晶圆」，离能用还差一整套资质流程？纽约州 NY Creates 的 ASML EXE:5200B 公布里程碑",
+        "category": "半导体",
+        "source": "纽约州政府新闻稿（2026-11-30）；含 NY Creates、应用材料（Prabu Raja）引语",
+        "publishedAt": "2026-11-30",
+        "eventAt": "2026-11-30",
+        "collectedAt": "2026-12-01T00:38:33.000Z",
+        "updatedAt": "2026-12-01T00:38:33.000Z",
+        "description": "事实（新闻稿）：NY Creates 的 Albany NanoTech 园区已让首批晶圆通过 ASML TWINSCAN EXE:5200B 高数值孔径 EUV 光刻机，此前先达成「First Light」（光源工作，EUV 光子成功曝光晶圆上的光敏材料）。新闻稿特别说明：首批晶圆之后，系统还要经过完整的「资质认定与开发流程」，建立起工艺、基础设施和技术能力，才能成为更广泛半导体研发生态可用的资源。项目总额 100 亿美元（纽约州 10 亿 + 私营 90 亿），合作方含 ASML、东京电子、IBM、应用材料、美光；应用材料称还需「材料工程和系统级协同优化」才能在量产良率下兑现更小特征。\n可拍角度：把「First Light」和「首批晶圆」讲清楚——光刻机亮灯不等于能做芯片，之后还要刻蚀、沉积、检测一起配套（呼应刻蚀背景）。",
+        "caveat": "①新闻稿以政治/投资宣传为主，没有任何工艺数据（分辨率、套刻、良率、产能），机理部分只有「First Light」的定义；因此只进待定。②新闻稿措辞含「美国领导地位」等政治表述，拍摄不要引入出口管制/地缘站队。③库内已有 11-09 的 ASML×台积电大掩模版条目，角度重叠。④封面为新闻稿配图（NY Creates 与 ASML 人员在设备运抵现场前举横幅，2026 年 7 月 Albany），非工艺画面。",
+        "imageUrl": "https://blog.maequeen.top/topic-portal/covers/20261201a-nycreates.jpg",
+        "previewUrl": "https://blog.maequeen.top/topic-portal/covers/20261201a-nycreates.jpg",
+        "imageAlt": "NY Creates 与 ASML 人员在雨中举着横幅「North America's First High NA EUV in an Accessible Non-Profit Facility, July 2026, Albany」，背景是 ASML 设备运输箱",
+        "tags": [
+          "光刻",
+          "High-NA EUV",
+          "ASML",
+          "芯片制造"
+        ],
+        "tagSource": "provided",
+        "curation": {
+          "baseScore": 64,
+          "baseBreakdown": {
+            "主线": 22,
+            "钩子": 8,
+            "画面": 12,
+            "来源": 15,
+            "时效": 10,
+            "大陆": 3,
+            "新颖": 4,
+            "dbskill": -10
+          },
+          "multiplier": 1.0743,
+          "finalScore": 68.8,
+          "threshold": 65,
+          "run": "2026-12-01-0840-shanghai"
+        },
+        "aiGen": false,
+        "relatedLinks": []
+      }
+    },
+    {
       "kind": "visual",
       "baseScore": 59,
       "multiplier": 1.0,
@@ -10254,6 +10303,6 @@
       }
     }
   ],
-  "updatedAt": "2026-11-30T00:34:00.000Z",
+  "updatedAt": "2026-12-01T00:38:33.000Z",
   "note": "55–(阈值-1) 分待定条目，不上墙；每天清掉7天未被点的条目。uniqueKey: news=record.url, visual=record.source。"
 }

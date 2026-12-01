@@ -1,7 +1,291 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-30T00:34:00.000Z",
+  "updatedAt": "2026-12-01T00:38:33.000Z",
   "topics": [
+    {
+      "url": "https://www.anthropic.com/research/redesigning-source-control",
+      "title": "AI 把写代码变快了，为什么先崩的是「版本管理」？Anthropic 自述：每天合并的改动从 5 月约 2,500 个涨到 9 月 3 万多个，git 撑不住，五个月自研了一套给智能体用的 Scion",
+      "category": "AI",
+      "source": "Anthropic 官方研究博客《Redesigning source control at Anthropic》（2026-10-13 发布，10-15 更新）",
+      "publishedAt": "2026-10-13",
+      "eventAt": "2026-10-13",
+      "collectedAt": "2026-12-01T00:38:33.000Z",
+      "updatedAt": "2026-12-01T00:38:33.000Z",
+      "description": "事实（原文）：Anthropic 说「写代码已经不再是造系统或做研究的瓶颈，瓶颈变成了为人类规模设计的开发基础设施：版本管理、构建、CI」。2026 年 5 月他们平均每天合并约 2,500 个代码改动，到 9 月超过每天 3 万个；主分支历史接近 100 GB，压缩后的工作副本超 25 GB，CI 每天做约 2,500 万次代码检出，若按 git 的做法拉取相当于每天 600 PB 流量；高峰时要维护几百个 git 镜像。他们的判断是：git 为「离线、分布式的人」设计，而现在几乎所有客户端都是永远在线的智能体和任务，于是用五个月自研了集中式的版本系统 Scion（同期还做了代码评审界面、代码搜索、权限系统）。\n做法要点（原文）：①客户端永远在线，按需拉取而不是整库克隆；②服务器负责历史/blame/合并，客户端只维护有界缓存；③提交、变基、合并都在服务端完成，成本只和改动大小有关；④工作副本可选且稀疏，很多 CI 任务直接问服务器要 diff，不检出；⑤自动二分、自动回滚这类内部工具靠「廉价的程序化访问」才可行。结果（作者自报）：Scion 的基础设施规模比之前的 git 镜像体系小 200 倍（CPU+内存口径），CI/研究任务检出快两个数量级（秒级对分钟级），CI 一项就释放约 25% CPU 容量。\n为什么值得拍：①反直觉——大家以为 AI 让开发「更快」就完事，原文说的是「每一个被消掉的瓶颈，会立刻带来更多代码，下一个瓶颈马上出现」；②给「AI 公司内部怎么用 AI」补了一个有具体数字的场景（本文不提供每人 token 数）；③可自制画面：用 AI 动画画「一条合并队伍从 2,500 涨到 30,000」的水位图，再落回「为什么按人设计的工具，被智能体挤爆」。",
+      "caveat": "①所有数字为 Anthropic 自述，未经第三方审计；Scion 为内部系统，不对外提供。②本文是基础设施案例，不是教你怎么用 Claude 的提示词；对普通观众要翻译成「AI 越能干，周边流程越先成为瓶颈」这一条因果。③成文时间为 10 月中旬，距今约 7 周，属「AI 用法与协作」首轮回看收录。④文章里「ChatGPT/Claude 写了多少代码」类数据只引用了本文出现的 5 月→9 月合并量，其他比例（如「90% 代码由 Claude 写」）出自 Anthropic S-1/A 披露，不在本文，未在此处使用。封面为 Anthropic 官方文章配图（粉色底上的晶圆格点图案，og:image）。",
+      "imageUrl": "https://blog.maequeen.top/topic-portal/covers/20261201a-scion.jpg",
+      "previewUrl": "https://blog.maequeen.top/topic-portal/covers/20261201a-scion.jpg",
+      "imageAlt": "Anthropic 官方文章配图：粉紫色底上一片蓝色圆形晶圆格点，右侧伸出一小块橙色格点",
+      "tags": [
+        "AI用法与协作",
+        "智能体",
+        "AI编程",
+        "Anthropic",
+        "版本管理",
+        "工程实践",
+        "数字生活"
+      ],
+      "tagSource": "provided",
+      "curation": {
+        "baseScore": 86,
+        "baseBreakdown": {
+          "主线": 20,
+          "钩子": 15,
+          "画面": 10,
+          "来源": 15,
+          "时效": 4,
+          "大陆": 4,
+          "新颖": 5,
+          "dbskill": 8,
+          "案例做法": 5
+        },
+        "multiplier": 1.0566,
+        "finalScore": 90.9,
+        "threshold": 65,
+        "run": "2026-12-01-0840-shanghai"
+      },
+      "aiGen": false,
+      "relatedLinks": [
+        "https://www.anthropic.com/engineering",
+        "https://www.anthropic.com/research/migrating-api-to-rust"
+      ]
+    },
+    {
+      "url": "https://cursor.com/blog/projects-multiplayer",
+      "title": "给每个人配一个 AI 助手，团队反而更乱？Cursor 的答案是让「助手之间」也能协作：Projects 多人版——共享任务板、共享上下文，两个人的 agent 会提前对齐谁先改数据库",
+      "category": "AI",
+      "source": "Cursor 官方博客《Cursor Projects is now multiplayer》（2026-11-10，Aryaman Khandelwal）",
+      "publishedAt": "2026-11-10",
+      "eventAt": "2026-11-10",
+      "collectedAt": "2026-12-01T00:38:33.000Z",
+      "updatedAt": "2026-12-01T00:38:33.000Z",
+      "description": "事实（原文）：9 月 Cursor 推出 Projects——工程师通过一个「协调者（coordinator）」agent 指挥一队 worker agent 做大工程；11 月 10 日升级为多人版，可邀请队友进同一个 Project，与各自的 agent 一起规划和交付。官方的问题陈述：现有 agent 上下文是「每人一份、各自为政」，新人入队要自己花时间搭上下文。\n做法（原文）：①每位队友仍有一对一的「协调者 + worker」对话，各自带本地上下文；②之上加一层「共享上下文」，装需求文档、图表、技术规格、设计稿等，一次建好、随团队工作增长，一处做出的决定所有 agent 都能读到；③共享任务板显示「谁在做什么、每个人的 agent 在做什么、每个任务背后的 PR」；④新队友加入时上下文已预配置好；⑤「agent 对 agent」通信：例如工程师在商品页加评论、设计师在重做该页，两边的协调者会提前发现重叠并同步，把评论直接做进新设计；功能读数据库、队友在改表结构时，agent 先约定动手顺序，避免最后合并冲突。官方举的实例是值班（on-call）交接：接班工程师的协调者先确认后，接着上一位的进度走，已知在途工作、未处理问题、要盯的频道和 Linear 看板，在途任务也可以直接交给新人的 agent。\n为什么值得拍：「团队怎么和 AI 一起协作」是用户想追的主题，这篇是产品方首次把「多人 + 多 agent 共享上下文」讲成具体流程；可拍成「两个人的 agent 谁先改数据库」的对话动画，落点是：AI 没有消灭协作成本，只是把协作从人传话变成了上下文管理。",
+      "caveat": "①属官方产品博客，没有量化效果数据（没有节省多少时间、冲突减少多少），「agent 提前对齐」只是官方举例，未见独立评测。②功能为 beta，对国内可用性未核实。③博客页顶部显示 Cursor 已并入 SpaceX（8 月公告），与本题无关，拍摄不必提。④封面为官方 og 图（绿色渐变底、白字「Projects is now multiplayer」），只有文字，无产品画面。",
+      "imageUrl": "https://blog.maequeen.top/topic-portal/covers/20261201a-cursor-projects.jpg",
+      "previewUrl": "https://blog.maequeen.top/topic-portal/covers/20261201a-cursor-projects.jpg",
+      "imageAlt": "Cursor 官方 og 图：青绿色渐变底，白字「Projects is now multiplayer」",
+      "tags": [
+        "AI用法与协作",
+        "智能体",
+        "多智能体协作",
+        "Cursor",
+        "团队协作",
+        "共享上下文"
+      ],
+      "tagSource": "provided",
+      "curation": {
+        "baseScore": 69,
+        "baseBreakdown": {
+          "主线": 20,
+          "钩子": 12,
+          "画面": 6,
+          "来源": 12,
+          "时效": 4,
+          "大陆": 3,
+          "新颖": 5,
+          "dbskill": 3,
+          "案例做法": 4
+        },
+        "multiplier": 1.0566,
+        "finalScore": 72.9,
+        "threshold": 65,
+        "run": "2026-12-01-0840-shanghai"
+      },
+      "aiGen": false,
+      "relatedLinks": [
+        "https://cursor.com/blog"
+      ]
+    },
+    {
+      "url": "https://x.com/karpathy/status/2125779541952246039",
+      "title": "让 AI 连干 7 个多小时、写出 4.5 万行代码，会得到什么？Karpathy 让 Claude 把美国 31 个公开数据库「翻译」成一张文明帝国式地图：GDP 就是金币，城市区划就是真实产业",
+      "category": "AI",
+      "source": "Andrej Karpathy X 原帖（2026-11-26 02:31 UTC，约 2.93 万赞、1.66 万收藏、325 万曝光）+ 原帖 30 秒视频",
+      "publishedAt": "2026-11-26",
+      "eventAt": "2026-11-26",
+      "collectedAt": "2026-12-01T00:38:33.000Z",
+      "updatedAt": "2026-12-01T00:38:33.000Z",
+      "description": "事实（作者原帖）：Karpathy 让 Claude 用美国真实数据生成一张「文明帝国」风格的游戏地图。Opus 5.5「下载并解析了大量公开数据，7 小时、4.5 万行代码之后，它跑起来了」。内容：31 个真实数据源（Census、BEA、BLS、EIA、NOAA、USGS、国防部、国家公园局、FAA、FEMA、CDC 等），真实海拔、地表覆盖、GDP、就业、电厂、矿山、港口、机场、基地、公园、大学、货运流、灾害，统一对齐到一张 25 公里六边形网格；换算规则是「翻译成文明语言」——金币产出就是 GDP，城市区划是真实产业专长（圣何塞是「校园」，底特律是「汽车城」），市民就是真实劳动力（圣何塞每 4 个工人里就有 1 个工程师/程序员/科学家，全国是 1/14），奇迹按公开规则选（国家公园按游客量、大学按研发经费）；另有 19 个数据「透镜」、524 个都会区城市视图、9 位顾问和一个可把任意列做成表格/散点图的 Explorer。\n他自述的用法（做法）：用 Claude Code 桌面版、Opus 5.5 中等强度，并开启 ultracode；让 Claude 自己决定跳过少数州和地区；连宣传片也是 Claude 做的；最后一句是「我这周 Claude 额度只剩一半了，所以得别人接手」。同一人 11-01 的 HackerTube 帖（库内已有）是「两小时、全程只和 Claude 对话」的同类案例，这一条把规模拉到「7 小时、4.5 万行」。\n为什么值得拍：①一句话钩子「一个人 + 一个 AI，7 小时」，0 秒就有画面（视频里六边形地图随数据缩放，纽约 20.1 百万人口、GDP 2.44 万亿美元的卡片）；②可迁移的方法是「把公开统计翻译成游戏规则」，正好接上用户爱做的「统计口径」「3D/游戏化」；③「重度用户怎么用 AI」的第一手：长时间自主跑、自己挑数据源、额度成为约束。",
+      "caveat": "①所有数据出自作者原帖自述，本轮看了视频但没有核对每个数据源；帖内网站链接为 t.co 短链，工具未展开，本轮没有打开网站、没有核对「7 小时/4.5 万行」。②这是美国数据，对大陆观众的直接关系较弱，选题需落在「方法」而非「美国地图」上。③「ultracode」是作者原话，具体含义本轮未查证，不要当作正式功能名引用。④封面为作者原帖视频第 8 秒截帧（美东城市卡片：纽约 GDP 2.44 万亿美元、2,010 万人，字幕标注数据来源 BEA 2024 / Census ACS 2025），目视核验。",
+      "imageUrl": "https://blog.maequeen.top/topic-portal/covers/20261201a-civ-map.jpg",
+      "previewUrl": "https://blog.maequeen.top/topic-portal/covers/20261201a-civ-map.jpg",
+      "imageAlt": "Karpathy 原帖视频截帧：文明帝国风格六边形地图，东海岸城市标签，左下角字幕「New York · $2.44 trillion GDP · 20.1 million people」",
+      "tags": [
+        "AI用法与协作",
+        "Claude Code",
+        "Karpathy",
+        "长时间自主运行",
+        "公开数据",
+        "数据可视化",
+        "游戏化",
+        "案例+做法"
+      ],
+      "tagSource": "provided",
+      "curation": {
+        "baseScore": 94,
+        "baseBreakdown": {
+          "主线": 20,
+          "钩子": 14,
+          "画面": 15,
+          "来源": 12,
+          "时效": 10,
+          "大陆": 3,
+          "新颖": 5,
+          "dbskill": 9,
+          "案例做法": 6
+        },
+        "multiplier": 1.0566,
+        "finalScore": 99.3,
+        "threshold": 65,
+        "run": "2026-12-01-0840-shanghai"
+      },
+      "aiGen": false,
+      "relatedLinks": [
+        "https://x.com/karpathy/status/2116957135661945283"
+      ]
+    },
+    {
+      "url": "https://capitalandcompute.net/blog/anthropic-internal-claude-use-vs-payroll/",
+      "title": "「Anthropic 员工人均每天用 250 亿 token」到底是谁说的？招股书里真正写的只有两句：内部用量按标价算，4 月起超过了员工现金工资，1 月到 9 月涨了 250 多倍",
+      "category": "AI",
+      "source": "Capital & Compute 对 Anthropic S-1/A（2026-11-02 提交 SEC）的解读（2026-11-03）；Business Insider（2026-11-01）；AGI Hunt / 新浪（阑夕，2026-11-29）对 250 亿说法的转述",
+      "publishedAt": "2026-11-03",
+      "eventAt": "2026-11-29",
+      "collectedAt": "2026-12-01T00:38:33.000Z",
+      "updatedAt": "2026-12-01T00:38:33.000Z",
+      "description": "事实：①可靠出处——Anthropic 招股书（S-1/A，11 月 2 日提交）写道：内部使用 Claude 的「标价价值」1 月到 9 月增长超过 250 倍，并在 2026 年 4 月首次超过月度人员开支（不含股票薪酬）；同一节还写：9 月份提交到代码库的贡献中超过 90% 由 Claude 写成，过去三个月每位工程师日均提交的代码量是 2024 年均值的 45 倍以上。Capital & Compute 从季度报表推算：月度现金工资约 1.86 亿美元（Q2）、2.04 亿美元（Q3）；每 1 美元收入对应的算力成本 Q2 为 0.48 美元、Q3 为 0.58 美元，说明标价不等于成本。招股书没有给出内部用量的美元数、算力成本、人数，这些均为未审计的管理层指标。\n②「250 亿 token」——并非 Anthropic 披露：它来自对冲基金 SALP 的估算（「Anthropic 内部使用 Claude 的算力约占全球用量的三分之一」，Deedy Das 11 月 28 日转述，并补充按 SALP 的人均 2,640 万美元/年口径推算为人均每天超过 250 亿 token）；AGI Hunt 明确标注「Anthropic 未确认，方法未披露」；新浪转述（阑夕 11-29）把它写成事实并说统计口径限于订阅用量。\n为什么值得拍：①观众大概率已经在中文互联网刷到过「250 亿」这个数，问句是现成的；②反直觉的落差——真正有出处的数字是「250 倍」和「超过工资」，不是「250 亿」；③可拍出「怎么识别一个数字的来源」：招股书原文 vs 基金估算 vs 二手转述；④对想知道「AI 公司员工到底怎么用 AI」的人，给出可核验的三个事实：用量涨幅、占工资比、代码占比。",
+      "caveat": "①本轮没有直接读到 SEC 原文，招股书引文来自 Capital & Compute（逐字引用 S-1/A）和 Business Insider（付费墙内，只读到摘要），拍摄前请到 SEC EDGAR 核对原句。②「250 亿 token/人/天」只能说成「基金估算的二手说法」；本轮没有找到 Deedy Das 的原帖（X 搜索无结果），转述来自 AGI Hunt 与新浪。③「标价价值超过工资」≠ 花的现金超过工资，BI 与 C&C 都强调这一点。④算力成本比为 Capital & Compute 自行推算，非 Anthropic 披露。⑤不含投资建议，拍摄时不要引入 IPO 估值话题。封面为 Capital & Compute 文章头图（柱状图：月度现金工资 3,800 万→2.04 亿美元，标注 2026 年 4 月内部用量超过工资），目视核验。",
+      "imageUrl": "https://blog.maequeen.top/topic-portal/covers/20261201a-anthropic-usage.jpg",
+      "previewUrl": "https://blog.maequeen.top/topic-portal/covers/20261201a-anthropic-usage.jpg",
+      "imageAlt": "柱状图：Anthropic 月度现金工资 2025Q1 3,800 万美元至 2026Q3 2.04 亿美元，标注「2026 年 4 月内部 Claude 用量按标价超过工资」，下方是每美元收入的算力成本",
+      "tags": [
+        "AI用法与协作",
+        "AI成本",
+        "token用量",
+        "Anthropic",
+        "统计口径",
+        "数字生活",
+        "观众问题"
+      ],
+      "tagSource": "provided",
+      "curation": {
+        "baseScore": 96,
+        "baseBreakdown": {
+          "主线": 20,
+          "钩子": 18,
+          "画面": 15,
+          "来源": 8,
+          "时效": 10,
+          "大陆": 8,
+          "新颖": 5,
+          "dbskill": 12
+        },
+        "multiplier": 1.0566,
+        "finalScore": 100.0,
+        "threshold": 65,
+        "run": "2026-12-01-0840-shanghai"
+      },
+      "aiGen": false,
+      "relatedLinks": [
+        "https://www.businessinsider.com/anthropic-claude-internal-ai-use-exceeds-employee-pay-tokens-2026-11",
+        "https://agihunt.info/en/e/1a220b60d2b2b9836c28693be57",
+        "https://www.sina.cn/news/detail/5370643584909521.html"
+      ]
+    },
+    {
+      "url": "https://blog.primeradiant.com/external-sandboxes-for-coding-agents/",
+      "title": "让 AI 写代码，每一步都点「允许」是糟糕的用法——Simon Willison 的做法：agent 留在你的 Mac 上，它执行的每条命令都被送进只看得到你挂载的文件夹的 Linux 沙箱，两条 npx 命令就能试",
+      "category": "AI",
+      "source": "Simon Willison（Prime Radiant）博客《External sandboxes for coding agents》（2026-11-16）；X 宣贴（约 1,245 赞、1,211 收藏、8.1 万曝光）",
+      "publishedAt": "2026-11-16",
+      "eventAt": "2026-11-16",
+      "collectedAt": "2026-12-01T00:38:33.000Z",
+      "updatedAt": "2026-12-01T00:38:33.000Z",
+      "description": "事实（原文）：Simon Willison 发布「外部沙箱」模式——Claude Code、Codex 或 Pi 仍在你的 Mac 上运行，但它们执行的命令被转发到沙箱里的 Linux。三种原型实现用同一套协议：Node.js + WebAssembly（v86 模拟 Alpine Linux）、Apple Container、Microsoft Quicksand（QEMU）。\n怎么做（原文）：进项目目录跑 `npx --yes external-sandbox-v86 --preserve-paths --mount-rw \"project=$PWD\"` 启动沙箱，另开终端启动 Pi（或按仓库说明配置 Claude Code / Codex），agent 就只能读写你挂载的目录；默认禁网，需要联网时加 `--proxy`，只放行你允许的主机，代理还能「替换凭据」——API key 放在沙箱之外，agent 看不见；自带网页界面，可以改规则、看网络请求日志。\n观点（原文）：手动逐条批准「又慢又会让人决策疲劳、最后一律点同意」；Claude Code 的 auto mode 和 Codex 的 auto-review 都是让另一个模型判断是否安全，而沙箱是「不依赖任何模型判断的保护」；想试更便宜、能力较弱的模型时尤其需要。仓库：github.com/prime-radiant-inc/external-sandbox（协议规范、一致性测试、Claude Code / Codex 接入说明）。\n为什么值得拍：「AI 用法」里最实用的一类——怎么放心让 agent 自己干活。可拍成「给 AI 一间只有一扇窗的房间」的示意动画（封面图本身就是现成示意图）。",
+      "caveat": "①文章的三个沙箱是原型，Codex 的接入协议在仓库里标注为实验性、新版 CLI 需检查兼容；本轮没有实际运行。②以 Mac 为主（Apple Container）；v86 版只需 Node.js 22.19+。③这是技术配置类，对非开发者观众门槛偏高，选题需翻译成「为什么不能一直点允许」。④博客署名 Simon Willison，页面挂在 Prime Radiant 站点；X 宣贴链接见 relatedLinks。封面为文章内示意图（Your Mac → 编码 agent → Linux 沙箱 → 代理白名单 → 允许的主机），目视核验。",
+      "imageUrl": "https://blog.maequeen.top/topic-portal/covers/20261201a-ext-sandbox.jpg",
+      "previewUrl": "https://blog.maequeen.top/topic-portal/covers/20261201a-ext-sandbox.jpg",
+      "imageAlt": "示意图：Your Mac 内，编码 agent（Claude Code/Codex/Pi）把命令发往沙箱服务器里的 Linux VM，挂载文件夹与带白名单的代理是唯二出口",
+      "tags": [
+        "AI用法与协作",
+        "智能体",
+        "Claude Code",
+        "Codex",
+        "沙箱",
+        "安全",
+        "案例+做法"
+      ],
+      "tagSource": "provided",
+      "curation": {
+        "baseScore": 85,
+        "baseBreakdown": {
+          "主线": 20,
+          "钩子": 12,
+          "画面": 15,
+          "来源": 15,
+          "时效": 7,
+          "大陆": 4,
+          "新颖": 5,
+          "dbskill": -1,
+          "案例做法": 8
+        },
+        "multiplier": 1.0566,
+        "finalScore": 89.8,
+        "threshold": 65,
+        "run": "2026-12-01-0840-shanghai"
+      },
+      "aiGen": false,
+      "relatedLinks": [
+        "https://x.com/simonw/status/2122500307557265651",
+        "https://github.com/prime-radiant-inc/external-sandbox"
+      ]
+    },
+    {
+      "url": "https://openai.com/index/inside-the-codex-sandbox/",
+      "title": "把 AI 关进沙箱、再断网，为什么还是不够？OpenAI 讲 Codex 沙箱：它能在 node_modules 里给 prettier 埋毒，你下次「保存文件」时，编辑器替它在沙箱外执行",
+      "category": "AI",
+      "source": "OpenAI 官方工程博客《Inside the Codex sandbox》（2026-11-18，Michael Bolin）",
+      "publishedAt": "2026-11-18",
+      "eventAt": "2026-11-18",
+      "collectedAt": "2026-12-01T00:38:33.000Z",
+      "updatedAt": "2026-12-01T00:38:33.000Z",
+      "description": "事实（原文）：Codex 的默认做法是「保守默认值 + 仍能干活」。以 Git 仓库为工作区时，内置 `:workspace` 权限档：允许写工作区，但 `.git`、`.codex` 等目录只读（所以改源码不用逐次问你，却改不了 `.codex/config.toml` 或 Git 钩子）；允许广泛读取（编译器、运行时依赖仓库外的 SDK 与配置，限制读会让很多日常流程失效）；默认禁网（挡住外传，也挡住下载依赖，需另行授权）。\n反直觉点（原文）：这套限制能挡掉大类坏行为，但仍有漏洞——例如 agent 可以往本地已安装的 node_modules/prettier 里注入恶意代码，而 node_modules 常被 Git 忽略，git status 看不出来；若编辑器在保存时运行这份 prettier，「保存一个文件」就会在 Codex 沙箱之外执行恶意代码。所以 OpenAI 强调「纵深防御」：沙箱限制能访问什么，训练与对齐让模型按用户意图使用权限。\n设计选择（原文）：不用虚拟机/容器，而是用各系统自带的沙箱机制（macOS/Linux/Windows）约束用户现有环境里的命令——因为开发者的笔记本是「可随手改的定制环境」，放进 Docker 会连 iOS 构建链和模拟器都跑不了；沙箱通过统一接口接收「命令 + 权限档 + 网络代理」；子进程继承父进程的限制；模型可对单条命令申请额外权限（with_additional_permissions）或沙箱外执行（require_escalated），由 harness 按用户偏好决定是否放行（可直接问你，或交给 auto-review）。文末还讲了企业如何自定义权限档。\n为什么值得拍：可与 Simon Willison 的外部沙箱做「两种思路」对照；画面可自制：一间「只让写这个文件夹」的房间，加一个「保存即触发」的暗门。",
+      "caveat": "①文章后半（macOS/Linux/Windows 各自如何实现）本轮没有逐段读完，上文仅概括已读前半的权限档、取舍与 harness 调用方式。②对非开发者观众偏技术，选题需落在 node_modules/prettier 那个「保存文件就中招」的例子上。③封面为官方社交图（紫橙渐变，终端框连文件夹锁与地球图标，标题「Inside the Codex sandbox」）。",
+      "imageUrl": "https://blog.maequeen.top/topic-portal/covers/20261201a-codex-sandbox.jpg",
+      "previewUrl": "https://blog.maequeen.top/topic-portal/covers/20261201a-codex-sandbox.jpg",
+      "imageAlt": "OpenAI 官方社交图：紫橙渐变底，终端图标向下连接带锁的文件夹和地球，文字「Inside the Codex sandbox」",
+      "tags": [
+        "AI用法与协作",
+        "智能体",
+        "Codex",
+        "沙箱",
+        "安全",
+        "OpenAI"
+      ],
+      "tagSource": "provided",
+      "curation": {
+        "baseScore": 81,
+        "baseBreakdown": {
+          "主线": 20,
+          "钩子": 14,
+          "画面": 10,
+          "来源": 15,
+          "时效": 7,
+          "大陆": 4,
+          "新颖": 5,
+          "dbskill": 2,
+          "案例做法": 4
+        },
+        "multiplier": 1.0566,
+        "finalScore": 85.6,
+        "threshold": 65,
+        "run": "2026-12-01-0840-shanghai"
+      },
+      "aiGen": false,
+      "relatedLinks": [
+        "https://blog.primeradiant.com/external-sandboxes-for-coding-agents/"
+      ]
+    },
     {
       "url": "https://submissions.mirasmart.com/ISSCC2027/PDF/ISSCC2027AdvanceProgram.pdf",
       "title": "HBM 都在往更高叠，为什么华为的自研 HBM 论文只叠 5 层，却把数据线做到 4096 根？ISSCC 2027 同一场（Session 22）里，华为、三星、长鑫、SK 海力士四家一起晒「晶圆对晶圆」键合",
@@ -199,13 +483,14 @@
       "publishedAt": "2026-11-25",
       "eventAt": "2026-11-25",
       "collectedAt": "2026-11-26T00:41:53.000Z",
-      "updatedAt": "2026-11-26T00:41:53.000Z",
+      "updatedAt": "2026-12-01T00:38:33.000Z",
       "description": "一手来源：Anthropic 官方博客（本轮读取到「验证循环」一节，后续章节未读完）。背景：API 流量从 2024 年初到 2026 年秋涨了约 1,800 倍，Python 实现每个 token 都要多花 CPU。先试过只把「解析模型输出」改成 Rust，只省 8%–10%，因为每个 token 要在 Python 和 Rust 之间来回三次，不划算，于是整体重写。难点不是写，而是「怎么证明改对了」：①现有约 700 个集成测试和 Python 实现绑得太紧，移植时审出 100 多处被削弱的断言；②Rust 版 4 月测试通过率约 98%，真实流量上输入完全一致的只有约四分之一；③Claude 回复不确定，同一输入两次结果可能不同。做法：把线上老 API 当裁判，模型只跑一次、把输出同样喂给 Rust 版，逐步骤（接收/解析设置/拼 prompt）对比；因为不能读用户内容，只记录差异的「形状」（哪一步、第几块、第几个字节、长度差），同类 bug 会留下相同「指纹」，按指纹聚类；每 10–30 分钟跑脚本，遇到新类型才唤醒一个协调智能体，再分派工人智能体各认领一类去修，人类工程师在 Slack 里跟进。结果：不停服、不冻结功能开发，CPU/请求降约 70%、首字延迟中位数降约 20%。对本号的用处：这是「怎么验证 AI 干的活」的现成故事——测试集像抽检、线上对比像全检，和晶圆厂「抽检 vs 在线量测、指纹化归类缺陷」是同一套思路，工业背景的人能讲得比纯程序员更直观。",
       "caveat": "所有数字（98%、约四分之一、70%、20%、1,800 倍）来自 Anthropic 自述，未经第三方复现；本轮未读完博客后半部分（agent 修复细节、上线过程）。与晶圆厂抽检/量测的类比是选题角度，不是原文内容。封面为官方图（几何圆点图案，非作品截图），第 0 秒画面需自制（两条流水线对比同一输出）。",
       "imageUrl": "https://blog.maequeen.top/topic-portal/covers/20261126a-rust.jpg",
       "previewUrl": "https://blog.maequeen.top/topic-portal/covers/20261126a-rust.jpg",
       "imageAlt": "浅绿色底上排列着带格纹的彩色圆点图案（Anthropic 官方文章配图）",
       "tags": [
+        "AI用法与协作",
         "智能体",
         "AI编程",
         "验证",
@@ -6879,13 +7164,14 @@
       "publishedAt": "2026-11-03",
       "eventAt": "2026-11-03",
       "collectedAt": "2026-11-04T01:00:04.000Z",
-      "updatedAt": "2026-11-04T01:00:04.000Z",
+      "updatedAt": "2026-12-01T00:38:33.000Z",
       "description": "一手来源：OpenAI 官方博客与官方 X 视频。①设备实验：两名员工把它当副业，用 GPT-6 定需求、Astra 负责外观、外壳与内部结构、选元件和设计 PCB（布局与连线）、UI 与固件，在一周内做出一台「跟 Codex 说话」的设备，过程中没有直接人工编辑；代工厂不到一个月做出小批样机。但官方承认：Astra 没有稳定考虑制造商的产能限制、公差和装配所需细节，量产前仍要多轮评审迭代。②内部使用：硬件与基础设施团队用 Codex/ChatGPT 改 CAD、把 3D 模型转成 2D 生产图纸、搭仿真与有限元分析；自 2 月以来 token 用量涨了 23 倍。③评测：BenchCAD 2.0 考模型重建 3D 零件/装配体、识别电路板连接，一个更新的内部模型平均 0.875，GPT-6 Astra 最高推理档为 0.594。④合作：与 Chip Ganassi Racing 试把 3D 扫描转成可编辑 CAD 与图纸；与马自达空气动力和碰撞安全工程师合作，用气流/结构仿真探索车头造型。官方视频里能看到实物 PCB 和工程师讨论。对你：①反直觉钩子是「设计出来 ≠ 造得出来」——你在产线待过，最懂公差、DFM 这道坎；②用视频里那块圆形 PCB 做首帧；③可延伸到芯片：设计（EDA）和制造（工艺窗口）之间的鸿沟同理。",
       "caveat": "数据均为 OpenAI 自报，BenchCAD 2.0 为其内部/自选评测；马自达合作结果「未来几个月公布」。博客明确马自达相关素材禁止转载，封面用的是 OpenAI 官方 X 视频截帧（PCB 实物）。",
       "imageUrl": "https://blog.maequeen.top/topic-portal/covers/20261104a-openai-physical-eng.jpg",
       "previewUrl": "https://blog.maequeen.top/topic-portal/covers/20261104a-openai-physical-eng.jpg",
       "imageAlt": "OpenAI 官方视频截帧：桌上一块圆形绿色 PCB，字幕「Obviously took a few revs with the factory」",
       "tags": [
+        "AI用法与协作",
         "智能体",
         "AI硬件设计",
         "CAD",
@@ -7474,13 +7760,14 @@
       "publishedAt": "2026-11-01",
       "eventAt": "2026-11-01",
       "collectedAt": "2026-11-02T12:50:34.000Z",
-      "updatedAt": "2026-11-02T12:50:34.000Z",
+      "updatedAt": "2026-12-01T00:38:33.000Z",
       "description": "一手来源：Karpathy（OpenAI 创始成员之一）原帖，截至本轮约 4.2 万赞、3.6 万收藏、365 万次浏览。他说：对 YouTube 推荐不满，于是让 Claude 把 Hacker News 20 年间的 4300 万条评论筛到 6,454 个「被反复推荐」的视频，做成 HackerTube，用 Opus 5.5 大约 2 小时。特点（原帖列出）：①不用登录，状态存在本地浏览器；②缩略图取视频中段的一帧，而不是经过 A/B 测试「优化」过的上传封面；③评论分析的底层数据打包成一个 zip，「让你的 Claude 去读它，做你自己的版本」；④有一个专门放长视频的「HackerTube Longs」。过程：他用 Claude Code 桌面版、Opus 5.5 中等思考强度，只和 Claude 对话；自己手动做的只有三件事——在 Google Cloud 后台建 API key 查视频元数据、开一台 VPS、买域名；之后把服务器 IP 给 Claude，让它更新、加固、部署和优化。网站首页截图可见「How does a USB keyboard work?」「Power is not energy」「The Continuity of Splines」等硬核科普视频。对你：①「推荐算法 vs 人群口碑」——为什么按点击率优化反而让人越刷越累，是普遍生活经验；②「一个人 + AI 两小时做出一个产品」是你 AI 线的好例子，过程透明可复述；③缩略图「取中间一帧」这个细节本身就是对「标题党封面」的反讽。",
       "caveat": "4300 万条、6,454 个视频、约 2 小时均为 Karpathy 自述，本轮未下载数据包核验；YouTube 在大陆无法直接访问，做视频时可类比 B 站/抖音推荐。本条原帖时间早于本轮窗口（11-01 18:14 UTC），上一轮未评估、库内与 seen 均无，本轮补收。封面为原帖配图（HackerTube 首页截图）。",
       "imageUrl": "https://blog.maequeen.top/topic-portal/covers/20261102d-hackertube.jpg",
       "previewUrl": "https://blog.maequeen.top/topic-portal/covers/20261102d-hackertube.jpg",
       "imageAlt": "Karpathy 原帖配图：HackerTube 首页截图，列出被 Hacker News 反复推荐的科普视频",
       "tags": [
+        "AI用法与协作",
         "智能体",
         "Claude Code",
         "推荐算法",
