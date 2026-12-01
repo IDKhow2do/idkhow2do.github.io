@@ -1,7 +1,383 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-01T00:38:33.000Z",
+  "updatedAt": "2026-12-01T16:22:28.000Z",
   "topics": [
+    {
+      "url": "https://mp.weixin.qq.com/s/dr473sNlWcLF8EBumgKrOg",
+      "title": "芯片做到环栅（GAA）之后，为什么普通的等离子体刻蚀会「下手太重」？北方华创发布 12 英寸微波 ECR 刻蚀机 Acme Helix430：同时要高密度等离子体和超低离子能量，还带原子层刻蚀模式，用来做浅沟槽和栅极，并声称能把硅/硅锗选择比做到接近理论极限",
+      "category": "半导体",
+      "source": "北方华创官方微信公众号新闻（2026-10-29；公司新闻中心 https://www.naura.com/news/list.html 同日条目链到该文）。完整正文以半导体产业网转载（文末标明「来源：北方华创」）核对：https://www.casmita.com/news/202610/29/23220.html",
+      "publishedAt": "2026-10-29",
+      "eventAt": "2026-10-29",
+      "collectedAt": "2026-12-01T16:22:28.000Z",
+      "updatedAt": "2026-12-01T16:22:28.000Z",
+      "description": "来源：北方华创 2026-10-29 官方发布稿（公众号原文；转载页标明来源为北方华创，本轮按转载页核对全文）。事实（均为公司自述，未见独立第三方实测）：①公司推出首台面向先进工艺节点的 12 英寸微波 ECR（电子回旋共振）等离子体刻蚀设备 Acme Helix430，与现有 ICP、CCP 刻蚀机形成技术路线互补，补上国内 12 英寸高端刻蚀里微波 ECR 这条产品线。②稿件给出的技术理由：晶体管从平面、FinFET 走到环栅纳米片（GAA）后，鳍式沟道、栅极氧化层等结构对加工损伤和刻蚀精度的要求更高；相比主流 ICP/CCP，微波 ECR 可以同时得到高密度等离子体和超低离子轰击能量，被稿件称为 GAA 节点低损伤、高选择比刻蚀的优选路线之一。③Helix430 针对浅沟槽隔离（STI）、栅极刻蚀等核心工艺：靠超低气压下微波加热和磁约束提高解离电离效率，做深沟槽侧壁垂直度；用磁场拓扑优化改善沟槽深度均一性。④设备引入原子层刻蚀（ALE）模式，稿件称可在保护硬掩模完整性的前提下做深沟槽、抑制刻蚀负载效应；再配合循环刻蚀，称可获得接近理论极限的硅/硅锗（Si/SiGe）刻蚀选择比，用于先进节点里的双鳍结构。⑤高深宽比方面：大容量分子泵加高流导腔室，把工艺气压稳定控制在毫托水平，称即使在 20:1 以上高深宽比结构里仍有工艺容差，并靠快速排出副产物减少微掩膜缺陷。可拍角度：0 秒对比「离子能量太高，把薄薄的栅氧打坏了」和「ECR 把离子能量压下去」；再用动画拆开 GAA 纳米片，说明为什么侧墙和沟道怕损伤；中间讲清 ALE「改一层、去掉一层」和循环刻蚀怎么换选择比；结尾落到「这是公司发布和工艺验证，还不是某条量产线的公开验收」。",
+      "caveat": "①全部工艺能力、选择比、「接近理论极限」、20:1 容差均为北方华创发布稿自述，没有点名客户，也没有第三方量测或量产良率。拍摄时不要写成「已经在国内 GAA 量产线上全面替代 ICP」。②稿件里「据 SEMI 测算刻蚀约占全球晶圆制造设备市场 20%、近 300 亿美元」是公司转述，本轮未回查 SEMI 原始报告，不要当精确数字用。③公众号原文需在微信环境打开；本轮正文核对比的是标明「来源：北方华创」的转载页。封面为该发布稿转载页 10 月 29 日配图中的设备外观，原文未逐项标注「此即 Helix430 的官方渲染编号」。",
+      "imageUrl": "https://blog.maequeen.top/topic-portal/covers/20261201b-naura-ecr.jpg",
+      "previewUrl": "https://blog.maequeen.top/topic-portal/covers/20261201b-naura-ecr.jpg",
+      "imageAlt": "北方华创 12 英寸刻蚀机外观：白色机台带四个前开门和晶圆盒口，机身标有 NAURA 标志（10 月 29 日发布稿转载配图）",
+      "tags": [
+        "芯片制造",
+        "刻蚀",
+        "ECR",
+        "原子层刻蚀",
+        "GAA",
+        "国产设备",
+        "北方华创",
+        "观众问题"
+      ],
+      "tagSource": "provided",
+      "curation": {
+        "baseScore": 110,
+        "baseBreakdown": {
+          "主线": 25,
+          "钩子": 18,
+          "画面": 15,
+          "来源": 14,
+          "时效": 6,
+          "大陆": 10,
+          "新颖": 5,
+          "dbskill": 18
+        },
+        "multiplier": 1.0743,
+        "finalScore": 100.0,
+        "threshold": 65,
+        "run": "2026-12-01-semi-backfill"
+      },
+      "aiGen": false,
+      "relatedLinks": [
+        "https://www.naura.com/news/list.html",
+        "https://www.casmita.com/news/202610/29/23220.html"
+      ]
+    },
+    {
+      "url": "https://newsroom.lamresearch.com/atomic-layer-etch-3d-semiconductor-scaling",
+      "title": "刻蚀机一直是从上往下挖，为什么 3D 芯片还要学会「往旁边挖」？Lam 官方：常规反应离子刻蚀的离子走直线，进不了 3D NAND、环栅和未来 Complementary FET 里那些横向结构，要用热化学原子层刻蚀一层层改、一层层去掉",
+      "category": "半导体",
+      "source": "Lam Research 官方新闻室博客《Mastering the Third Dimension With Atomic Layer Etch》，作者 Harmeet Singh，2026-11-18",
+      "publishedAt": "2026-11-18",
+      "eventAt": "2026-11-18",
+      "collectedAt": "2026-12-01T16:22:28.000Z",
+      "updatedAt": "2026-12-01T16:22:28.000Z",
+      "description": "来源：Lam Research 2026-11-18 官方博客（Harmeet Singh）。事实（均为原文表述，文中几乎没有客户良率或速率数字）：①AI 需求把芯片推向更复杂的三维结构：3D NAND 继续加层、逻辑从 FinFET 走到环栅（GAA）并面向 Complementary FET（CFET）、DRAM 也在探索三维结构。②过去主要靠从上往下的定向图形化；常规反应离子刻蚀（RIE）擅长定向、自上而下，但定向离子不会自然地侧向穿过复杂几何，所以还要有办法在结构内部把材料修薄、修形、侧向凹进。③原子层刻蚀（ALE）用可控的表面反应先改一层材料、再选择性地去掉，原理和原子层沉积（ALD）相近；原文强调 ALD 已经发展了几十年，热化学 ALE 仍是正在兴起的能力。④Lam 把横向加工归纳成三件事：把薄膜以原子级精度减薄并保持表面平滑（高深宽比器件缩到更小关键尺寸）、对复杂三维结构做修整和成形、选择性地侧向凹进（对填孔材料要凹进去却不让接缝扩大，并保持上下形貌）。三者都要求在该去掉的地方去掉、对周围材料高度选择、并且达到量产所需的产能。⑤FAQ 写明：热化学 ALE 与常规等离子体刻蚀的差别，是把过程拆成「表面改性」和「去除」两步，从而更精确地控制去除量，并称可做到零离子损伤、对下层集成材料高选择比。可拍角度：0 秒用「筷子只能从上往下戳，掏不出抽屉里的东西」类比离子走直线；再切到 Lam 配图里 NAND 长高、FinFET→纳米片→CFET、DRAM 变 3D；中间用「改一层、去掉一层」的循环动画讲 ALE；结尾点明这是设备商对技术方向的说明，不是某条产线已经全换 ALE 的验收报告。",
+      "caveat": "①这是设备商技术博客，不是论文或客户量产数据，文中没有给出具体选择比、速率、腔压或已交付台数。②库内已有三星工程师讲 ALE 循环被塞进一个等离子体脉冲（2017 年至今产线才用上 3 步），以及 Alixlabs 想用 ALE 做切分线条；本条角度不同：讲的是三维结构里的横向加工和热化学 ALE，不是同一件事。③「零离子损伤」是原文 FAQ 的表述，拍摄时说明这是原理目标，不要写成已经在所有材料、所有结构上验证过。封面为该文官方配图「Devices are transitioning to a 3D-Era」（3D NAND / GAA / 3D-DRAM 示意图）。",
+      "imageUrl": "https://blog.maequeen.top/topic-portal/covers/20261201b-lam-ale.jpg",
+      "previewUrl": "https://blog.maequeen.top/topic-portal/covers/20261201b-lam-ale.jpg",
+      "imageAlt": "Lam Research 官方示意图：标题 Devices are transitioning to a 3D-Era，左为 3D NAND 加层，中为 FinFET、纳米片与 CFET，右为 6F²、4F² 与 3D-DRAM",
+      "tags": [
+        "芯片制造",
+        "刻蚀",
+        "原子层刻蚀",
+        "GAA",
+        "3D NAND",
+        "CFET",
+        "观众问题"
+      ],
+      "tagSource": "provided",
+      "curation": {
+        "baseScore": 106,
+        "baseBreakdown": {
+          "主线": 25,
+          "钩子": 18,
+          "画面": 15,
+          "来源": 15,
+          "时效": 7,
+          "大陆": 4,
+          "新颖": 4,
+          "dbskill": 18
+        },
+        "multiplier": 1.0743,
+        "finalScore": 100.0,
+        "threshold": 65,
+        "run": "2026-12-01-semi-backfill"
+      },
+      "aiGen": false,
+      "relatedLinks": [
+        "https://newsroom.lamresearch.com/advanced-packaging-next-frontier-ai-scaling"
+      ]
+    },
+    {
+      "url": "https://www.tsmc.com/english/dedicatedFoundry/technology/platform_HPC_tech_advancedTech",
+      "title": "芯片正面已经挤满了信号线，电为什么改从背面进来？台积电官方：A16 把供电轨道做到晶圆背面（Super Power Rail），相对 N2P 目标是快 8%–10%、同速度省电 15%–20%、芯片密度最多到 1.10 倍，定位 2026 年准备好进入生产",
+      "category": "半导体",
+      "source": "台积电官方 HPC 平台页面「Advanced Technologies」中 A16 / Super Power Rail 段落（2026-12-01 读取）；节点路线图配图文件名 Process-Technology-Nodes_261117_2.png，显示页面于 2026-11-17 更新过",
+      "publishedAt": "2026-11-17",
+      "eventAt": null,
+      "collectedAt": "2026-12-01T16:22:28.000Z",
+      "updatedAt": "2026-12-01T16:22:28.000Z",
+      "description": "来源：台积电官网 HPC 平台技术页（本轮 2026-12-01 读取原文）。事实（均为台积电页面上的官方表述）：①A16 把纳米片晶体管和背面供电轨道结合在一起。Super Power Rail（SPR）把供电从背面做，把正面布线留给信号，从而明显减小 IR drop（供电线上的压降），并保持栅极密度和版图灵活性。②相对 N2P，A16 的目标是：速度提升 8%–10%、功耗降低 15%–20%、芯片密度最高达到 1.10 倍。页面写明它适合布线复杂的高性能计算（HPC），「targeting to be production ready in 2026」。③同一页还写：N2 已在 2025 年进入量产；A14 相对 N2，目标是同功耗下速度最高提升 15%，或同速度下功耗最高降低 30%，逻辑密度提高 20% 以上，量产进度指向 2028。④机制上可以这样理解：传统芯片的电和信号都挤在正面金属层里，线越细、电流越大，压降和拥堵越严重；把电网挪到背面，等于给供电单独修了一条路。可拍角度：0 秒把芯片翻过来，问「电为什么不走正面了」；用城市道路类比「信号是窄巷、供电是高架」；再落到 A16 页面上的三个目标区间，以及「production ready in 2026」不等于已经大量出货。",
+      "caveat": "①8%–10%、15%–20%、1.10 倍都是台积电对平台相对 N2P 的目标区间，不是某一颗客户芯片的独立实测，也没有公开良率和成本。②官方措辞是「targeting to be production ready in 2026」，不要写成「2026 年第四季度已经大规模量产」。2026 年 4 月技术研讨会后，有媒体称量产排程后延到 2027，那是二手报道；本条只采用官网当前表述。③publishedAt 取路线图配图文件名中的 261117（2026-11-17），页面本身没有单独的新闻稿日期。④不要把未证实的客户传闻（某 GPU、某手机芯片是否首发 A16）写进稿子。封面为台积电官网 2026-11-17 路线图，可见 2nm、A16、A14、A12。",
+      "imageUrl": "https://blog.maequeen.top/topic-portal/covers/20261201b-tsmc-a16.jpg",
+      "previewUrl": "https://blog.maequeen.top/topic-portal/covers/20261201b-tsmc-a16.jpg",
+      "imageAlt": "台积电官网工艺节点路线图：红色曲线从微米节点落到 2nm，右侧标出 A16、A14、A12，配图文件名含 261117",
+      "tags": [
+        "芯片制造",
+        "背面供电",
+        "GAA",
+        "纳米片",
+        "台积电",
+        "A16",
+        "先进制程",
+        "观众问题"
+      ],
+      "tagSource": "provided",
+      "curation": {
+        "baseScore": 106,
+        "baseBreakdown": {
+          "主线": 25,
+          "钩子": 18,
+          "画面": 15,
+          "来源": 15,
+          "时效": 6,
+          "大陆": 4,
+          "新颖": 5,
+          "dbskill": 18
+        },
+        "multiplier": 1.0743,
+        "finalScore": 100.0,
+        "threshold": 65,
+        "run": "2026-12-01-semi-backfill"
+      },
+      "aiGen": false,
+      "relatedLinks": [
+        "https://www.tsmc.com/english/dedicatedFoundry/technology/logic/l_A16",
+        "https://doi.org/10.1109/vlsitechnologyandcir65830.2026.11577475"
+      ]
+    },
+    {
+      "url": "https://investor.asml.com/news-releases/news-release-details/high-na-euv-reaches-new-readiness-milestone",
+      "title": "High-NA 光刻不是还在实验室里吗？ASML 官方：英特尔已在 18A 上用 High-NA EUV 量产部分 Core Ultra Series 3（Panther Lake）图层，并且这些图层与旧款 NXE 平台良率相当，产品已经发给客户——这是业界第一批用 High-NA 做出来的量产逻辑芯片",
+      "category": "半导体",
+      "source": "ASML 官方新闻稿《High NA EUV reaches new readiness milestone with first high-volume Logic product》，2026-07-15",
+      "publishedAt": "2026-07-15",
+      "eventAt": "2026-07-15",
+      "collectedAt": "2026-12-01T16:22:28.000Z",
+      "updatedAt": "2026-12-01T16:22:28.000Z",
+      "description": "来源：ASML 2026-07-15 官方新闻稿。事实（均为新闻稿原文）：①Intel Foundry 已把 ASML 的 EXE High-NA EUV 用在 Intel 18A 工艺上，进入高容量制造（high-volume manufacturing），用于部分 Intel Core Ultra Series 3 处理器（代号 Panther Lake）。②具体是 18A 的部分图层（specific layers）在俄勒冈完成了 High-NA EUV 的双资质（dual-qualified），发给客户的产品在这些图层上的良率与 NXE 平台相当（yields matched to the NXE platform）。③新闻稿明确写：由此，Intel Foundry 成为业界第一家用 High-NA EUV 出货高容量逻辑产品的公司。④背景：2024 年双方在希尔斯伯勒完成业界首台商业 High-NA EUV 系统集成；英特尔也是第一家安装并完成第二代 TWINSCAN EXE:5200B 验收的公司，EXE:5200B 在 EXE:5000 基础上提高产出和套刻精度，并改进光源。⑤新闻稿同时说，这次是在选定产品图层上取得 High-NA 工艺选项资质，现有机台能为客户提高产出，同时为后续节点做准备——也就是说，不是整颗芯片的所有图层都已经改用 High-NA。可拍角度：0 秒先问「都说 High-NA 还在调试，怎么笔记本芯片已经用上了」；用一台人和机器合影的 EXE 机台建立尺度；再画「一张晶圆上只有某几层走新机器、其余仍走 NXE」，最后落到「良率和旧机器打平」才是量产门槛，而不是「第一束光」。这条可以和待定区里纽约 NY Creates「出光、跑第一批晶圆」那条对照：研发中心跑通晶圆，和逻辑产品出货，不是同一阶段。",
+      "caveat": "①新闻稿日期是 2026-07-15，距今约四个半月，按「常青工艺节点」补收：库内已有大掩模/拼接、以及 NY Creates 第一批晶圆（待定），但缺「第一批 High-NA 量产逻辑产品」这一条官方事实。②「subset / specific layers」非常关键，不要写成整颗 Panther Lake 都用 High-NA 做完。③良率「与 NXE 相当」是 ASML/英特尔的表述，未给出具体良率数字或图层名称。④封面是 ASML 官网 High-NA 产品页官方照片（EXE:5000，有两名洁净服人员作尺度），不是 7 月 15 日新闻稿页面里的配图（该页被站点拦截，未能下载原稿图）。",
+      "imageUrl": "https://blog.maequeen.top/topic-portal/covers/20261201b-highna-hvm.jpg",
+      "previewUrl": "https://blog.maequeen.top/topic-portal/covers/20261201b-highna-hvm.jpg",
+      "imageAlt": "ASML 官方 High-NA 光刻机产品照：白色 EXE:5000 机台立在深色厂房里，两名穿洁净服的人员站在操作屏前，可看出机器体量",
+      "tags": [
+        "芯片制造",
+        "光刻",
+        "High-NA EUV",
+        "ASML",
+        "英特尔",
+        "18A",
+        "良率",
+        "观众问题"
+      ],
+      "tagSource": "provided",
+      "curation": {
+        "baseScore": 104,
+        "baseBreakdown": {
+          "主线": 25,
+          "钩子": 18,
+          "画面": 15,
+          "来源": 15,
+          "时效": 6,
+          "大陆": 3,
+          "新颖": 5,
+          "dbskill": 17
+        },
+        "multiplier": 1.0743,
+        "finalScore": 100.0,
+        "threshold": 65,
+        "run": "2026-12-01-semi-backfill"
+      },
+      "aiGen": false,
+      "relatedLinks": [
+        "https://www.asml.com/en/products/euv-lithography-systems",
+        "https://www.intel.com/content/www/us/en/newsroom/news/intel-foundry/intel-foundry-asml-accelerate-industry-readiness-for-high-na-euv.html"
+      ]
+    },
+    {
+      "url": "https://www.imec-int.com/en/articles/advancing-cfet-based-device-roadmap-novel-integration-modules-and-standard-cell",
+      "title": "晶体管上下叠起来之后，为什么下面那一层更容易「做坏」？imec 在 2026 VLSI 展示新的背面接触模块：底下 pFET 的接入电阻从 1,753 降到 378 Ω·µm，存活良率从 45% 提到 85%，驱动电流大约提高到五倍",
+      "category": "半导体",
+      "source": "imec 官方研究更新《Advancing the CFET-based device roadmap… (Part 1)》，2026-09-07 发布；文中数字来自其 2026 VLSI 论文结果",
+      "publishedAt": "2026-09-07",
+      "eventAt": null,
+      "collectedAt": "2026-12-01T16:22:28.000Z",
+      "updatedAt": "2026-12-01T16:22:28.000Z",
+      "description": "来源：imec 2026-09-07 官方文章（Part 1）。事实（均为 imec 原文）：①产业可能在 A7 及以后转向 Complementary FET（CFET）：把 pMOS 和 nMOS 上下叠在一起，标准单元可以继续缩到 3 轨（3T），把经典 CMOS 逻辑路线延伸到至少 A3。环栅纳米片大致能撑到 A10、5.5 轨单元；再往下，选项变得更多，包括 CMOS 2.0 的分功能分层，或继续把纳米片往极限推，并从正面或背面供电。②CFET 要从背面给下面那层器件做接触，并且要用背面介质隔离（BDI）模块，把源漏外延和衬底电隔开。传统做法会让底部源漏结构波动变大、接入电阻变差，也更容易在背面接触上丢掉良率。③imec 在 2026 VLSI 展示了改进的背面接触模块：相对原先集成方案，底部 pFET 的驱动电流（Is）提高到约五倍；底部 pFET 接入电阻从 1,753 Ω·µm 降到 378 Ω·µm；底部 pFET 的存活良率从 45% 提高到 85%。④同一篇文章还讲了给纳米片和 CFET 做多阈值电压的新型栅叠模块（Part 2 另文讲标准单元和布线）。可拍角度：0 秒把两层晶体管叠成「上下铺」，问「为什么楼下那层反而更容易死」；用剖面电镜图（封面）指底部接触和隔离；再把 1,753→378、45%→85%、电流约 5 倍三个数画成水位，说明背面接触不是概念，而是电阻和良率问题。",
+      "caveat": "①数字是 imec 在 2026 VLSI 上报告的研发结果，不是某家晶圆厂的量产良率；「存活良率」指底部 pFET 在该实验方案里的存活比例，不要直接说成芯片成品率。②文章发布于 2026-09-07，距今约 12 周，按常青工艺机制补收：库内已有北大四层堆叠标准单元面积账、以及 Lam 讲 CFET 叠完之后连线更难，但缺「底部器件接触电阻和存活良率」这组一手数字。③五倍是相对 imec 此前常规背面 BDI 方案，不是相对今天的 FinFET 或量产 GAA。封面为该文官方题图：带 100 nm 标尺的器件剖面电镜图。",
+      "imageUrl": "https://blog.maequeen.top/topic-portal/covers/20261201b-imec-cfet.jpg",
+      "previewUrl": "https://blog.maequeen.top/topic-portal/covers/20261201b-imec-cfet.jpg",
+      "imageAlt": "imec 官方文章题图：芯片剖面电镜照片，可见上下堆叠的深色结构和中间的多层栅极，下方有 100 nm 标尺",
+      "tags": [
+        "芯片制造",
+        "CFET",
+        "GAA",
+        "背面供电",
+        "接触电阻",
+        "良率",
+        "imec",
+        "观众问题"
+      ],
+      "tagSource": "provided",
+      "curation": {
+        "baseScore": 103,
+        "baseBreakdown": {
+          "主线": 25,
+          "钩子": 17,
+          "画面": 15,
+          "来源": 15,
+          "时效": 6,
+          "大陆": 4,
+          "新颖": 4,
+          "dbskill": 17
+        },
+        "multiplier": 1.0743,
+        "finalScore": 100.0,
+        "threshold": 65,
+        "run": "2026-12-01-semi-backfill"
+      },
+      "aiGen": false,
+      "relatedLinks": [
+        "https://www.imec-int.com/en/articles/advancing-cfet-based-device-roadmap-novel-integration-modules-and-standard-cell-2"
+      ]
+    },
+    {
+      "url": "https://news.microsoft.com/source/2026/11/18/microsoft-and-intel-deepen-collaboration-to-deliver-differentiated-azure-infrastructure/",
+      "title": "台积电的 CoWoS 不够用，为什么微软先公开认了英特尔的「小桥」封装？微软与英特尔联合新闻稿：微软是第一家宣布把 Intel Foundry 的 EMIB（嵌入式多芯片互连桥）用在 Azure 自研芯片上的公司，同时锁定多年 Xeon 供应，包括下一代 Diamond Rapids",
+      "category": "半导体",
+      "source": "微软官方 Source 新闻稿（2026-11-18；稿内日期写作 11 月 17 日）及英特尔新闻室同文（2026-11-18）https://www.intel.com/content/www/us/en/newsroom/news/corporate/microsoft-azure-infrastructure-collaboration.html",
+      "publishedAt": "2026-11-18",
+      "eventAt": "2026-11-18",
+      "collectedAt": "2026-12-01T16:22:28.000Z",
+      "updatedAt": "2026-12-01T16:22:28.000Z",
+      "description": "来源：微软与英特尔 2026-11-18 联合新闻稿。事实（均为新闻稿原文）：①两家公司宣布扩大长期合作，推进 Azure 基础设施的部分领域。微软是第一家宣布将 Intel Foundry 的 EMIB（Embedded Multi-die Interconnect Bridge，嵌入式多芯片互连桥）先进封装技术用于 Azure 第一方芯片（first-party silicon）的公司。②协议确认多年 Intel Xeon 供应，包括下一代服务器 CPU（代号 Diamond Rapids），并扩大在 Azure 路线图和基于英特尔的 Azure 硬件系统上的合作。③稿件还提到与 Xeon + CXL 内存、Intel QAT、机密计算（Intel TDX）的合作，以及两组已有的云上测试数字：Azure M-series v4 虚拟机结合 CXL 内存和 Xeon 6 的 Flat Memory Mode，性能最多约 2.3 倍；Azure 上首批启用 Intel QAT 的虚拟机，SQL 备份最多约 2.5 倍——这两项是现有 Xeon 平台的测试，稿件未说它们已经用了 EMIB。④机制上，EMIB 是把一小段高密度硅桥嵌进封装基板里，连接相邻芯粒；和台积电 CoWoS 常用的大块硅中介层不是同一条路。微软公开认下 EMIB，意味着云厂商在先进封装上不只押一家。可拍角度：0 秒把「一整块硅托盘」和「基板里嵌一座小桥」并排；问「为什么不继续只排队等 CoWoS」；再说明新闻稿没写是哪颗芯片、多少量、何时出货，真正能讲透的是两种封装结构的差别。",
+      "caveat": "①新闻稿没有产品名称、工艺节点、产量、金额或交付时间，不能写成「微软 Azure 自研芯片已经用 EMIB 量产上市」。②「第一家宣布使用」不等于「第一家实际使用」；英特尔此前也可能有未具名客户。③2.3 倍、2.5 倍是稿件脚注里的现有虚拟机测试，测试日期为 2026-11-10 和 2026-11-02，不要安到 EMIB 封装上。④不要把同期会议上有人转述的「18A 良率 70%」写进本条：那不是这篇新闻稿的内容，也没有官方逐字稿说明良率口径。封面为媒体报道该新闻时使用的微软/英特尔联合标识图（深蓝背景），不是工艺剖面图；英特尔新闻室原图所在站点本轮无法下载。",
+      "imageUrl": "https://blog.maequeen.top/topic-portal/covers/20261201b-emib.jpg",
+      "previewUrl": "https://blog.maequeen.top/topic-portal/covers/20261201b-emib.jpg",
+      "imageAlt": "深蓝背景上的 Microsoft 与 intel 标志并排，中间用竖线隔开，是这次合作报道常用的联合标识图",
+      "tags": [
+        "先进封装",
+        "EMIB",
+        "英特尔",
+        "微软",
+        "Azure",
+        "芯粒",
+        "观众问题"
+      ],
+      "tagSource": "provided",
+      "curation": {
+        "baseScore": 94,
+        "baseBreakdown": {
+          "主线": 25,
+          "钩子": 16,
+          "画面": 8,
+          "来源": 15,
+          "时效": 7,
+          "大陆": 4,
+          "新颖": 4,
+          "dbskill": 15
+        },
+        "multiplier": 1.0743,
+        "finalScore": 100.0,
+        "threshold": 65,
+        "run": "2026-12-01-semi-backfill"
+      },
+      "aiGen": false,
+      "relatedLinks": [
+        "https://www.intel.com/content/www/us/en/newsroom/news/corporate/microsoft-azure-infrastructure-collaboration.html"
+      ]
+    },
+    {
+      "url": "https://newsroom.lamresearch.com/advanced-packaging-next-frontier-ai-scaling",
+      "title": "HBM 中间那些穿过硅片的深孔，其实是用刻蚀机挖出来的？Lam 官方：先进封装正在变得越来越像前道，公司在电镀和 TSV 刻蚀上处于领先位置，SABRE 3D 电镀系统已在全球出货超过 500 台，并在萨尔茨堡开了面板级封装中心",
+      "category": "半导体",
+      "source": "Lam Research 官方新闻室博客《Advanced Packaging Is Becoming the New Frontier of AI Scaling》，作者 Chin Hock Toh，2026-11-16",
+      "publishedAt": "2026-11-16",
+      "eventAt": "2026-11-16",
+      "collectedAt": "2026-12-01T16:22:28.000Z",
+      "updatedAt": "2026-12-01T16:22:28.000Z",
+      "description": "来源：Lam Research 2026-11-16 官方博客（Chin Hock Toh，先进封装技术项目管理总监）。事实（均为原文）：①作者认为先进封装已经从配套工序变成半导体最重要的扩展技术之一，对工艺控制、缺陷、良率和可靠性的要求越来越像前道。②Lam 称在先进封装上已投入 15 年以上，产品覆盖 HBM、TSV 形成、混合键合、晶圆对晶圆堆叠和面板级封装。③原文给出两句可核验的自我表述：Lam 在电化学沉积（电镀）和 TSV 刻蚀等关键先进封装技术上处于领先位置；SABRE 3D 系统全球出货已超过 500 台，技术部署在领先的晶圆厂、存储厂和封测厂（OSAT）。④对 AI 应用，Lam 技术被用来做现代 HBM 架构里的 TSV 和电镀。⑤公司最近在奥地利萨尔茨堡开设了专门的 Panel Center of Excellence，继续投入面板级加工；原文说面板级封装的采用还需要时间。可拍角度：0 秒剖开一叠 HBM，指出中间那些细孔不是「焊」出来的，是先刻蚀再电镀；用「后道活越来越像前道」做反转；再把「500 多台 SABRE 3D」画成机台矩阵，说明封装产能瓶颈里有一部分其实是刻蚀和电镀设备。",
+      "caveat": "①「领先位置」、500 台出货、客户类型都是 Lam 自述，没有给出市占率或分地区、分客户的明细。②「封装越来越像前道」是判断和趋势描述，不是某一座厂的验收数据。③库内已有英伟达扩封装产能、库力索法面板级热压键合机等条目，本条新在「TSV 是刻蚀挖出来的」和「SABRE 3D 出货超过 500 台」这两个可讲的点，不要重复讲 CoWoS 排队。封面为该文官方页头图右侧的多层芯片封装示意图。",
+      "imageUrl": "https://blog.maequeen.top/topic-portal/covers/20261201b-lam-pkg.jpg",
+      "previewUrl": "https://blog.maequeen.top/topic-portal/covers/20261201b-lam-pkg.jpg",
+      "imageAlt": "Lam Research 官方博客页头图：青绿光效下的多层芯片封装示意图，上层芯片正被放到带细密互连的基板上",
+      "tags": [
+        "芯片制造",
+        "先进封装",
+        "TSV",
+        "HBM",
+        "刻蚀",
+        "电镀",
+        "观众问题"
+      ],
+      "tagSource": "provided",
+      "curation": {
+        "baseScore": 91,
+        "baseBreakdown": {
+          "主线": 23,
+          "钩子": 15,
+          "画面": 10,
+          "来源": 15,
+          "时效": 7,
+          "大陆": 4,
+          "新颖": 3,
+          "dbskill": 14
+        },
+        "multiplier": 1.0743,
+        "finalScore": 97.8,
+        "threshold": 65,
+        "run": "2026-12-01-semi-backfill"
+      },
+      "aiGen": false,
+      "relatedLinks": [
+        "https://newsroom.lamresearch.com/atomic-layer-etch-3d-semiconductor-scaling"
+      ]
+    },
+    {
+      "url": "https://arxiv.org/abs/2611.20414",
+      "title": "电已经改从芯片背面进来了，时钟为什么也要跟着搬家？KAIST 论文（已中 ASP-DAC 2027）：把时钟网格放到背面金属层，与背面电网共用，仿真里局部时钟延迟最多降 26%、全局偏差降 40%、网格开关功耗降 29%",
+      "category": "半导体",
+      "source": "arXiv:2611.20414，Kim, Chae, Zhang, Shin（KAIST），2026-11-16 提交；已接收于 ASP-DAC 2027（2027-01-25 至 28，东京）",
+      "publishedAt": "2026-11-16",
+      "eventAt": null,
+      "collectedAt": "2026-12-01T16:22:28.000Z",
+      "updatedAt": "2026-12-01T16:22:28.000Z",
+      "description": "来源：KAIST 团队 2026-11-16 发布的预印本（arXiv:2611.20414），已接收于 ASP-DAC 2027。事实（均为论文摘要和正文）：①作者提出一种时钟分配网络：时钟网格放在背面金属（BM）层，其余网络仍在正面。因为背面供电网络（BSPDN）也要用这些背面金属层，时钟网格和电网必须共用。②于是出现一个具体问题：放置网格接收器时，要避开时钟 nTSV 和电源 nTSV 之间的禁区（keep-out zone，KOZ）。作者用势场方法（PFM）来处理，并用机器学习辅助：U-Net 预测接收器初始位置，MLP 预测势场权重，目标函数同时考虑时钟延迟、IR drop 和 KOZ 违规，训练是自监督的。③仿真结果（论文自述，平均值）：与正面时钟网络相比，所提出的背面时钟网络把最大局部时钟延迟降低 26%、全局时钟偏差降低 40%、网格开关功耗降低 29%。在同一套背面时钟网络上，机器学习引导的 PFM 能满足 KOZ 约束，并把 IR drop 再降低 33%，迭代次数比标准 PFM 少 85%。④正文还写了为什么背面金属适合做时钟网格：背面金属通常比正面金属厚 2 到 3 倍，电阻因此更低，电容也约低 20%。可拍角度：0 秒先接上一条「电已经从背面进」，问「那同步全芯片的时钟信号呢」；用论文图 1 展示正面时钟树 + 背面网格 + nTSV；再解释电网和时钟抢同一层、必须留禁区，否则两根竖直孔离太近。",
+      "caveat": "①全部百分比都是论文仿真平均值，不是某一颗量产芯片的实测，也不是台积电 A16 或英特尔 PowerVia 的产品数据。②论文已中 ASP-DAC 2027，尚未在会议上宣读；引用时写预印本和接收会议即可。③作者单位为 KAIST，文中注明得到三星电子和韩国国家资助，不代表三星量产方案。④封面为论文图 1 裁切：正面时钟树、背面时钟网格，以及背面金属层上电网条带与时钟条带的立体示意。论文为 ACM 版权，预印本标注 CC BY 4.0，可引用图示并保留署名，不要把原图当商用素材转售。",
+      "imageUrl": "https://blog.maequeen.top/topic-portal/covers/20261201b-clock-mesh.jpg",
+      "previewUrl": "https://blog.maequeen.top/topic-portal/covers/20261201b-clock-mesh.jpg",
+      "imageAlt": "论文图 1 裁切：上方是正面时钟树接到背面时钟网格的示意图，中间是硅衬底上下的 nTSV、网格驱动和接收器，背面金属层上粉、灰条带分别表示电网和时钟网格",
+      "tags": [
+        "芯片制造",
+        "背面供电",
+        "时钟",
+        "BSPDN",
+        "EDA",
+        "论文",
+        "观众问题"
+      ],
+      "tagSource": "provided",
+      "curation": {
+        "baseScore": 96,
+        "baseBreakdown": {
+          "主线": 22,
+          "钩子": 16,
+          "画面": 15,
+          "来源": 14,
+          "时效": 7,
+          "大陆": 3,
+          "新颖": 4,
+          "dbskill": 15
+        },
+        "multiplier": 1.0743,
+        "finalScore": 100.0,
+        "threshold": 65,
+        "run": "2026-12-01-semi-backfill"
+      },
+      "aiGen": false,
+      "relatedLinks": [
+        "https://arxiv.org/pdf/2611.20414",
+        "https://doi.org/10.1145/3840404.3848262"
+      ]
+    },
     {
       "url": "https://www.anthropic.com/research/redesigning-source-control",
       "title": "AI 把写代码变快了，为什么先崩的是「版本管理」？Anthropic 自述：每天合并的改动从 5 月约 2,500 个涨到 9 月 3 万多个，git 撑不住，五个月自研了一套给智能体用的 Scion",
