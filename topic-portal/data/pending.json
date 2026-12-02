@@ -3,6 +3,55 @@
   "items": [
     {
       "kind": "news",
+      "baseScore": 100,
+      "multiplier": 1.0924,
+      "score": 100.0,
+      "reason": "分数达上墙线但视频原始出处未标注；「医院里有 FOUP/OHV」与「是半导体补贴的外溢」均为 SemiAnalysis 的说法，画面里只看到医院轨道物流小车，未见晶圆盒，需要先核实视频来源与设备厂商",
+      "run": "2026-12-02-0840-shanghai",
+      "record": {
+        "url": "https://x.com/SemiAnalysis_/status/2127896639209627913",
+        "title": "医院天花板上跑来跑去的小车，和晶圆厂里运晶圆的「天车」是亲戚？SemiAnalysis 发了一段中国医院轨道物流视频，调侃「中国医院都有 FOUP 和 OHV 了」",
+        "category": "半导体",
+        "source": "X @SemiAnalysis_ 原帖，2026-12-01 22:44 UTC，约 153 赞、50 收藏、2.2 万曝光（本轮核对）；附 52 秒竖屏视频，视频本身未标注拍摄者",
+        "publishedAt": "2026-12-01",
+        "eventAt": "2026-12-01",
+        "collectedAt": "2026-12-02T00:48:58.000Z",
+        "updatedAt": "2026-12-02T00:48:58.000Z",
+        "description": "事实（原帖）：SemiAnalysis 配文「Chinese Hospitals have FOUPs and OHVs, and you expect them to stay behind in semiconductors?」，并说国家对半导体产业的政策激励带来了一些「意想不到的效果」。视频（本轮下载截帧）显示：医院走廊、大厅天花板下的导轨上，有带蓝色指示灯的小车沿轨道运行，经过「输液中心 Transfusion Center」标牌，也有大段吊在中庭里的轨道。\n为什么可能是好选题：①观众会问——在医院里见过这种小车的人很多；②「你是谁」极强：只有在晶圆厂干过的人能讲 FOUP（前开式晶圆盒）和 OHT/OHV（天车）怎么在洁净室顶上跑、为什么晶圆厂要全自动搬运；③画面现成。\n待核实：视频出自哪家医院、轨道物流设备由谁供应、是否真的与半导体 AMHS 厂商同源。",
+        "caveat": "①核心说法未证实：画面中的小车更像医院常见的轨道物流系统，没有看到 FOUP；「补贴外溢」是 SemiAnalysis 的观点。②视频未标原作者，可能搬运自国内平台。③核实前不建议上墙；若核实到设备厂商确为半导体自动化搬运厂商，可升为正式选题。封面为该视频第 15 秒截帧（医院大厅天花板导轨上的白色小车）。",
+        "imageUrl": "https://blog.maequeen.top/topic-portal/covers/20261202a-hospital-oht.jpg",
+        "previewUrl": "https://blog.maequeen.top/topic-portal/covers/20261202a-hospital-oht.jpg",
+        "imageAlt": "视频截帧：医院大厅天花板下导轨上的白色轨道物流小车，带蓝色指示灯",
+        "tags": [
+          "晶圆厂",
+          "自动化搬运",
+          "FOUP",
+          "天车",
+          "厂里一线",
+          "观众问题"
+        ],
+        "tagSource": "provided",
+        "curation": {
+          "baseScore": 100,
+          "baseBreakdown": {
+            "主线": 20,
+            "钩子": 18,
+            "画面": 15,
+            "来源": 4,
+            "时效": 10,
+            "大陆": 10,
+            "新颖": 5,
+            "dbskill": 18
+          },
+          "multiplier": 1.0924,
+          "finalScore": 100.0,
+          "threshold": 65,
+          "run": "2026-12-02-0840-shanghai"
+        }
+      }
+    },
+    {
+      "kind": "news",
       "baseScore": 64,
       "multiplier": 1.0743,
       "score": 68.8,
@@ -10303,6 +10352,6 @@
       }
     }
   ],
-  "updatedAt": "2026-12-01T00:38:33.000Z",
+  "updatedAt": "2026-12-02T00:48:58.000Z",
   "note": "55–(阈值-1) 分待定条目，不上墙；每天清掉7天未被点的条目。uniqueKey: news=record.url, visual=record.source。"
 }

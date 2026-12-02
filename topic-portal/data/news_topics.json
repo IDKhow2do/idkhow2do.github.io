@@ -1,7 +1,342 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-01T16:22:28.000Z",
+  "updatedAt": "2026-12-02T00:48:58.000Z",
   "topics": [
+    {
+      "url": "https://iedm26.mapyourshow.com/8_0/sessions/session-details.cfm?ScheduleID=284",
+      "title": "刻蚀机挖一个纳米孔，为什么工程师要先让 AI 学会「原子怎么撞」？中科院微电子所将在 IEDM 2026 讲首个「机器学习驱动的原子级紧凑刻蚀模型」：把分子动力学算出的反应规律压成随深宽比变化的刻蚀速率公式，拟合 R² 最高 0.994，比直接跑原子模拟快最多 26.7 倍",
+      "category": "半导体",
+      "source": "IEEE IEDM 2026 官方议程（论文 23-5，12 月 15 日 16:10 PST，Continental 4；摘要见 IEDM 官方 Map Your Show 会话页与程序册 v3 第 78 页）；前序工作见中科院微电子所官网 2025-06-19 科研动态",
+      "publishedAt": "2026-11-05",
+      "eventAt": "2026-12-15",
+      "collectedAt": "2026-12-02T00:48:58.000Z",
+      "updatedAt": "2026-12-02T00:48:58.000Z",
+      "description": "事实（IEDM 官方摘要）：工艺走到 3 纳米以下、结构变成三维之后，刻蚀要同时处理「反应物在深孔里怎么输运」和「表面怎么反应」，传统模型往往把两件事分开算，适用面有限。中科院微电子所（作者 Yuxuan Zhai、Ziyi Hu、Zemeng Feng、Rui Chen、Junjie Li、Ling Li 等）提出首个机器学习驱动的原子级紧凑刻蚀模型：从原子尺度的反应动力学出发，推到特征尺度的形貌演化，最后提炼出「随深宽比（AR）变化的刻蚀速率公式」。验证了两类场景：离子辅助的硅垂直刻蚀，以及环栅（GAA）制造里用自由基做的 SiGe 横向释放；能复现实验形貌，提取出的公式拟合 R² 最高 0.994；与直接做原子级分子动力学相比最高快 26.7 倍，同时保留原子反应信息。\n前序工作（微电子所官网 2025-06-19）：同一团队（EDA 中心陈睿、先导中心李俊杰）在 IEDM 2024 首次把机器学习势分子动力学引入刻蚀仿真，模拟了 60 万原子的 Si/SiO₂ 多叠层横向选择性刻蚀，并在所内 8 英寸先导线上流片、用 TEM 验证，相比 ReaxFF 反应力场算法约快 45 倍。\n为什么值得拍：①这是用户本行——刻蚀＋工艺仿真＋AI，而且是国内团队；②观众问题可以落到「深孔越深越挖不动（深宽比效应）」这个肉眼可画的现象；③开场：0 秒放一个越挖越窄的深孔动画，旁白问「同一台刻蚀机，为什么孔越深挖得越慢？」，再落到「原子级算太慢、宏观模型又不准，于是让 AI 把原子规律压成一条公式」。",
+      "caveat": "①论文要到 12 月 15 日才宣讲，目前只有摘要，没有全文、没有图；「首个」是作者自述。R² 和 26.7 倍都是作者在其选定的两类工艺上的结果，不代表能直接替代商用 TCAD。②前序 60 万原子、45 倍的数字来自 2024 年的另一篇论文（IEDM 2024），不要和本篇 26.7 倍混用。③封面为微电子所官网 2025-06-19 稿件的图 1（工艺–器件仿真回路、传统特征尺度模型 vs 原子级模型对比），属同一团队的前序工作配图，不是 23-5 论文本身的图。",
+      "imageUrl": "https://blog.maequeen.top/topic-portal/covers/20261202a-etch-ml.jpg",
+      "previewUrl": "https://blog.maequeen.top/topic-portal/covers/20261202a-etch-ml.jpg",
+      "imageAlt": "中科院微电子所官网配图：左侧为 DTCO 工艺-器件仿真回路与 GAA 刻蚀挑战，右侧对比传统模型与原子级模型（大量原子撞击表面）",
+      "tags": [
+        "芯片制造",
+        "刻蚀",
+        "工艺仿真",
+        "机器学习",
+        "分子动力学",
+        "GAA",
+        "IEDM",
+        "中科院",
+        "观众问题"
+      ],
+      "tagSource": "provided",
+      "curation": {
+        "baseScore": 98,
+        "baseBreakdown": {
+          "主线": 25,
+          "钩子": 16,
+          "画面": 12,
+          "来源": 15,
+          "时效": 7,
+          "大陆": 10,
+          "新颖": 5,
+          "dbskill": 8
+        },
+        "multiplier": 1.0743,
+        "finalScore": 100.0,
+        "threshold": 65,
+        "run": "2026-12-02-0840-shanghai"
+      },
+      "relatedLinks": [
+        "https://www.ime.ac.cn/kygz/kydt/202506/t20250619_7872089.html",
+        "https://ieee-iedm.org/wp-content/uploads/2026/11/2026_IEDM_Program_v3.pdf#page=78",
+        "https://doi.org/10.1109/IEDM50854.2024.10873391"
+      ]
+    },
+    {
+      "url": "https://ieee-iedm.org/wp-content/uploads/2026/11/2026_IEDM_Program_v3.pdf#page=120",
+      "title": "AI 每吐出一个字，91% 的电其实花在「搬数据」上，不是在算？英伟达 IEDM 2026 邀请报告：以大模型逐字生成（decode）为例，每个 token 约 91% 的能耗用于移动数据——这就是 HBM 要往芯片上叠、封装成了主战场的原因",
+      "category": "半导体",
+      "source": "IEEE IEDM 2026 官方程序册 v3（论文 39-3，Focus Session「逻辑、存储与封装的系统级协同优化」，12 月 16 日 14:55 PST；Mahmut Ersin Sinangil 等，Nvidia）；同一论文也列在 IEDM 官方技术 Tip Sheet",
+      "publishedAt": "2026-11-05",
+      "eventAt": "2026-12-16",
+      "collectedAt": "2026-12-02T00:48:58.000Z",
+      "updatedAt": "2026-12-02T00:48:58.000Z",
+      "description": "事实（官方摘要原文）：「AI 工厂」的扩展取决于计算、存储、先进封装、供电和散热的协同优化。英伟达这篇邀请论文以 LLM decode 为例指出：每个 token 大约 91% 的能量花在移动数据上；封装的功率密度直接限制了可实现的信号带宽和可用的 3D 计算功率。作者主张今后的收益要靠平台级协同设计——存储层级、2.5D/3D 集成、chiplet 互连、从机柜到芯片的供电，以及贴近封装的散热。\n同场（Session 39）还有 IBM、英特尔、Marvell、SK 海力士（HBM 封装热与机械挑战）、UCLA（下一代逻辑/存储/封装散热）的邀请报告。\n为什么值得拍：①观众本来就会问「AI 为什么这么费电」，答案「大部分电花在搬运而不是计算」反直觉、好复述；②能顺理成章串起本号已有的半导体选题：HBM 叠层、CoWoS、混合键合、背面供电、CPO，都是在「缩短数据搬运距离」；③画面可以自制：一颗 GPU 和旁边的 HBM，91 个小人在搬箱子、9 个小人在算题；④开场：「你问 AI 一个问题，它每说一个字，91% 的电不是在想，是在搬。」",
+      "caveat": "①91% 是英伟达在「LLM decode」这一特定场景下的估算，摘要没有给出模型规模、批大小、硬件代际和计算口径；不要扩写成「所有 AI 计算 91% 都在搬数据」，也不要说成训练阶段。②目前只有摘要，论文 12 月 16 日才宣讲，全文和图表未公开。③库内 2026-11-09 已有「存内计算省掉搬数据」论文条目，本条角度不同（来自 GPU 厂商自己的能耗拆分），拍摄时可互相引用。封面为 IEDM 程序册 v3 第 120 页 39-3 摘要截图（纯文字），建议正片自制搬运动画。",
+      "imageUrl": "https://blog.maequeen.top/topic-portal/covers/20261202a-nvidia-91pct.jpg",
+      "previewUrl": "https://blog.maequeen.top/topic-portal/covers/20261202a-nvidia-91pct.jpg",
+      "imageAlt": "IEDM 2026 程序册截图：39-3 System-Level Co-Optimization of Compute, Memory, and Advanced Packaging for AI GPUs，Nvidia，摘要含 roughly 91% of energy per token is spent moving data",
+      "tags": [
+        "先进封装",
+        "HBM",
+        "AI能耗",
+        "数据搬运",
+        "英伟达",
+        "IEDM",
+        "AI成本",
+        "观众问题"
+      ],
+      "tagSource": "provided",
+      "curation": {
+        "baseScore": 100,
+        "baseBreakdown": {
+          "主线": 22,
+          "钩子": 20,
+          "画面": 8,
+          "来源": 15,
+          "时效": 7,
+          "大陆": 6,
+          "新颖": 4,
+          "dbskill": 18
+        },
+        "multiplier": 1.0743,
+        "finalScore": 100.0,
+        "threshold": 65,
+        "run": "2026-12-02-0840-shanghai"
+      },
+      "relatedLinks": [
+        "https://ieee-iedm.org/wp-content/uploads/2026/11/IEDM-2026-Tipsheet-FINAL.pdf",
+        "https://ieee-iedm.org/wp-content/uploads/2026/11/IEDM-2026-Lead-Release-FINAL.pdf"
+      ]
+    },
+    {
+      "url": "https://ieee-iedm.org/wp-content/uploads/2026/11/2026_IEDM_Program_v3.pdf#page=72",
+      "title": "芯片里的导线一直是「先挖槽、再灌铜」，为什么到 18 纳米间距要反过来——先铺一层金属钌、再把导线「刻」出来？imec 联合三星、泛林、ASML 在 IEDM 2026 展示 High-NA EUV 一次曝光做出 18nm 间距钌导线，1.2 毫米长线电测零缺陷",
+      "category": "半导体",
+      "source": "IEEE IEDM 2026 官方程序册 v3（论文 21-1，12 月 15 日 14:05 PST，Session 21「BEOL、热与封装」；IEDM 新闻资料包中编号为 22.1）；作者单位 imec、Samsung Electronics、Lam Research、ASML；配图来自 IEDM 官方 Press Kit",
+      "publishedAt": "2026-11-05",
+      "eventAt": "2026-12-15",
+      "collectedAt": "2026-12-02T00:48:58.000Z",
+      "updatedAt": "2026-12-02T00:48:58.000Z",
+      "description": "事实（官方摘要与 Press Kit 图注）：互连间距逼近 20 纳米以下时，传统光刻要靠多重曝光，步骤多、周期长、成本高。imec 团队用 0.55 NA（High-NA）EUV 单次曝光，配金属氧化物光刻胶（MOR）和干法显影的暗场流程，做出 18 纳米间距的钌（Ru）直接金属刻蚀（DME）导线：消除了多重曝光带来的「pitch walk」（线距忽大忽小），电测结构在 1.2 毫米长的线上实现零缺陷良率，电阻落在文献预期范围内，并随线宽呈线性变化。DTCO 研究里，用曲线（curvilinear）版图的 M0 层让 M1 可用于单元间布线的资源增加 11%，同时减少 9% 的 M3–M12 层通孔和 13% 的 V2–V12 通孔。\n背景（行业常识）：现在的铜互连用「大马士革」工艺——在介质里刻出沟槽再电镀填铜，因为铜很难被干法刻蚀；线宽越细，铜外面那层阻挡层占比越大、电阻上升。钌可以不用厚阻挡层，又能直接被等离子体刻出图形，所以被看作下一代细线的候选。\n为什么值得拍：①刻蚀＋光刻＋材料三件事串成一个「工序倒过来」的反直觉问题，只有做过工艺的人讲得清；②官方 SEM/TEM 图就是 0 秒画面；③开场：「芯片里的线，为什么从『挖沟灌水泥』改成『先铺一层再雕』？」",
+      "caveat": "①这是研发验证（测试结构的电学良率），不是量产；「零缺陷」指文中测试结构在 1.2 毫米线长上的结果。②「大马士革 vs 直接金属刻蚀」的工艺背景是行业常识性补充，摘要本身没有展开铜/钌对比，拍摄时注意区分「论文说的」与「背景解释」。③程序册 v3 编号为 21-1，Press Kit 图片文件编号为 22.1，指同一篇论文。封面为 IEDM Press Kit 官方图拼接：左为 High-NA 曝光后 18nm 间距曲线版图的晶圆俯视 SEM，右为 18nm 间距钌导线的 TEM 图。",
+      "imageUrl": "https://blog.maequeen.top/topic-portal/covers/20261202a-ru-dme.jpg",
+      "previewUrl": "https://blog.maequeen.top/topic-portal/covers/20261202a-ru-dme.jpg",
+      "imageAlt": "IEDM Press Kit 官方图：左为 18nm 间距曲线版图 SEM 俯视，右为密排钌导线 TEM 截面",
+      "tags": [
+        "芯片制造",
+        "刻蚀",
+        "光刻",
+        "High-NA EUV",
+        "互连",
+        "钌",
+        "imec",
+        "IEDM",
+        "观众问题"
+      ],
+      "tagSource": "provided",
+      "curation": {
+        "baseScore": 93,
+        "baseBreakdown": {
+          "主线": 25,
+          "钩子": 15,
+          "画面": 15,
+          "来源": 15,
+          "时效": 7,
+          "大陆": 3,
+          "新颖": 5,
+          "dbskill": 8
+        },
+        "multiplier": 1.0743,
+        "finalScore": 99.9,
+        "threshold": 65,
+        "run": "2026-12-02-0840-shanghai"
+      },
+      "relatedLinks": [
+        "https://ieee-iedm.org/press/press-kit/",
+        "https://ieee-iedm.org/wp-content/uploads/2026/10/Paper22.1imageswithcaptions.docx"
+      ]
+    },
+    {
+      "url": "https://ieee-iedm.org/wp-content/uploads/2026/11/2026_IEDM_Program_v3.pdf#page=31",
+      "title": "晶圆背面一直只是「地基」，为什么北大要在背面再造一层晶体管？北京大学联合中科院物理所在 IEDM 2026 首次演示「双面 CMOS」：正面是硅 FinFET，背面是二维材料 MoS₂/WSe₂ 晶体管，接触间距做到 65 纳米，电压低到 0.2 V 还能工作",
+      "category": "半导体",
+      "source": "IEEE IEDM 2026 官方程序册 v3（论文 6-6，12 月 14 日 16:20 PST）与 IEDM 新闻稿亮点（Lead Release 2026-11-05：「First demonstration of dual-sided CMOS ... by Peking U.」）；配图来自 IEDM 官方 Press Kit",
+      "publishedAt": "2026-11-05",
+      "eventAt": "2026-12-14",
+      "collectedAt": "2026-12-02T00:48:58.000Z",
+      "updatedAt": "2026-12-02T00:48:58.000Z",
+      "description": "事实（官方摘要与图注）：北京大学（吴恒、黄如等）、中科院物理所、松山湖材料实验室团队首次实验演示紧凑的「双面 CMOS」平台：通过背面单片三维集成，把正面先进的硅 FinFET 和背面的二维材料晶体管结合起来，接触间距最小 65 纳米；做了两种配置——双面 CFET（正面 pFET＋背面 nFET）和双面全 CMOS（正背面各一套 CMOS）。实现了多种逻辑门：反相器电压增益约 23 V/V（Vdd=1 V），最低 0.2 V 仍可工作，100 ns 输入转换下轨到轨响应；在晶圆背面开发了硒辅助的 MoS₂ 转移技术；还首次用双面 CMOS 做出 3D 电平转换器，解决不同节点、不同材料之间的电压不匹配，电压阶跃大于 1 V。IEDM 官方称它「把晶圆背面变成一层有源电路」。\n为什么值得拍：①接续库内已收的「背面供电」系列（台积电 A16、背面时钟网格）：电先搬到背面，下一步连晶体管也搬过去；②国内高校团队，大陆相关性高；③画面：官方三维示意图（正面 FinFET、背面二维沟道），开场一句「芯片的背面，以前只负责被磨薄」。",
+      "caveat": "①这是实验室器件与小规模逻辑门演示，不是工艺平台量产；「首次」为作者/IEDM 新闻稿表述。②二维材料晶体管目前在大面积均匀性、接触电阻、可靠性上仍有公认难题，摘要未给出良率数据。③论文 12 月 14 日宣讲，现有信息来自摘要和官方图注。封面为 IEDM Press Kit 官方示意图（背面集成的 MoS₂ 晶体管结构：源漏、沟道、介质、栅极）。",
+      "imageUrl": "https://blog.maequeen.top/topic-portal/covers/20261202a-dual-cmos.jpg",
+      "previewUrl": "https://blog.maequeen.top/topic-portal/covers/20261202a-dual-cmos.jpg",
+      "imageAlt": "IEDM Press Kit 官方三维示意图：背面集成的 MoS₂ 晶体管，标注 S/D、MoS2、Dielectric、G、CGP、Lch、Lc、Lg",
+      "tags": [
+        "芯片制造",
+        "背面集成",
+        "二维材料",
+        "CFET",
+        "CMOS",
+        "北京大学",
+        "IEDM",
+        "国产进展"
+      ],
+      "tagSource": "provided",
+      "curation": {
+        "baseScore": 91,
+        "baseBreakdown": {
+          "主线": 25,
+          "钩子": 14,
+          "画面": 12,
+          "来源": 15,
+          "时效": 7,
+          "大陆": 10,
+          "新颖": 4,
+          "dbskill": 4
+        },
+        "multiplier": 1.0743,
+        "finalScore": 97.8,
+        "threshold": 65,
+        "run": "2026-12-02-0840-shanghai"
+      },
+      "relatedLinks": [
+        "https://ieee-iedm.org/press/press-kit/",
+        "https://ieee-iedm.org/wp-content/uploads/2026/11/IEDM-2026-Lead-Release-FINAL.pdf",
+        "https://ieee-iedm.org/wp-content/uploads/2026/10/Paper6.6imageswithcaptions.docx"
+      ]
+    },
+    {
+      "url": "https://ieee-iedm.org/wp-content/uploads/2026/11/2026_IEDM_Program_v3.pdf#page=45",
+      "title": "HBM 要叠高，一定得在硅片上打通孔（TSV）、再做混合键合吗？东京大学把 48 颗内存芯片「竖着插」在有机中介层上：不打 TSV、不做混合键合，做出 84GB、3.1TB/s 的内存堆",
+      "category": "半导体",
+      "source": "IEEE IEDM 2026 官方程序册 v3（论文 11-4，12 月 14 日 10:20 PST，Yuki Mitarai、Atsutake Kosuge 等，东京大学）与 IEDM 新闻稿亮点；配图来自 IEDM 官方 Press Kit",
+      "publishedAt": "2026-11-05",
+      "eventAt": "2026-12-14",
+      "collectedAt": "2026-12-02T00:48:58.000Z",
+      "updatedAt": "2026-12-02T00:48:58.000Z",
+      "description": "事实（官方摘要与图注）：东京大学提出 IntMOSAIC——一种基于有机中介层的大规模「正交堆叠」技术，用于把内存直接堆到 GPU 上（3D memory-on-GPU）。做法是把每颗内存芯片先贴在一块薄的有机中介层上，再把这些「芯片＋中介层」模块竖起来排成一排，靠中介层边缘露出的叠层通孔和 130 微米间距的微凸点连到底下的硅基底；因此内存芯片本身不需要 TSV、不需要混合键合，也不需要侧壁金属化，从而降低组装成本。原型为 48 颗芯片的正交堆叠，高度仅 3.6 毫米，所有测量点连通，眼图在最高 6.4 Gb/s 下张开；对应设计为 84GB 容量、3.1TB/s 带宽、1.10 pJ/bit，1,536 路并行 I/O，在集成 GPU 的系统中峰值温度保持 85°C（此组系统数字来自会议综述报道对摘要的转述）。\n为什么值得拍：①观众已经从库内 HBM/CoWoS/混合键合选题里知道「叠内存要打孔」，这条给出「换个方向插」的反常解法；②官方原型照片就是 0 秒画面：一个金色的「芯片立方体」立在硅底座上；③开场：「内存一定要一层层往上摞吗？东大把它竖着插成了一本书。」",
+      "caveat": "①这是学术原型，信号速率测到 6.4 Gb/s，与量产 HBM 的接口规格、良率、散热条件不可直接比较；84GB、3.1TB/s、1.10 pJ/b 是论文给出的系统指标，部分为设计/系统评估值。②1,536 路 I/O 和 85°C 两个数字来自 Semiecosystem（Mark LaPedus）对摘要的转述，程序册摘要里没有，本轮未见全文。③不要说成「TSV 和混合键合被淘汰」。封面为 IEDM Press Kit 官方图：有机中介层（铜柱凸点阵列与叠层通孔）、芯片–中介层模块、48 颗芯片立方体原型立在硅基底上。",
+      "imageUrl": "https://blog.maequeen.top/topic-portal/covers/20261202a-intmosaic.jpg",
+      "previewUrl": "https://blog.maequeen.top/topic-portal/covers/20261202a-intmosaic.jpg",
+      "imageAlt": "IEDM Press Kit 官方照片：有机中介层的铜柱凸点阵列与叠层通孔、翻转的硅芯片模块、48 颗芯片竖排成立方体的原型",
+      "tags": [
+        "先进封装",
+        "HBM",
+        "3D堆叠",
+        "TSV",
+        "混合键合",
+        "东京大学",
+        "IEDM",
+        "观众问题"
+      ],
+      "tagSource": "provided",
+      "curation": {
+        "baseScore": 98,
+        "baseBreakdown": {
+          "主线": 24,
+          "钩子": 16,
+          "画面": 15,
+          "来源": 15,
+          "时效": 7,
+          "大陆": 4,
+          "新颖": 5,
+          "dbskill": 12
+        },
+        "multiplier": 1.0924,
+        "finalScore": 100.0,
+        "threshold": 65,
+        "run": "2026-12-02-0840-shanghai"
+      },
+      "relatedLinks": [
+        "https://ieee-iedm.org/press/press-kit/",
+        "https://ieee-iedm.org/wp-content/uploads/2026/10/Paper11.4imageswithcaptions.docx",
+        "https://marklapedus.substack.com/p/the-latest-news-in-the-r-and-d-field"
+      ]
+    },
+    {
+      "url": "https://www.lpkf.com/en/news-press/press-releases-teaser/lpkf-receives-further-order-for-production-equipment",
+      "title": "在玻璃上打又深又陡的精密孔，为什么激光不负责「烧穿」，只负责「画记号」，真正挖孔的是化学液？德国 LPKF 拿到亚洲封装厂量产订单：用 LIDE（激光诱导深刻蚀）给共封装光学（CPO）做玻璃零件",
+      "category": "半导体",
+      "source": "LPKF Laser & Electronics 官方公司新闻（2026-11-16，Garbsen）；工艺原理补充见 EPP Europe 2026-11-25 报道",
+      "publishedAt": "2026-11-16",
+      "eventAt": "2026-11-16",
+      "collectedAt": "2026-12-02T00:48:58.000Z",
+      "updatedAt": "2026-12-02T00:48:58.000Z",
+      "description": "事实（官方新闻稿）：LPKF 收到一家亚洲领先先进封装零部件厂商的订单，金额为「中个位数百万欧元」级别；客户将用 LIDE（Laser Induced Deep Etching，激光诱导深刻蚀）系统量产用于共封装光学（CPO）架构的玻璃零件。官方称 LIDE 能制造高精度玻璃零件，在 CPO 中为光学器件的精确定位创造条件；这是又一家客户从验证转入量产使用，部分设备本财年内交付、其余 2027 年第一季度交付。\n工艺原理（EPP Europe 报道转述）：LIDE 是两步法——先用激光在玻璃内部做「改性」，再用选择性湿法化学刻蚀把改性区域腐蚀掉，从而得到深而陡的高深宽比玻璃通孔和腔体，热损伤小；这与直接激光烧蚀或机械钻孔不同。对光子集成来说，表面质量和尺寸精度直接影响光耦合效率。\n为什么值得拍：①「激光只画记号、药水来挖」是典型的刻蚀思维，能带出用户的刻蚀身份；②接续用户关心的玻璃基板与 CPO 两条封装路线，库内已有 Lambda 的 CPO 交换机部署；③开场：一块透明玻璃，激光扫过看不出变化，泡进药水后孔一个个「长」出来。",
+      "caveat": "①新闻稿是订单公告，没有点名客户、没有披露孔径、深宽比、产能等参数；工艺两步法来自行业媒体对 LIDE 的介绍，不是本次新闻稿原文。②时效：公告 11 月 16 日，距今约 15 天，按常青机制题计分。③不要推断客户是谁，也不要写成「CPO 已大规模量产」。封面为 LPKF 新闻稿官方配图（玻璃基板上密排微结构的近景，带彩色光泽），原图说明为「LPKF 的 NEXAR 产品平台可高精度结构化玻璃」。",
+      "imageUrl": "https://blog.maequeen.top/topic-portal/covers/20261202a-lide.jpg",
+      "previewUrl": "https://blog.maequeen.top/topic-portal/covers/20261202a-lide.jpg",
+      "imageAlt": "LPKF 官方新闻配图：倾斜视角下玻璃基板边缘与密排微孔阵列，表面有彩虹色反光",
+      "tags": [
+        "先进封装",
+        "玻璃基板",
+        "CPO",
+        "刻蚀",
+        "激光加工",
+        "湿法刻蚀",
+        "观众问题"
+      ],
+      "tagSource": "provided",
+      "curation": {
+        "baseScore": 79,
+        "baseBreakdown": {
+          "主线": 23,
+          "钩子": 12,
+          "画面": 10,
+          "来源": 15,
+          "时效": 6,
+          "大陆": 4,
+          "新颖": 5,
+          "dbskill": 4
+        },
+        "multiplier": 1.0924,
+        "finalScore": 86.3,
+        "threshold": 65,
+        "run": "2026-12-02-0840-shanghai"
+      },
+      "relatedLinks": [
+        "https://epp-europe-news.com/artikel/lpkf-secures-new-lide-production-system-order-for-advanced-packaging-bd5dc5",
+        "https://www.lpkf.com/fileadmin/mediafiles/user_upload/news-and-press/press-downloads/2026/CorpNewsLPKF_Order_Advanced_Packaging_November2026_EN.pdf"
+      ]
+    },
+    {
+      "url": "https://x.com/akacronos/status/2127502791522316510",
+      "title": "同时用 Claude Code、Codex、Cursor、Antigravity，规则文件写四份、改一份忘三份？一位开发者的做法：一个 AGENTS.md 放 git 仓库当唯一真源，用脚本软链接到各家位置；技能放同一个文件夹；MCP 服务器统一在 T3 Code 里管",
+      "category": "AI",
+      "source": "X @akacronos（Cronos）原帖，2026-11-30 20:39 UTC，约 231 赞、550 收藏、1.97 万曝光（本轮核对）；引用其同日帖（325 赞）",
+      "publishedAt": "2026-11-30",
+      "eventAt": "2026-11-30",
+      "collectedAt": "2026-12-02T00:48:58.000Z",
+      "updatedAt": "2026-12-02T00:48:58.000Z",
+      "description": "做法（原帖逐条）：①规则只有一份——一个 AGENTS.md 放在 git 仓库里，用一个可重复执行（幂等）的安装脚本软链接到各家要读的位置：Claude Code 读 CLAUDE.md、Codex 读 AGENTS.md、Antigravity 读 .gemini/config 下的 AGENTS.md。坑：T3 Code 启动 Antigravity 时用了隔离的 home 目录（~/.t3/userdata/providers/antigravity/<hash>/config/），只链接了 skills/ 没链接 AGENTS.md，所以脚本要额外链一次。②技能只放一个文件夹——Codex 和 Cursor 直接读 .agents 下的 skills，Claude 和 Antigravity 的技能目录软链接过去；新增或修改一次、在 Mac/Linux 跑一遍脚本，所有工具同步。③MCP 统一管——从各家配置里删掉 MCP，集中放到 T3 Code：按机器设全局 MCP、按项目设专用或禁用（避免无关项目塞爆上下文）；密钥用 ${ENV_VAR} 或 T3 Code 的密钥存储，不在配置里写明文；需要浏览器 OAuth 的远程 MCP 用 `npx -y mcp-remote <url>` 包一层，一台机器登录一次、所有 agent 共用。\n为什么收：用户自己同时用多家 AI 工具做视频和开发，规则漂移是真实痛点；这条是可直接照抄的目录结构，收藏比（550 收藏/231 赞）说明大家当工具书存。",
+      "caveat": "①个人经验帖，不是官方文档；T3 Code 的 MCP 集中管理作者说「还没有设置页面，只能让 agent 帮你改」，功能可能变化。②原帖未公开完整脚本（只提到一个安装脚本）。③国内网络环境下各工具可用性未核实。封面为 T3 Code 官网社交卡片（「The open-source control plane for coding agents」与界面截图），原帖本身无图。",
+      "imageUrl": "https://blog.maequeen.top/topic-portal/covers/20261202a-agent-sync.jpg",
+      "previewUrl": "https://blog.maequeen.top/topic-portal/covers/20261202a-agent-sync.jpg",
+      "imageAlt": "T3 Code 官网社交卡片：黑底白字「The open-source control plane for coding agents」，下方为多家 AI 工具图标与界面截图",
+      "tags": [
+        "AI用法与协作",
+        "智能体",
+        "AI编程",
+        "规则文件",
+        "MCP",
+        "Claude Code",
+        "Codex",
+        "工作流"
+      ],
+      "tagSource": "provided",
+      "curation": {
+        "baseScore": 70,
+        "baseBreakdown": {
+          "主线": 20,
+          "钩子": 10,
+          "画面": 4,
+          "来源": 10,
+          "时效": 10,
+          "大陆": 5,
+          "新颖": 5,
+          "案例做法": 6,
+          "dbskill": 0
+        },
+        "multiplier": 1.0566,
+        "finalScore": 74.0,
+        "threshold": 65,
+        "run": "2026-12-02-0840-shanghai"
+      },
+      "aiGen": false,
+      "relatedLinks": [
+        "https://x.com/akacronos/status/2127481016520769652",
+        "https://github.com/pingdotgg/t3code"
+      ]
+    },
     {
       "url": "https://mp.weixin.qq.com/s/dr473sNlWcLF8EBumgKrOg",
       "title": "芯片做到环栅（GAA）之后，为什么普通的等离子体刻蚀会「下手太重」？北方华创发布 12 英寸微波 ECR 刻蚀机 Acme Helix430：同时要高密度等离子体和超低离子能量，还带原子层刻蚀模式，用来做浅沟槽和栅极，并声称能把硅/硅锗选择比做到接近理论极限",
