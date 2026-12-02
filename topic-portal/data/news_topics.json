@@ -1,7 +1,43 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-02T00:48:58.000Z",
+  "updatedAt": "2026-12-02T02:04:43.000Z",
   "topics": [
+    {
+      "url": "https://mp.weixin.qq.com/s/gopWa5lZOI9zZ50_Ko4tkw",
+      "title": "读编译日志、查仿真波形、再改设计——为什么芯片设计不能只让大模型写代码？中科院微电子所联合北大、计算所等发布智能体化芯片设计综述，按任务、架构、工具和评测梳理全流程，并公开配套论文列表",
+      "category": "半导体",
+      "source": "微信公众号「EDA茶话会」（作者 舫山季鸟猴儿，2026-12-02 09:00）；介绍中科院微电子研究所 AI 中心联合西南交通大学、北京大学、中国科学院计算技术研究所、中国科学院自动化研究所、山东大学、中国科学院信息工程研究所、比利时鲁汶大学的综述论文《Agentic Chip Design: A Survey of Architectures, Design Methodologies, and Evaluation》（预印本 https://www.preprints.org/manuscript/202611.0766 ；论文列表 https://github.com/ChipMind-CAS/awesome-agentic-chip-design）",
+      "publishedAt": "2026-12-02",
+      "eventAt": null,
+      "collectedAt": "2026-12-02T02:04:43.000Z",
+      "updatedAt": "2026-12-02T02:04:43.000Z",
+      "description": "用户指定收纳。来源：微信公众号「EDA茶话会」2026-12-02 09:00 推文（作者 舫山季鸟猴儿），介绍中科院微电子所 AI 中心等刚发布的综述。本轮按公众号全文整理，预印本页面已核对标题与作者单位，未通读论文全文。\n事实（据该介绍稿）：①芯片设计要把功能需求变成同时满足性能、功耗、面积和可制造性约束的电路，流程从规格与架构、RTL、验证，一直走到逻辑综合和物理实现，各阶段互相牵动——改一处 RTL，既可能改变综合结构，也可能改掉布局布线后的时序。②过去十几年，机器学习、贝叶斯优化和强化学习已被用于性能预测、综合序列搜索、芯片布局，但通常假定设计表示、可做的操作和优化目标已由人预先定义。要把自动化扩到更完整的流程，还要处理三件事：跨流程协同（高层指标要 RTL、验证、综合和物理实现一起完成）、故障归因（仿真不匹配或时序违例，未必出在同一处）、以及局部修改的整体效果（改浅了逻辑，可能加长连线，时序收益在后端被抵消）。③综述把「智能体芯片设计」定义为：基于大模型的智能体利用设计上下文和 EDA 反馈，面向给定目标选择并修改设计操作；并按自主性分成 L1 到 L5（从人指挥的 AI 辅助，到人只负责目标与签核的自主设计）。④文章按四条主线梳理：设计任务（数字以及模拟/混合信号/射频）、智能体架构（规划、记忆、工具调用）、改进 EDA 算法与工具本身，以及基准与评测。⑤评测部分特别提醒：论文里不断升高的「通过率」，要放在采样次数、可见测试、token/工具开销和测量条件里看——例如 VerilogCoder 在其对比设置中的 token 用量约为 GPT-4 Turbo 基线的 13 倍。配套论文列表已在 GitHub 公开。\n可拍角度：①0 秒对比「AI 写出一段代码」和「AI 自己读编译报错、打开波形、改完再跑一遍」；②用一条流水线动画标出规格、RTL、验证、综合、布线，问「改一处，为什么后面全会动？」；③把 L1–L5 画成「人盯得越来越少、签核越来越靠后」的梯子；④结尾落到「通过率高，不一定更聪明，也可能只是多试了几次、多花了计算」。",
+      "caveat": "①本稿是公众号对综述预印本的介绍，不是新的流片或工具实测；「Agent 时刻」、L1–L5 分级等表述来自该综述（L 分级参考了 Synopsys 和 Cadence 的观点），不宜写成已经量产落地。②文中提到的 ChatEDA、AutoChip、VerilogCoder、MAGE 等通过率与 13 倍 token，均为原论文在特定设置下的结果，综述本身也强调不可离开评测条件单独引用。③本轮以公众号全文为准，预印本未通读；封面为该推文 og:image（中科院微电子所 AI 中心论文标题页，1280×544）。",
+      "imageUrl": "https://blog.maequeen.top/topic-portal/covers/20261202u-agentic-chip-design.jpg",
+      "previewUrl": "https://blog.maequeen.top/topic-portal/covers/20261202u-agentic-chip-design.jpg",
+      "imageAlt": "中科院微电子所 AI 中心论文标题页：Agentic Chip Design: A Survey of Architectures, Design Methodologies, and Evaluation，下列作者与单位",
+      "tags": [
+        "用户指定收纳",
+        "收藏",
+        "芯片设计",
+        "EDA",
+        "智能体",
+        "中科院",
+        "综述",
+        "观众问题"
+      ],
+      "tagSource": "provided",
+      "userFeedback": {
+        "liked": false,
+        "favorite": true,
+        "notInterested": false,
+        "updatedAt": "2026-12-02T02:04:43.000Z"
+      },
+      "relatedLinks": [
+        "https://www.preprints.org/manuscript/202611.0766",
+        "https://github.com/ChipMind-CAS/awesome-agentic-chip-design"
+      ]
+    },
     {
       "url": "https://iedm26.mapyourshow.com/8_0/sessions/session-details.cfm?ScheduleID=284",
       "title": "刻蚀机挖一个纳米孔，为什么工程师要先让 AI 学会「原子怎么撞」？中科院微电子所将在 IEDM 2026 讲首个「机器学习驱动的原子级紧凑刻蚀模型」：把分子动力学算出的反应规律压成随深宽比变化的刻蚀速率公式，拟合 R² 最高 0.994，比直接跑原子模拟快最多 26.7 倍",
