@@ -1,7 +1,29 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-03T00:41:22.000Z",
+  "updatedAt": "2026-12-03T08:47:46.480Z",
   "topics": [
+    {
+      "url": "https://www.micron.com/about/press/news/micron-expands-ai-pc-memory-portfolio",
+      "title": "高速内存条上，为什么还要加一颗时钟芯片？",
+      "category": "半导体",
+      "source": "美光 12 月 1 日送样公告；瑞萨 CKD 器件说明（机制参考）",
+      "publishedAt": "2026-12-01",
+      "eventAt": "2026-12-01",
+      "collectedAt": "2026-12-03T08:47:46.480Z",
+      "updatedAt": "2026-12-03T08:47:46.480Z",
+      "description": "美光 12 月 1 日宣布，已向整机厂和合作伙伴送样单条 64GB、8,000 MT/s 的 1γ DDR5 CUDIMM 和 CSODIMM。条上的客户端时钟驱动芯片（CKD）接收控制器送来的时钟，在内存条上重新驱动并分发；它处理的是时钟信号，不是把读写数据再转发一遍。\n怎么拍：同一张内存条俯视图，先把读写数据线画成蓝色，再把时钟线画成黄色。切到装有 CKD 的版本，只让黄色路径经过模块上的小芯片，放大显示时钟边沿重新变清晰，旁边几颗 DRAM 依着时钟工作。波形和布线均标为原理示意。",
+      "caveat": "8,000 MT/s 是公告列明的送样规格，不等于零售上市；8,800 和 9,200 MT/s 是计划。CKD 不增加容量，内存数据率也不能直接换算成 AI 出字速度。瑞萨器件用于解释通用机制，不能认定美光样品使用该型号。",
+      "tags": [
+        "DDR5",
+        "信号完整性",
+        "内存",
+        "时钟"
+      ],
+      "tagSource": "provided",
+      "relatedLinks": [
+        "https://www.renesas.com/en/products/rg5c172/part-details/rg5c172c0c0gbx-hc0"
+      ]
+    },
     {
       "url": "https://x.com/SemiAnalysis_/status/2128158557543583863",
       "title": "一座晶圆厂从天上看，为什么一大半不是「厂房」，而是冷却塔、排风管和管廊？SemiAnalysis 公布英特尔 Fab 38（EUV 厂）一号模块的航拍：冷却塔、排气、管廊都已装好，只等进设备——外面这些「配套」装完，光刻机才能进门",
