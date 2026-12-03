@@ -346,10 +346,13 @@
         content = panel.animate([{opacity: .55}, {opacity: 1}], {duration: 150});
         return;
       }
-      const stretch = Math.min(42, Math.abs(end.x - start.x) * .28);
-      const mid = { x: start.x + (end.x - start.x) * .65 - (dir < 0 ? stretch : 0),
-        y: start.y + (end.y - start.y) * .65,
-        w: Math.max(start.w, end.w) + stretch, h: end.h * .85 };
+      const dx=end.x-start.x,dy=end.y-start.y;
+      const vertical=Math.abs(dy)>8;
+      const travel=vertical?dy:dx,stretch=Math.min(42,Math.abs(travel)*.28);
+      const mid={x:start.x+dx*.65,y:start.y+dy*.65,w:Math.max(start.w,end.w),h:end.h};
+      if(vertical){mid.y-=travel<0?stretch:0;mid.h+=stretch;mid.w*=.97;}
+      else{mid.x-=travel<0?stretch:0;mid.w+=stretch;mid.h*=.85;}
+      const shift=vertical?"translateY":"translateX";
       const duration = keyboard ? 215 : timing(420, 280);
       running = indicator.animate([
         {transform:pose(start), easing:"cubic-bezier(.24,.62,.35,1)"},
@@ -357,8 +360,8 @@
         {transform:pose(end)},
       ], {duration});
       content = panel.animate([
-        {opacity:.45, transform:`translateX(${10 * dir}px)`},
-        {opacity:1, transform:"translateX(0)"},
+        {opacity:.45, transform:`${shift}(${10 * dir}px)`},
+        {opacity:1, transform:`${shift}(0)`},
       ], {duration:Math.round(duration*.6), easing:settle});
     }
     tabs.forEach((button, i) => {
@@ -377,7 +380,6 @@
   function changeTab(button, tabs, panels) {
     const tab = button.dataset.tab;
     state.tab = tab;
-    document.body.classList.toggle("is-editorial", tab === "topics");
     tabs.forEach((b) => {
       const on = b === button;
       b.classList.toggle("is-active", on);
@@ -574,19 +576,19 @@
       if (card.style.gridRow!==v) card.style.gridRow=v;
     });
   }
-  function editorialTabMarker(buttons) {
+  function editorialTabMarker(buttons, category=false) {
     if (!canMove || !buttons.length) return () => {};
     const nav=buttons[0].parentElement;
     const marker=document.createElement("span");
-    marker.className="editorial-subtab-marker";
+    marker.className=category?"editorial-category-marker":"editorial-subtab-marker";
     marker.setAttribute("aria-hidden","true");
     nav.prepend(marker);
-    nav.classList.add("has-subtab-marker");
-    let active=buttons.find(button=>button.getAttribute("aria-selected")==="true")||buttons[0];
+    nav.classList.add(category?"has-category-marker":"has-subtab-marker");
+    let active=buttons.find(button=>button.getAttribute(category?"aria-pressed":"aria-selected")==="true")||buttons[0];
     let motion=null;
     const geometry=element=>{
       const r=element.getBoundingClientRect(), n=nav.getBoundingClientRect();
-      return {x:r.left-n.left-nav.clientLeft,y:r.top-n.top-nav.clientTop,w:r.width,h:r.height};
+      return {x:r.left-n.left-nav.clientLeft+nav.scrollLeft,y:r.top-n.top-nav.clientTop+nav.scrollTop,w:r.width,h:r.height};
     };
     const pose=r=>`translate(${r.x}px,${r.y}px) scale(${r.w/100},${r.h/36})`;
     const align=()=>{
@@ -611,9 +613,13 @@
       motion?.cancel();motion=null;
       marker.style.transform=pose(to);
       if (reduceMotion.matches || !from.w || !to.w) return;
-      const dx=to.x-from.x, stretch=Math.min(26,Math.abs(dx)*.25);
-      const middle={x:from.x+dx*.65-(dx<0?stretch:0),y:from.y+(to.y-from.y)*.65,
-        w:Math.max(to.w,from.w)+stretch,h:to.h*.85};
+      const dx=to.x-from.x,dy=to.y-from.y;
+      const axis=Math.abs(dx)>=Math.abs(dy)?"x":"y";
+      const travel=axis==="x"?dx:dy, stretch=Math.min(26,Math.abs(travel)*.25);
+      const middle={x:from.x+dx*.65,y:from.y+dy*.65,w:Math.max(to.w,from.w),h:Math.max(to.h,from.h)};
+      if(travel<0) middle[axis]-=stretch;
+      middle.w=axis==="x"?middle.w+stretch:middle.w*.97;
+      middle.h=axis==="x"?middle.h*.85:middle.h+stretch;
       motion=marker.animate([
         {transform:pose(from),easing:"cubic-bezier(.24,.62,.35,1)"},
         {transform:pose(middle),offset:.55,easing:settle},
@@ -623,7 +629,11 @@
   }
 
   function setupEditorial() {
-    document.body.classList.add("is-editorial");
+    $(".editorial-wordmark").addEventListener("click",event=>{
+      if(event.metaKey||event.ctrlKey||event.shiftKey||event.altKey) return;
+      event.preventDefault();
+      window.scrollTo({top:0,behavior:"instant"});
+    });
     const tabButtons=$$("[data-topic-zone]");
     const moveTabMarker=editorialTabMarker(tabButtons);
     const frame=$("#bookmarkWorkbench");
@@ -640,7 +650,7 @@
       }
       dates.inert=privateOn;views.inert=privateOn;
       $(".editorial-shell").classList.toggle("is-private",privateOn);
-      if (privateOn && !frame.hasAttribute("src")) frame.src="x-bookmarks/index.html?v=rails-20261203";
+      if (privateOn && !frame.hasAttribute("src")) frame.src="x-bookmarks/index.html?v=topic-motion-20261203";
       if (!privateOn) {
         const host=$("#topicsGrid");
         layoutEditorial(host,[...host.children].filter(el=>!el.classList.contains("is-motion-exit")));
@@ -744,30 +754,41 @@
   /* —— Topics —— */
   function renderCategoryChips() {
     const host = $("#categoryChips");
-    const restore = host.contains(document.activeElement);
-    host.innerHTML = "";
-    ["全部","半导体","AI","科技产品","社会生活","其他"].filter(cat=>CATEGORIES.includes(cat)).forEach((cat) => {
-      const count =
-        cat === "全部"
-          ? state.topics.length
-          : state.topics.filter((t) => t.category === cat).length;
-      const btn = document.createElement("button");
-      btn.type = "button";
-      btn.className = "chip" + (state.category === cat ? " is-active" : "");
-      const name=document.createElement("span"), total=document.createElement("span");
-      name.textContent=cat==="全部"?"全部选题":cat;
-      total.textContent=String(count);
-      btn.append(name,total);
-      btn.setAttribute("aria-pressed",String(state.category===cat));
-      btn.addEventListener("click", () => {
-        state.category = cat;
-        state.topicVisible = 36;
+    const existing=[...host.querySelectorAll("button[data-category]")];
+    if (!existing.length) {
+      const buttons=["全部","半导体","AI","科技产品","社会生活","其他"].filter(cat=>CATEGORIES.includes(cat)).map(cat=>{
+        const btn=document.createElement("button");
+        btn.type="button";
+        btn.className="chip";
+        btn.dataset.category=cat;
+        btn.setAttribute("aria-pressed",String(state.category===cat));
+        const name=document.createElement("span"),total=document.createElement("span");
+        name.textContent=cat==="全部"?"全部选题":cat;
+        btn.append(name,total);
+        return btn;
+      });
+      host.append(...buttons);
+      const moveCategory=editorialTabMarker(buttons,true);
+      for (const btn of buttons) btn.addEventListener("click",event=>{
+        if (state.category===btn.dataset.category) return;
+        moveCategory(btn,event.detail===0);
+        state.category=btn.dataset.category;
+        state.topicVisible=36;
         renderCategoryChips();
         renderTopics();
       });
-      host.appendChild(btn);
-    });
-    if (restore) host.querySelector(".chip.is-active")?.focus({preventScroll:true});
+    }
+    const counts=new Map([["全部",state.topics.length]]);
+    for(const topic of state.topics) {
+      if(topic.category!=="全部") counts.set(topic.category,(counts.get(topic.category)||0)+1);
+    }
+    for(const btn of host.querySelectorAll("button[data-category]")) {
+      const cat=btn.dataset.category,current=state.category===cat;
+      btn.classList.toggle("is-active",current);
+      btn.setAttribute("aria-pressed",String(current));
+      const n=String(counts.get(cat)||0),total=btn.lastElementChild;
+      if(total.textContent!==n) total.textContent=n;
+    }
   }
 
   function filteredTopics() {

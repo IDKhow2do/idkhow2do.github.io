@@ -764,7 +764,7 @@ code {
   .drawer-head { touch-action: auto; }
 }
 
-/* Editorial design system used only by the topic workbench. */
+/* Keep the portal chrome identical while switching among independently laid-out panels. */
 body.is-editorial {
   --desk-canvas:#f3f3f5;
   --desk-paper:#fff;
@@ -820,7 +820,8 @@ body.is-editorial.editorial-dark {
 .is-editorial .tabs .tab { padding:6px 13px; font-size:.86rem; color:var(--desk-copy); }
 .is-editorial .tabs .tab.is-active { color:var(--desk-ink); }
 .is-editorial .tabs .tab-indicator::before { background:var(--desk-paper); }
-.is-editorial .app > #panel-topics { grid-column:1/-1; min-width:0; }
+.is-editorial .app > .panel { grid-column:1/-1; min-width:0; }
+.is-editorial .app > .panel:not(#panel-topics) { width:100%; max-width:1056px; justify-self:center; }
 .editorial-shell {
   display:grid;
   grid-template-columns:clamp(190px,16vw,300px) minmax(0,1fr);
@@ -868,7 +869,7 @@ body.is-editorial.editorial-dark {
 .editorial-subtabs button[aria-selected=true],.editorial-views button[aria-pressed=true] {
   color:var(--desk-ink); background:var(--desk-paper); box-shadow:0 1px 3px #19192610;
 }
-.editorial-subtab-marker {
+.editorial-subtab-marker,.editorial-category-marker {
   position:absolute; z-index:-1; inset:0 auto auto 0; width:100px; height:36px;
   pointer-events:none; transform-origin:0 0; border-radius:var(--desk-pill);
   background:var(--desk-paper); box-shadow:0 1px 3px #19192610;
@@ -1031,7 +1032,7 @@ body.is-editorial.editorial-dark {
    rail controls out of focus without collapsing their responsive tracks. */
 .editorial-shell.is-private #editorialDates,
 .editorial-shell.is-private #editorialViews { visibility:hidden; }
-html:has(#panel-topics.is-active) { scrollbar-gutter:stable; }
+html:has(body.is-editorial) { scrollbar-gutter:stable; }
 body.is-editorial.editorial-dark .drawer { background:var(--desk-paper); color:var(--desk-ink); }
 body.is-editorial.editorial-dark .drawer-head { background:linear-gradient(var(--desk-paper),transparent); }
 body.is-editorial.editorial-dark .drawer-section p,
@@ -1044,7 +1045,7 @@ body.is-editorial.editorial-dark .drawer .icon-btn { color:var(--desk-ink); }
 
 
 /* Editorial navigation leads with what to read, then the time archive. */
-.editorial-topics-nav.chips { display:grid; gap:3px; }
+.editorial-topics-nav.chips { position:relative; isolation:isolate; display:grid; gap:3px; }
 .editorial-topics-nav .chip {
   display:flex; align-items:center; justify-content:space-between; width:100%; border:0;
   border-radius:var(--desk-pill); background:transparent; color:var(--desk-copy);
@@ -1052,6 +1053,9 @@ body.is-editorial.editorial-dark .drawer .icon-btn { color:var(--desk-ink); }
 }
 .editorial-topics-nav .chip >span:last-child { color:var(--desk-quiet); font-size:.77rem; font-variant-numeric:tabular-nums; }
 .editorial-topics-nav .chip.is-active { background:var(--desk-paper); color:var(--desk-ink); font-weight:640; }
+.editorial-topics-nav.has-category-marker .chip { font-weight:600; }
+.editorial-topics-nav.has-category-marker .chip.is-active { background:transparent; }
+.editorial-category-marker { box-shadow:none; }
 .editorial-topics-nav .chip:hover:not(.is-active) { background:var(--desk-nav); color:var(--desk-ink); }
 .editorial-archive { margin-top:14px; padding:6px 2px 0; border-top:1px solid var(--desk-line); }
 .editorial-archive summary {
