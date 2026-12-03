@@ -1132,7 +1132,7 @@ body.is-editorial.editorial-dark .drawer .icon-btn { color:var(--desk-ink); }
   translate:0 -3px; box-shadow:0 3px 5px #23180c10,0 10px 19px -8px #23180c36;
 }
 .card.is-detail-selected:not(.is-motion-exit):has(>.card-paper) { z-index:4; }
-.card.is-detail-selected>.card-paper {
+.card.is-detail-selected:not(.is-motion-exit)>.card-paper {
   translate:0 -7px;
   border-color:color-mix(in srgb,var(--desk-ink,var(--text)) 29%,var(--deck-edge));
   box-shadow:0 4px 8px -3px #23180c25,0 16px 28px -10px #23180c49;
