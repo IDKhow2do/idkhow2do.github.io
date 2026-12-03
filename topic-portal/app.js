@@ -24,6 +24,11 @@
     category: "全部",
     likedOnly: false,
     query: "",
+    topicDate: "",
+    topicVisible: 36,
+    topicView: "masonry",
+    topicsUpdatedAt: null,
+    topicDatesExpanded: false,
     visualFamily: "全部",
     visualCategory: "",
     visualQuery: "",
@@ -372,6 +377,7 @@
   function changeTab(button, tabs, panels) {
     const tab = button.dataset.tab;
     state.tab = tab;
+    document.body.classList.toggle("is-editorial", tab === "topics");
     tabs.forEach((b) => {
       const on = b === button;
       b.classList.toggle("is-active", on);
@@ -399,7 +405,7 @@
     });
   }
 
-  function reconcileCards(grid, rows, duration = timing(250, 170)) {
+  function reconcileCards(grid, rows, duration = timing(250, 170), layout) {
     const initial = !grid.dataset.motionRendered;
     grid.dataset.motionRendered = "1";
     const moving = !initial && canMove && grid.getClientRects().length > 0;
@@ -457,9 +463,10 @@
       cursor = card.nextElementSibling;
       active.push(card);
     }
+    layout?.(active);
     if (removedFocus) {
       // A liked-only removal may remove the focused button with its card.
-      const nearest = active.find((c) => inFrame(c.getBoundingClientRect()));
+      const nearest = active.find((c) => c.matches(".card") && inFrame(c.getBoundingClientRect()));
       (nearest || grid.closest(".panel")?.querySelector(".toolbar button, .toolbar input")
         || $(".tab.is-active"))?.focus({preventScroll:true});
     } else if (focus instanceof HTMLElement && focus.isConnected && focus !== document.activeElement && grid.contains(focus)) {
@@ -485,8 +492,8 @@
     });
   }
 
-  function topicRow(topic) {
-    return {key:`topic:${topic.url || topic.title}`, build:() => buildTopicCard(topic),
+  function topicRow(topic, editorial = false) {
+    return {key:`topic:${topic.url || topic.title}`, build:() => buildTopicCard(topic, editorial),
       update:(card) => syncIndicators(card, effectiveTopicFb(topic))};
   }
   function visualRow(item, opts = {}) {
@@ -502,12 +509,194 @@
     });
   }
 
+  /* —— Editorial topic workbench —— */
+  const dateFmt = new Intl.DateTimeFormat("zh-CN", {month:"long", day:"numeric", timeZone:"Asia/Shanghai"});
+  const dateKeyFmt = new Intl.DateTimeFormat("en-CA", {year:"numeric", month:"2-digit", day:"2-digit", timeZone:"Asia/Shanghai"});
+  function topicDate(topic) {
+    if (topic.collectedAt) {
+      const d = new Date(topic.collectedAt);
+      if (!Number.isNaN(d.valueOf())) return dateKeyFmt.format(d);
+    }
+    return topic.publishedAt || "";
+  }
+  function shortDay(key) {
+    const day = new Date(`${key}T00:00:00+08:00`);
+    return Number.isNaN(day.valueOf()) ? "" : dateFmt.format(day);
+  }
+  function topicDates() {
+    const counts = new Map();
+    for (const topic of state.topics) {
+      const key = topicDate(topic);
+      if (key) counts.set(key, (counts.get(key) || 0) + 1);
+    }
+    return [...counts].sort(([a], [b]) => b.localeCompare(a));
+  }
+  function renderTopicDateNav() {
+    const host = $("#topicDateNav");
+    const hadFocus = host.contains(document.activeElement);
+    const previousDate = document.activeElement?.dataset?.day;
+    const dates = topicDates();
+    const shown = dates.slice(0, state.topicDatesExpanded ? dates.length : 7);
+    const blocks = [["", state.topics.length], ...shown];
+    const root = document.createDocumentFragment();
+    for (const [key,count] of blocks) {
+      const button=document.createElement("button");
+      button.type="button"; button.dataset.day=key; button.className="editorial-date";
+      button.setAttribute("aria-pressed",String(state.topicDate===key));
+      const label=document.createElement("span"), total=document.createElement("span");
+      label.textContent=key?shortDay(key):"全部收录";
+      total.textContent=String(count);
+      button.append(label,total);
+      button.addEventListener("click",()=>{
+        state.topicDate=key; state.topicVisible=36; renderTopicDateNav(); renderTopics();
+      });
+      root.append(button);
+    }
+    if (dates.length>7) {
+      const more=document.createElement("button");
+      more.type="button";more.id="topicDatesMore";more.className="editorial-date-more";
+      more.textContent=state.topicDatesExpanded ? "收起" : "更多日期";
+      more.setAttribute("aria-expanded",String(state.topicDatesExpanded));
+      more.addEventListener("click",()=>{state.topicDatesExpanded=!state.topicDatesExpanded;renderTopicDateNav();});
+      root.append(more);
+    }
+    host.replaceChildren(root);
+    if (hadFocus) ([...host.querySelectorAll("[data-day]")].find(b=>b.dataset.day===previousDate)
+      || $("#topicDatesMore") || host.querySelector("[aria-pressed=true]"))?.focus({preventScroll:true});
+  }
+  function layoutEditorial(grid, cards) {
+    grid.dataset.view=state.topicView;
+    if (state.topicView!=="masonry" || !grid.getClientRects().length) return;
+    const spans=cards.map(c=>Math.max(1,Math.ceil((c.offsetHeight+14)/4)));
+    cards.forEach((card,i)=>{
+      const span=spans[i];
+      const v=card.classList.contains("editorial-spotlight") ? `1 / span ${span}` : `span ${span}`;
+      if (card.style.gridRow!==v) card.style.gridRow=v;
+    });
+  }
+  function setupEditorial() {
+    document.body.classList.add("is-editorial");
+    const tabButtons=$$("[data-topic-zone]");
+    const frame=$("#bookmarkWorkbench");
+    const dates=$("#editorialDates"), views=$("#editorialViews");
+    function select(btn) {
+      const id=btn.dataset.topicZone;
+      const privateOn=id==="editorialPrivate";
+      for (const button of tabButtons) {
+        const active=button===btn;
+        button.setAttribute("aria-selected",String(active));
+        button.tabIndex=active?0:-1;
+        document.getElementById(button.dataset.topicZone).hidden=!active;
+      }
+      dates.hidden=privateOn;views.hidden=privateOn;
+      $(".editorial-shell").classList.toggle("is-private",privateOn);
+      if (privateOn && !frame.hasAttribute("src")) frame.src="x-bookmarks/index.html";
+      if (!privateOn) {
+        const host=$("#topicsGrid");
+        layoutEditorial(host,[...host.children].filter(el=>!el.classList.contains("is-motion-exit")));
+      }
+    }
+    for (const button of tabButtons) {
+      button.addEventListener("click",()=>select(button));
+      button.addEventListener("keydown",event=>{
+        if (!["ArrowRight","ArrowLeft","Home","End"].includes(event.key)) return;
+        event.preventDefault();
+        const next=event.key==="Home" ? tabButtons[0] : event.key==="End" ? tabButtons.at(-1) : tabButtons.find(b=>b!==button);
+        select(next);next.focus();
+      });
+    }
+    const viewButtons=$$("[data-topic-view]");
+    viewButtons.forEach(button=>button.addEventListener("click",()=>{
+      if (state.topicView===button.dataset.topicView) return;
+      state.topicView=button.dataset.topicView;
+      viewButtons.forEach(b=>b.setAttribute("aria-pressed", String(b===button)));
+      renderTopics();
+    }));
+    $("#topicTheme").addEventListener("click",event=>{
+      const on=document.body.classList.toggle("editorial-dark");
+      event.currentTarget.setAttribute("aria-pressed",String(on));
+      event.currentTarget.setAttribute("aria-label",on?"切换浅色模式":"切换深色模式");
+    });
+    $("#topicLoadMore").addEventListener("click",()=>{
+      state.topicVisible+=36;renderTopics();
+    });
+    const grid=$("#topicsGrid");
+    if (typeof ResizeObserver==="function") {
+      let lastWidth=-1;
+      new ResizeObserver(entries=>{
+        const width=entries[0].contentRect.width;
+        if (width===lastWidth || width===0) return;
+        lastWidth=width;
+        layoutEditorial(grid,[...grid.children].filter(el=>!el.classList.contains("is-motion-exit")));
+      }).observe(grid);
+    }
+  }
+
+  function editorialTitle(topic) {
+    return (topic.title || "").split(/[？?]/,1)[0].trim() + (/[？?]/.test(topic.title || "") ? "？" : "");
+  }
+  function editorialCopy(topic) {
+    return (topic.description||"").trim().replace(/^(事实(?:（[^）]{1,30}）)?[：:]\s*)/,"");
+  }
+  function sourceDomain(topic) {
+    try { return new URL(topic.url).hostname.replace(/^www\./,""); } catch { return "原始出处"; }
+  }
+  function cardImageUrl(value) {
+    if (!value) return "";
+    try {
+      const image=new URL(value,location.href);
+      // Existing repository covers are the same images and resolve correctly in preview too.
+      if (image.origin==="https://blog.maequeen.top" && image.pathname.startsWith("/topic-portal/covers/")) return `covers/${image.pathname.split("/").at(-1)}`;
+    } catch { return ""; }
+    return value;
+  }
+  function spotlightRow(topics) {
+    const latest=state.topicDate || topicDate(topics[0]||{});
+    const picks=topics.filter(topic=>topicDate(topic)===latest).slice(0,4);
+    return {
+      key:"topic:editorial-spotlight",
+      build:()=>{
+        const el=document.createElement("aside");
+        el.className="editorial-spotlight";
+        el.setAttribute("aria-label","编辑导读");
+        return el;
+      },
+      update:(el)=>{
+        const key=picks.map(topic=>topic.url).join("|");
+        if (el.dataset.content===key && el.childElementCount) return;
+        el.dataset.content=key;
+        const head=document.createElement("div"), heading=document.createElement("h2"), time=document.createElement("time");
+        head.className="editorial-spotlight-head";
+        heading.textContent=state.topicDate && state.topicDate!==topicDates()[0]?.[0]?"当日看点":"今日看点";
+        time.dateTime=latest;time.textContent=shortDay(latest);
+        head.append(heading,time);
+        const copy=document.createElement("p"), topicsBox=document.createElement("div");
+        copy.className="editorial-spotlight-copy";
+        copy.textContent=picks.slice(0,2).map(editorialTitle).join(" ");
+        topicsBox.className="editorial-keywords";
+        const usedTags=new Set();
+        for (const topic of picks) {
+          const label=[...(topic.tags||[]),topic.category,"选题"].find(tag=>typeof tag==="string" && tag.trim() && tag.trim().length<=8 && !usedTags.has(tag.trim()))?.trim();
+          if (!label) continue;
+          usedTags.add(label);
+          const button=document.createElement("button");
+          button.type="button";
+          button.textContent=label;
+          button.title=topic.title||"";
+          button.addEventListener("click",()=>openTopicDrawer(topic,button));
+          topicsBox.append(button);
+        }
+        el.replaceChildren(head,copy,topicsBox);
+      },
+    };
+  }
+
   /* —— Topics —— */
   function renderCategoryChips() {
     const host = $("#categoryChips");
     const restore = host.contains(document.activeElement);
     host.innerHTML = "";
-    CATEGORIES.forEach((cat) => {
+    ["全部","半导体","AI","科技产品","社会生活","其他"].filter(cat=>CATEGORIES.includes(cat)).forEach((cat) => {
       const count =
         cat === "全部"
           ? state.topics.length
@@ -515,9 +704,14 @@
       const btn = document.createElement("button");
       btn.type = "button";
       btn.className = "chip" + (state.category === cat ? " is-active" : "");
-      btn.textContent = cat === "全部" ? `全部 ${count}` : `${cat} ${count}`;
+      const name=document.createElement("span"), total=document.createElement("span");
+      name.textContent=cat==="全部"?"全部选题":cat;
+      total.textContent=String(count);
+      btn.append(name,total);
+      btn.setAttribute("aria-pressed",String(state.category===cat));
       btn.addEventListener("click", () => {
         state.category = cat;
+        state.topicVisible = 36;
         renderCategoryChips();
         renderTopics();
       });
@@ -529,6 +723,7 @@
   function filteredTopics() {
     const q = state.query.trim().toLowerCase();
     return state.topics.filter((t) => {
+      if (state.topicDate && topicDate(t)!==state.topicDate) return false;
       if (state.category !== "全部" && t.category !== state.category) return false;
       const fb = effectiveTopicFb(t);
       if (state.likedOnly && !fb.liked) return false;
@@ -545,20 +740,39 @@
     const list = filteredTopics();
 
     $("#topicsCount").textContent = String(state.topics.length);
+    $("#editorialSectionTitle").textContent=(state.category==="全部"?"全部选题":state.category) + (state.topicDate?` · ${shortDay(state.topicDate)}`:"");
     hint.textContent =
       list.length === state.topics.length
         ? `共 ${list.length} 条选题`
         : `显示 ${list.length} / ${state.topics.length} 条`;
 
     empty.classList.toggle("hidden", !!list.length);
-    reconcileCards(grid, distinctRows(list.map(topicRow)), state.feedbackMotionDuration);
+    const visible=list.slice(0,state.topicVisible);
+    const rows=visible.map(topic=>topicRow(topic,true));
+    if (visible.length && !state.query.trim() && !state.likedOnly && state.category==="全部") {
+      rows.splice(state.topicView==="list"?0:Math.min(4,rows.length),0,spotlightRow(visible));
+    }
+    reconcileCards(grid, distinctRows(rows), state.feedbackMotionDuration, (cards)=>layoutEditorial(grid,cards));
+    const more=$("#topicLoadMore");
+    more.hidden=visible.length>=list.length;
+    more.textContent=`显示更多 · 还有 ${list.length-visible.length} 条`;
+
   }
 
-  function buildTopicCard(topic) {
+  function buildTopicCard(topic, editorial = false) {
     const fb = effectiveTopicFb(topic);
-    const btn = document.createElement("button");
-    btn.type = "button";
-    btn.className = "card";
+    const btn = document.createElement(editorial ? "article" : "button");
+    if (!editorial) btn.type = "button";
+    btn.className = "card" + (editorial ? " editorial-card" : "");
+    if (editorial) {
+      btn.tabIndex=0;
+      btn.setAttribute("role","button");
+      btn.addEventListener("keydown",event=>{
+        if (event.target===btn && (event.key==="Enter" || event.key===" ")) {
+          event.preventDefault();openTopicDrawer(topic,btn);
+        }
+      });
+    }
     btn.setAttribute("aria-label", topic.title);
 
     const preview = document.createElement("div");
@@ -566,7 +780,7 @@
     const catName = topic.category || "其他";
     if (topic.imageUrl) {
       const img = document.createElement("img");
-      img.src = topic.imageUrl;
+      img.src = editorial ? cardImageUrl(topic.imageUrl) : topic.imageUrl;
       img.alt = topic.imageAlt || "";
       img.loading = "lazy";
       img.referrerPolicy = "no-referrer";
@@ -588,7 +802,19 @@
         <div class="indicators"></div>
       </div>
     `;
-    body.querySelector(".card-title").textContent = topic.title;
+    const title=body.querySelector(".card-title");
+    title.textContent=editorial?editorialTitle(topic):topic.title;
+    if (editorial) {
+      const source=document.createElement("p"),copy=document.createElement("p");
+      const domain=document.createElement("span"),stamp=document.createElement("time"),date=topicDate(topic);
+      source.className="editorial-source";
+      domain.textContent=sourceDomain(topic);
+      if (date) {stamp.dateTime=date;stamp.textContent=shortDay(date);}
+      source.append(domain,stamp);
+      copy.className="editorial-copy";copy.textContent=editorialCopy(topic);
+      title.before(source);title.after(copy);
+      if (!topic.imageUrl) btn.classList.add("editorial-card-no-media");
+    }
     const meta = body.querySelector(".card-meta");
     const oldBadge = body.querySelector(".badge");
     const left = document.createElement("div");
@@ -600,6 +826,13 @@
     cat.className = "badge";
     cat.textContent = catName;
     left.appendChild(cat);
+    if (editorial && Number.isFinite(topic.curation?.finalScore)) {
+      const score=document.createElement("span");
+      score.className="editorial-score";
+      score.textContent=String(Math.round(topic.curation.finalScore));
+      score.title="选题编辑分";
+      left.append(score);
+    }
     oldBadge.replaceWith(left);
 
     const inds = body.querySelector(".indicators");
@@ -664,7 +897,7 @@
     media.innerHTML = "";
     if (topic.imageUrl) {
       const img = document.createElement("img");
-      img.src = topic.imageUrl;
+      img.src = cardImageUrl(topic.imageUrl);
       img.alt = topic.imageAlt || "";
       img.referrerPolicy = "no-referrer";
       img.addEventListener("error", () => {
@@ -1544,6 +1777,7 @@
       const changed = (event) => {
         if (event.isComposing || state[stateKey] === input.value) return;
         state[stateKey] = input.value;
+        if (stateKey==="query") state.topicVisible=36;
         render();
       };
       input.addEventListener("input", changed);
@@ -1556,6 +1790,7 @@
     bindSearch("#fable52Search", "fable52Query", renderFable52);
     $("#likedOnly").addEventListener("click", () => {
       state.likedOnly = !state.likedOnly;
+      state.topicVisible = 36;
       $("#likedOnly").classList.toggle("is-active", state.likedOnly);
       $("#likedOnly").setAttribute("aria-pressed", String(state.likedOnly));
       renderTopics();
@@ -1671,13 +1906,12 @@
 
   function renderMeta() {
     const m = state.manifest;
-    if (!m) {
+    if (!m && !state.topicsUpdatedAt) {
       $("#snapshotMeta").textContent = "快照未加载";
       return;
     }
-    const created = formatShanghai(m.createdAtUTC);
-    const liked = m.sites?.news?.feedbackCounts?.liked ?? 0;
-    $("#snapshotMeta").textContent = `${created} · ${m.sites?.news?.count ?? "—"} 条选题 · ${liked} 赞`;
+    const created = formatShanghai(state.topicsUpdatedAt || m?.createdAtUTC);
+    $("#snapshotMeta").textContent = `${created} · ${state.topics.length} 条选题`;
   }
 
   async function init() {
@@ -1686,6 +1920,7 @@
     if (exp) exp.addEventListener("click", exportFeedback);
     updateExportCount();
     setupTabs();
+    setupEditorial();
     setupDrawer();
     setupFilters();
 
@@ -1700,12 +1935,14 @@
 
       state.feedback = feedbackPack.feedback || {};
       state.topics = mergeFeedback(topicsPack.topics || [], state.feedback);
+      state.topicsUpdatedAt = topicsPack.updatedAt;
       state.visuals = visuals;
       state.manifest = manifest;
       state.fable52 = fable52;
 
       renderMeta();
       renderCategoryChips();
+      renderTopicDateNav();
       renderTopics();
       renderVisualFamilyChips();
       renderVisuals();

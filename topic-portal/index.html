@@ -43,22 +43,59 @@
 
     <!-- 选题 panel -->
     <section class="panel is-active" id="panel-topics" role="tabpanel" aria-labelledby="tab-topics">
-      <div class="toolbar">
-        <div class="chips" id="categoryChips" role="group" aria-label="选题分类"></div>
-        <div class="toolbar-right">
-          <label class="search-wrap">
-            <span class="sr-only">搜索选题</span>
-            <input type="search" id="topicSearch" placeholder="搜索标题或描述…" autocomplete="off" />
-          </label>
-          <button type="button" class="chip chip-ghost" id="likedOnly" aria-pressed="false" title="仅显示快照中已赞">已赞</button>
+      <div class="editorial-shell">
+        <aside class="editorial-rail" id="editorialRail" aria-label="选题工作台">
+          <div class="editorial-masthead">
+            <a class="editorial-wordmark" href="./" aria-label="选题工作台首页">选题日刊<span>.</span></a>
+            <p>把值得追的新闻、原理和灵感<br>留在一张桌上。</p>
+          </div>
+          <div class="editorial-subtabs" role="tablist" aria-label="选题工作区">
+            <button type="button" role="tab" data-topic-zone="editorialPublic" id="editorial-public-tab" aria-controls="editorialPublic" aria-selected="true">选题</button>
+            <button type="button" role="tab" data-topic-zone="editorialPrivate" id="editorial-private-tab" aria-controls="editorialPrivate" aria-selected="false" tabindex="-1">X 收藏</button>
+          </div>
+          <section class="editorial-dates" id="editorialDates" aria-label="浏览选题">
+            <p class="editorial-label">按主题阅读</p>
+            <div class="chips editorial-topics-nav" id="categoryChips" role="group" aria-label="选题分类"></div>
+            <details class="editorial-archive" id="topicArchive">
+              <summary>日期归档</summary>
+              <div id="topicDateNav"></div>
+            </details>
+          </section>
+          <div class="editorial-rail-foot">
+            <div class="editorial-views" role="group" aria-label="选题视图" id="editorialViews">
+              <button type="button" data-topic-view="masonry" aria-pressed="true"><svg viewBox="0 0 16 16" aria-hidden="true"><rect x="2" y="2" width="5" height="7" rx="1"/><rect x="9" y="2" width="5" height="4" rx="1"/><rect x="2" y="11" width="5" height="3" rx="1"/><rect x="9" y="8" width="5" height="6" rx="1"/></svg>瀑布流</button>
+              <button type="button" data-topic-view="list" aria-pressed="false"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5 4h9M5 8h9M5 12h9M2 4h.1M2 8h.1M2 12h.1"/></svg>列表</button>
+            </div>
+            <button type="button" class="editorial-theme" id="topicTheme" aria-label="切换深色模式" aria-pressed="false"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M13.7 9.7A6 6 0 0 1 6.3 2.3a6 6 0 1 0 7.4 7.4Z"/></svg></button>
+          </div>
+        </aside>
+        <div class="editorial-workspace">
+          <section id="editorialPublic" role="tabpanel" aria-labelledby="editorial-public-tab">
+            <div class="toolbar editorial-toolbar">
+              <div class="editorial-content-label">
+                <h2 id="editorialSectionTitle">全部选题</h2>
+                <p class="filter-hint editorial-hint" id="topicsHint" aria-live="polite"></p>
+              </div>
+              <div class="toolbar-right">
+                <label class="search-wrap">
+                  <span class="sr-only">搜索选题</span>
+                  <input type="search" id="topicSearch" placeholder="搜索选题…" autocomplete="off" />
+                </label>
+                <button type="button" class="chip chip-ghost" id="likedOnly" aria-pressed="false" title="仅显示已赞">已赞</button>
+              </div>
+            </div>
+            <div class="card-grid editorial-grid" id="topicsGrid" data-view="masonry"></div>
+            <div class="empty-state hidden" id="topicsEmpty">
+              <div class="empty-icon" aria-hidden="true">◇</div>
+              <h2>这一类暂时没有匹配的选题</h2>
+              <p>换一个分类，或清空搜索。</p>
+            </div>
+            <button type="button" id="topicLoadMore" class="editorial-more" hidden>显示更多</button>
+          </section>
+          <section id="editorialPrivate" role="tabpanel" aria-labelledby="editorial-private-tab" hidden>
+            <iframe id="bookmarkWorkbench" class="editorial-bookmarks-frame" title="X 收藏工作台" sandbox="allow-scripts allow-downloads allow-popups allow-popups-to-escape-sandbox" allow="clipboard-write *" referrerpolicy="no-referrer"></iframe>
+          </section>
         </div>
-      </div>
-      <p class="filter-hint" id="topicsHint"></p>
-      <div class="card-grid" id="topicsGrid"></div>
-      <div class="empty-state hidden" id="topicsEmpty">
-        <div class="empty-icon" aria-hidden="true">◇</div>
-        <h2>这一类暂时没有匹配的选题</h2>
-        <p>换一个分类，或清空搜索；新一批短名单到了再刷新。</p>
       </div>
     </section>
 
