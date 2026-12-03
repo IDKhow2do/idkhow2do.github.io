@@ -945,8 +945,10 @@
       toggleTopic(topic.url, "notInterested");
     }));
 
-    btn.appendChild(preview);
-    btn.appendChild(body);
+    const surface=document.createElement("div");
+    surface.className="card-paper";
+    surface.append(preview,body);
+    btn.appendChild(surface);
     btn.addEventListener("click", () => openTopicDrawer(topic, btn));
     return btn;
   }
@@ -1426,8 +1428,10 @@
     meta.appendChild(inds);
     body.appendChild(meta);
 
-    btn.appendChild(preview);
-    btn.appendChild(body);
+    const surface=document.createElement("div");
+    surface.className="card-paper";
+    surface.append(preview,body);
+    btn.appendChild(surface);
     btn.addEventListener("click", () => openVisualDrawer(item, opts.drawerKind, btn));
     return btn;
   }
@@ -1674,7 +1678,7 @@
   };
   function cardBoxes(card) {
     if (!card?.isConnected || card.classList.contains("is-motion-exit") || !inFrame(card.getBoundingClientRect())) return null;
-    const nodes = [card, ...drawerPartPairs.map(([,part]) => card.querySelector(part))];
+    const nodes = [card.querySelector(".card-paper") || card, ...drawerPartPairs.map(([,part]) => card.querySelector(part))];
     if (nodes.some((el) => !el)) return null;
     return nodes.map((el) => el.getBoundingClientRect());
   }
@@ -1741,7 +1745,9 @@
     const sourceBoxes = cardBoxes(trigger);
     cancelDrawerMovement();
     drawerDrag = null;
+    drawerSource?.classList.remove("is-detail-selected");
     drawerSource = trigger || null;
+    drawerSource?.classList.add("is-detail-selected");
     drawerFocusTarget = trigger || document.activeElement;
     drawer.scrollTop = 0;
     drawer.inert = false;
@@ -1777,6 +1783,7 @@
     backdrop.hidden = true;
 
     function finish() {
+      drawerSource?.classList.remove("is-detail-selected");
       drawer.classList.remove("is-closing");
       backdrop.hidden = true;
     }
