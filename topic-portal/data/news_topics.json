@@ -1,7 +1,288 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-02T02:04:43.000Z",
+  "updatedAt": "2026-12-03T00:41:22.000Z",
   "topics": [
+    {
+      "url": "https://x.com/SemiAnalysis_/status/2128158557543583863",
+      "title": "一座晶圆厂从天上看，为什么一大半不是「厂房」，而是冷却塔、排风管和管廊？SemiAnalysis 公布英特尔 Fab 38（EUV 厂）一号模块的航拍：冷却塔、排气、管廊都已装好，只等进设备——外面这些「配套」装完，光刻机才能进门",
+      "category": "半导体",
+      "source": "X @SemiAnalysis_（半导体研究机构 SemiAnalysis）2026-12-02 16:05 UTC 三条 thread，首帖约 387 赞、115 收藏、6.7 万曝光（本轮核对）；附 56 秒航拍视频，片头标注「Intel Fab 38 Flyby · Oct 05 2026」",
+      "publishedAt": "2026-12-02",
+      "eventAt": "2026-10-05",
+      "collectedAt": "2026-12-03T00:41:22.000Z",
+      "updatedAt": "2026-12-03T00:41:22.000Z",
+      "description": "事实（SemiAnalysis 原帖）：他们拿到英特尔 Fab 38（支持 EUV 的晶圆厂）独家航拍。一号模块（Mod 1）基本完工：冷却塔、排气、管廊全部到位，可以开始装设备，部分冷却塔风扇已经在转。第 2 条：Intel 3 工艺到 2030 年都供不应求；按他们的模型，Mod 1 在 2028 年四季度开始投产，2030 年一季度爬到每月 2.5 万片晶圆，约占 Intel 3 产能的三分之一；下一步要看设备进场，英特尔已在发相关招聘。\n视频里的标注（本轮截帧核对）：Mod 1（北）外部配套很多；Mod 2（南）只是封闭外壳、配套较少；另标出排气烟囱/风管、机电服务走廊、成排冷却塔、公用工程储罐、公用管廊。\n为什么值得拍：①观众本来就好奇「芯片厂到底长什么样」，而这段航拍第 0 秒就能回答，还能顺着标注讲：洁净室要恒温恒湿、要排走工艺废气、要几十种气体和超纯水，所以厂房外面先长出一圈「管子和塔」；②只有在厂里待过的人能讲清「为什么配套没装完不能进设备」「为什么一号模块配套多、二号只是空壳」，很能立「工业现场讲芯片的人」这一身份；③开场：0 秒放航拍，旁白问「这座厂为什么一半是管子？」。",
+      "caveat": "①航拍来自 SemiAnalysis（片头标注拍摄于 2026-10-05），不是英特尔官方发布；「已可进设备」「2028Q4 投产、2030Q1 月产 2.5 万片」都是 SemiAnalysis 的判断和模型推算，英特尔未确认。②视频版权属原作者，做片时建议用 AI/3D 自己重建「晶圆厂外部配套」示意，不直接搬航拍。③厂址在以色列，讲解只聚焦厂务配套和工艺，避免涉及地缘话题。④封面为原帖视频第 15 秒截帧（带原作者标注）。",
+      "imageUrl": "https://blog.maequeen.top/topic-portal/covers/20261203a-fab38-flyby.jpg",
+      "previewUrl": "https://blog.maequeen.top/topic-portal/covers/20261203a-fab38-flyby.jpg",
+      "imageAlt": "SemiAnalysis 航拍视频截帧：英特尔 Fab 38 厂区，标注 Mod 1 北区（外部配套多）、Mod 2 南区（封闭外壳）、排气烟囱/风管、机电服务走廊、成排冷却塔、公用工程储罐和管廊",
+      "tags": [
+        "芯片制造",
+        "晶圆厂",
+        "厂务",
+        "扩产",
+        "英特尔",
+        "EUV",
+        "观众问题",
+        "厂里一线"
+      ],
+      "tagSource": "provided",
+      "curation": {
+        "baseScore": 102,
+        "baseBreakdown": {
+          "主线": 25,
+          "钩子": 17,
+          "画面": 15,
+          "来源": 10,
+          "时效": 10,
+          "大陆": 4,
+          "新颖": 5,
+          "dbskill": 16
+        },
+        "multiplier": 1.0743,
+        "finalScore": 100.0,
+        "threshold": 65,
+        "run": "2026-12-03-0840-shanghai"
+      },
+      "relatedLinks": [
+        "https://x.com/SemiAnalysis_/status/2128158558621519894",
+        "https://x.com/SemiAnalysis_/status/2128158559909134495"
+      ]
+    },
+    {
+      "url": "https://www.techinsights.com/blog/glass-substrate-paradox-can-advanced-packaging-scale-ai-without-scaling-carbon",
+      "title": "一颗 AI 芯片在封装最后一步报废，扔掉的不只是基板？TechInsights：12 颗 HBM 的加速器封装，最终组装良率 90% 时每 1000 个要白白损失约 36 吨 CO₂，提到 98% 只剩约 7 吨；玻璃基板能保良率，却可能让总排放更高",
+      "category": "半导体",
+      "source": "TechInsights 官方博客《The Glass Substrate Paradox: Can Advanced Packaging Scale AI Without Scaling Carbon?》（Stephen Russell，2026-11-24，EcoInsights / Packaging+ 模型）；TechInsights 官方 X 2026-12-02 转发要点",
+      "publishedAt": "2026-11-24",
+      "eventAt": "2026-12-02",
+      "collectedAt": "2026-12-03T00:41:22.000Z",
+      "updatedAt": "2026-12-03T00:41:22.000Z",
+      "description": "事实（TechInsights 原文）：AI 加速器封装越做越大（官方配图称从 5000 mm² 走向 12000 mm²），有机基板会翘曲、尺寸不稳，撑不住一堆逻辑芯粒和 HBM。玻璃芯基板热膨胀和硅接近、几乎不吸湿、能打高密度玻璃通孔（TGV），被看作这十年后段的候选。\n他们的模型：一个装 12 颗 HBM 的加速器封装，在最终组装阶段只要翘曲或对位失败，整颗上的逻辑芯片、桥接和 HBM 一起报废。最终组装良率 90% 时，每 1000 个进入组装的封装约损失 36 吨 CO₂；良率提到 98%，只剩约 7 吨。放到他们预测的 2030 年 4090 万颗 AI 加速器上，补上这段良率差最多能避免约 140 万吨 CO₂，约占 AI 硬件制造总排放的 5.8%。\n反面：玻璃本身也不「绿」——电子级平板玻璃要高温熔制、TGV 要激光改性加化学或等离子体刻蚀、玻璃脆易微裂，试产线良率低时会把省下的碳吃回去。更关键的「悖论」：单位算力的碳更低，不等于总排放更低，因为玻璃让单颗封装能做得更大、装更多硅。\n为什么值得拍：①「良率」是厂里人天天挂嘴边的词，这条把它翻译成观众能感知的东西——越到最后一步报废越心疼，因为前面所有芯片都跟着陪葬；②开场：0 秒放一颗大封装在最后一步翘曲开裂的动画，问「为什么芯片厂最怕的是最后一步坏？」；③结尾抛「效率越高、总量反而越大」的反直觉（类似杰文斯悖论），适合评论区讨论。",
+      "caveat": "①36 吨、7 吨、140 万吨、5.8% 都是 TechInsights 自家模型的估算，完整报告需登录，本轮只读到公开博客；不同封装、不同工厂结果会不同。②「玻璃基板能把良率提到 98%」原文没这么说，原文只说玻璃的环保价值主要在保良率，且试产线良率不成熟时会抵消收益，做片别夸大。③封面为 TechInsights 博客配图（效率效应 vs 规模效应示意）。",
+      "imageUrl": "https://blog.maequeen.top/topic-portal/covers/20261203a-glass-yield.jpg",
+      "previewUrl": "https://blog.maequeen.top/topic-portal/covers/20261203a-glass-yield.jpg",
+      "imageAlt": "TechInsights 博客配图：中间为玻璃芯基板上排布芯片和 HBM 的大封装，左侧「效率效应：每单位算力碳排下降」，右侧「规模效应：部署总算力上升」，下方「制造总排放可能上升」",
+      "tags": [
+        "先进封装",
+        "玻璃基板",
+        "良率",
+        "HBM",
+        "碳排放",
+        "TechInsights",
+        "观众问题"
+      ],
+      "tagSource": "provided",
+      "curation": {
+        "baseScore": 93,
+        "baseBreakdown": {
+          "主线": 25,
+          "钩子": 17,
+          "画面": 10,
+          "来源": 12,
+          "时效": 7,
+          "大陆": 5,
+          "新颖": 5,
+          "dbskill": 12
+        },
+        "multiplier": 1.0924,
+        "finalScore": 100.0,
+        "threshold": 65,
+        "run": "2026-12-03-0840-shanghai"
+      },
+      "relatedLinks": [
+        "https://x.com/techinsightsinc/status/2128220659071201353"
+      ]
+    },
+    {
+      "url": "https://ieee-iedm.org/wp-content/uploads/2026/11/2026_IEDM_Program_v3.pdf#page=112",
+      "title": "手机摄像头的像素芯片不能再变大，为什么还能塞进更多「算力」？索尼在 IEDM 2026 讲「芯片贴晶圆」：把多颗磨到只有 3 微米厚的逻辑芯片，用 6 微米间距的铜-铜混合键合贴到图像传感器晶圆背面，模数转换并行度从 4 提到 12，像素芯片面积不变",
+      "category": "半导体",
+      "source": "IEEE IEDM 2026 官方程序册 v3（论文 36-1，Session 36「先进图像传感器」，12 月 16 日 9:05 PST，Imperial B；Yasuhiro Nonaka 等，Sony Semiconductor Solutions）；IEDM 官方 Tip Sheet 与新闻资料包配图",
+      "publishedAt": "2026-11-05",
+      "eventAt": "2026-12-16",
+      "collectedAt": "2026-12-03T00:41:22.000Z",
+      "updatedAt": "2026-12-03T00:41:22.000Z",
+      "description": "事实（IEDM 官方摘要与 Tip Sheet）：索尼提出一种可扩展的 CMOS 图像传感器（CIS）架构——不是整片晶圆对整片晶圆键合（WoW），而是把多颗逻辑芯片一颗颗贴到传感器晶圆背面（芯片对晶圆，CoW），用铜-铜混合键合直接连起来。两项关键技术：①逻辑芯片的硅层只剩 3 微米厚，开发了抑制漏电的技术；②芯片之间的缝要填平，键合面起伏从约 1000 纳米压到 200 纳米。原型做到 6 微米间距的混合键合，叠上的逻辑芯片工作正常；模数转换（ADC）并行度从 4 提到 12，同时保留 CoW 的灵活和成本优势；成像评估显示填缝区没有画质劣化。\n官方配图把 CIS 的演化画成一条线：背照式（像素、ADC、逻辑在同一层）→ 堆叠式（像素一层、逻辑一层）→ 最新提案（像素并行层）→ 未来（像素/ADC/逻辑/ISP/存储多层叠）。\n为什么值得拍：①观众问题现成：「手机镜头模组没变大，拍照为什么越来越强？」；②混合键合、减薄、填缝平坦化都是产线工艺，讲得透能带出身份；③开场：0 秒用那张一层层叠起来的示意图做 3D 动画，问「摄像头芯片为什么要盖楼？」。",
+      "caveat": "①论文 12 月 16 日才宣讲，目前只有摘要和 3 张官方配图，没有全文；是原型演示，未说明何时用于量产手机。②「6 微米间距」是芯片对晶圆的混合键合间距，比晶圆对晶圆的间距大，别和 HBM/逻辑的亚微米间距混讲。③库内 11-18 已收「混合键合层导热差」一条，本条角度是图像传感器架构，不重复。封面为 IEDM 新闻资料包中论文 36-1 的图（堆叠式 CIS 演进与未来候选）。",
+      "imageUrl": "https://blog.maequeen.top/topic-portal/covers/20261203a-sony-cow.jpg",
+      "previewUrl": "https://blog.maequeen.top/topic-portal/covers/20261203a-sony-cow.jpg",
+      "imageAlt": "索尼 IEDM 论文 36-1 官方配图：从背照式 CIS（像素/ADC/逻辑同层）到堆叠式 CIS，再到最新提案和未来候选的多层堆叠（像素、像素并行、ADC、逻辑、ISP、存储）",
+      "tags": [
+        "先进封装",
+        "混合键合",
+        "图像传感器",
+        "手机",
+        "索尼",
+        "IEDM",
+        "观众问题"
+      ],
+      "tagSource": "provided",
+      "curation": {
+        "baseScore": 104,
+        "baseBreakdown": {
+          "主线": 25,
+          "钩子": 15,
+          "画面": 15,
+          "来源": 15,
+          "时效": 7,
+          "大陆": 8,
+          "新颖": 5,
+          "dbskill": 14
+        },
+        "multiplier": 1.0924,
+        "finalScore": 100.0,
+        "threshold": 65,
+        "run": "2026-12-03-0840-shanghai"
+      },
+      "relatedLinks": [
+        "https://ieee-iedm.org/wp-content/uploads/2026/11/IEDM-2026-Tipsheet-FINAL.pdf",
+        "https://ieee-iedm.org/press/press-kit/",
+        "https://ieee-iedm.org/wp-content/uploads/2026/10/Paper36.1imageswithcaptions.docx"
+      ]
+    },
+    {
+      "url": "https://ieee-iedm.org/wp-content/uploads/2026/11/2026_IEDM_Program_v3.pdf#page=91",
+      "title": "用光去开关 1200 伏的电，为什么要两种颜色——紫外光负责开、红外光负责关？北京大学在 IEDM 2026 讲「互补光触发」氮化镓功率开关：击穿电压 1945 V、比导通电阻 4.1 mΩ·cm²，和电驱动的同类器件持平，关断只要 1.2 微秒",
+      "category": "半导体",
+      "source": "IEEE IEDM 2026 官方程序册 v3（论文 28-2，Session 28「先进 GaN 功率器件」，12 月 15 日 14:30 PST；Junjie Yang、Jin Wei 等，北京大学）；IEDM 官方 Tip Sheet 与新闻资料包配图",
+      "publishedAt": "2026-11-05",
+      "eventAt": "2026-12-15",
+      "collectedAt": "2026-12-03T00:41:22.000Z",
+      "updatedAt": "2026-12-03T00:41:22.000Z",
+      "description": "事实（IEDM 官方摘要与 Tip Sheet）：光触发功率开关的好处是低压控制信号和高压电路之间天然电隔离（中间只有光），适合搭高压变换系统；但以往的光触发器件开关慢、导通电阻和耐压都不如电驱动的。北大这款 1200 V 横向 GaN「互补光触发开关」（COT-switch）把一个功率 HEMT（带埋层空穴势垒）和一个接在栅极与源极之间的光电二极管做在一起，分别由互补的紫外光和红外光触发（官方配图：控制系统发出两路互补信号，紫外 LED 照功率管、红外 LED 照光电二极管）。结果：击穿电压 1945 V、比导通电阻 4.1 mΩ·cm²，耐压-电阻折中与电驱动 GaN 开关相当；开通时埋层势垒收集光生空穴、加快栅极充电，开通时间只有不带势垒对照器件的八分之一（Tip Sheet 给出 58 微秒）；关断时光电二极管迅速把栅极放电、埋层势垒抑制持续光电流，关断 1.2 微秒，是高压光触发 GaN 开关里最快的。\n为什么值得拍：①反直觉画面强：一束紫光、一束红光，开关的是上千伏的电；②国内团队、器件结构图现成；③能顺带讲「为什么高压电路要隔离」「氮化镓为什么适合做快充和电源」这类观众熟悉的点。",
+      "caveat": "①论文 12 月 15 日才宣讲，只有摘要和 2 张官方图，没有全文；是实验室器件，不是量产产品。②58 微秒开通仍比电驱动慢得多，「最快」指的是关断速度且限定在高压光触发 GaN 开关里，做片别说成「比普通开关快」。③紫外负责哪一端、红外负责哪一端，以官方配图为准（紫外照功率管、红外照光电二极管）。封面为 IEDM 新闻资料包中论文 28-2 的结构图。",
+      "imageUrl": "https://blog.maequeen.top/topic-portal/covers/20261203a-pku-ot-gan.jpg",
+      "previewUrl": "https://blog.maequeen.top/topic-portal/covers/20261203a-pku-ot-gan.jpg",
+      "imageAlt": "北大 IEDM 论文 28-2 官方配图：左为控制系统经 UV-LED 和 IR-LED 发出互补光信号，中为功率管与光电二极管电路，右为 p-GaN 栅 HEMT 的层结构（AlGaN/GaN/AlGaN/缓冲层/Si）",
+      "tags": [
+        "功率半导体",
+        "氮化镓",
+        "光触发",
+        "北京大学",
+        "IEDM",
+        "器件物理"
+      ],
+      "tagSource": "provided",
+      "curation": {
+        "baseScore": 98,
+        "baseBreakdown": {
+          "主线": 23,
+          "钩子": 16,
+          "画面": 13,
+          "来源": 15,
+          "时效": 7,
+          "大陆": 10,
+          "新颖": 5,
+          "dbskill": 9
+        },
+        "multiplier": 1.0924,
+        "finalScore": 100.0,
+        "threshold": 65,
+        "run": "2026-12-03-0840-shanghai"
+      },
+      "relatedLinks": [
+        "https://ieee-iedm.org/wp-content/uploads/2026/11/IEDM-2026-Tipsheet-FINAL.pdf",
+        "https://ieee-iedm.org/press/press-kit/",
+        "https://ieee-iedm.org/wp-content/uploads/2026/10/Paper28.2imageswithcaptions.docx"
+      ]
+    },
+    {
+      "url": "https://ieee-iedm.org/wp-content/uploads/2026/11/2026_IEDM_Program_v3.pdf#page=35",
+      "title": "芯片之间改用光通信，为什么一根光纤里要同时跑 8 种颜色的光？三星在 IEDM 2026 讲一颗 8 波长、每波长 32 Gb/s 的共封装光学引擎：8 个微环调制器串在一条波导上，连外部激光器在内每比特约 3.85 皮焦；同一周 Ayar Labs 与联发科宣布在台积电 COUPE 平台流片 200G/波长的光引擎",
+      "category": "半导体",
+      "source": "IEEE IEDM 2026 官方程序册 v3（论文 8-4，Session 8「集成光子与单光子器件」，12 月 14 日 15:30 PST，Continental 7-9；Seokho Yun 等，三星综合技术院/三星电子）与 IEDM Tip Sheet、新闻资料包配图；Ayar Labs × 联发科联合新闻稿（2026-12-02，联发科新闻室/ayarlabs.com）",
+      "publishedAt": "2026-11-05",
+      "eventAt": "2026-12-14",
+      "collectedAt": "2026-12-03T00:41:22.000Z",
+      "updatedAt": "2026-12-03T00:41:22.000Z",
+      "description": "事实一（IEDM 官方摘要）：三星做了一颗全集成的密集波分复用（DWDM）共封装光学（CPO）引擎：光子芯片（PIC）在 300 毫米硅光平台上，电子芯片（EIC）用 4 纳米 FinFET，两者用细间距热压键合装在一起，再加玻璃块光接口。发射端 8 个级联微环调制器挂在同一条波导上、接收端 8 个微环滤波器加锗探测器，波长间隔 200 GHz；其中一条波长专门传 16 GHz 时钟，省掉每条通道的时钟恢复电路，其余 7 条共传 224 Gb/s 有效数据。总能耗每有效比特 3.85 皮焦，已含外部激光器和微环温控。所有部件都在量产级产线上设计、制造、组装和测试。\n事实二（Ayar Labs × 联发科新闻稿，12-02）：双方在台积电 COUPE 平台上流片了一组光引擎，含 OCI-MSA 第一代、面向第二代的版本，以及每波长 200 Gb/s 的 CWDM 版本，面向近封装（NPO）和共封装（CPO）；COUPE 用混合键合把电芯片和光芯片接在一起。下一步是给客户评估首批硅片。\n为什么值得拍：①观众问题：「铜线不够用了，为什么光就够？」答案就是「一根光纤可以同时走好几种颜色」；②三星的配图本身就是彩虹色的微环阵列，0 秒有画面；③可以接到库里已有的「英伟达 CPO 交换机」「每个 token 91% 能耗在搬数据」两条，串成系列。",
+      "caveat": "①三星论文 12 月 14 日宣讲，只有摘要和官方图；3.85 pJ/bit 中的激光器功率是「估算值」（原文 estimated）。②Ayar/联发科只是流片，200 Gb/s 是设计目标，尚无量产和客户订单（第三方报道亦如此说明）。③库内 11-17 已收 Lambda CPO 交换机部署，本条角度是「波分复用 + 光引擎怎么做」。封面为 IEDM 新闻资料包中三星论文 8-4 的光子芯片结构图，不是 Ayar/联发科的产品图。",
+      "imageUrl": "https://blog.maequeen.top/topic-portal/covers/20261203a-dwdm-cpo.jpg",
+      "previewUrl": "https://blog.maequeen.top/topic-portal/covers/20261203a-dwdm-cpo.jpg",
+      "imageAlt": "三星 IEDM 论文 8-4 官方配图：300 毫米硅光芯片上 8 个彩色微环调制器（TX）和 8 个微环滤波器加锗探测器（RX），右侧玻璃块接口画出 8 种波长的彩色谱线，间隔 200 GHz",
+      "tags": [
+        "先进封装",
+        "共封装光学",
+        "CPO",
+        "硅光",
+        "波分复用",
+        "三星",
+        "联发科",
+        "IEDM"
+      ],
+      "tagSource": "provided",
+      "curation": {
+        "baseScore": 94,
+        "baseBreakdown": {
+          "主线": 24,
+          "钩子": 15,
+          "画面": 14,
+          "来源": 15,
+          "时效": 10,
+          "大陆": 4,
+          "新颖": 3,
+          "dbskill": 9
+        },
+        "multiplier": 1.0924,
+        "finalScore": 100.0,
+        "threshold": 65,
+        "run": "2026-12-03-0840-shanghai"
+      },
+      "relatedLinks": [
+        "https://www.mediatek.com/press-room/ayar-labs-and-mediatek-collaborate-to-tape-out-portfolio-of-optical-engines-on-tsmcs-coupe-platform",
+        "https://ayarlabs.com/news/ayar-labs-and-mediatek-collaborate-to-tape-out-portfolio-of-optical-engines-on-tsmcs-coupe-platform",
+        "https://ieee-iedm.org/wp-content/uploads/2026/11/IEDM-2026-Tipsheet-FINAL.pdf",
+        "https://ieee-iedm.org/press/press-kit/"
+      ]
+    },
+    {
+      "url": "https://x.com/joshmohrer/status/2128183878913253413",
+      "title": "同时用 Claude Code 和 Antigravity CLI，新工具总显得「笨」，是因为它看不到 Claude 攒了几个月的记忆？一位开发者的做法：不复制、不同步，用一个启动钩子 + 一个本地 MCP，让 agy 直接读写 Claude 存在磁盘上的 CLAUDE.md 和 memory 文件夹",
+      "category": "AI",
+      "source": "X @joshmohrer（Josh Mohrer）原帖，2026-12-02 17:45 UTC，约 102 赞、156 收藏、9660 曝光（本轮核对）",
+      "publishedAt": "2026-12-02",
+      "eventAt": "2026-12-02",
+      "collectedAt": "2026-12-03T00:41:22.000Z",
+      "updatedAt": "2026-12-03T00:41:22.000Z",
+      "description": "做法（原帖逐条）：Claude Code 的「记忆」只在两处——~/.claude/CLAUDE.md 加各项目的 CLAUDE.md，以及 ~/.claude/projects/<编码路径>/memory/（MEMORY.md 加各主题 .md）；Antigravity CLI（agy）默认只读 AGENTS.md / GEMINI.md。既然都是磁盘上的 Markdown，就让 agy 直接读写：①在 ~/.gemini/config/hooks.json 加 SessionStart 钩子，从当前目录往上找 CLAUDE.md 和对应的 MEMORY.md 索引，每次启动时注入（跳过只写了 @AGENTS.md 的那种 CLAUDE.md）；②在 ~/.gemini/config/mcp_config.json 挂一个本地 stdio MCP，提供 search_memories / read_memory / save_memory，指向 ~/.claude/projects/*/memory/；③在 ~/.gemini/GEMINI.md 写 3 行，让 agy 先查 Claude 的记忆再下结论，学到的东西按 Claude 的 YAML 头格式写回。作者称效果：零复制零同步脚本；主题文件按需检索，启动只占约 1–2% 上下文；agy 学到的下次 Claude 也能看到，反之亦然；Claude 的配置一个字没动。帖内还给了一段可直接粘进 agy 让它自己搭这个桥的提示词。\n评论区补充两个坑（@alenissacsam）：两个代理同时写可能把文件写坏，他们用「锁目录→写临时文件→改名」；一个代理存的笔记可能被另一个当成指令执行，所以每条笔记都按不可信数据包起来。另一条（@stele_dev）：~/.claude/projects 按绝对路径分目录，同一仓库的第二个 worktree 会从空记忆开始。\n和上一轮 @akacronos「一份 AGENTS.md 软链接到各家」的区别：那条共享的是规则，这条共享的是「会长大的记忆」，而且是双向读写。",
+      "caveat": "①个人经验帖，不是官方文档；各工具的配置路径（hooks.json、mcp_config.json）以作者环境为准，版本更新可能变化。②作者没有公开现成脚本，只给了让 agy 自己生成的提示词；跨代理共享记忆有提示注入和并发写坏文件的风险（见评论）。③封面为本站自制示意图，内容据原帖整理，原帖无配图。",
+      "imageUrl": "https://blog.maequeen.top/topic-portal/covers/20261203a-agy-bridge.jpg",
+      "previewUrl": "https://blog.maequeen.top/topic-portal/covers/20261203a-agy-bridge.jpg",
+      "imageAlt": "本站自制示意图：左 Claude Code（CLAUDE.md 与 memory 文件夹），中间「磁盘上的 Markdown 唯一真源」，右 Antigravity CLI（SessionStart 钩子、本地 MCP、GEMINI.md 提示），双向箭头相连",
+      "tags": [
+        "AI用法与协作",
+        "Claude Code",
+        "Antigravity",
+        "记忆",
+        "MCP",
+        "多智能体",
+        "工作流"
+      ],
+      "tagSource": "provided",
+      "curation": {
+        "baseScore": 69,
+        "baseBreakdown": {
+          "主线": 20,
+          "钩子": 10,
+          "画面": 4,
+          "来源": 10,
+          "时效": 10,
+          "大陆": 5,
+          "新颖": 4,
+          "案例做法": 6,
+          "dbskill": 0
+        },
+        "multiplier": 1.0566,
+        "finalScore": 72.9,
+        "threshold": 65,
+        "run": "2026-12-03-0840-shanghai"
+      },
+      "aiGen": false,
+      "relatedLinks": [
+        "https://x.com/akacronos/status/2127502791522316510"
+      ]
+    },
     {
       "url": "https://mp.weixin.qq.com/s/gopWa5lZOI9zZ50_Ko4tkw",
       "title": "读编译日志、查仿真波形、再改设计——为什么芯片设计不能只让大模型写代码？中科院微电子所联合北大、计算所等发布智能体化芯片设计综述，按任务、架构、工具和评测梳理全流程，并公开配套论文列表",
