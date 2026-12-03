@@ -851,7 +851,7 @@ body.is-editorial.editorial-dark {
 .editorial-wordmark span { color:var(--desk-quiet); }
 .editorial-masthead p { font-size:.91rem; margin:14px 0 0; color:var(--desk-copy); line-height:1.65; }
 .editorial-subtabs {
-  display:flex;
+  position:relative; isolation:isolate; display:flex;
   gap:2px;
   padding:3px;
   background:var(--desk-nav);
@@ -868,6 +868,12 @@ body.is-editorial.editorial-dark {
 .editorial-subtabs button[aria-selected=true],.editorial-views button[aria-pressed=true] {
   color:var(--desk-ink); background:var(--desk-paper); box-shadow:0 1px 3px #19192610;
 }
+.editorial-subtab-marker {
+  position:absolute; z-index:-1; inset:0 auto auto 0; width:100px; height:36px;
+  pointer-events:none; transform-origin:0 0; border-radius:var(--desk-pill);
+  background:var(--desk-paper); box-shadow:0 1px 3px #19192610;
+}
+.has-subtab-marker button[aria-selected=true] { background:transparent; box-shadow:none; }
 .editorial-dates { min-height:0; overflow:auto; scrollbar-width:thin; }
 .editorial-label { color:var(--desk-quiet); font-size:.77rem; margin:0 10px 7px; }
 .editorial-date {
