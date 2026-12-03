@@ -18,23 +18,24 @@
     </header>
 
     <nav class="tabs" role="tablist" aria-label="主分类">
-      <button class="tab is-active" role="tab" aria-selected="true" data-tab="topics" id="tab-topics">
+      <span class="tab-indicator" id="tabIndicator" aria-hidden="true"></span>
+      <button class="tab is-active" role="tab" aria-selected="true" data-tab="topics" id="tab-topics" aria-controls="panel-topics">
         选题
         <span class="tab-count" id="topicsCount"></span>
       </button>
-      <button class="tab" role="tab" aria-selected="false" data-tab="visuals" id="tab-visuals">
+      <button class="tab" role="tab" aria-selected="false" data-tab="visuals" id="tab-visuals" aria-controls="panel-visuals">
         视觉素材
         <span class="tab-count" id="visualsCount"></span>
       </button>
-      <button class="tab" role="tab" aria-selected="false" data-tab="models" id="tab-models">
+      <button class="tab" role="tab" aria-selected="false" data-tab="models" id="tab-models" aria-controls="panel-models">
         3D建模
         <span class="tab-count" id="modelsCount"></span>
       </button>
-      <button class="tab" role="tab" aria-selected="false" data-tab="aigen" id="tab-aigen">
+      <button class="tab" role="tab" aria-selected="false" data-tab="aigen" id="tab-aigen" aria-controls="panel-aigen">
         AI 生图/视频
         <span class="tab-count" id="aigenCount"></span>
       </button>
-      <button class="tab" role="tab" aria-selected="false" data-tab="fable52" id="tab-fable52">
+      <button class="tab" role="tab" aria-selected="false" data-tab="fable52" id="tab-fable52" aria-controls="panel-fable52">
         Fable 5.2 视频
         <span class="tab-count" id="fable52Count"></span>
       </button>
@@ -152,14 +153,14 @@
 
   <!-- Detail drawer -->
   <div class="drawer-backdrop" id="drawerBackdrop" hidden></div>
-  <aside class="drawer" id="drawer" aria-hidden="true" role="dialog" aria-labelledby="drawerTitle">
+  <aside class="drawer" id="drawer" aria-hidden="true" inert role="dialog" aria-modal="true" aria-labelledby="drawerTitle">
     <div class="drawer-head">
       <button type="button" class="icon-btn" id="drawerClose" aria-label="关闭">✕</button>
     </div>
     <div class="drawer-media" id="drawerMedia"></div>
     <div class="drawer-body">
       <span class="badge" id="drawerCategory"></span>
-      <h2 id="drawerTitle"></h2>
+      <h2 id="drawerTitle" tabindex="-1"></h2>
       <div class="drawer-status" id="drawerStatus"></div>
       <div class="drawer-section">
         <h3>为什么值得看</h3>

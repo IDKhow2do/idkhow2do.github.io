@@ -725,3 +725,38 @@ code {
 .drawer-section[hidden] {
   display: none !important;
 }
+
+/* Motion uses the existing resting layout and interactive DOM. */
+.tabs { position: relative; isolation: isolate; }
+.tab-indicator {
+  display: none; position: absolute; z-index: -1; top: 0; left: 0;
+  width: 100px; height: 36px; pointer-events: none; transform-origin: top left;
+}
+.has-tab-indicator .tab-indicator { display: block; }
+.tab-indicator::before {
+  position: absolute; inset: 0; content: ""; border-radius: 9px;
+  background: #fff; box-shadow: 0 1px 3px rgba(20,18,16,.08);
+}
+.has-tab-indicator .tab.is-active { background: transparent; box-shadow: none; }
+.card-grid { position: relative; }
+.card.is-motion-exit {
+  position: absolute; z-index: 2; pointer-events: none;
+  left: var(--exit-x); top: var(--exit-y); width: var(--exit-w); height: var(--exit-h);
+  transition: none; transform: none;
+}
+.card.is-drawer-sharing .card-preview, .card.is-drawer-sharing .card-title { visibility: hidden; }
+@media (hover:hover) {
+  .card:hover { transform: none; }
+}
+.drawer, .drawer-media, #drawerTitle { transform-origin: top left; }
+.drawer { transition: none; visibility: hidden; }
+.drawer.is-open, .drawer.is-closing { visibility: visible; transform: translateX(0); }
+.drawer.is-closing { pointer-events: none; }
+#drawerTitle:focus:not(:focus-visible) { outline: none; }
+@media (max-width:560px) { .drawer-head { touch-action: none; } }
+@media (prefers-reduced-motion: reduce) {
+  .card, .drawer, .tab, .chip, .ind { transition-duration: 0s !important; }
+  .card:hover, .card:focus-visible { transform: none; }
+  .skeleton-card .card-preview { animation: none !important; }
+  .drawer-head { touch-action: auto; }
+}
