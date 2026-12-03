@@ -574,12 +574,62 @@
       if (card.style.gridRow!==v) card.style.gridRow=v;
     });
   }
+  function editorialTabMarker(buttons) {
+    if (!canMove || !buttons.length) return () => {};
+    const nav=buttons[0].parentElement;
+    const marker=document.createElement("span");
+    marker.className="editorial-subtab-marker";
+    marker.setAttribute("aria-hidden","true");
+    nav.prepend(marker);
+    nav.classList.add("has-subtab-marker");
+    let active=buttons.find(button=>button.getAttribute("aria-selected")==="true")||buttons[0];
+    let motion=null;
+    const geometry=element=>{
+      const r=element.getBoundingClientRect(), n=nav.getBoundingClientRect();
+      return {x:r.left-n.left-nav.clientLeft,y:r.top-n.top-nav.clientTop,w:r.width,h:r.height};
+    };
+    const pose=r=>`translate(${r.x}px,${r.y}px) scale(${r.w/100},${r.h/36})`;
+    const align=()=>{
+      const to=geometry(active);
+      if (!to.w || !to.h) return;
+      const end=pose(to);
+      if (marker.style.transform===end) return;
+      motion?.cancel();motion=null;
+      marker.style.transform=end;
+    };
+    align();
+    if (typeof ResizeObserver==="function") {
+      const ro=new ResizeObserver(align);
+      [nav,...buttons].forEach(el=>ro.observe(el));
+    }
+    reduceMotion.addEventListener?.("change",()=>{motion?.cancel();motion=null;align();});
+    return (button,keyboard)=>{
+      if (button===active) return;
+      const from=geometry(marker);
+      const to=geometry(button);
+      active=button;
+      motion?.cancel();motion=null;
+      marker.style.transform=pose(to);
+      if (reduceMotion.matches || !from.w || !to.w) return;
+      const dx=to.x-from.x, stretch=Math.min(26,Math.abs(dx)*.25);
+      const middle={x:from.x+dx*.65-(dx<0?stretch:0),y:from.y+(to.y-from.y)*.65,
+        w:Math.max(to.w,from.w)+stretch,h:to.h*.85};
+      motion=marker.animate([
+        {transform:pose(from),easing:"cubic-bezier(.24,.62,.35,1)"},
+        {transform:pose(middle),offset:.55,easing:settle},
+        {transform:pose(to)}
+      ],{duration:keyboard?205:timing(415,275)});
+    };
+  }
+
   function setupEditorial() {
     document.body.classList.add("is-editorial");
     const tabButtons=$$("[data-topic-zone]");
+    const moveTabMarker=editorialTabMarker(tabButtons);
     const frame=$("#bookmarkWorkbench");
     const dates=$("#editorialDates"), views=$("#editorialViews");
-    function select(btn) {
+    function select(btn,keyboard=false) {
+      moveTabMarker(btn,keyboard);
       const id=btn.dataset.topicZone;
       const privateOn=id==="editorialPrivate";
       for (const button of tabButtons) {
@@ -602,7 +652,7 @@
         if (!["ArrowRight","ArrowLeft","Home","End"].includes(event.key)) return;
         event.preventDefault();
         const next=event.key==="Home" ? tabButtons[0] : event.key==="End" ? tabButtons.at(-1) : tabButtons.find(b=>b!==button);
-        select(next);next.focus();
+        select(next,true);next.focus();
       });
     }
     const viewButtons=$$("[data-topic-view]");
