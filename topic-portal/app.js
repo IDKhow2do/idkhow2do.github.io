@@ -283,29 +283,229 @@
     };
   }
 
+  const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
+  const phoneMotion = window.matchMedia("(max-width: 560px)");
+  const settle = "cubic-bezier(.32,.72,0,1)";
+  const canMove = typeof Element.prototype.animate === "function";
+  const timing = (phone, desktop) => phoneMotion.matches ? phone : desktop;
+
   /* —— Tabs —— */
   function setupTabs() {
-    $$(".tab").forEach((btn) => {
-      btn.addEventListener("click", () => {
-        const tab = btn.dataset.tab;
-        state.tab = tab;
-        $$(".tab").forEach((b) => {
-          const on = b.dataset.tab === tab;
-          b.classList.toggle("is-active", on);
-          b.setAttribute("aria-selected", on ? "true" : "false");
-        });
-        $$(".panel").forEach((p) => {
-          const on = p.id === `panel-${tab}`;
-          p.classList.toggle("is-active", on);
-          p.hidden = !on;
-        });
+    const nav = $(".tabs");
+    const tabs = $$(".tabs .tab");
+    const indicator = $("#tabIndicator");
+    if (!canMove || !indicator) return setupBasicTabs(tabs);
+    const panels = $$(".panel");
+    let running, content;
+    let settledTab = tabs.find((button) => button.classList.contains("is-active"));
+    const geometry = (tab) => {
+      const r = tab.getBoundingClientRect(), n = nav.getBoundingClientRect();
+      return { x: r.left - n.left - nav.clientLeft, y: r.top - n.top - nav.clientTop, w: r.width, h: r.height };
+    };
+    const pose = (r) => `translate(${r.x}px,${r.y}px) scale(${r.w / 100},${r.h / 36})`;
+    const align = () => {
+      indicator.style.transform = pose(geometry(settledTab));
+      nav.classList.add("has-tab-indicator");
+    };
+    const reset = () => {
+      running?.cancel();
+      content?.cancel();
+      align();
+    };
+    align();
+    const ro = typeof ResizeObserver === "function" ? new ResizeObserver(() => {
+      // A breakpoint or a late count can change resting geometry, not trigger a transition.
+      const next = pose(geometry(settledTab));
+      if (next !== indicator.style.transform) reset();
+    }) : null;
+    [nav, ...tabs].forEach((el) => ro?.observe(el));
+    window.addEventListener("resize", reset, {passive:true});
+    reduceMotion.addEventListener?.("change", reset);
+
+    function activate(button, keyboard, animate) {
+      if (button === settledTab) return;
+      const old = indicator.getBoundingClientRect();
+      const n = nav.getBoundingClientRect();
+      const start = { x: old.left - n.left - nav.clientLeft, y: old.top - n.top - nav.clientTop, w: old.width, h: old.height };
+      running?.cancel();
+      content?.cancel();
+      const oldIndex = tabs.indexOf(settledTab);
+      settledTab = button;
+      changeTab(button, tabs, panels);
+      align();
+      if (!animate) return;
+      const end = geometry(button);
+      const dir = tabs.indexOf(button) > oldIndex ? 1 : -1;
+      const panel = document.getElementById(`panel-${button.dataset.tab}`);
+      if (reduceMotion.matches) {
+        content = panel.animate([{opacity: .55}, {opacity: 1}], {duration: 150});
+        return;
+      }
+      const stretch = Math.min(42, Math.abs(end.x - start.x) * .28);
+      const mid = { x: start.x + (end.x - start.x) * .65 - (dir < 0 ? stretch : 0),
+        y: start.y + (end.y - start.y) * .65,
+        w: Math.max(start.w, end.w) + stretch, h: end.h * .85 };
+      const duration = keyboard ? 215 : timing(420, 280);
+      running = indicator.animate([
+        {transform:pose(start), easing:"cubic-bezier(.24,.62,.35,1)"},
+        {transform:pose(mid), offset:.48, easing:settle},
+        {transform:pose(end)},
+      ], {duration});
+      content = panel.animate([
+        {opacity:.45, transform:`translateX(${10 * dir}px)`},
+        {opacity:1, transform:"translateX(0)"},
+      ], {duration:Math.round(duration*.6), easing:settle});
+    }
+    tabs.forEach((button, i) => {
+      button.addEventListener("click", (event) => activate(button, !event.detail, event.isTrusted));
+      button.addEventListener("keydown", (event) => {
+        const keys = {ArrowLeft:(i+tabs.length-1)%tabs.length, ArrowRight:(i+1)%tabs.length, Home:0, End:tabs.length-1};
+        if (!(event.key in keys)) return;
+        event.preventDefault();
+        const next = tabs[keys[event.key]];
+        activate(next, true, true);
+        next.focus();
       });
+    });
+  }
+
+  function changeTab(button, tabs, panels) {
+    const tab = button.dataset.tab;
+    state.tab = tab;
+    tabs.forEach((b) => {
+      const on = b === button;
+      b.classList.toggle("is-active", on);
+      b.setAttribute("aria-selected", String(on));
+    });
+    panels.forEach((p) => {
+      const on = p.id === `panel-${tab}`;
+      p.classList.toggle("is-active", on);
+      p.hidden = !on;
+    });
+  }
+
+  function setupBasicTabs(tabs) {
+    tabs.forEach((button) => button.addEventListener("click", () => changeTab(button, tabs, $$(".panel"))));
+  }
+
+  const gridMotion = new WeakMap();
+  const inFrame = (r) => r.bottom > -60 && r.top < innerHeight + 60 && r.width > 0;
+  const feedbackClasses = ["like", "fav", "nope"];
+  function syncIndicators(host, fb, visual = false) {
+    [fb.liked, visual ? fb.favorite : fb.saved, fb.notInterested].forEach((on, i) => {
+      const button = host.querySelector(`.ind.${feedbackClasses[i]}`);
+      button?.classList.toggle("is-on", !!on);
+      button?.setAttribute("aria-pressed", String(!!on));
+    });
+  }
+
+  function reconcileCards(grid, rows, duration = timing(250, 170)) {
+    const initial = !grid.dataset.motionRendered;
+    grid.dataset.motionRendered = "1";
+    const moving = !initial && canMove && grid.getClientRects().length > 0;
+    const reduced = reduceMotion.matches;
+    const wanted = new Set(rows.map((r) => r.key));
+    const existing = new Map();
+    const old = new Map();
+    const focus = document.activeElement;
+    const hostBounds = moving ? grid.getBoundingClientRect() : null;
+    let removedFocus = false;
+    const before = [...grid.children].map(card => ({
+      card, key:card.dataset.cardKey,
+      rect:moving ? card.getBoundingClientRect() : null,
+      opacity:card.classList.contains("is-motion-exit") ? getComputedStyle(card).opacity : "1",
+    }));
+    for (const {card, key, rect:r, opacity} of before) {
+      if (r && key && inFrame(r)) old.set(key, r);
+      gridMotion.get(card)?.cancel();
+      card.classList.remove("is-motion-exit");
+      card.style.removeProperty("--exit-x");
+      card.style.removeProperty("--exit-y");
+      card.style.removeProperty("--exit-w");
+      card.style.removeProperty("--exit-h");
+      card.inert = false;
+      if (wanted.has(key)) {
+        existing.set(key, card);
+      } else {
+        if (card.contains(focus)) removedFocus = true;
+        if (!moving || !old.has(key)) { card.remove(); continue; }
+        card.classList.add("is-motion-exit");
+        card.inert = true;
+        card.style.setProperty("--exit-x", `${r.left - hostBounds.left}px`);
+        card.style.setProperty("--exit-y", `${r.top - hostBounds.top}px`);
+        card.style.setProperty("--exit-w", `${r.width}px`);
+        card.style.setProperty("--exit-h", `${r.height}px`);
+        const anim = card.animate([{opacity:Number(opacity)}, {opacity:0}], {duration:reduced?150:Math.round(duration*.32), fill:"forwards", easing:"ease-in"});
+        gridMotion.set(card, anim);
+        anim.onfinish = () => { if (gridMotion.get(card) === anim && card.classList.contains("is-motion-exit")) card.remove(); };
+      }
+    }
+    let cursor = grid.firstElementChild;
+    const active = [];
+    for (const row of rows) {
+      let card = existing.get(row.key);
+      if (!card) {
+        card = row.build();
+        card.dataset.cardKey = row.key;
+      }
+      row.update?.(card);
+      while (cursor?.classList.contains("is-motion-exit")) cursor = cursor.nextElementSibling;
+      if (card !== cursor) {
+        // No fragments: surviving cards remain connected with their focus and media state.
+        grid.insertBefore(card, cursor);
+      }
+      cursor = card.nextElementSibling;
+      active.push(card);
+    }
+    if (removedFocus) {
+      // A liked-only removal may remove the focused button with its card.
+      const nearest = active.find((c) => inFrame(c.getBoundingClientRect()));
+      (nearest || grid.closest(".panel")?.querySelector(".toolbar button, .toolbar input")
+        || $(".tab.is-active"))?.focus({preventScroll:true});
+    } else if (focus instanceof HTMLElement && focus.isConnected && focus !== document.activeElement && grid.contains(focus)) {
+      focus.focus({preventScroll:true});
+    }
+    if (!moving) return;
+    const tiles = active.map((card) => [card, card.getBoundingClientRect()]);
+    tiles.forEach(([card, last]) => {
+      const first = old.get(card.dataset.cardKey);
+      let frames;
+      if (!inFrame(last) && !first) return;
+      if (!first) {
+        frames = [{opacity:0, offset:0}, {opacity:0, offset:.48}, {opacity:1}];
+      } else if (!reduced) {
+        const x = first.left-last.left, y = first.top-last.top;
+        if (Math.abs(x)<.5 && Math.abs(y)<.5) return;
+        // Crossing rows takes an orthogonal corner, not a diagonal through tiles.
+        frames = Math.abs(y)>12 && Math.abs(x)>6
+          ? [{transform:`translate(${x}px,${y}px)`}, {transform:`translate(${x}px,0)`,offset:.5}, {transform:"none"}]
+          : [{transform:`translate(${x}px,${y}px)`}, {transform:"none"}];
+      }
+      if (frames) gridMotion.set(card, card.animate(frames, {duration:reduced?150:duration,easing:"ease-in-out"}));
+    });
+  }
+
+  function topicRow(topic) {
+    return {key:`topic:${topic.url || topic.title}`, build:() => buildTopicCard(topic),
+      update:(card) => syncIndicators(card, effectiveTopicFb(topic))};
+  }
+  function visualRow(item, opts = {}) {
+    return {key:`visual:${itemFeedbackKey(item)}`, build:() => buildVisualCard(item, false, opts),
+      update:(card) => syncIndicators(card, effectiveVisualFb(item), true)};
+  }
+  function distinctRows(rows) {
+    const counts = new Map();
+    return rows.map((row) => {
+      const count = counts.get(row.key) || 0;
+      counts.set(row.key, count + 1);
+      return count ? {...row, key:`${row.key}::${count}`} : row;
     });
   }
 
   /* —— Topics —— */
   function renderCategoryChips() {
     const host = $("#categoryChips");
+    const restore = host.contains(document.activeElement);
     host.innerHTML = "";
     CATEGORIES.forEach((cat) => {
       const count =
@@ -323,6 +523,7 @@
       });
       host.appendChild(btn);
     });
+    if (restore) host.querySelector(".chip.is-active")?.focus({preventScroll:true});
   }
 
   function filteredTopics() {
@@ -349,18 +550,8 @@
         ? `共 ${list.length} 条选题`
         : `显示 ${list.length} / ${state.topics.length} 条`;
 
-    grid.innerHTML = "";
-    if (!list.length) {
-      empty.classList.remove("hidden");
-      return;
-    }
-    empty.classList.add("hidden");
-
-    const frag = document.createDocumentFragment();
-    list.forEach((topic) => {
-      frag.appendChild(buildTopicCard(topic));
-    });
-    grid.appendChild(frag);
+    empty.classList.toggle("hidden", !!list.length);
+    reconcileCards(grid, distinctRows(list.map(topicRow)), state.feedbackMotionDuration);
   }
 
   function buildTopicCard(topic) {
@@ -427,7 +618,7 @@
 
     btn.appendChild(preview);
     btn.appendChild(body);
-    btn.addEventListener("click", () => openTopicDrawer(topic));
+    btn.addEventListener("click", () => openTopicDrawer(topic, btn));
     return btn;
   }
 
@@ -436,6 +627,7 @@
     el.type = "button";
     el.className = `ind interactive ${kind}` + (on ? " is-on" : "");
     el.textContent = symbol;
+    el.setAttribute("aria-pressed", String(!!on));
     el.title = kind === "like" ? "赞（保存在本机浏览器）" : kind === "fav" ? "收藏（保存在本机浏览器）" : "不感兴趣（保存在本机浏览器）";
     el.addEventListener("click", onClick);
     return el;
@@ -451,19 +643,20 @@
     const next = { ...cur, [field]: !cur[field], ts: new Date().toISOString() };
     state.topicOverrides[url] = next;
     saveStoredFeedback();
+    state.feedbackMotionDuration = timing(200, 135);
     renderTopics();
     renderAigen();
+    state.feedbackMotionDuration = undefined;
     // refresh drawer if open for this topic
     const drawer = $("#drawer");
     if (drawer.classList.contains("is-open") && drawer.dataset.key === url) {
-      openTopicDrawer(base);
+      if (base) syncIndicators(drawer, effectiveTopicFb(base));
     }
   }
 
-  function openTopicDrawer(topic) {
+  function openTopicDrawer(topic, trigger) {
     const fb = effectiveTopicFb(topic);
     const drawer = $("#drawer");
-    const backdrop = $("#drawerBackdrop");
     drawer.dataset.key = topic.url;
     drawer.dataset.kind = "topic";
 
@@ -531,9 +724,7 @@
       toggleTopic(topic.url, "notInterested");
     }));
 
-    drawer.classList.add("is-open");
-    drawer.setAttribute("aria-hidden", "false");
-    backdrop.hidden = false;
+    showDrawer(trigger);
   }
 
   /* —— Visuals —— */
@@ -541,6 +732,7 @@
     const host = $("#visualCategoryChips");
     if (!host) return;
     const items = state.visuals?.items || [];
+    const restore = host.contains(document.activeElement);
     host.innerHTML = "";
     VISUAL_FAMILY_ORDER.forEach((key) => {
       const count =
@@ -574,6 +766,7 @@
       });
       host.appendChild(btn);
     });
+    if (restore) host.querySelector(".chip.is-active")?.focus({preventScroll:true});
   }
 
   function filteredVisuals() {
@@ -610,6 +803,7 @@
     const host = $("#modelCategoryChips");
     if (!host) return;
     const items = modelPool();
+    const restore = host.contains(document.activeElement);
     host.innerHTML = "";
     VISUAL_FAMILY_ORDER.forEach((key) => {
       const count =
@@ -628,6 +822,7 @@
       });
       host.appendChild(btn);
     });
+    if (restore) host.querySelector(".chip.is-active")?.focus({preventScroll:true});
   }
 
   function filteredModels() {
@@ -651,21 +846,14 @@
     const pool = modelPool();
     if (countEl) countEl.textContent = String(pool.length);
     const items = filteredModels();
-    grid.innerHTML = "";
     if (hint) {
       hint.textContent =
         items.length === pool.length
           ? `共 ${items.length} 条 3D 建模`
           : `显示 ${items.length} / ${pool.length} 条`;
     }
-    if (!items.length) {
-      if (empty) empty.classList.remove("hidden");
-      return;
-    }
-    if (empty) empty.classList.add("hidden");
-    const frag = document.createDocumentFragment();
-    items.forEach((item) => frag.appendChild(buildVisualCard(item, false)));
-    grid.appendChild(frag);
+    if (empty) empty.classList.toggle("hidden", !!items.length);
+    reconcileCards(grid, distinctRows(items.map((item) => visualRow(item))), state.feedbackMotionDuration);
   }
 
   /* —— AI 生图/视频 ——
@@ -718,6 +906,7 @@
     const host = $("#aigenChips");
     if (!host) return;
     const pool = aigenPool();
+    const restore = host.contains(document.activeElement);
     host.innerHTML = "";
     AIGEN_FILTERS.forEach(([key, label]) => {
       const count = key === "全部" ? pool.length : pool.filter((e) => e.kinds.includes(key)).length;
@@ -732,6 +921,7 @@
       });
       host.appendChild(btn);
     });
+    if (restore) host.querySelector(".chip.is-active")?.focus({preventScroll:true});
   }
 
   function filteredAigen() {
@@ -754,23 +944,14 @@
     const pool = aigenPool();
     if (countEl) countEl.textContent = String(pool.length);
     const list = filteredAigen();
-    grid.innerHTML = "";
     if (hint) {
       hint.textContent =
         list.length === pool.length
           ? `共 ${list.length} 条 AI 生图/视频（含提示词教程与资讯）`
           : `显示 ${list.length} / ${pool.length} 条`;
     }
-    if (!list.length) {
-      if (empty) empty.classList.remove("hidden");
-      return;
-    }
-    if (empty) empty.classList.add("hidden");
-    const frag = document.createDocumentFragment();
-    list.forEach((e) => {
-      frag.appendChild(e.kind === "news" ? buildTopicCard(e.item) : buildVisualCard(e.item, false));
-    });
-    grid.appendChild(frag);
+    if (empty) empty.classList.toggle("hidden", !!list.length);
+    reconcileCards(grid, distinctRows(list.map((e) => e.kind === "news" ? topicRow(e.item) : visualRow(e.item))), state.feedbackMotionDuration);
   }
 
   function renderVisuals() {
@@ -801,7 +982,6 @@
 
     const allItems = data.items || [];
     const items = filteredVisuals();
-    grid.innerHTML = "";
 
     if (hint) {
       hint.textContent =
@@ -810,18 +990,13 @@
           : `显示 ${items.length} / ${allItems.length} 条`;
     }
 
-    if (!items.length) {
-      empty.classList.remove("hidden");
-      return;
-    }
-    empty.classList.add("hidden");
+    empty.classList.toggle("hidden", !!items.length);
 
     // Always show structure: real cards + ghost placeholders for gap (only when unfiltered)
-    const frag = document.createDocumentFragment();
-    items.forEach((item) => frag.appendChild(buildVisualCard(item, false)));
+    const rows = items.map((item) => visualRow(item));
 
     const showGhost =
-      incomplete &&
+      items.length && incomplete &&
       !state.visualCategory &&
       (state.visualFamily === "全部" || state.visualFamily === "") &&
       !state.visualQuery.trim();
@@ -839,10 +1014,10 @@
       `;
       ghost.appendChild(gPrev);
       ghost.appendChild(gBody);
-      frag.appendChild(ghost);
+      rows.push({key:"visual:export-gap", build:() => ghost});
     }
 
-    grid.appendChild(frag);
+    reconcileCards(grid, distinctRows(rows), state.feedbackMotionDuration);
   }
 
   function buildVisualCard(item, isGhost, opts) {
@@ -924,7 +1099,7 @@
 
     btn.appendChild(preview);
     btn.appendChild(body);
-    btn.addEventListener("click", () => openVisualDrawer(item, opts.drawerKind));
+    btn.addEventListener("click", () => openVisualDrawer(item, opts.drawerKind, btn));
     return btn;
   }
 
@@ -956,13 +1131,15 @@
       ts: new Date().toISOString(),
     };
     saveStoredFeedback();
+    state.feedbackMotionDuration = timing(200, 135);
     renderVisuals();
     renderModels();
     renderAigen();
     renderFable52();
+    state.feedbackMotionDuration = undefined;
     if (open) {
       const again = (openKind === "fable52" ? fableItem : visualItem) || visualItem || fableItem;
-      if (again) openVisualDrawer(again, openKind === "fable52" ? "fable52" : undefined);
+      if (again) syncIndicators(drawer, effectiveVisualFb(again), true);
     }
   }
 
@@ -1075,10 +1252,9 @@
     }
   }
 
-  function openVisualDrawer(item, drawerKind) {
+  function openVisualDrawer(item, drawerKind, trigger) {
     const fb = effectiveVisualFb(item);
     const drawer = $("#drawer");
-    const backdrop = $("#drawerBackdrop");
     const key = item.source || item.title;
     const fableDrawer = isFableDrawerItem(item, drawerKind);
     drawer.dataset.key = key;
@@ -1154,65 +1330,236 @@
       toggleVisual(key, "notInterested");
     }));
 
+    showDrawer(trigger);
+  }
+
+  let drawerSource = null;
+  let drawerMotions = [];
+  let drawerFocusTarget = null;
+  let drawerGeneration = 0;
+  let drawerDrag = null;
+  const drawerPartPairs = [["#drawerMedia", ".card-preview"], ["#drawerTitle", ".card-title"]];
+  const drawerBoxes = () => {
+    const shell = $("#drawer");
+    return [shell, ...drawerPartPairs.map(([part]) => $(part))].map((el) => el.getBoundingClientRect());
+  };
+  function cardBoxes(card) {
+    if (!card?.isConnected || card.classList.contains("is-motion-exit") || !inFrame(card.getBoundingClientRect())) return null;
+    const nodes = [card, ...drawerPartPairs.map(([,part]) => card.querySelector(part))];
+    if (nodes.some((el) => !el)) return null;
+    return nodes.map((el) => el.getBoundingClientRect());
+  }
+  function cancelDrawerMovement() {
+    drawerGeneration++;
+    drawerMotions.forEach((anim) => anim.cancel());
+    drawerMotions = [];
+    drawerSource?.classList.remove("is-drawer-sharing");
+    $("#drawer").style.removeProperty("transform");
+  }
+  const drawerDuration = () => timing(540, 360);
+  function animateDrawer(from, to, resting, closing, done, fromOpacity = 1) {
+    const drawer = $("#drawer");
+    const bodyDetails = [$(".drawer-head"), $("#drawerCategory"),
+      ...Array.from($(".drawer-body").children).filter((el) => !["drawerTitle", "drawerCategory"].includes(el.id))];
+    const elements = [drawer, ...drawerPartPairs.map(([part]) => $(part))];
+    const epoch = drawerGeneration;
+    const duration = drawerDuration();
+    // Drawing children in shell-local coordinates keeps the cover and title continuous
+    // while the shell itself translates and scales. No layout property animates.
+    function transforms(boxes) {
+      const sx = boxes[0].width / resting[0].width || 1;
+      const sy = boxes[0].height / resting[0].height || 1;
+      return [
+        `translate(${boxes[0].left - resting[0].left}px,${boxes[0].top - resting[0].top}px) scale(${sx},${sy})`,
+        ...boxes.slice(1).map((rect, i) => {
+          const final = resting[i+1];
+          const x = (rect.left-boxes[0].left)/sx - (final.left-resting[0].left);
+          const y = (rect.top-boxes[0].top)/sy - (final.top-resting[0].top);
+          return `translate(${x}px,${y}px) scale(${rect.width/(final.width*sx)||1},${rect.height/(final.height*sy)||1})`;
+        }),
+      ];
+    }
+    const start = transforms(from), end = transforms(to);
+    const shared = !!drawerSource && cardBoxes(drawerSource) !== null;
+    if (shared) drawerSource.classList.add("is-drawer-sharing");
+    const shell = elements[0].animate([
+      {transform:start[0], borderRadius:closing?"0px":"16px", opacity:fromOpacity},
+      {transform:end[0], borderRadius:closing?"16px":"0px", opacity:1},
+    ], {duration, easing:settle, fill:"both"});
+    drawerMotions.push(shell);
+    if (shared) elements.slice(1).forEach((node,i) => {
+      drawerMotions.push(node.animate([{transform:start[i+1]}, {transform:end[i+1]}],
+        {duration,easing:settle,fill:"both"}));
+    });
+    bodyDetails.forEach((node)=>{
+      drawerMotions.push(node.animate(closing
+        ? [{opacity:1},{opacity:0,offset:.28},{opacity:0}]
+        : [{opacity:0},{opacity:0,offset:.49},{opacity:1}],
+        {duration,fill:"both"}));
+    });
+    shell.onfinish = () => {
+      if (epoch !== drawerGeneration) return;
+      done?.();
+      cancelDrawerMovement();
+    };
+  }
+
+  function showDrawer(trigger) {
+    const drawer = $("#drawer");
+    const backdrop = $("#drawerBackdrop");
+    const takingOver = drawerMotions.length > 0 && (drawer.classList.contains("is-open") || drawer.classList.contains("is-closing"));
+    const previous = takingOver ? drawerBoxes() : null;
+    const sourceBoxes = cardBoxes(trigger);
+    cancelDrawerMovement();
+    drawerDrag = null;
+    drawerSource = trigger || null;
+    drawerFocusTarget = trigger || document.activeElement;
+    drawer.scrollTop = 0;
+    drawer.inert = false;
+    drawer.classList.remove("is-closing");
     drawer.classList.add("is-open");
     drawer.setAttribute("aria-hidden", "false");
     backdrop.hidden = false;
+    const resting = drawerBoxes();
+    if (canMove && reduceMotion.matches) {
+      drawerMotions.push(drawer.animate([{opacity:0},{opacity:1}],{duration:150}));
+    } else if (canMove && (previous || sourceBoxes)) {
+      animateDrawer(previous || sourceBoxes, resting, resting, false);
+    } else if (canMove) {
+      drawerMotions.push(drawer.animate([{opacity:0},{opacity:1}], {duration:150}));
+    }
+    $("#drawerTitle").focus({preventScroll:true});
   }
 
   function closeDrawer() {
     const drawer = $("#drawer");
-    drawer.classList.remove("is-open");
+    if (!drawer.classList.contains("is-open")) return;
+    const backdrop = $("#drawerBackdrop");
+    const previous = drawerBoxes();
+    const oldOpacity = Number(getComputedStyle(drawer).opacity) || 1;
+    cancelDrawerMovement();
+    const source = cardBoxes(drawerSource);
+    const resting = drawerBoxes();
+    drawerDrag = null;
+    const focus = drawerFocusTarget;
+    (focus?.isConnected && !focus.closest("[inert], [hidden]") ? focus : $(".tab.is-active"))?.focus({preventScroll:true});
+    drawer.inert = true;
     drawer.setAttribute("aria-hidden", "true");
-    $("#drawerBackdrop").hidden = true;
+    backdrop.hidden = true;
+
+    function finish() {
+      drawer.classList.remove("is-closing");
+      backdrop.hidden = true;
+    }
+    if (canMove) drawer.classList.add("is-closing");
+    drawer.classList.remove("is-open");
+    if (!canMove) return finish();
+    if (source && !reduceMotion.matches) {
+      animateDrawer(previous, source, resting, true, finish, oldOpacity);
+    } else {
+      const epoch = drawerGeneration;
+      const fade = drawer.animate([{opacity:oldOpacity},{opacity:0}],{duration:150,fill:"both"});
+      drawerMotions.push(fade);
+      fade.onfinish = () => {
+        if (epoch !== drawerGeneration) return;
+        finish();
+        cancelDrawerMovement();
+      };
+    }
   }
 
   function setupDrawer() {
+    const drawer = $("#drawer");
+    const head = $(".drawer-head");
     $("#drawerClose").addEventListener("click", closeDrawer);
     $("#drawerBackdrop").addEventListener("click", closeDrawer);
-    document.addEventListener("keydown", (e) => {
-      if (e.key === "Escape") closeDrawer();
+    document.addEventListener("keydown", (event) => {
+      if (!drawer.classList.contains("is-open")) return;
+      if (event.key === "Escape") {
+        event.preventDefault();
+        closeDrawer();
+      } else if (event.key === "Tab") {
+        const controls = [...drawer.querySelectorAll("a[href],button")].filter((el) => el.getClientRects().length && !el.closest("[hidden]"));
+        const first = controls[0], last = controls[controls.length-1];
+        if (event.shiftKey && (document.activeElement === first || document.activeElement === $("#drawerTitle"))) {
+          event.preventDefault(); last?.focus();
+        } else if (!event.shiftKey && document.activeElement === last) {
+          event.preventDefault(); first?.focus();
+        }
+      }
     });
+    const reset = () => {
+      cancelDrawerMovement();
+      drawerDrag = null;
+      if (!drawer.classList.contains("is-open")) {
+        drawer.classList.remove("is-closing");
+        $("#drawerBackdrop").hidden = true;
+      }
+    };
+    reduceMotion.addEventListener?.("change", reset);
+    window.addEventListener("resize", reset, {passive:true});
+    if (!canMove) return;
+    head.addEventListener("pointerdown", (event) => {
+      if (event.pointerType !== "touch" || !phoneMotion.matches || reduceMotion.matches ||
+        !drawer.classList.contains("is-open") || event.target.closest("button")) return;
+      cancelDrawerMovement();
+      drawerDrag = { id:event.pointerId, startX:event.clientX,startY:event.clientY,
+        x:0,y:0,lastX:0,lastY:0,time:event.timeStamp,speed:0 };
+      head.setPointerCapture(event.pointerId);
+    });
+    head.addEventListener("pointermove", (event)=>{
+      const drag=drawerDrag;
+      if (!drag || drag.id!==event.pointerId) return;
+      const dx=Math.max(0,event.clientX-drag.startX),dy=Math.max(0,event.clientY-drag.startY);
+      if (!drag.axis && Math.max(dx,dy)>5) drag.axis=dx>dy?"x":"y";
+      drag.x=drag.axis==="x"?dx:0;
+      drag.y=drag.axis==="y"?dy:0;
+      drag.speed=(Math.hypot(drag.x,drag.y)-Math.hypot(drag.lastX,drag.lastY))/Math.max(1,event.timeStamp-drag.time);
+      Object.assign(drag,{lastX:drag.x,lastY:drag.y,time:event.timeStamp});
+      const scale=1-Math.min(1,Math.hypot(drag.x,drag.y)/140)*.18;
+      drawer.style.transform=`translate(${drag.x}px,${drag.y}px) scale(${scale})`;
+    });
+    function release(event, canceled) {
+      const drag=drawerDrag;
+      if (!drag || drag.id!==event.pointerId) return;
+      const distance=Math.hypot(drag.x,drag.y);
+      if (!canceled && (distance>100 || (distance>35 && drag.speed>.7 && event.timeStamp-drag.time<100))) {
+        closeDrawer();
+        return;
+      }
+      const from=drawer.style.transform || "none";
+      cancelDrawerMovement();
+      drawerDrag=null;
+      drawer.animate([{transform:from},{transform:"none"}],{duration:220,easing:settle});
+    }
+    head.addEventListener("pointerup", (event)=>release(event,false));
+    head.addEventListener("pointercancel", (event)=>release(event,true));
+    head.addEventListener("lostpointercapture", (event)=>release(event,true));
   }
 
   function setupFilters() {
-    $("#topicSearch").addEventListener("input", (e) => {
-      state.query = e.target.value;
-      renderTopics();
-    });
+    function bindSearch(selector, stateKey, render) {
+      const input = $(selector);
+      if (!input) return;
+      const changed = (event) => {
+        if (event.isComposing || state[stateKey] === input.value) return;
+        state[stateKey] = input.value;
+        render();
+      };
+      input.addEventListener("input", changed);
+      input.addEventListener("compositionend", changed);
+    }
+    bindSearch("#topicSearch", "query", renderTopics);
+    bindSearch("#visualSearch", "visualQuery", renderVisuals);
+    bindSearch("#modelSearch", "modelQuery", renderModels);
+    bindSearch("#aigenSearch", "aigenQuery", renderAigen);
+    bindSearch("#fable52Search", "fable52Query", renderFable52);
     $("#likedOnly").addEventListener("click", () => {
       state.likedOnly = !state.likedOnly;
       $("#likedOnly").classList.toggle("is-active", state.likedOnly);
-      $("#likedOnly").setAttribute("aria-pressed", state.likedOnly ? "true" : "false");
+      $("#likedOnly").setAttribute("aria-pressed", String(state.likedOnly));
       renderTopics();
     });
-    const visualSearch = $("#visualSearch");
-    if (visualSearch) {
-      visualSearch.addEventListener("input", (e) => {
-        state.visualQuery = e.target.value;
-        renderVisuals();
-      });
-    }
-    const modelSearch = $("#modelSearch");
-    if (modelSearch) {
-      modelSearch.addEventListener("input", (e) => {
-        state.modelQuery = e.target.value;
-        renderModels();
-      });
-    }
-    const aigenSearch = $("#aigenSearch");
-    if (aigenSearch) {
-      aigenSearch.addEventListener("input", (e) => {
-        state.aigenQuery = e.target.value;
-        renderAigen();
-      });
-    }
-    const fableSearch = $("#fable52Search");
-    if (fableSearch) {
-      fableSearch.addEventListener("input", (e) => {
-        state.fable52Query = e.target.value;
-        renderFable52();
-      });
-    }
   }
 
   function fablePool() {
@@ -1265,6 +1612,7 @@
     const host = $("#fable52Chips");
     if (!host) return;
     const items = fablePool();
+    const restore = host.contains(document.activeElement);
     host.innerHTML = "";
     const tutorialCount = items.filter((i) => i.hasTutorial === true).length;
     const chips = [
@@ -1286,6 +1634,7 @@
       });
       host.appendChild(btn);
     });
+    if (restore) host.querySelector(".chip.is-active")?.focus({preventScroll:true});
   }
 
   function filteredFable52() {
@@ -1315,18 +1664,9 @@
     const items = data ? filteredFable52() : [];
     const hint = $("#fable52Hint");
     if (hint) hint.textContent = data ? `显示 ${items.length} / ${total} 条` : "";
-    grid.innerHTML = "";
     const empty = $("#fable52Empty");
-    if (!data || !items.length) {
-      if (empty) empty.classList.remove("hidden");
-      return;
-    }
-    if (empty) empty.classList.add("hidden");
-    const frag = document.createDocumentFragment();
-    items.forEach((item) => {
-      frag.appendChild(buildVisualCard(item, false, { showTutorialBadge: true, drawerKind: "fable52" }));
-    });
-    grid.appendChild(frag);
+    if (empty) empty.classList.toggle("hidden", !!items.length);
+    reconcileCards(grid, distinctRows(items.map((item) => visualRow(item, {showTutorialBadge:true, drawerKind:"fable52"}))), state.feedbackMotionDuration);
   }
 
   function renderMeta() {
