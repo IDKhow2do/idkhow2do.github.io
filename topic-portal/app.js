@@ -640,7 +640,7 @@
       }
       dates.inert=privateOn;views.inert=privateOn;
       $(".editorial-shell").classList.toggle("is-private",privateOn);
-      if (privateOn && !frame.hasAttribute("src")) frame.src="x-bookmarks/index.html";
+      if (privateOn && !frame.hasAttribute("src")) frame.src="x-bookmarks/index.html?v=rails-20261203";
       if (!privateOn) {
         const host=$("#topicsGrid");
         layoutEditorial(host,[...host.children].filter(el=>!el.classList.contains("is-motion-exit")));
