@@ -678,7 +678,7 @@
       }
       dates.inert=privateOn;views.inert=privateOn;
       $(".editorial-shell").classList.toggle("is-private",privateOn);
-      if (privateOn && !frame.hasAttribute("src")) frame.src="x-bookmarks/index.html?v=x-edition-covers-20261203";
+      if (privateOn && !frame.hasAttribute("src")) frame.src="x-bookmarks/index.html?v=x-card-depth-20261203";
       if (privateOn) updateBookmarkFrame();
       if (!privateOn) {
         const host=$("#topicsGrid");
