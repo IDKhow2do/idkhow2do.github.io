@@ -638,6 +638,34 @@
     const moveTabMarker=editorialTabMarker(tabButtons);
     const frame=$("#bookmarkWorkbench");
     const dates=$("#editorialDates"), views=$("#editorialViews");
+    const rail=$("#editorialRail"), tabs=$(".editorial-subtabs"), shell=$(".editorial-shell");
+    function updateBookmarkFrame() {
+      if (!shell.classList.contains("is-private") || !frame.contentWindow) return;
+      const box=frame.getBoundingClientRect(), railBox=rail.getBoundingClientRect();
+      frame.contentWindow.postMessage({
+        type:"topic-bookmarks-layout",
+        rail:Math.round(railBox.width), offset:Math.round(tabs.getBoundingClientRect().bottom-box.top+18),
+        compact:matchMedia("(max-width:740px)").matches,
+        theme:document.body.classList.contains("editorial-dark")?"dark":"light"
+      },"*");
+    }
+    frame.addEventListener("load",updateBookmarkFrame);
+    if(typeof ResizeObserver==="function"){
+      const bookmarkSize=new ResizeObserver(updateBookmarkFrame);
+      [frame,tabs,rail].forEach(node=>bookmarkSize.observe(node));
+    }
+    window.addEventListener("message",event=>{
+      if(event.source!==frame.contentWindow||event.origin!=="null"||!shell.classList.contains("is-private"))return;
+      if(event.data?.type!=="topic-bookmarks-theme"||!["dark","light"].includes(event.data.theme))return;
+      setTopicTheme(event.data.theme==="dark");
+    });
+    function setTopicTheme(on) {
+      document.body.classList.toggle("editorial-dark",on);
+      const theme=$("#topicTheme");
+      theme.setAttribute("aria-pressed",String(on));
+      theme.setAttribute("aria-label",on?"切换浅色模式":"切换深色模式");
+      updateBookmarkFrame();
+    }
     function select(btn,keyboard=false) {
       moveTabMarker(btn,keyboard);
       const id=btn.dataset.topicZone;
@@ -650,7 +678,8 @@
       }
       dates.inert=privateOn;views.inert=privateOn;
       $(".editorial-shell").classList.toggle("is-private",privateOn);
-      if (privateOn && !frame.hasAttribute("src")) frame.src="x-bookmarks/index.html?v=x-cards-20261203";
+      if (privateOn && !frame.hasAttribute("src")) frame.src="x-bookmarks/index.html?v=x-rail-20261203";
+      if (privateOn) updateBookmarkFrame();
       if (!privateOn) {
         const host=$("#topicsGrid");
         layoutEditorial(host,[...host.children].filter(el=>!el.classList.contains("is-motion-exit")));
@@ -672,11 +701,7 @@
       viewButtons.forEach(b=>b.setAttribute("aria-pressed", String(b===button)));
       renderTopics();
     }));
-    $("#topicTheme").addEventListener("click",event=>{
-      const on=document.body.classList.toggle("editorial-dark");
-      event.currentTarget.setAttribute("aria-pressed",String(on));
-      event.currentTarget.setAttribute("aria-label",on?"切换浅色模式":"切换深色模式");
-    });
+    $("#topicTheme").addEventListener("click",()=>setTopicTheme(!document.body.classList.contains("editorial-dark")));
     $("#topicLoadMore").addEventListener("click",()=>{
       state.topicVisible+=36;renderTopics();
     });
