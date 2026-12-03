@@ -1085,3 +1085,20 @@ body.is-editorial.editorial-dark .drawer .icon-btn { color:var(--desk-ink); }
   .editorial-toolbar .toolbar-right { flex:0 1 auto; gap:4px; }
   .editorial-toolbar .search-wrap input { width:116px; }
 }
+
+/* X mode keeps the original masthead and switch, using the space directly below them. */
+.editorial-shell.is-private .editorial-rail-foot { visibility:hidden; }
+.editorial-shell.is-private .editorial-workspace { padding:0; background:transparent; }
+.editorial-shell.is-private .editorial-bookmarks-frame { border-radius:0; background:transparent; }
+@media(min-width:741px) {
+  .editorial-shell.is-private .editorial-workspace { grid-area:1/1/2/-1; }
+  .editorial-shell.is-private .editorial-bookmarks-frame { height:calc(100dvh - 65px); min-height:600px; }
+  .editorial-shell.is-private .editorial-rail { grid-area:1/1/2/2; z-index:2; pointer-events:none; }
+  .editorial-shell.is-private .editorial-masthead a,
+  .editorial-shell.is-private .editorial-subtabs button { pointer-events:auto; }
+}
+@media(max-width:740px) {
+  .editorial-shell.is-private .editorial-dates,
+  .editorial-shell.is-private .editorial-rail-foot { display:none; }
+  .editorial-shell.is-private .editorial-bookmarks-frame { height:calc(100dvh - 105px); min-height:min(570px,85dvh); }
+}
