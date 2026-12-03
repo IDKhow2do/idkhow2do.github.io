@@ -650,7 +650,7 @@
       }
       dates.inert=privateOn;views.inert=privateOn;
       $(".editorial-shell").classList.toggle("is-private",privateOn);
-      if (privateOn && !frame.hasAttribute("src")) frame.src="x-bookmarks/index.html?v=topic-motion-20261203";
+      if (privateOn && !frame.hasAttribute("src")) frame.src="x-bookmarks/index.html?v=x-cards-20261203";
       if (!privateOn) {
         const host=$("#topicsGrid");
         layoutEditorial(host,[...host.children].filter(el=>!el.classList.contains("is-motion-exit")));
