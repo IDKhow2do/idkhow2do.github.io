@@ -1021,18 +1021,11 @@ body.is-editorial.editorial-dark {
 }
 @media(max-width:350px) { .editorial-grid{ --desk-columns:1; } .editorial-spotlight{ grid-column:auto; } }
 
-.editorial-shell.is-private { grid-template-columns:minmax(0,1fr); gap:5px; }
-.editorial-shell.is-private .editorial-rail {
-  position:static; display:flex; flex-direction:row; align-items:center;
-  justify-content:space-between; min-height:0; height:auto; padding:2px 5px 4px; gap:8px;
-}
-.editorial-shell.is-private .editorial-rail-foot { border:0; margin:0; padding:0; display:none; }
-.editorial-shell.is-private .editorial-masthead { padding:0; }
-.editorial-shell.is-private .editorial-masthead p { display:none; }
-.editorial-shell.is-private .editorial-wordmark { font-size:23px; }
-.editorial-shell.is-private .editorial-subtabs { width:min(270px,55%); margin:0; }
-.editorial-shell.is-private .editorial-workspace { padding:0; background:transparent; min-height:0; }
-.editorial-shell.is-private .editorial-bookmarks-frame { border:0; min-height:500px; height:calc(100dvh - 110px); }
+/* Both panels share the same shell and switch. Keep the other panel's
+   rail controls out of focus without collapsing their responsive tracks. */
+.editorial-shell.is-private #editorialDates,
+.editorial-shell.is-private #editorialViews { visibility:hidden; }
+html:has(#panel-topics.is-active) { scrollbar-gutter:stable; }
 body.is-editorial.editorial-dark .drawer { background:var(--desk-paper); color:var(--desk-ink); }
 body.is-editorial.editorial-dark .drawer-head { background:linear-gradient(var(--desk-paper),transparent); }
 body.is-editorial.editorial-dark .drawer-section p,

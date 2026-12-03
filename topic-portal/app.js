@@ -588,7 +588,7 @@
         button.tabIndex=active?0:-1;
         document.getElementById(button.dataset.topicZone).hidden=!active;
       }
-      dates.hidden=privateOn;views.hidden=privateOn;
+      dates.inert=privateOn;views.inert=privateOn;
       $(".editorial-shell").classList.toggle("is-private",privateOn);
       if (privateOn && !frame.hasAttribute("src")) frame.src="x-bookmarks/index.html";
       if (!privateOn) {
