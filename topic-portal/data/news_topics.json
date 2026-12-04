@@ -1,7 +1,209 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-03T08:47:46.480Z",
+  "updatedAt": "2026-12-04T00:39:46.000Z",
   "topics": [
+    {
+      "url": "https://x.com/SemiAnalysis_/status/2128565656219979951",
+      "title": "同一波 AI 热潮，为什么中国台湾地区的芯片厂拼命买「沉积」设备，韩国却拼命买光刻机？SemiAnalysis 按海关进口数据拆开看：台湾地区沉积设备进口比上一轮高点多 46%、光刻只多 3%；韩国光刻多 84%、沉积只多 5%——逻辑芯片在「往上叠」，存储芯片在「多曝几层光」",
+      "category": "半导体",
+      "source": "X @SemiAnalysis_（半导体研究机构 SemiAnalysis，ChipBook 团队）2026-12-03 19:02 UTC 六条 thread，首帖约 150 赞、132 收藏、2.7 万曝光（本轮核对）；数据为各地海关设备进口额 12 个月移动平均，截至 2026 年 10 月",
+      "publishedAt": "2026-12-03",
+      "eventAt": "2026-12-03",
+      "collectedAt": "2026-12-04T00:39:46.000Z",
+      "updatedAt": "2026-12-04T00:39:46.000Z",
+      "description": "事实（SemiAnalysis 原帖与配图）：AI 带来设备大周期，但设备商各说各话——ASML 说每片晶圆要用更多光刻，泛林（Lam）和应用材料说要更多沉积和刻蚀。ChipBook 团队拿海关进口数据对照，结论是「都对，只是不在同一种厂里」。\n①中国台湾地区（以先进逻辑和先进封装为主）：相对 2023 年 N3 建厂那轮高点，光刻设备进口 +3%、刻蚀约 +20%、沉积 +46%；每进口 1 美元光刻设备，配套沉积设备从 0.50 美元升到 0.73 美元。原因：N2 的全环绕栅极（GAA）要堆叠硅/锗硅多层、做原子层沉积（ALD）内侧墙和新栅极金属；CoWoS、SoIC 先进封装也加沉积，却几乎不用最先进光刻。应用材料称 GAA 加背面供电让它每片晶圆的收入提高约 30%。\n②韩国（以存储为主）：相对 2021 年高点，光刻 +84%、刻蚀约 +17%、沉积 +5%；每 1 美元光刻只配 0.36 美元沉积（原为 0.61）。原因：DRAM 每代都多加几层 EUV，4F² 结构更吃光刻；ASML 一半以上的低数值孔径 EUV 订单来自 DRAM。\n③结论：「光刻强度没降，是搬去了存储厂」；2027 年看存储利好 ASML，看 N2/A16 爬坡利好泛林和应用材料。\n为什么值得拍：①观众知道「光刻机最贵」，却不知道芯片越做越「立体」后，钱开始流向沉积和刻蚀——这正是刻蚀工程师最能讲透的反直觉；②0 秒放两根对比柱状图（+46% vs +84%），再用 3D 动画演示「平房 → 叠楼」：GAA 一层层堆、每层都要沉积再刻蚀；③收尾给一个判断标准：看一个厂在做逻辑还是存储，就知道它在抢哪种设备。",
+      "caveat": "①数据来自 SemiAnalysis 对海关进口额的整理，刻蚀数值原图标注为「约数」；只统计进口、不含本地自产设备，进口额也受价格和汇率影响，不等于真实工艺步数。②「每片晶圆收入 +30%」是应用材料的说法。③讲解只聚焦逻辑厂与存储厂的工艺差异，用「中国台湾地区」称呼，不做地区比较或站队。④封面为原帖首图（SemiAnalysis ChipBook 柱状图）。",
+      "imageUrl": "https://blog.maequeen.top/topic-portal/covers/20261204a-chipbook-litho-dep.jpg",
+      "previewUrl": "https://blog.maequeen.top/topic-portal/covers/20261204a-chipbook-litho-dep.jpg",
+      "imageAlt": "SemiAnalysis ChipBook 柱状图：标题「Taiwan is buying deposition. Korea is buying EUV.」，光刻、刻蚀、沉积三组柱子，台湾地区（蓝）+3%/+20%/+46%，韩国（橙）+84%/+17%/+5%，右侧每 1 美元光刻配套的沉积金额 0.50→0.73 与 0.61→0.36",
+      "tags": [
+        "芯片制造",
+        "刻蚀",
+        "沉积",
+        "光刻",
+        "EUV",
+        "GAA",
+        "DRAM",
+        "设备",
+        "SemiAnalysis",
+        "观众问题",
+        "厂里一线"
+      ],
+      "tagSource": "provided",
+      "curation": {
+        "baseScore": 102,
+        "baseBreakdown": {
+          "主线": 25,
+          "钩子": 17,
+          "画面": 15,
+          "来源": 12,
+          "时效": 10,
+          "大陆": 4,
+          "新颖": 5,
+          "dbskill": 14
+        },
+        "multiplier": 1.0743,
+        "finalScore": 100.0,
+        "threshold": 65,
+        "run": "2026-12-04-0840-shanghai"
+      },
+      "relatedLinks": [
+        "https://x.com/SemiAnalysis_/status/2128565657478234209",
+        "https://x.com/SemiAnalysis_/status/2128565660028391657",
+        "https://x.com/SemiAnalysis_/status/2128565661538406866",
+        "https://x.com/SemiAnalysis_/status/2128565663010640173"
+      ]
+    },
+    {
+      "url": "https://ieee-iedm.org/wp-content/uploads/2026/11/2026_IEDM_Program_v3.pdf#page=103",
+      "title": "硅当了 60 年晶体管的主角，为什么下一代要把一半换成「锗」？英特尔在 IEDM 2026 讲锗纳米带 PMOS：锗里空穴跑得比硅快约 3 倍，难点是栅氧做不薄、做薄就不可靠——用氮氧化锗（GeON）界面层做到等效氧化层 6.4 埃，可靠性反而好于硅",
+      "category": "半导体",
+      "source": "IEEE IEDM 2026 官方程序册 v3（论文 33-1，Session 33「先进器件与工艺创新」，12 月 16 日 9:05 PST，Continental 6；Wouter Mortelmans 等，Intel Foundry Technology Research）；IEDM 官方 Tip Sheet 与新闻资料包配图",
+      "publishedAt": "2026-11-05",
+      "eventAt": "2026-12-16",
+      "collectedAt": "2026-12-04T00:39:46.000Z",
+      "updatedAt": "2026-12-04T00:39:46.000Z",
+      "description": "事实（IEDM 官方摘要、Tip Sheet 与图注）：业界把 CFET（N 型和 P 型晶体管上下叠放）当作继续微缩的下一步，它允许「混合沟道」——下面用硅做 NMOS，上面用锗做 PMOS，因为锗里的空穴迁移率高得多。拦路虎是栅极氧化层：要做得极薄（等效氧化层厚度 EOT 小），又不能牺牲可靠性（负偏压温度不稳定性 NBTI），而锗自己长的氧化物出了名地「烂」。\n英特尔给了两条路：①在锗上盖一层硅帽再氮化，EOT 做到创纪录的 8.7 埃，NBTI 比同等硅器件低约 100 倍；②直接做超薄氮氧化锗（GeON）界面层，在 NBTI 与硅持平时 EOT 只有 4.8 埃，比硅薄 6 埃。用 GeON 做成的锗纳米带晶体管，EOT 6.4 埃时有效迁移率约 230 cm²/V·s（在 5×10¹² cm⁻² 载流子密度下约为硅的 3 倍），同等电场下 NBTI 只有硅纳米带的 0.6 倍。\n为什么值得拍：①「芯片为什么一直用硅」是观众本来就会问的，答案落到「换材料最难的是那几个原子厚的氧化层」，很能体现工艺人的视角；②官方 TEM 图能看到 5 纳米标尺下 Ge/GeON/HfOx 的层次，0 秒就有画面；③开场问「硅当了 60 年主角，为什么要请锗来帮忙？」。",
+      "caveat": "①论文 12 月 16 日才宣讲，目前只有摘要与官方图，没有全文；是研究结果，英特尔未给出量产节点或时间。②「3 倍」是特定载流子密度下与 Si(100) 的比较，不是器件整体速度快 3 倍。③CFET 尚未量产，讲解时说清是「未来路线」。封面为 IEDM 新闻资料包中论文 33-1 的 TEM 截面与漏电-厚度对比图。",
+      "imageUrl": "https://blog.maequeen.top/topic-portal/covers/20261204a-intel-ge-pmos.jpg",
+      "previewUrl": "https://blog.maequeen.top/topic-portal/covers/20261204a-intel-ge-pmos.jpg",
+      "imageAlt": "英特尔 IEDM 论文 33-1 官方配图：左为两张高分辨 TEM 截面（Ge/GeON/HfOx 与 Ge/SiON/HfOx，5 纳米标尺），右为栅漏电 JG 对等效厚度 CET 的散点图，比较 GeON、硅帽方案与硅基准",
+      "tags": [
+        "晶体管",
+        "CFET",
+        "GAA",
+        "锗",
+        "栅氧",
+        "可靠性",
+        "英特尔",
+        "IEDM",
+        "材料",
+        "观众问题"
+      ],
+      "tagSource": "provided",
+      "curation": {
+        "baseScore": 90,
+        "baseBreakdown": {
+          "主线": 25,
+          "钩子": 14,
+          "画面": 13,
+          "来源": 15,
+          "时效": 7,
+          "大陆": 3,
+          "新颖": 5,
+          "dbskill": 8
+        },
+        "multiplier": 1.0924,
+        "finalScore": 98.3,
+        "threshold": 65,
+        "run": "2026-12-04-0840-shanghai"
+      },
+      "relatedLinks": [
+        "https://ieee-iedm.org/wp-content/uploads/2026/11/IEDM-2026-Tipsheet-FINAL.pdf",
+        "https://ieee-iedm.org/press/press-kit/",
+        "https://ieee-iedm.org/wp-content/uploads/2026/10/Paper33.1imageswithcaptions.docx"
+      ]
+    },
+    {
+      "url": "https://ieee-iedm.org/wp-content/uploads/2026/11/2026_IEDM_Program_v3.pdf#page=28",
+      "title": "一张能卷起来的「芯片」，弯着也能跑 AI？复旦大学在 IEDM 2026 讲柔性存内计算阵列：用掺镧氧化铟锌薄膜晶体管做 32×32 的 DRAM 阵列，直接在存储里做矩阵乘法，弯到 5 毫米半径、20–60℃ 下仍能稳定计算，肌电识别准确率 92.1%",
+      "category": "半导体",
+      "source": "IEEE IEDM 2026 官方程序册 v3（论文 5-6，Session 5「新兴技术神经网络推理」，12 月 14 日 16:20 PST，Continental 4S；兰庭攀、刘琦、刘明等，复旦大学，合作单位广州新视界光电、中国科学技术大学）；IEDM 官方 Tip Sheet 与新闻资料包配图",
+      "publishedAt": "2026-11-05",
+      "eventAt": "2026-12-14",
+      "collectedAt": "2026-12-04T00:39:46.000Z",
+      "updatedAt": "2026-12-04T00:39:46.000Z",
+      "description": "事实（IEDM 官方摘要、Tip Sheet 与图注）：可穿戴、贴皮肤的传感器越来越多，需要能弯曲的 AI 处理器。存内计算（CiM）把矩阵乘法直接放在存储阵列里并行做，省掉来回搬数据；但用薄膜晶体管做的 DRAM 单元器件差异大，一弯曲电学特性就漂。\n复旦团队用掺镧氧化铟锌（Ln-IZO）薄膜晶体管做了 4T1C 结构的 DRAM 单元，并用「比值编码」读出——比较的是两路信号的比值而不是绝对值，器件波动和弯曲带来的误差相互抵消。结果：单元级在 2 毫米弯曲半径下计算误差低于 0.1%；32×32 阵列做并行向量-矩阵乘法，平放与 10 毫米、5 毫米弯曲半径下积分非线性分别为 1.99、2.04、2.82 LSB；20–60℃ 内稳定；部署卷积神经网络做肌电（EMG）识别用于肌病评估，弯曲状态下准确率 92.1%。官方图：一片金黄色柔性阵列卷成弧形，以及带 FPGA、示波器、5 毫米弯曲测试芯片的测试台。\n为什么值得拍：①「芯片能不能像纸一样弯」是观众天然好奇的问题，0 秒放卷起来的阵列照片就能留人；②顺着讲清两件事：为什么硅芯片不能弯（厚、脆）、为什么改用氧化物薄膜晶体管能弯，并类比「称重时比两边的比例，而不是读绝对刻度」；③国产高校成果，对大陆观众有亲近感。",
+      "caveat": "①论文 12 月 14 日才宣讲，只有摘要和 3 张官方图；32×32 是研究级小阵列，离可穿戴产品还远。②92.1% 是特定肌电数据集上的识别准确率，不是医疗诊断能力，做片不要延伸到「能看病」。③封面为 IEDM 新闻资料包中论文 5-6 的柔性阵列实物照片（弯曲状态）。",
+      "imageUrl": "https://blog.maequeen.top/topic-portal/covers/20261204a-fudan-flex-cim.jpg",
+      "previewUrl": "https://blog.maequeen.top/topic-portal/covers/20261204a-fudan-flex-cim.jpg",
+      "imageAlt": "复旦 IEDM 论文 5-6 官方照片：一片金黄色半透明的柔性薄膜卷成圆弧，上面是 32×32 Ln-IZO DRAM 阵列和放射状引线，角落印有「C1-25」",
+      "tags": [
+        "存内计算",
+        "柔性电子",
+        "薄膜晶体管",
+        "氧化物半导体",
+        "可穿戴",
+        "复旦大学",
+        "IEDM",
+        "中国大陆",
+        "观众问题"
+      ],
+      "tagSource": "provided",
+      "curation": {
+        "baseScore": 101,
+        "baseBreakdown": {
+          "主线": 23,
+          "钩子": 16,
+          "画面": 15,
+          "来源": 15,
+          "时效": 7,
+          "大陆": 10,
+          "新颖": 5,
+          "dbskill": 10
+        },
+        "multiplier": 1.0924,
+        "finalScore": 100.0,
+        "threshold": 65,
+        "run": "2026-12-04-0840-shanghai"
+      },
+      "relatedLinks": [
+        "https://ieee-iedm.org/wp-content/uploads/2026/11/IEDM-2026-Tipsheet-FINAL.pdf",
+        "https://ieee-iedm.org/press/press-kit/",
+        "https://ieee-iedm.org/wp-content/uploads/2026/10/Paper5.6imageswithcaptions.docx",
+        "https://ieee-iedm.org/wp-content/uploads/2026/10/Paper5.6Fig21.jpg"
+      ]
+    },
+    {
+      "url": "https://code.claude.com/docs/en/ship-command",
+      "title": "让 AI 写代码提 PR 很快，卡住人的却是「之后」——等审查、改 CI、解冲突、找人批准？Anthropic 的 /ship：一条命令提交、推送、开 PR、自审，再盯着这个 PR 最多 7 天自动修失败的检查和审查意见，但永远不替你点合并",
+      "category": "AI",
+      "source": "Claude Code 官方文档《Get a pull request ready with /ship and /steward》（code.claude.com，本轮读原文）与 Anthropic 官方文章《Introducing Claude Ship》（claude.com，2026-11-23）；社区用法参考 X @shirahareads 2026-12-03 帖（约 23 赞、24 收藏）",
+      "publishedAt": "2026-11-23",
+      "eventAt": "2026-12-03",
+      "collectedAt": "2026-12-04T00:39:46.000Z",
+      "updatedAt": "2026-12-04T00:39:46.000Z",
+      "description": "做法（官方文档逐条）：在本地仓库的终端版 Claude Code（v2.1.330 及以上，需 GitHub CLI 2.63+ 已登录、git 2.38+）里输入 /ship，会依次：①提交并推送当前改动、以你的名义开 PR；②用 /code-review 自审；③进入「watch」——在你的会话里持续检查这个 PR，处理失败的 CI、合并冲突、审查者评论和自审发现，并推送修复；④PR 就绪后由你自己合并。PR 已经开好、不想再审一遍就用 /steward 直接进入 watch；/ship stop 结束；/ship low|medium|high|xhigh|max 调审查力度（默认 high）；+botname 让它也读某个机器人的评论；/ship terms 查看它在 watch 期间能做什么。\n要点与坑（官方原文）：/ship 会把所有未提交改动（含新文件）一起提交，先 git status 清掉不想进 PR 的文件；它只按文件名（如 .env）找密钥，文件内容要自己看；工作量计入你自己的用量。组织可用 managed settings 的 skillOverrides 关掉 ship-local / steward，或用 Bash(git push *) 拒绝规则阻止它推送。\n官方背景：Claude Ship 由 Code Review（已正式发布）、PR Steward 和 Claude Approvals（均为 beta）组成；Anthropic 称 Claude Code 团队 6–9 月合并的 PR 翻倍多、被回滚的比例降了四成以上。\n社区玩法（@shirahareads，非官方）：把主模型设为 Opus、加一个只读的 Sonnet 审查子代理和只读的 Haiku 读 CI 子代理，并在 CLAUDE.md 写明「/ship 期间审查者读每一份主模型写的 diff、CI 读取者用 5 行回答失败原因、主模型只负责修」；作者提醒聊天里说「ship it」不会触发，必须手动输入 /ship。\n与用户的关系：门户本身就是「AI 改完 → 开 PR → 合并 → 核验」的流水线，/ship 的「只盯不合」设计、提交前清理文件和查密钥的提醒，可直接借鉴到团队的上线流程。",
+      "caveat": "①/ship 需要本地终端版 Claude Code 和 GitHub 写权限，本轮只读了官方文档，没有试用。②社区帖里的「三模型分工」是作者自己的子代理配置，不是 /ship 的官方默认行为；作者所称「Anthropic just shipped」指的是 /ship 本身。③官方文章发布于 11-23，库内此前未收；数据（PR 翻倍、回滚降四成）是 Anthropic 自述。④封面为官方文章 og:image 插画。",
+      "imageUrl": "https://blog.maequeen.top/topic-portal/covers/20261204a-claude-ship.jpg",
+      "previewUrl": "https://blog.maequeen.top/topic-portal/covers/20261204a-claude-ship.jpg",
+      "imageAlt": "Anthropic《Introducing Claude Ship》官方配图：浅橙底色上几块白色几何图形由黑色折线串起，终点是一个打勾的圆形",
+      "tags": [
+        "AI用法与协作",
+        "Claude Code",
+        "/ship",
+        "代码审查",
+        "PR",
+        "子代理",
+        "工作流",
+        "官方文档"
+      ],
+      "tagSource": "provided",
+      "curation": {
+        "baseScore": 69,
+        "baseBreakdown": {
+          "主线": 20,
+          "钩子": 10,
+          "画面": 4,
+          "来源": 15,
+          "时效": 7,
+          "大陆": 3,
+          "新颖": 4,
+          "案例做法": 6,
+          "dbskill": 0
+        },
+        "multiplier": 1.0566,
+        "finalScore": 72.9,
+        "threshold": 65,
+        "run": "2026-12-04-0840-shanghai"
+      },
+      "aiGen": false,
+      "relatedLinks": [
+        "https://claude.com/resources/articles/introducing-claude-ship",
+        "https://x.com/shirahareads/status/2128520016655962169",
+        "https://code.claude.com/docs/en/pr-steward"
+      ]
+    },
     {
       "url": "https://www.micron.com/about/press/news/micron-expands-ai-pc-memory-portfolio",
       "title": "高速内存条上，为什么还要加一颗时钟芯片？",
