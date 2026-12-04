@@ -1,7 +1,32 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-04T00:39:46.000Z",
+  "updatedAt": "2026-12-04T09:13:26.190Z",
   "topics": [
+    {
+      "url": "https://science.nasa.gov/blogs/europa-clipper/2026/12/03/nasas-europa-clipper-successfully-completes-earth-gravity-assist",
+      "title": "飞船借地球加速，为什么飞走时不用把速度还回去？",
+      "category": "科技产品",
+      "source": "NASA Science／JPL",
+      "publishedAt": "2026-12-03",
+      "eventAt": "2026-12-03",
+      "collectedAt": "2026-12-04T09:13:26.190Z",
+      "updatedAt": "2026-12-04T09:13:26.190Z",
+      "description": "NASA 确认，欧罗巴快船 12 月 3 日（美国东部时间）成功掠过地球，最近离地面约 3,228 公里。拍法：同一条轨迹做成左右分屏。左边固定地球，画出飞船飞掠前后两根等长、但不同方向的速度箭头；右边固定太阳，把地球公转的速度箭头分别接上去，两根合成箭头就可能一长一短。地球不只是把飞船的路掰弯了：站在太阳这边看，飞船也和绕太阳运动的地球交换了轨道能量。",
+      "caveat": "等长是飞掠区远处、近似忽略其他天体影响的原理图，不是这次任务的精确轨迹或实测速度。飞掠也可以用来减速，具体看方向；这趟尚未抵达木卫二。封面为 NASA/JPL-Caltech 概念图。",
+      "imageUrl": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/europa-clipper/spacecraft-illustrations/Europa-Clipper-Earth-Flyby-Complete-16x9.jpg?w=1470&h=827&fit=clip",
+      "imageAlt": "NASA/JPL-Caltech 概念图：欧罗巴快船从地球旁掠过",
+      "tags": [
+        "引力助推",
+        "轨道力学",
+        "木卫二",
+        "NASA"
+      ],
+      "tagSource": "provided",
+      "relatedLinks": [
+        "https://science.nasa.gov/learn/basics-of-space-flight/primer/",
+        "https://science.nasa.gov/blogs/europa-clipper/2026/11/25/nasas-europa-clipper-zooming-by-earth-on-way-to-jupiters-icy-moon/"
+      ]
+    },
     {
       "url": "https://x.com/SemiAnalysis_/status/2128565656219979951",
       "title": "同一波 AI 热潮，为什么中国台湾地区的芯片厂拼命买「沉积」设备，韩国却拼命买光刻机？SemiAnalysis 按海关进口数据拆开看：台湾地区沉积设备进口比上一轮高点多 46%、光刻只多 3%；韩国光刻多 84%、沉积只多 5%——逻辑芯片在「往上叠」，存储芯片在「多曝几层光」",
