@@ -3,6 +3,114 @@
   "items": [
     {
       "kind": "news",
+      "baseScore": 57,
+      "multiplier": 1.0924,
+      "score": 62.3,
+      "reason": "本轮达待定区间",
+      "run": "2026-12-05-0840-shanghai",
+      "record": {
+        "url": "https://www.cnbc.com/2026/12/04/tsmc-arizona-groundbreaking-trump-su.html",
+        "title": "在美国造好的最先进芯片，为什么还得飞回亚洲「封装」才能用？台积电 12 月 4 日为亚利桑那第 5 座厂动工：园区计划含至少 2 座先进封装厂，目前封装全部在亚洲；苹果称今年亚利桑那厂会为它造超 1 亿颗芯片",
+        "category": "半导体",
+        "source": "CNBC 2026-12-04《TSMC adds $100 billion to Arizona chipmaking buildout ahead of Trump speech》（Katie Tarasov，本轮读原文）；Reuters 同日预告稿、West Valley Post 追踪页交叉",
+        "publishedAt": "2026-12-04",
+        "eventAt": "2026-12-04",
+        "collectedAt": "2026-12-05T00:34:27.000Z",
+        "updatedAt": "2026-12-05T00:34:27.000Z",
+        "description": "事实（CNBC 与 Reuters）：台积电 12 月 4 日在凤凰城园区为第五期（第 5 座厂）动工，苹果、AMD、博通、高通 CEO 到场。园区 2020 年起步时投资 120 亿美元，现累计承诺 2650 亿美元；第 1 座厂自 2024 年底量产 4 纳米，第 2 座预计 2027 年第三季度量产 3 纳米，第 3 座计划用 N2 和 A16、本十年末量产；园区规划含至少 2 座先进封装厂——目前台积电所有先进封装都在亚洲，所以在美国制造的芯片还要运回亚洲封装。苹果 CEO 说 2026 年该厂会为苹果造超过 1 亿颗芯片；AMD CEO 说「已出货数百万颗」亚利桑那造的最高端 EPYC；台积电董事长魏哲家说「我已经没有更多晶圆可分给客户了」。\n拍摄角度：只讲制造链条事实——晶圆在 A 地造、封装在 B 地做，为什么封装成了新瓶颈。",
+        "caveat": "①报道对「新增 1000 亿美元」的时点有出入：West Valley Post 称 1000 亿美元是 2026 年 7 月宣布的，CNBC 原稿经更正后称 12-04 宣布的是总额 2650 亿；本条不引用「新增 1000 亿」作结论，只引用总额。②台积电官方对园区工厂数量描述（6 座逻辑厂+2 座封装厂）与 Reuters/商务部（共 12 座制造与封装设施）不一致，已在报道中并列。③政治人物表态不收录。④封面为 CNBC 报道配图（盖蒂图片社拍摄的动工仪式现场）。",
+        "imageUrl": "https://blog.maequeen.top/topic-portal/covers/20261205a-tsmc-az-phase5.jpg",
+        "previewUrl": "https://blog.maequeen.top/topic-portal/covers/20261205a-tsmc-az-phase5.jpg",
+        "imageAlt": "CNBC 报道配图（盖蒂图片社）：动工仪式上几人手持金色铲子铲土，身后有施工人员和亚利桑那州旗",
+        "tags": [
+          "晶圆厂扩产",
+          "台积电",
+          "先进封装",
+          "亚利桑那",
+          "N2",
+          "A16",
+          "CoWoS",
+          "观众问题"
+        ],
+        "tagSource": "provided",
+        "curation": {
+          "baseScore": 57,
+          "baseBreakdown": {
+            "主线": 15,
+            "钩子": 10,
+            "画面": 7,
+            "来源": 12,
+            "时效": 10,
+            "大陆": 0,
+            "新颖": 3,
+            "dbskill": 0
+          },
+          "multiplier": 1.0924,
+          "finalScore": 62.3,
+          "threshold": 65,
+          "run": "2026-12-05-0840-shanghai"
+        },
+        "relatedLinks": [
+          "https://www.reuters.com/legal/government/trump-break-ground-tsmc-arizona-expansion-heart-us-chipmaking-push-2026-12-04/",
+          "https://westvalleypost.com/tsmc-supplier-tracker/"
+        ]
+      }
+    },
+    {
+      "kind": "news",
+      "baseScore": 64,
+      "multiplier": 1.0566,
+      "score": 67.6,
+      "reason": "分数达上墙线但只有官方宣传结论、没有提示词/设计文件/代码，具体做法不足（本轮判定先放待定）",
+      "run": "2026-12-05-0840-shanghai",
+      "record": {
+        "url": "https://x.com/OpenAIDevs/status/2128925705765605485",
+        "title": "期末作业做一个「把声音变成光浪」的 LED 立方体，AI 能帮到哪一步？OpenAI 官方展示斯坦福学生 Toryn：用 Codex 设计定制电路板（PCB）、手工焊 512 颗 LED、再写 C 程序做快速傅里叶变换把音频分成 8 个频段",
+        "category": "AI",
+        "source": "X @OpenAIDevs（OpenAI 官方开发者账号）2026-12-04 18:53 UTC 帖，约 443 赞、106 收藏、3.6 万曝光（本轮核对），附 98 秒视频；封面为视频官方缩略图",
+        "publishedAt": "2026-12-04",
+        "eventAt": "2026-12-04",
+        "collectedAt": "2026-12-05T00:34:27.000Z",
+        "updatedAt": "2026-12-05T00:34:27.000Z",
+        "description": "事实（原帖）：斯坦福 CS107E 课程期末项目，学生 Toryn 做了一个会随声音变化的 LED 立方体：用 AI（帖中写 Astra，视频标题「Bringing Ideas to Light with Codex」）设计定制 PCB，手工焊接全部 512 颗 LED，用 C 语言写程序，通过快速傅里叶变换（FFT）把音频分成 8 个频段并映射到灯光。\n为什么放进待定而不是上墙：这是官方宣传片性质的案例，只有结论没有提示词、没有设计文件和代码链接，AI 具体参与了电路图还是只写了代码也没说清，「具体做法」不够。可作为「AI + 动手做硬件」的案例线索，若之后出现完整做法再升级。",
+        "caveat": "①来源是 OpenAI 官方宣传，非独立评测；②本轮只看了封面与帖文，未下载视频逐段核对；③帖中「Astra」与视频标题「Codex」的对应关系未核实，保留原话。",
+        "imageUrl": "https://blog.maequeen.top/topic-portal/covers/20261205a-codex-led-cube.jpg",
+        "previewUrl": "https://blog.maequeen.top/topic-portal/covers/20261205a-codex-led-cube.jpg",
+        "imageAlt": "OpenAI 官方视频缩略图：一名年轻人手持插满橙色 LED 的立方体电路板，标题「Bringing Ideas to Light with Codex」",
+        "tags": [
+          "AI用法与协作",
+          "Codex",
+          "硬件",
+          "PCB",
+          "LED",
+          "斯坦福",
+          "官方案例"
+        ],
+        "tagSource": "provided",
+        "curation": {
+          "baseScore": 64,
+          "baseBreakdown": {
+            "主线": 8,
+            "钩子": 12,
+            "画面": 12,
+            "来源": 12,
+            "时效": 8,
+            "大陆": 0,
+            "新颖": 3,
+            "案例做法": 5,
+            "dbskill": 4
+          },
+          "multiplier": 1.0566,
+          "finalScore": 67.6,
+          "threshold": 65,
+          "run": "2026-12-05-0840-shanghai"
+        },
+        "aiGen": false,
+        "relatedLinks": []
+      }
+    },
+    {
+      "kind": "news",
       "baseScore": 100,
       "multiplier": 1.0924,
       "score": 100.0,
@@ -10352,6 +10460,6 @@
       }
     }
   ],
-  "updatedAt": "2026-12-04T00:39:46.000Z",
+  "updatedAt": "2026-12-05T00:34:27.000Z",
   "note": "55–(阈值-1) 分待定条目，不上墙；每天清掉7天未被点的条目。uniqueKey: news=record.url, visual=record.source。"
 }

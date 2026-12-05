@@ -1,7 +1,156 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-04T09:13:26.190Z",
+  "updatedAt": "2026-12-05T00:34:27.000Z",
   "topics": [
+    {
+      "url": "https://spectrum.ieee.org/semiconductor-transistor-interconnects-topological-conductors",
+      "title": "芯片里的铜线缩到 10 纳米以下会「堵车」，有没有一种导线反而越细越好走？斯坦福用刻蚀机把铌磷（NbP）薄膜刻成 6–9 纳米宽的纳米线：9 纳米宽时电阻率约 18 μΩ·cm、宽度越小电阻越低——但康奈尔和 IBM 的专家说，这未必是「拓扑」效应，可能只是底下那层纯铌在帮忙",
+      "category": "半导体",
+      "source": "IEEE Spectrum《The Future of Transistor Wires Is the Topological Conductor》（Katherine Bourzac，2026-12-04，本轮读原文）；论文 Nature 2026-11-26《Unconventional resistivity reduction in NbP semimetal nanoribbons》（s41586-026-11288-8，摘要本轮核对）；Science 新闻稿对同一结果的质疑",
+      "publishedAt": "2026-12-04",
+      "eventAt": "2026-11-26",
+      "collectedAt": "2026-12-05T00:34:27.000Z",
+      "updatedAt": "2026-12-05T00:34:27.000Z",
+      "description": "事实（IEEE Spectrum 与 Nature 摘要）：芯片里连接晶体管的铜线，宽度低于约 40 纳米后电阻就明显上升——电子会撞到线的表面和晶界；今天最细的铜线约 12 纳米（IBM 研究员说法），到 10 纳米以下会让芯片更费电、更热。短期办法是换钌等金属，但所有常规金属都躲不开同一个物理问题。\n新做法：斯坦福 Eric Pop 团队在晶圆上沉积铌磷（NbP）薄膜，再用电子束曝光加刻蚀把它「刻」成纳米带，做到约 6 纳米宽；约 9 纳米² 截面时室温电阻率约 18±4.1 μΩ·cm，比同尺寸的常规金属和半金属都低，而且宽度越小电阻率越低——和铜相反。作者的解释是尺寸变小后表面/边缘导电占比变大。Spectrum 还梳理了 IBM（CoSi，VLSI 2026 报告晶圆级导线在约 100 纳米以下电阻率降 80%，做出约 10 纳米线）、三星 SAIT（MoP 薄膜）、康奈尔（NbAs 纳米线）、香港理工（CoSi 驱动环形振荡器）的同类工作。\n争议：康奈尔 Judy Cha 说，最好的结果出现在含一层纯铌的样品里，纯铌不是拓扑导体，可能是铌线本身导电变好，而不是 NbP 的拓扑效应；Science 报道称 Nature 审稿人也提过这点。IBM 的陈静慈说：约 20–50 种候选材料中只有两种做到晶圆级测试，CoSi 就验证了五年；她预计线宽到 10 纳米的临界点要 10–15 年后。\n拍摄角度：「铜线为什么越细越堵」是刻蚀工程师能讲的现场问题（先沉积种子层再刻蚀成线，正是刻蚀工艺要面对的新材料），开头可以用封面这张电镜图——两块大电极中间只有一根细线。",
+      "caveat": "①这是实验室结果，样品用蓝宝石晶片和电子束曝光，不是量产线；Spectrum 原文明确说「拓扑互连还处在婴儿期」。②「越细越好」是否真由拓扑表面态造成仍有争议（含铌种子层的影响），讲解时必须带上这一点。③数字来自 Nature 摘要与 Spectrum 报道，未读 Nature 全文。④封面为 Spectrum 文章 og:image（NbP 纳米带扫描电镜图，非本团队拍摄）。",
+      "imageUrl": "https://blog.maequeen.top/topic-portal/covers/20261205a-nbp-topological-wire.jpg",
+      "previewUrl": "https://blog.maequeen.top/topic-portal/covers/20261205a-nbp-topological-wire.jpg",
+      "imageAlt": "扫描电镜灰度图：左右两块六边形大电极，中间被一根极细的亮线（NbP 纳米带）连接",
+      "tags": [
+        "互连",
+        "铜互连",
+        "拓扑半金属",
+        "NbP",
+        "刻蚀",
+        "纳米线",
+        "斯坦福",
+        "IBM",
+        "IEEE Spectrum",
+        "材料",
+        "观众问题",
+        "厂里一线"
+      ],
+      "tagSource": "provided",
+      "curation": {
+        "baseScore": 88,
+        "baseBreakdown": {
+          "主线": 25,
+          "钩子": 15,
+          "画面": 10,
+          "来源": 13,
+          "时效": 8,
+          "大陆": 0,
+          "新颖": 5,
+          "dbskill": 12
+        },
+        "multiplier": 1.0924,
+        "finalScore": 96.1,
+        "threshold": 65,
+        "run": "2026-12-05-0840-shanghai"
+      },
+      "relatedLinks": [
+        "https://www.nature.com/articles/s41586-026-11288-8",
+        "https://www.science.org/content/article/strange-topological-wires-conduct-electricity-better-thinner-they-get",
+        "https://www.science.org/doi/10.1126/science.adq7096"
+      ]
+    },
+    {
+      "url": "https://www.esmchina.com/news/14897.html",
+      "title": "AI 芯片越做越大，光刻机一次只能曝光一小块，怎么拼出「3 倍、5.5 倍光罩」那么大？长电科技 12 月 3 日在 APDC 上公布：硅桥方案 5.5 倍光罩尺寸已小批量生产、8 倍在联合开发；同时发布光电集成封装平台 XDIPE，3.2T 光引擎已交付三家头部客户、混合键合路线还在预研",
+      "category": "半导体",
+      "source": "国际电子商情（esmchina）2026-12-04 报道《AI光互连需求驱动，长电科技发布XDIPE™光电集成封装平台》，据长电科技 12-03 香港 APDC 2026 大会披露；《中国经营报》经新浪财经转载、Bastillepost 同日英文稿交叉核对；长电科技为公司自述",
+      "publishedAt": "2026-12-04",
+      "eventAt": "2026-12-03",
+      "collectedAt": "2026-12-05T00:34:27.000Z",
+      "updatedAt": "2026-12-05T00:34:27.000Z",
+      "description": "事实（大会披露，媒体转述）：①算力集成 XDFOI 平台：硅中介层方案 XDFOI-T 的 3 倍光罩（reticle）尺寸产品已小批量生产，3.5 倍已有工程样品、进入客户联合验证；硅桥方案 XDFOI-B 的 5.5 倍光罩尺寸已小批量生产，8 倍正与客户联合开发。②新发布光电集成封装平台 XDIPE，分四条路线：XDIPE-F（倒装 2D）已小批量生产；XDIPE-B（再布线中介层 2.5D，线宽线距 5 微米）为三家头部客户完成多批次 3.2T 光引擎封装交付，6.4T 在联合开发；XDIPE-D（芯片到晶圆 3D）与客户联合开发 6.4T/7.2T；XDIPE-H（混合键合 3D，目标互连间距约 3 微米）仍在内部预研、无时间表。\n为什么是好选题：「光罩尺寸」是光刻机一次曝光的上限，AI 芯片要比它大，只能把多颗小芯片用中介层或硅桥拼在一起，这是先进封装最直观的一句话解释；同一天英特尔也说 9 倍光罩封装已量产（另条）。\n拍摄角度：从光刻讲起——「光刻机一次只能画一张邮票大小的图，那 AI 芯片为什么比邮票大好几倍？」再落到长电这些倍数和封装路线。",
+      "caveat": "①全部为长电科技自述（媒体转述），「小批量生产」不等于大规模量产，未披露客户和良率；本轮没有读到长电官方新闻稿原文，数据以 esmchina 与新浪转载互相对照为准。②光罩倍数是面积倍数，不同厂家口径可能不同。③XDIPE-H 混合键合路线明确还在预研，不能讲成已量产。④封面为 Bastillepost 报道配图（大会演讲 PPT 画面「XDFOI & XDIPE」），非产品照片。",
+      "imageUrl": "https://blog.maequeen.top/topic-portal/covers/20261205a-jcet-xdipe.jpg",
+      "previewUrl": "https://blog.maequeen.top/topic-portal/covers/20261205a-jcet-xdipe.jpg",
+      "imageAlt": "APDC 2026 现场照片：长电科技应用事业部张小平博士站在大屏幕前，屏幕标题「算力无界 智联未来」，副题 XDFOI & XDIPE 面向 AI 时代的高密度算力与光电集成平台",
+      "tags": [
+        "先进封装",
+        "光罩",
+        "CoWoS",
+        "硅桥",
+        "CPO",
+        "NPO",
+        "光引擎",
+        "混合键合",
+        "长电科技",
+        "中国大陆",
+        "观众问题"
+      ],
+      "tagSource": "provided",
+      "curation": {
+        "baseScore": 90,
+        "baseBreakdown": {
+          "主线": 24,
+          "钩子": 12,
+          "画面": 9,
+          "来源": 11,
+          "时效": 10,
+          "大陆": 10,
+          "新颖": 4,
+          "dbskill": 10
+        },
+        "multiplier": 1.0924,
+        "finalScore": 98.3,
+        "threshold": 65,
+        "run": "2026-12-05-0840-shanghai"
+      },
+      "relatedLinks": [
+        "https://finance.sina.cn/2026-12-04/detail-inkayctk9640190.d.html",
+        "https://www.bastillepost.com/global/article/6420793-jcet-unveils-full-scenario-optoelectronic-integrated-packaging-platform-at-apdc-2026-in-hong-kong"
+      ]
+    },
+    {
+      "url": "https://en.sedaily.com/business/2026/12/04/intel-foundrys-lee-all-three-hbm-makers-chips-validated-for",
+      "title": "光刻机一次能曝光的面积是固定的，AI 芯片却越做越大——怎么办？英特尔代工高管称：9 倍光罩尺寸（约 120 毫米见方）的封装已有首批客户产品量产，三家 HBM 厂的内存都验证过，下一步做 40 倍光罩（240 毫米）、硅桥（EMIB）从 12 座增到 200 多座",
+      "category": "半导体",
+      "source": "韩国首尔经济日报英文版 2026-12-04《Intel Foundry's Lee: All Three HBM Makers' Chips Validated for Giant AI Packaging》（Kim Yoon-soo）；Chosunbiz 同日英文稿、Wccftech 交叉；均为英特尔代工高级副总裁 Lee Seok-hee 在亚太媒体圆桌上的发言",
+      "publishedAt": "2026-12-04",
+      "eventAt": "2026-12-04",
+      "collectedAt": "2026-12-05T00:34:27.000Z",
+      "updatedAt": "2026-12-05T00:34:27.000Z",
+      "description": "事实（媒体转述英特尔高管发言）：英特尔代工高级副总裁 Lee Seok-hee（前 SK 海力士 CEO）12 月 4 日在英特尔先进封装媒体圆桌上说：①英特尔已完成对三家存储厂 HBM 的 9 倍光罩尺寸超大封装验证，并且「已有首批使用 9 倍光罩封装的客户芯片进入生产」，称自己是唯一做到这个规模的代工厂；②光罩（reticle）就是光刻机一次曝光能做出的芯片面积上限，这个上限无法放大，只能把多颗光罩大小的小芯片用封装连起来；英特尔与台积电已商用 4–5 倍光罩（约 80 毫米见方），行业正在冲 120 毫米级；③英特尔还在开发 40 倍光罩（240 毫米级）封装，嵌入式多芯片互连桥 EMIB 的数量将从 12 个增加到 200 多个；④他称 EMIB 已出货超 1.5 亿颗裸片、良率高于 80%。\n拍摄角度：和长电科技「5.5 倍光罩」（另条）一起讲，对比「光刻上限」和「封装拼接」，开头用「光刻机一次只能画一张邮票大小的图」。",
+      "caveat": "①全部为英特尔高管口头说法，经韩国媒体转述；未见英特尔官方新闻稿或客户名称，「唯一」「良率高于 80%」均为自述，未经第三方验证。②「9 倍光罩」是面积倍数，不同公司口径可能不同；与长电科技的倍数不能直接比较优劣。③封面为 Chosunbiz 报道配图（Lee Seok-hee 与 Intel Foundry 标牌的人物照），不是封装产品图。",
+      "imageUrl": "https://blog.maequeen.top/topic-portal/covers/20261205a-intel-9x-reticle.jpg",
+      "previewUrl": "https://blog.maequeen.top/topic-portal/covers/20261205a-intel-9x-reticle.jpg",
+      "imageAlt": "蓝色背景前的英特尔代工标牌「intel foundry We're in.」，右侧是英特尔代工高级副总裁 Lee Seok-hee 的半身照",
+      "tags": [
+        "先进封装",
+        "光罩",
+        "EMIB",
+        "HBM",
+        "英特尔",
+        "晶圆代工",
+        "超大封装",
+        "观众问题"
+      ],
+      "tagSource": "provided",
+      "curation": {
+        "baseScore": 82,
+        "baseBreakdown": {
+          "主线": 23,
+          "钩子": 16,
+          "画面": 8,
+          "来源": 9,
+          "时效": 10,
+          "大陆": 0,
+          "新颖": 4,
+          "dbskill": 12
+        },
+        "multiplier": 1.0924,
+        "finalScore": 89.6,
+        "threshold": 65,
+        "run": "2026-12-05-0840-shanghai"
+      },
+      "relatedLinks": [
+        "https://biz.chosun.com/en/en-it/2026/12/04/AOU3ISAUENEIRDNQGHO7QW6FRE/",
+        "https://wccftech.com/intel-becomes-the-only-foundry-able-to-mass-produce-9x-reticle-packages-spanning-120-x-120-mm-with-240-x-240-mm-quarter-panel-designs-in-development/"
+      ]
+    },
     {
       "url": "https://science.nasa.gov/blogs/europa-clipper/2026/12/03/nasas-europa-clipper-successfully-completes-earth-gravity-assist",
       "title": "飞船借地球加速，为什么飞走时不用把速度还回去？",
