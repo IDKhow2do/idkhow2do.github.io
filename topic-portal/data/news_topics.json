@@ -1,7 +1,30 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-05T00:34:27.000Z",
+  "updatedAt": "2026-12-05T08:39:00.000Z",
   "topics": [
+    {
+      "url": "https://www.shanghaitech.edu.cn/2026/1203/c1001a1130495/page.htm",
+      "title": "屏下超声指纹：声音穿过好几层屏幕，怎么认出指纹？",
+      "category": "科技产品",
+      "source": "上海科技大学生物医学工程学院／Ultrasonics（10.1016/j.ultras.2026.108385）",
+      "publishedAt": "2026-12-03",
+      "eventAt": "2026-11-18",
+      "collectedAt": "2026-12-05T08:39:00.000Z",
+      "updatedAt": "2026-12-05T08:39:00.000Z",
+      "description": "画一张屏幕剖面：玻璃、胶层、OLED 的界面都会反射一部分超声，屏幕不是一块透明背景。研究团队先算出所测 OLED 叠层在约 19.5 MHz 透射较强，再设计出实测平均中心频率约 19.2 MHz 的阵列。碰到玻璃的指纹脊线让一部分声能进入皮肤，谷线下的空气隙产生更强回波。把两路回波画回阵列，一列列拼成指纹图。",
+      "caveat": "19.5 MHz 与 19.2 MHz 对应这块屏幕和这个换能器，不是所有手机的最佳频率。论文结果是实验样机的成像；人体指纹图中 5.27∶1 是谷线与脊线平均灰度比，不能当成识别率或量产证明。",
+      "tags": [
+        "OLED",
+        "屏下指纹",
+        "超声成像",
+        "传感器"
+      ],
+      "tagSource": "provided",
+      "relatedLinks": [
+        "https://pubmed.ncbi.nlm.nih.gov/43067094/",
+        "https://doi.org/10.1016/j.ultras.2026.108385"
+      ]
+    },
     {
       "url": "https://spectrum.ieee.org/semiconductor-transistor-interconnects-topological-conductors",
       "title": "芯片里的铜线缩到 10 纳米以下会「堵车」，有没有一种导线反而越细越好走？斯坦福用刻蚀机把铌磷（NbP）薄膜刻成 6–9 纳米宽的纳米线：9 纳米宽时电阻率约 18 μΩ·cm、宽度越小电阻越低——但康奈尔和 IBM 的专家说，这未必是「拓扑」效应，可能只是底下那层纯铌在帮忙",
