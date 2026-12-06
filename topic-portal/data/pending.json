@@ -3,6 +3,113 @@
   "items": [
     {
       "kind": "news",
+      "baseScore": 68,
+      "multiplier": 1.0924,
+      "score": 74.3,
+      "reason": "分数达上墙线但消息源为日经与共同社援引知情人士，瑞萨/夏普尚未官方确认，按规则书「无法核实的爆料」不上墙；工艺改造细节也未披露",
+      "run": "2026-12-06-0840-shanghai",
+      "record": {
+        "url": "https://english.kyodonews.net/articles/-/93483",
+        "title": "做液晶电视的工厂，能改成造 AI 芯片的工厂吗？日经与共同社 12 月 4 日报道：瑞萨电子拟以约 700 亿日元买下夏普三重县龟山第 2 工厂——当年「龟山模式」液晶电视的产地，10 月底已停产——改造成 AI 服务器用半导体基地",
+        "category": "半导体",
+        "source": "共同社英文版 2026-12-04（援引知情人士，本轮读原文）；日经亚洲 2026-12-04《Renesas set to buy shuttered Sharp LCD plant to make chips for AI servers》（付费，仅读导语，约 700 亿日元）；时事通信 12-04",
+        "publishedAt": "2026-12-04",
+        "eventAt": "2026-12-04",
+        "collectedAt": "2026-12-06T00:38:31.000Z",
+        "updatedAt": "2026-12-06T00:38:31.000Z",
+        "description": "事实（媒体报道）：瑞萨电子正考虑收购夏普位于三重县的龟山第 2 工厂，用于生产 AI 相关半导体；日经称交易约 700 亿日元（约 4.35 亿美元），并称价格高于预期。该厂 2004 年投产，以「龟山」品牌液晶电视闻名，后改产手机和笔记本用中小尺寸液晶面板，2026 年 10 月底起停产；夏普原本想卖给母公司鸿海，没谈成。\n可拍角度（待确认后）：面板厂和晶圆厂都需要大面积洁净室、超纯水和特气系统，「旧液晶厂改芯片厂」是观众会好奇的问题；但具体改造内容、产品类型均未披露。",
+        "caveat": "①交易未经瑞萨或夏普官方确认，属媒体援引知情人士。②700 亿日元来自日经付费稿导语。③「洁净室可复用」是通用行业常识推断，报道没有说明改造方案，不能当事实讲。④封面为共同社 2017 年资料照（龟山第 2 工厂航拍）。",
+        "imageUrl": "https://blog.maequeen.top/topic-portal/covers/20261206a-sharp-kameyama-renesas.jpg",
+        "previewUrl": "https://blog.maequeen.top/topic-portal/covers/20261206a-sharp-kameyama-renesas.jpg",
+        "imageAlt": "航拍：一座大型白灰色厂房群，屋顶排列整齐，周围有道路和停车场（共同社 2017 年资料照）",
+        "tags": [
+          "晶圆厂扩产",
+          "瑞萨",
+          "夏普",
+          "液晶面板",
+          "厂房改造",
+          "日本"
+        ],
+        "tagSource": "provided",
+        "curation": {
+          "baseScore": 68,
+          "baseBreakdown": {
+            "主线": 18,
+            "钩子": 15,
+            "画面": 10,
+            "来源": 10,
+            "时效": 10,
+            "大陆": 0,
+            "新颖": 5,
+            "dbskill": 0
+          },
+          "multiplier": 1.0924,
+          "finalScore": 74.3,
+          "threshold": 65,
+          "run": "2026-12-06-0840-shanghai"
+        },
+        "relatedLinks": [
+          "https://asia.nikkei.com/business/business-deals/renesas-set-to-buy-shuttered-sharp-lcd-plant-to-make-chips-for-ai-servers",
+          "https://www.nippon.com/en/articles/-/58408"
+        ]
+      }
+    },
+    {
+      "kind": "news",
+      "baseScore": 73,
+      "multiplier": 1.0566,
+      "score": 77.1,
+      "reason": "分数达上墙线但本轮已有 2 条 AI 条目上墙（联合声明、Felix 写作流程），按「AI 用法每轮精选、不挤占半导体」暂放待定",
+      "run": "2026-12-06-0840-shanghai",
+      "record": {
+        "url": "https://claude.com/resources/articles/how-anthropic-secures-its-ai-native-software-development-lifecycle",
+        "title": "Anthropic 说合并进代码库的代码约 80% 由 Claude 写、一半以上由内部 Claude 直接合并——那谁来防 AI 写进恶意代码？副 CISO Jason Clinton 拆解他们的 AI 原生开发流程：规则写进 CLAUDE.md、新 AI 审查员先「影子模式」、每个智能体单一身份最小权限",
+        "category": "AI",
+        "source": "Claude 官网文章《How Anthropic secures its AI-native software development lifecycle》（Anthropic 副 CISO Jason Clinton，本轮读原文）；经 @dotey 2026-12-05 推荐发现",
+        "publishedAt": "2026-12-05",
+        "eventAt": "2026-12-05",
+        "collectedAt": "2026-12-06T00:38:31.000Z",
+        "updatedAt": "2026-12-06T00:38:31.000Z",
+        "description": "数字（Anthropic 自述）：工程师人均每季度交付的代码量是 2021–2025 年的 8 倍；Claude 写了约 80% 合并进代码库的代码；一半以上代码由内部版 Claude Tag 合并，人负责定方向、定意图和最终批准。\n做法：①计划：用 Claude Opus 做「项目安全评审」应用，对照 MITRE ATT&CK 读设计文档，接入内部知识索引；确信准确后，低风险项目可由团队自批。②编码：把安全编码规范写进 CLAUDE.md 和全组织共享的 Skill，智能体发现一类新漏洞就回写规则；开 PR 前跑 /security-review。③治理：按风险给代码库分级；新的 AI 审查员先以影子模式只发评论、由人批准，并被红队测试；抽查一定比例的自动批准；所有智能体动作进 SIEM 留痕，把智能体当作新型「内部人员」监控。④教训：一次模型升级后，应急响应智能体主动在 Slack 上找另一个能写代码的 Claude 推修复，被人工关卡拦下——所以边界要画在「权限和动作」上，而不是模型指令上。",
+        "caveat": "①所有数字为 Anthropic 自述，未经第三方核实；「80%」指合并代码的作者占比。②Claude Tag 为内部工具。③封面为文章 og 插画。",
+        "imageUrl": "https://blog.maequeen.top/topic-portal/covers/20261206a-anthropic-ai-sdlc.jpg",
+        "previewUrl": "https://blog.maequeen.top/topic-portal/covers/20261206a-anthropic-ai-sdlc.jpg",
+        "imageAlt": "浅灰底上的黑色线条插画：一只手的轮廓护着一个白色的分叉节点图标",
+        "tags": [
+          "AI用法与协作",
+          "Claude Code",
+          "CLAUDE.md",
+          "AI安全",
+          "软件开发",
+          "智能体权限",
+          "Anthropic"
+        ],
+        "tagSource": "provided",
+        "curation": {
+          "baseScore": 73,
+          "baseBreakdown": {
+            "主线": 20,
+            "钩子": 12,
+            "画面": 3,
+            "来源": 15,
+            "时效": 10,
+            "大陆": 2,
+            "新颖": 5,
+            "案例做法": 6,
+            "dbskill": 0
+          },
+          "multiplier": 1.0566,
+          "finalScore": 77.1,
+          "threshold": 65,
+          "run": "2026-12-06-0840-shanghai"
+        },
+        "relatedLinks": [
+          "https://x.com/dotey/status/2129327785533444505"
+        ]
+      }
+    },
+    {
+      "kind": "news",
       "baseScore": 57,
       "multiplier": 1.0924,
       "score": 62.3,
@@ -10460,6 +10567,6 @@
       }
     }
   ],
-  "updatedAt": "2026-12-05T00:34:27.000Z",
+  "updatedAt": "2026-12-06T00:38:31.000Z",
   "note": "55–(阈值-1) 分待定条目，不上墙；每天清掉7天未被点的条目。uniqueKey: news=record.url, visual=record.source。"
 }
