@@ -1,7 +1,249 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-05T08:39:00.000Z",
+  "updatedAt": "2026-12-06T00:38:31.000Z",
   "topics": [
+    {
+      "url": "https://www.global.dnp/en/news/detail/2026/12/03/",
+      "title": "AI 芯片封装越做越大，为什么底下那块「板子」要从树脂换成玻璃？大日本印刷（DNP）12 月 3 日宣布投 430 亿日元，把埼玉久喜一座原本印出版物的工厂旁的旧楼改成玻璃芯基板（TGV）量产线，2028 年开线——但它自己把量产目标定在 2030 财年",
+      "category": "半导体",
+      "source": "DNP 官方新闻稿 2026-12-03《DNP to Establish New Production Line for Mass Production of TGV Glass Core Substrates》（本轮读原文）；XenoSpectrum 2026-12-03 报道对照 DNP 2026-07 IR Day 资料的时间表变化",
+      "publishedAt": "2026-12-03",
+      "eventAt": "2026-12-03",
+      "collectedAt": "2026-12-06T00:38:31.000Z",
+      "updatedAt": "2026-12-06T00:38:31.000Z",
+      "description": "事实（DNP 官方）：DNP 将在埼玉县久喜工厂新建 TGV（玻璃通孔）玻璃芯基板量产线，2026–2028 财年投资 430 亿日元，改造现有试产线旁边的一栋旧楼，总面积约 1 万平方米，2027 年开始改造、2028 年开线；公司目标 2030 财年开始量产、2032 财年年销售 300 亿日元。\n为什么要换玻璃（DNP 原话的意思）：生成式 AI 推动芯粒（chiplet）把多颗芯片高密度装在一起，封装基板越来越大；传统有机树脂基板一变大就难保持平整和刚性——不平就做不了细线路，刚性不足会翘曲，芯片也难贴上去。玻璃芯基板用玻璃代替树脂做芯层，靠玻璃上打的贯通电极把正反面连起来。DNP 2023 年开发出这种基板，2025 年建试产线并向基板厂送样。\n反转点（XenoSpectrum 对照 IR 资料）：DNP 7 月 IR Day 已把「半导体厂开始量产」的预期从 2028 年底推迟到 2030 年，自己也说量产时间「不确定」；这次仍按 2028 年建好产线、投资还比 7 月计划的 300 亿日元多（但两者口径是否相同未确认）。久喜工厂原本以出版印刷为主。\n拍摄角度：开头直接上封面这块透明方形玻璃基板样品——「一家印书的公司，为什么在给 AI 芯片做玻璃底板？」再讲树脂基板变大后翘曲、玻璃更平更硬，以及「线建好了，客户还没定」的时间差。可与库内「玻璃上打深孔（激光+化学液）」一条串成玻璃基板系列。",
+      "caveat": "①投资额、时间表、销售目标均为 DNP 自述计划；量产取决于基板厂和芯片厂的采用决定，DNP 自己在 7 月说时间「不确定」。②「430 亿 vs 300 亿」的口径差（是否含改楼费用）DNP 未解释，来自 XenoSpectrum 分析，不能讲成「追加投资 43%」的定论。③未披露客户名称。④封面为 DNP 新闻稿配图「TGV glass core substrate sample」（官方产品样品照）。",
+      "imageUrl": "https://blog.maequeen.top/topic-portal/covers/20261206a-dnp-tgv-glass-core.jpg",
+      "previewUrl": "https://blog.maequeen.top/topic-portal/covers/20261206a-dnp-tgv-glass-core.jpg",
+      "imageAlt": "白色背景上一块透明方形玻璃基板样品，表面排布着浅红色的方块阵列图形",
+      "tags": [
+        "先进封装",
+        "玻璃基板",
+        "TGV",
+        "玻璃芯基板",
+        "DNP",
+        "封装基板",
+        "翘曲",
+        "芯粒",
+        "观众问题"
+      ],
+      "tagSource": "provided",
+      "curation": {
+        "baseScore": 95,
+        "baseBreakdown": {
+          "主线": 24,
+          "钩子": 16,
+          "画面": 13,
+          "来源": 15,
+          "时效": 10,
+          "大陆": 3,
+          "新颖": 5,
+          "dbskill": 9
+        },
+        "multiplier": 1.0924,
+        "finalScore": 100.0,
+        "threshold": 65,
+        "run": "2026-12-06-0840-shanghai"
+      },
+      "relatedLinks": [
+        "https://xenospectrum.com/en/dnp-glass-core-substrate-kuki-line/",
+        "https://www.global.dnp/en/news/detail/2025/12/1216_20177773/"
+      ]
+    },
+    {
+      "url": "https://www.trendforce.com/news/2026/12/01/breaking-photoresist-supply-squeeze-threatens-chinas-advanced-node-push-as-jsr-lead-times-reportedly-hit-4-months/",
+      "title": "同样做 14 纳米以下，为什么国内晶圆厂用掉的光刻胶会是台积电的好几倍？TrendForce 12 月 1 日援引业内消息：JSR 光刻胶交期从约 3 个月拉长到约 4 个月；原因之一是没有 EUV、只能靠多重曝光，一层图形要多涂几遍胶",
+      "category": "半导体",
+      "source": "TrendForce 2026-12-01《Photoresist Squeeze Threatens China’s Advanced-Node Push as JSR Lead Times Reportedly Hit 4 Months》（本轮读原文，援引业内人士、Korea Credit News、科创板日报、南华早报、财通证券/中国电子材料行业协会）；电子邦 12-02 中文整理稿交叉",
+      "publishedAt": "2026-12-01",
+      "eventAt": "2026-12-01",
+      "collectedAt": "2026-12-06T00:38:31.000Z",
+      "updatedAt": "2026-12-06T00:38:31.000Z",
+      "description": "事实（TrendForce 援引）：①业内人士称日系光刻胶大厂 JSR 的交期已从约 3 个月拉长到约 4 个月，2027 年可能进一步延后。②业内人士称，在 14nm 及以下节点，中国晶圆厂的光刻胶消耗量是台积电等海外同行的数倍，原因是依赖多重图形化（multiple patterning）、额外工序和更高复杂度，再叠加良率挑战。③JSR 在韩国的 EUV 金属氧化物光刻胶（MOR）工厂计划 2027 年初全面投产，但中国大陆买不到 EUV 光刻机，缓解不了对 ArF 胶的依赖。④科创板日报：JSR、东京应化、信越化学自 2026-10-01 起新订单基础价上调约 15%，高端 ArF 长约上调 16%–22%。⑤国产化率（财通证券引中国电子材料行业协会）：G/I 线超 20%，KrF 约 3%，ArF 低于 1%；外资合计约占中国市场 95%；上海新阳 2026 上半年销售同比 +27%。\n为什么是好选题：「多重曝光」是只有进过光刻区的人才讲得清的事——EUV 一次曝出来的线，用 193nm 浸没式 ArF 要拆成两三次「曝光-刻蚀」，每一次都要重新涂胶、显影、刻蚀，胶自然用得多、良率也更难。\n拍摄角度：开头「一瓶光刻胶，为什么能卡住一座晶圆厂？」→动画演示 LELE 双重曝光把一排密线拆成两遍→落到交期和国产化率。",
+      "caveat": "①「数倍消耗量」「交期 4 个月」都来自 TrendForce 援引的匿名业内人士，没有 JSR 或晶圆厂官方数据，讲解时必须说「据业内消息」。②调价数字来自科创板日报，分新订单与长约两种口径。③国产化率为券商引用协会数据，统计范围可能不同。④多重曝光的原理解释是通用工艺知识，不代表某家工厂的具体工艺。⑤封面为 TrendForce 报道配图（JSR 公司楼体标志），非光刻胶实物。",
+      "imageUrl": "https://blog.maequeen.top/topic-portal/covers/20261206a-jsr-photoresist.jpg",
+      "previewUrl": "https://blog.maequeen.top/topic-portal/covers/20261206a-jsr-photoresist.jpg",
+      "imageAlt": "蓝天下白色建筑外墙上的蓝底 JSR 标志，下方是一条蓝色横带",
+      "tags": [
+        "光刻",
+        "光刻胶",
+        "多重曝光",
+        "ArF",
+        "EUV",
+        "JSR",
+        "国产替代",
+        "中国大陆",
+        "材料",
+        "厂里一线",
+        "观众问题"
+      ],
+      "tagSource": "provided",
+      "curation": {
+        "baseScore": 94,
+        "baseBreakdown": {
+          "主线": 24,
+          "钩子": 17,
+          "画面": 8,
+          "来源": 9,
+          "时效": 10,
+          "大陆": 10,
+          "新颖": 5,
+          "dbskill": 11
+        },
+        "multiplier": 1.0924,
+        "finalScore": 100.0,
+        "threshold": 65,
+        "run": "2026-12-06-0840-shanghai"
+      },
+      "relatedLinks": [
+        "https://www.elecunion.net/photoresist-lead-time-localization-gap/",
+        "https://xenospectrum.com/en/jsr-photoresist-china-lead-times/"
+      ]
+    },
+    {
+      "url": "https://www.blocksandfiles.com/flash/2026/11/03/same-fab-different-paths-kioxia-and-sandisk-diverge-on-hbf/5307156",
+      "title": "AI 推理缺显存，为什么不干脆把便宜量大的闪存叠到 GPU 旁边？SK 海力士和闪迪在推「高带宽闪存」HBF：一叠最多 512GB、带宽约 0.4–3 TB/s——但每层 NAND 都得重新设计来打硅通孔，延迟和写入寿命仍是坎，量产预计要到 2029–2030 年",
+      "category": "半导体",
+      "source": "Blocks & Files 2026-11-03《Same fab, different paths: Kioxia and Sandisk diverge on HBF》（Chris Mellor，本轮读原文，含 OCP 规范要点）；Crypto Briefing 2026-12-02 转述 ZDNet Korea（SK 海力士与韩国 AI 芯片公司开始 PoC 测试）；DIGITIMES 2026-12-04《SK Hynix faces hurdles in bringing HBF to market》（仅读到摘要）",
+      "publishedAt": "2026-11-03",
+      "eventAt": "2026-12-04",
+      "collectedAt": "2026-12-06T00:38:31.000Z",
+      "updatedAt": "2026-12-06T00:38:31.000Z",
+      "description": "事实：①HBF 思路类似 HBM，只是把 DRAM 换成 NAND：多层 NAND 裸片用硅通孔（TSV）和微凸点竖着连到底部逻辑芯片，再并行接到 GPU。②OCP 首版公开规范（2026-08 初发布，SK 海力士与闪迪为主要贡献者）：8 层/16 层堆叠、每叠最多 512GB，带宽档位约 0.4–3.0 TB/s，用 UCIe 互连；谷歌、Tenstorrent 已加入联盟；ZDNet Korea 称最终标准 2027 年 1 月出。③Blocks & Files 解释：普通 SSD 用的 3D NAND 裸片不能直接拿来堆——要在版图里预留 TSV 禁布区、增加刻孔和填孔工序、牺牲面积，内部还要做更多并行分区才能拉高带宽。④铠侠没加入联盟，走「串珠式」串行连接方案；闪迪 10 月称首颗 HBF 存储裸片已流片、明年出样品。⑤12 月：ZDNet Korea 报 SK 海力士开始与韩国 AI 芯片公司做概念验证，业内估计量产要到 2029 或 2030 年；DIGITIMES 称 NAND 访问延迟、写入寿命、堆叠封装和与计算芯片的整合仍是商用关卡。\n拍摄角度：先抛观众问题「显存那么贵，手机里的闪存那么便宜，为什么不能拿闪存当显存？」→答案是延迟和擦写寿命→HBF 只想当「HBM 和 SSD 之间的一层」，主要放模型权重给推理读。刻 TSV 那一步可以从刻蚀工程师视角讲。",
+      "caveat": "①512GB、0.4–3 TB/s 是规范档位/目标值，不是已量产产品实测。②「2029–2030 年量产」是 ZDNet Korea 转述的业内预期，经 Crypto Briefing 二次转述，未见 SK 海力士官方表态。③DIGITIMES 12-04 原文付费，本轮只读到摘要，延迟/寿命为摘要所列关卡，无具体数字。④本条主文发表于 11-03，时效按 12 月新进展计。⑤封面为 Blocks & Files 文章配图（铠侠、闪迪标志与两位高管头像拼贴），画面弱，做视频需自绘 HBF 堆叠示意。",
+      "imageUrl": "https://blog.maequeen.top/topic-portal/covers/20261206a-hbf-kioxia-sandisk.jpg",
+      "previewUrl": "https://blog.maequeen.top/topic-portal/covers/20261206a-hbf-kioxia-sandisk.jpg",
+      "imageAlt": "玫红色背景拼贴：手指捏着一颗芯片，KIOXIA 与 SANDISK 标志，日元符号，以及两位高管半身照",
+      "tags": [
+        "存储",
+        "HBF",
+        "HBM",
+        "NAND",
+        "TSV",
+        "SK海力士",
+        "闪迪",
+        "AI推理",
+        "观众问题"
+      ],
+      "tagSource": "provided",
+      "curation": {
+        "baseScore": 69,
+        "baseBreakdown": {
+          "主线": 22,
+          "钩子": 15,
+          "画面": 3,
+          "来源": 9,
+          "时效": 7,
+          "大陆": 2,
+          "新颖": 5,
+          "dbskill": 6
+        },
+        "multiplier": 1.0924,
+        "finalScore": 75.4,
+        "threshold": 65,
+        "run": "2026-12-06-0840-shanghai"
+      },
+      "relatedLinks": [
+        "https://cryptobriefing.com/sk-hynix-hbf-proof-of-concept-ai-partners/",
+        "https://technewstube.com/digitimes/1890562/sk-hynix-faces-hurdles-bringing-hbf-to-market/"
+      ]
+    },
+    {
+      "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+      "title": "不是量子计算机，是还没发布的 AI 模型先在「保护互联网的加密」里找到了数学弱点？Anthropic 与 OpenAI 12 月 5 日罕见发联合声明：弱点一直藏在底层数学里、不影响后量子标准、暂无现实威胁——但两家把自家系统换后量子加密的期限从「几年后」提前到 2027 年上半年",
+      "category": "AI",
+      "source": "Anthropic 官网 2026-12-05《Joint statement from Anthropic and OpenAI on recent advances in cryptography》（本轮读原文；@AnthropicAI 帖约 1.85 万赞、580 万曝光）；VentureBeat 2026-12-02 对 NSA 12-02 公告与密码学界反应的报道（本轮读原文）",
+      "publishedAt": "2026-12-05",
+      "eventAt": "2026-12-05",
+      "collectedAt": "2026-12-06T00:38:31.000Z",
+      "updatedAt": "2026-12-06T00:38:31.000Z",
+      "description": "事实（联合声明原文）：近几个月，Anthropic 和 OpenAI 的研究人员在测试未发布模型时，各自发现了「保护互联网的部分密码学」中的弱点；弱点在底层数学里、一直存在；不影响 NIST 的后量子标准，也不是对公众的直接威胁。两家已报告美国政府，政府 12 月 2 日的公告提到了这些发现；声明称这些弱点与 Anthropic 近期的格密码论文无关。两家把自身系统迁移到后量子密码的时间从数年后提前到 2027 年上半年，关键系统更早；不公布方法和具体发现时间，并收紧了最强模型的访问与防护。\n背景（VentureBeat）：NSA 12-02 发布七页建议，要求国家安全系统「立即」加快转向后量子密码，列出六步（先盘点所有 TLS/SSH/PKI/代码签名等用到的算法，再升 TLS 1.3、换证书……）；CISA 等同日称「不构成即时、广泛的威胁」。密码工程师 Filippo Valsorda 从 NSA 只保留 P-384/P-521 椭圆曲线推断 P-256、X25519 等 256 位曲线「可能已被攻破或比想象中弱」——NSA 未证实。\n拍摄角度：观众本来就会问「我的网银、微信支付还安全吗？」→ 先讲公钥加密靠的是「某道数学题很难」，后量子密码换了一类数学题→ 这次是 AI 先动了旧数学题→ 普通人能做的就是及时更新系统和 App。",
+      "caveat": "①声明没有说明是哪种算法、用了什么方法、何时发现；任何「某某算法被破解」的说法都只是推测（如 Valsorda 的推断），不能当事实讲。②官方口径是「不构成直接威胁」，避免制造恐慌。③涉及美国政府与 NSA，视频只讲技术与普通人怎么做，不做立场评论。④封面为 Anthropic 官网 og 图（纯文字标志），画面弱，需自制「锁/数学题」动画。",
+      "imageUrl": "https://blog.maequeen.top/topic-portal/covers/20261206a-anthropic-openai-crypto.jpg",
+      "previewUrl": "https://blog.maequeen.top/topic-portal/covers/20261206a-anthropic-openai-crypto.jpg",
+      "imageAlt": "米白底上黑色 ANTHROPIC 文字标志（Anthropic 新闻页分享图）",
+      "tags": [
+        "AI安全",
+        "密码学",
+        "后量子密码",
+        "Anthropic",
+        "OpenAI",
+        "NSA",
+        "网络安全",
+        "观众问题"
+      ],
+      "tagSource": "provided",
+      "curation": {
+        "baseScore": 81,
+        "baseBreakdown": {
+          "主线": 18,
+          "钩子": 18,
+          "画面": 4,
+          "来源": 15,
+          "时效": 10,
+          "大陆": 5,
+          "新颖": 5,
+          "dbskill": 6
+        },
+        "multiplier": 1.0566,
+        "finalScore": 85.6,
+        "threshold": 65,
+        "run": "2026-12-06-0840-shanghai"
+      },
+      "relatedLinks": [
+        "https://venturebeat.com/security/nsa-cites-ai-discoveries-in-encryption-warning-as-a-cryptographer-says-the-threat-may-not-require-quantum-computers",
+        "https://x.com/AnthropicAI/status/2129264898932899987",
+        "https://x.com/dotey/status/2129365734069329958"
+      ]
+    },
+    {
+      "url": "https://felixrieseberg.com/the-slop-machine-is-a-great-editor/",
+      "title": "AI 写的文章总有股「电梯音乐」味，为什么 Anthropic 的工程经理反而说它是一流编辑？Felix Rieseberg（负责 Claude.ai、Claude Code 桌面版工程）公开自己的写作流程和 3 段提示词：先让 AI 逼问你到底想说什么、出几套结构，初稿一定自己写，再开一个新窗口让 AI 当第一次读的编辑挑刺",
+      "category": "AI",
+      "source": "Felix Rieseberg 个人博客 2026-12-04《The slop machine is a great editor》（本轮读原文）；作者 X 帖 2026-12-04（约 1,622 赞、1,792 收藏、17.6 万曝光）；@dotey 中文转述 2026-12-05（约 588 赞、959 收藏）",
+      "publishedAt": "2026-12-04",
+      "eventAt": "2026-12-04",
+      "collectedAt": "2026-12-06T00:38:31.000Z",
+      "updatedAt": "2026-12-06T00:38:31.000Z",
+      "description": "为什么 AI 写作不如写代码（作者解释）：代码和数学能自动验证对错，好段落没有「测试集」，只能靠人打分；而大规模打分时，人更容易给熟悉、顺耳的文字高分，且是逐条打分，同一句客套话单看没毛病、看多了就成了套话。\n五步做法（原文）：①先想清楚要说什么：把零散想法口述给 AI，让它复述、补盲区、像挑剔读者一样反驳，并钉死「写给谁、读完要他做什么」，这一步对质量影响最大，且「先别替我写正文」。②让 AI 用倒金字塔/讲故事/问题-解法等不同思路出三四套大纲（作者自己先写一版大纲再问，免得被带偏）。③自己写一版「扔掉的」初稿（前《纽约客》撰稿人 Adam Davidson 的办法：标题写成「去你的，某某编辑」），不要外包给 AI。④新开一个没参与写作的会话，让 AI 当第一次读的读者：哪里看迷糊、你觉得我在主张什么、会跳过哪段；按斯蒂芬·金「二稿=初稿减 10%」标出所有含糊词、「非常」和只预告下一句的废话；拗口句子只要「给我五个更顺的版本」。⑤玩语言。越重要的文章越少让 AI 替写句子。\n⭐附做法：原文给出 3 段可直接复制的提示词（理清思路 / 结构方案 / 读者式审稿）。对本号的用处：可直接套进脚本流程——口述选题→AI 逼问「观众看完要做什么」→自己写稿→新窗口审稿删 10%。",
+      "caveat": "①这是作者个人经验，不是 Anthropic 官方指南，作者说明建议与模型无关。②「人类打分偏爱顺耳文字」作者称有多项研究支持，但文中未给具体论文。③封面为博客文章配图：卡尔·施皮茨韦格油画《穷诗人》（1839，公有领域作品）的截图。",
+      "imageUrl": "https://blog.maequeen.top/topic-portal/covers/20261206a-felix-slop-editor.jpg",
+      "previewUrl": "https://blog.maequeen.top/topic-portal/covers/20261206a-felix-slop-editor.jpg",
+      "imageAlt": "油画《穷诗人》：阁楼里一位戴睡帽的诗人躺在床垫上看书，头顶撑着一把旧伞，旁边是炉子和书堆",
+      "tags": [
+        "AI用法与协作",
+        "AI写作",
+        "提示词",
+        "Claude",
+        "写作流程",
+        "编辑",
+        "Anthropic",
+        "案例+做法"
+      ],
+      "tagSource": "provided",
+      "curation": {
+        "baseScore": 81,
+        "baseBreakdown": {
+          "主线": 15,
+          "钩子": 12,
+          "画面": 4,
+          "来源": 15,
+          "时效": 10,
+          "大陆": 5,
+          "新颖": 5,
+          "案例做法": 10,
+          "dbskill": 5
+        },
+        "multiplier": 1.0566,
+        "finalScore": 85.6,
+        "threshold": 65,
+        "run": "2026-12-06-0840-shanghai"
+      },
+      "relatedLinks": [
+        "https://x.com/felixrieseberg/status/2128930123604959707",
+        "https://x.com/dotey/status/2129078824780378514"
+      ]
+    },
     {
       "url": "https://www.shanghaitech.edu.cn/2026/1203/c1001a1130495/page.htm",
       "title": "屏下超声指纹：声音穿过好几层屏幕，怎么认出指纹？",
