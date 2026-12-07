@@ -1,7 +1,254 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-06T08:36:02.000Z",
+  "updatedAt": "2026-12-07T00:42:24.000Z",
   "topics": [
+    {
+      "url": "https://www.ctee.com.tw/news/20261206700074-439901",
+      "title": "国产 HBM 良率才 40%，为什么摩根士丹利反而说「比预期好」？工商时报 12 月 6 日援引大摩报告：长鑫存储 11 月开始量产 HBM3E，初期良率约 40%，高于此前外界估计的 20%–30%，目标 2027 年二季度提到 50%–70%——而三星、SK 海力士 2024 年刚量产时据报道只有 10%–20%",
+      "category": "半导体",
+      "source": "工商时报 2026-12-06《長鑫HBM3E量產 良率40％》（苏崇恺，援引摩根士丹利最新报告与快科技，本轮读原文摘要）；快科技 12-05（凤凰网转载，本轮读全文）；路透 2026-10-28 独家（20%–30% 良率、两版设计）经 TechPowerUp/工商时报转述；@dnystedt 12-06 帖（约 120 赞、7.3 万曝光）",
+      "publishedAt": "2026-12-06",
+      "eventAt": "2026-12-06",
+      "collectedAt": "2026-12-07T00:42:24.000Z",
+      "updatedAt": "2026-12-07T00:42:24.000Z",
+      "description": "事实（工商时报/快科技转述摩根士丹利报告）：①长鑫存储（CXMT）2026 年 11 月开始量产 HBM3E，初期良率约 40%，高于市场此前预期的 20%–30%。②业界普遍认为三星、SK 海力士目前 HBM3E 良率约 70%、最高近 80%，但两家 2024 年量产初期据报道只有 10%–20%。③长鑫目标 2027 年第二季度良率提升到 50%–70% 并扩产。④路透 10 月报道：长鑫已向多家国内 AI 芯片设计公司送样，为提良率提供「标准版 + 改良版」两种设计，测试性能更接近 SK 海力士上一代 HBM3。\n为什么是好选题（厂里视角）：观众会问「国产 HBM 到底行不行」，答案的关键词是「良率」——HBM 是 8 层、12 层 DRAM 芯片用硅通孔（TSV）叠起来的，任何一层、任何一个通孔坏了，整叠都报废，所以叠得越高，良率是「连乘」往下掉的；这也是为什么前道做得出 DRAM、不等于 HBM 良率就高。\n拍摄角度：0 秒上画面「一叠 12 层的芯片，坏一层就全扔」→ 用 0.95 的 12 次方动画讲良率连乘 → 落到 40% 和 70% 的差距意味着每颗好芯片成本差多少（只讲原理，不报未公开的价格）→ 结尾「韩国厂当年也是从 10% 起步」。",
+      "caveat": "①40% 良率、2027Q2 目标均来自摩根士丹利报告的媒体转述，长鑫未公开任何良率数据；20%–30%、三星/海力士 70%–80% 均为业界估计或匿名消息，讲解时必须说「据券商报告/据报道」。②「三星海力士初期 10%–20%」同样是旧报道说法，不是官方数据。③性能接近 HBM3 来自路透匿名信源。④良率连乘的 0.95^12 是讲原理的示意数字，不是任何厂的真实数据。⑤涉及出口管制背景，只讲技术与良率，不做立场评论。⑥封面为工商时报配图（中新社摄长鑫存储厂区门口标识）。",
+      "imageUrl": "https://blog.maequeen.top/topic-portal/covers/20261207a-cxmt-hbm3e-yield.jpg",
+      "previewUrl": "https://blog.maequeen.top/topic-portal/covers/20261207a-cxmt-hbm3e-yield.jpg",
+      "imageAlt": "厂区门口草坪上的灰色石墙，蓝色字样「cxmt 长鑫存储」，背后是玻璃幕墙厂房，左侧一棵黄叶小树",
+      "tags": [
+        "HBM",
+        "良率",
+        "长鑫存储",
+        "国产替代",
+        "中国大陆",
+        "存储/内存",
+        "硅通孔",
+        "TSV",
+        "厂里一线",
+        "观众问题"
+      ],
+      "tagSource": "provided",
+      "curation": {
+        "baseScore": 97,
+        "baseBreakdown": {
+          "主线": 24,
+          "钩子": 18,
+          "画面": 10,
+          "来源": 9,
+          "时效": 10,
+          "大陆": 10,
+          "新颖": 5,
+          "dbskill": 11
+        },
+        "multiplier": 1.0924,
+        "finalScore": 100.0,
+        "threshold": 65,
+        "run": "2026-12-07-0840-shanghai"
+      },
+      "relatedLinks": [
+        "https://tech.ifeng.com/c/8yblBGclFoC",
+        "https://techpowerup.com/354226/cxmt-to-start-hbm3e-mass-production-by-the-end-of-2026",
+        "https://x.com/dnystedt/status/2129389432948302256"
+      ]
+    },
+    {
+      "url": "https://www.patents-review.com/a/20260324461-semiconductor-package-combination-packaging-technologies.html",
+      "title": "台积电的 CoWoS 和英特尔的 EMIB 是对手，为什么联发科要把两家的「硅桥」塞进同一颗芯片？联发科美国专利申请 US 2026/0324461：算力芯片放在 CoWoS-L 中介层上互连，HBM 挪到下面的有机基板、靠埋在基板里的 EMIB 硅桥接进来——专利原文说，单一厂商的封装方案撞上了「光罩尺寸极限和成本」",
+      "category": "半导体",
+      "source": "美国专利申请 US 2026/0324461 A1（联发科，2026-04-06 递交、2026-10-15 公开，临时申请可追溯到 2025-04-14；本轮读摘要与权利要求全文，经 patents-review 镜像）；工商时报 2026-12-07《先進封裝布局風向變了！聯發科黑科技通吃台積CoWoS、英特爾EMIB》（本轮读原文）；@imnotharsh 11-29 拆解帖（68 赞、40 收藏，附专利图）",
+      "publishedAt": "2026-12-07",
+      "eventAt": "2026-12-07",
+      "collectedAt": "2026-12-07T00:42:24.000Z",
+      "updatedAt": "2026-12-07T00:42:24.000Z",
+      "description": "事实（专利原文）：封装由「封装基板 + 中介层 + 两类芯片」组成——基板里埋第一种封装技术的嵌入式互连（权利要求 2 点名 Co-EMIB），中介层里埋第二种（权利要求 3 点名 CoWoS-L）；装在基板上的芯片（如 HBM）通过基板里的硅桥连到中介层，装在中介层上的多颗芯片之间用中介层里的硅桥互连。背景段原话：芯片组合变大后，单一厂商的先进封装方案面临物理光罩极限和成本限制。图 2 把 12 颗 HBM 全放到基板上，让中介层只放 4 颗算力芯片；图 4/5 则在中介层和基板上都放 HBM，前后两排。\n报道补充（工商时报，供应链说法）：EMIB 可省去部分晶圆级组装、降成本、易做大，但对载板精度、翘曲控制和接合良率要求更高；谷歌据报也请台积电开发「类 EMIB」，传与景硕合作，2028–2029 年可能出现。\n为什么好讲：硅中介层贵且受光罩尺寸限制，硅桥只在两颗芯片「挨着的地方」放一小块硅——两家方案本质都是「小硅桥 + 有机/RDL 布线」，区别是桥放在中介层里还是基板里。\n拍摄角度：0 秒上专利图——一圈 HBM 围着 4 颗算力芯片→「为什么不全放在一块硅上？」→光罩一次只能曝光约 26×33 毫米→两种硅桥各管一段。可与库内「微软用 EMIB」「英特尔 9 倍光罩」「长电 5.5 倍光罩」串成「AI 芯片怎么拼大」系列。",
+      "caveat": "①专利申请不等于产品：专利里没有出现英特尔、谷歌或 TPU，「为谷歌 TPU 准备」只是媒体与分析者推测。②「Co-EMIB」在专利中定义与英特尔 2019 年的同名技术不同，不能讲成英特尔官方合作。③谷歌找台积电做类 EMIB、与景硕合作均为供应链传闻，未经证实。④封面为专利公开文本中的图 2、图 4（美国专利商标局公开图，经 @imnotharsh 帖转载）。",
+      "imageUrl": "https://blog.maequeen.top/topic-portal/covers/20261207a-mediatek-cowos-emib-patent.jpg",
+      "previewUrl": "https://blog.maequeen.top/topic-portal/covers/20261207a-mediatek-cowos-emib-patent.jpg",
+      "imageAlt": "两张黑白专利线稿：FIG. 2 中四块 Compute Die 位于中间，左右两列各 6 个 HBM 方块，上下有 IO Chiplet；FIG. 4 中间两块 Compute Die，两侧各两列 HBM",
+      "tags": [
+        "先进封装",
+        "CoWoS",
+        "EMIB",
+        "硅桥",
+        "中介层",
+        "光罩尺寸",
+        "联发科",
+        "台积电",
+        "英特尔",
+        "专利"
+      ],
+      "tagSource": "provided",
+      "curation": {
+        "baseScore": 89,
+        "baseBreakdown": {
+          "主线": 24,
+          "钩子": 16,
+          "画面": 13,
+          "来源": 13,
+          "时效": 9,
+          "大陆": 3,
+          "新颖": 3,
+          "dbskill": 8
+        },
+        "multiplier": 1.0924,
+        "finalScore": 97.2,
+        "threshold": 65,
+        "run": "2026-12-07-0840-shanghai"
+      },
+      "relatedLinks": [
+        "https://www.ctee.com.tw/news/20261207700055-439901",
+        "https://x.com/imnotharsh/status/2127061063766032754",
+        "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/20260324461"
+      ]
+    },
+    {
+      "url": "https://ir.veeco.com/news-and-events/news-details/2026/Veeco-Ships-First-Laser-Spike-Annealing-LSA-System-to-3D-NAND-Customer/default.aspx",
+      "title": "退火明明是要把晶圆加热到高温，为什么 3D NAND 厂只敢「烤」几毫秒？Veeco 12 月 1 日宣布首台激光尖峰退火（LSA）设备交付 3D NAND 客户：一道激光扫过去，表面瞬间高温、整片晶圆来不及热透——层数越叠越高，下面已经做好的结构最怕被「反复加热」",
+      "category": "半导体",
+      "source": "Veeco 官方新闻稿 2026-12-01《Veeco Ships First Laser Spike Annealing (LSA) System to 3D NAND Customer》（GlobeNewswire，本轮读原文）；Veeco LSA201 产品页（本轮读取，封面来源）",
+      "publishedAt": "2026-12-01",
+      "eventAt": "2026-12-01",
+      "collectedAt": "2026-12-07T00:42:24.000Z",
+      "updatedAt": "2026-12-07T00:42:24.000Z",
+      "description": "事实（Veeco 官方）：Veeco 向一家 3D NAND 客户交付首台激光尖峰退火（Laser Spike Annealing，LSA）系统。LSA 能在毫秒时间尺度上完成高温退火，从而把「热预算」（thermal budget，晶圆在高温下累计待的时间与温度）压到最低；平台提供闭环工艺控制，面向先进节点和立体堆叠存储结构。Veeco 高管称：3D NAND 层数继续增加、结构更复杂，控制热暴露越来越关键。Veeco 还称 LSA 已被所有主要先进逻辑代工厂和两家主要 DRAM 厂采用或在评估中。新闻稿引 TechInsights 预测：2027 年全球 NAND 市场将超过 5000 亿美元。\n为什么是好选题（厂里视角）：退火是厂里天天做、外面几乎没人讲的工序——离子注入把杂质「打」进硅里之后，晶格被撞乱，要加热让原子归位、杂质「上岗」；但热了太久，杂质会到处扩散、已做好的金属和薄膜也会受损。炉管退火是整批慢慢烤，快速热退火是秒级，激光尖峰退火是毫秒级——越往后，越像「只烫表面、不伤里面」。\n拍摄角度：0 秒上这台带两个橙色晶圆盒的设备→「为什么不放进烤箱烤？」→动画：一道线状激光扫过晶圆、表面变红又立刻变黑→对比炉管/RTP/LSA 三个时间尺度→落到 3D NAND 层数越来越多、热预算越来越紧。可与库内离子注入那一期串联。",
+      "caveat": "①新闻稿未披露客户名称、所用机型、具体温度与毫秒数，也未说明在 3D NAND 哪一步工序使用；视频里的温度、时间只能讲业内通用量级并标「示意」。②「所有主要代工厂与两家 DRAM 厂采用或评估」为 Veeco 自述。③5000 亿美元 NAND 市场是 TechInsights 预测，口径未说明。④封面为 Veeco 官网 LSA201 产品图（同系列另一型号），不代表本次出货机型。",
+      "imageUrl": "https://blog.maequeen.top/topic-portal/covers/20261207a-veeco-lsa-3d-nand.jpg",
+      "previewUrl": "https://blog.maequeen.top/topic-portal/covers/20261207a-veeco-lsa-3d-nand.jpg",
+      "imageAlt": "白底上一台米灰色半导体设备，正面印有 Veeco 和 LSA201 字样，左下方两个橙色透明晶圆盒，右侧挂着两块显示屏和键盘",
+      "tags": [
+        "退火",
+        "激光退火",
+        "热预算",
+        "3D NAND",
+        "存储/内存",
+        "Veeco",
+        "芯片制造",
+        "厂里一线",
+        "设备"
+      ],
+      "tagSource": "provided",
+      "curation": {
+        "baseScore": 91,
+        "baseBreakdown": {
+          "主线": 24,
+          "钩子": 14,
+          "画面": 12,
+          "来源": 15,
+          "时效": 10,
+          "大陆": 3,
+          "新颖": 5,
+          "dbskill": 8
+        },
+        "multiplier": 1.0743,
+        "finalScore": 97.8,
+        "threshold": 65,
+        "run": "2026-12-07-0840-shanghai"
+      },
+      "relatedLinks": [
+        "https://www.veeco.com/products/lsa-201/",
+        "https://siliconsemiconductor.net/article/126011/Veeco_ships_first_laser_annealing_system_to_3D_NAND_customer"
+      ]
+    },
+    {
+      "url": "https://www.hitachi-hightech.com/global/en/news/nr20261203.html",
+      "title": "光刻出来的线条，边缘为什么总是「毛毛糙糙」的？到了 High-NA EUV，这种随机毛刺（LER/LWR）成了良率杀手——可电子显微镜拍照本身就有噪点，量出来的「毛」有一部分是相机加的。日立高新 12 月 3 日宣布与 Fractilia 合作：在 CD-SEM 上把「先去噪、再量毛刺」做成自动流程",
+      "category": "半导体",
+      "source": "日立高新官方新闻稿 2026-12-03《Hitachi High-Tech and Fractilia begin collaboration, aiming to automate the high-precision measurements for cutting-edge semiconductor manufacturing》（本轮读英文原文）；日立日文新闻稿 PDF；MONOist、マイナビ TECH+ 12-04 报道（交叉核对）",
+      "publishedAt": "2026-12-03",
+      "eventAt": "2026-12-03",
+      "collectedAt": "2026-12-07T00:42:24.000Z",
+      "updatedAt": "2026-12-07T00:42:24.000Z",
+      "description": "事实（日立高新官方）：日立高新把自家 CD-SEM（关键尺寸扫描电镜，用来量晶圆上线宽、孔径）和 Fractilia 的测量软件结合，开始验证自动量化「随机性缺陷」（stochastics）——即曝光和化学反应中随机产生的图形偏差。新闻稿解释：线边缘粗糙度（LER，线边像波浪）、线宽粗糙度（LWR，线宽忽宽忽窄）、局部 CD 均匀性（LCDU，图形之间不一致）都要靠 CD-SEM 来量，而关键是把 SEM 图像里的噪声分离出去，才能准确定量。过去从拍图、测量到人工分析要好几步，客户希望从拍图到出结果一条龙自动化；后续 PoC 将评估自动拍图后得到的 LER/LWR/LCDU。官方称以往随机误差相对其他误差来源影响较小，但在先进节点与 High-NA EUV 下必须重视。\n为什么是好选题（厂里视角）：观众以为光刻「印」出来的线是笔直的，其实放大到纳米级，EUV 光子数量少、光刻胶分子反应随机，线边像被狗啃过；更反直觉的是，量它的电镜也有「拍照噪点」，不去噪就会把噪声当成毛刺，工艺工程师可能白白调机。\n拍摄角度：0 秒放大一条线到边缘像锯齿→「这是光刻机的错，还是相机的错？」→动画：同一条线叠加不同噪声→去噪后剩下的才是真毛刺→落到 High-NA 时代每一纳米都算良率。",
+      "caveat": "①这是合作验证（PoC）的启动公告，没有公布测量数据或精度指标，也没有客户名称。②去噪、自动化的具体算法未公开，不要讲成「AI 去噪」。③EUV 光子少、光刻胶随机反应导致粗糙度是通用工艺知识，非新闻稿原话。④封面为マイナビ TECH+ 报道配图（晶圆与机械臂的示意渲染图，非 CD-SEM 实拍），画面需自制 SEM 风格线条动画。",
+      "imageUrl": "https://blog.maequeen.top/topic-portal/covers/20261207a-hitachi-fractilia-stochastics.jpg",
+      "previewUrl": "https://blog.maequeen.top/topic-portal/covers/20261207a-hitachi-fractilia-stochastics.jpg",
+      "imageAlt": "明亮的白色无尘设备内，两片泛着彩虹光泽的晶圆放在圆形载台上，右侧有白色机械臂（示意渲染图）",
+      "tags": [
+        "光刻",
+        "量测",
+        "CD-SEM",
+        "线边缘粗糙度",
+        "随机缺陷",
+        "High-NA",
+        "EUV",
+        "良率",
+        "日立高新",
+        "厂里一线",
+        "观众问题"
+      ],
+      "tagSource": "provided",
+      "curation": {
+        "baseScore": 91,
+        "baseBreakdown": {
+          "主线": 25,
+          "钩子": 16,
+          "画面": 8,
+          "来源": 15,
+          "时效": 10,
+          "大陆": 3,
+          "新颖": 5,
+          "dbskill": 9
+        },
+        "multiplier": 1.0924,
+        "finalScore": 99.4,
+        "threshold": 65,
+        "run": "2026-12-07-0840-shanghai"
+      },
+      "relatedLinks": [
+        "https://www.hitachi.com/content/dam/hitachi/global/ja_jp/press/files/2026/12/1203.pdf",
+        "https://monoist.itmedia.co.jp/mn/articles/2612/04/news067.html",
+        "https://news.mynavi.jp/techplus/article/20261204-5481116/"
+      ]
+    },
+    {
+      "url": "https://x.com/SemiAnalysis_/status/2129380384475349205",
+      "title": "同一个 AI 模型，为什么账单里八成花在「没命中缓存」上？SemiAnalysis 12 月 6 日测算：Gemini 4 Neon 刚上线那周，缓存未命中约占运行成本的 80%；谷歌修了 Antigravity 里的缓存之后降到约 40%，每 10 亿输入 token 的成本从 1129 美元降到 445 美元——但走 API 的用户还没享受到",
+      "category": "AI",
+      "source": "SemiAnalysis 官方 X 帖串 2026-12-06（4 条，主帖约 1500 赞、18 万曝光，附两张成本图；本轮经 X 工具读取全文与图表）",
+      "publishedAt": "2026-12-06",
+      "eventAt": "2026-12-06",
+      "collectedAt": "2026-12-07T00:42:24.000Z",
+      "updatedAt": "2026-12-07T00:42:24.000Z",
+      "description": "事实（SemiAnalysis 帖串与图表）：①按 Neon 官方标价——输入每百万 token 3 美元、命中缓存的输入 0.15 美元、输出 15 美元——测算「10 亿输入 + 830 万输出」的智能体工作量：上线周缓存命中率约 70%，总成本 1129 美元，其中未命中部分 900 美元（约 80%）；现在命中率约 94%，总成本 445 美元，未命中部分 180 美元（约 40%）。②谷歌称 11 月 20 日、25 日两次把 Antigravity 中 Neon 的缓存命中率分别提高约 4 个、4.5 个百分点，加上 harness 改动，订阅用户同样额度能多做近 75% 的工作。③即便缓存完美，也只能再省 171 美元。④修复只在 Antigravity，不在 API：SemiAnalysis 通过 API 跑的测试命中率 11 月 20–27 日一直在 86%–89%，API 客户仍在为未命中付费。\n为什么好讲：智能体每一步都要把之前的对话、代码「重读一遍」，重复的部分能从缓存里读，便宜 20 倍；命中率差几个百分点，账单就差一倍——这就是「KV 缓存」在钱上的样子。\n拍摄角度：0 秒上这张红色大柱子变矮的对比图→「同一个模型，为什么上周贵一倍？」→比喻：考试时翻已经做过的笔记 vs 重新推导→落到普通用户：长对话、不乱改开头的提示词，就是在帮自己省钱。",
+      "caveat": "①成本是 SemiAnalysis 按标价和其测算的命中率算出的示例账单，不是谷歌公布的真实成本；70%、94% 命中率为早期用户测量加谷歌自述提升。②「多做 75% 工作」为谷歌说法经 SemiAnalysis 转述。③命中率与价格只适用于 Gemini 4 Neon 和这一工作量组合，不能推广到所有模型。④封面为 SemiAnalysis 帖内成本图（视频末帧）。",
+      "imageUrl": "https://blog.maequeen.top/topic-portal/covers/20261207a-semianalysis-neon-cache.jpg",
+      "previewUrl": "https://blog.maequeen.top/topic-portal/covers/20261207a-semianalysis-neon-cache.jpg",
+      "imageAlt": "深色背景柱状图「What Gemini 4 Neon Costs to Run」：左侧上线周 1129 美元，红色未命中部分 900 美元占 80%；右侧现在 445 美元，红色部分 180 美元占 40%",
+      "tags": [
+        "AI成本",
+        "KV缓存",
+        "缓存命中率",
+        "智能体",
+        "Gemini",
+        "SemiAnalysis",
+        "token",
+        "观众问题"
+      ],
+      "tagSource": "provided",
+      "curation": {
+        "baseScore": 86,
+        "baseBreakdown": {
+          "主线": 20,
+          "钩子": 17,
+          "画面": 14,
+          "来源": 10,
+          "时效": 10,
+          "大陆": 4,
+          "新颖": 4,
+          "dbskill": 7
+        },
+        "multiplier": 1.0566,
+        "finalScore": 90.9,
+        "threshold": 65,
+        "run": "2026-12-07-0840-shanghai"
+      },
+      "relatedLinks": [
+        "https://x.com/SemiAnalysis_/status/2129380385507221700",
+        "https://x.com/SemiAnalysis_/status/2129380386383818876",
+        "https://x.com/SemiAnalysis_/status/2129380387847557477"
+      ]
+    },
     {
       "url": "https://www.fujifilm.com/jp/en/news/hq/14262",
       "title": "AI 芯片封装做大了，为什么绝缘层要从「涂上去」改成「贴上去」？",
@@ -10,7 +257,7 @@
       "publishedAt": "2026-12-03",
       "eventAt": "2026-12-03",
       "collectedAt": "2026-12-06T08:36:02.000Z",
-      "updatedAt": "2026-12-06T08:36:02.000Z",
+      "updatedAt": "2026-12-07T00:42:24.000Z",
       "description": "重布线层不光有铜线，也需要绝缘层把不同层隔开，再在指定位置开小孔接通。面积做大时，富士胶片提出先把感光聚酰亚胺做成厚度均匀的膜，再层压到基板上，以改善大面积厚度和平整度。可并排画液态涂布与预成型薄膜层压，最后放大看 10 微米厚绝缘膜里直径 7 微米的通孔。",
       "caveat": "10 微米厚、7 微米孔径，以及 1/1 微米线宽／线距的绝缘可靠性，都是富士胶片公布的内部验证结果；已开始制造评价用样品，不等于客户认证或量产，也不是说液态涂布都要被替换。",
       "tags": [
@@ -20,7 +267,10 @@
         "绝缘膜",
         "通孔"
       ],
-      "tagSource": "provided"
+      "tagSource": "provided",
+      "imageUrl": "https://blog.maequeen.top/topic-portal/covers/20261207a-fujifilm-film-psp.jpg",
+      "previewUrl": "https://blog.maequeen.top/topic-portal/covers/20261207a-fujifilm-film-psp.jpg",
+      "imageAlt": "白底上红黑色 FUJIFILM 标志与「Value from Innovation」字样（富士胶片官网分享图）"
     },
     {
       "url": "https://www.global.dnp/en/news/detail/2026/12/03/",
