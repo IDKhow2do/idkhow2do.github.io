@@ -1,7 +1,249 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-07T12:38:55.356Z",
+  "updatedAt": "2026-12-08T00:44:14.000Z",
   "topics": [
+    {
+      "url": "https://www.nedo.go.jp/news/press/AA5_101984.html",
+      "title": "芯片封装里「每 100 个焊点坏 15 个」，为什么日本 14 家公司反而当成果发布？NEDO 与力森诺科（Resonac）12 月 7 日公布 JOINT2 联盟成果：10 微米间距的微凸点接合，连接不良率从 59% 降到 15%；300 毫米晶圆上做出线宽线距 1/1 微米的布线，60 处测量零短路；140 毫米见方的大封装基板扛过 1000 次 -55～125℃ 冷热循环",
+      "category": "半导体",
+      "source": "NEDO 与株式会社レゾナック联合新闻稿 2026-12-07《高密度化・大型化に対応する先端半導体パッケージの一体開発・評価を実現しました》（本轮读取全文与 4 张配图）；MONOist 12-07 报道（Yahoo! 新闻转载）；参考：太阳控股 × imec 12-04 在新加坡 EPTC 报告 12 英寸晶圆 500 纳米 RDL（TNGlobal 12-07 转述）",
+      "publishedAt": "2026-12-07",
+      "eventAt": "2026-12-07",
+      "collectedAt": "2026-12-08T00:44:14.000Z",
+      "updatedAt": "2026-12-08T00:44:14.000Z",
+      "description": "事实（NEDO/力森诺科新闻稿）：①JOINT2 是力森诺科牵头、日本国内 14 家材料/设备/基板厂（味之素、DNP、迪思科、荏原、TOK、新光电气、松下 Connect、雅马哈机器人等）组成的联盟，属于 NEDO「后 5G」项目。②微凸点：基板两面做 CMP 抛光，把芯片搭载区的厚度起伏压到平均 2.7 微米（要求 ≤10 微米）；再优化贴装条件与凸点结构，10 微米间距接合的连接不良率从 59% 降到 15%；同时优化底部填充胶，让它能钻进更窄的缝。③布线：在 300 毫米晶圆的重布线有机中介层上，用半加成法（SAP）做出 L/S=1/1 微米的铜线，测 60 处无开路/短路，冷热循环后电阻只变约 3%；芯片埋入式中介层做到 5/5 微米、36 处不良率 2.8%。④大基板：140 毫米见方基板搭中介层，-55℃～125℃ 循环 1000 次后，液态封装料（LCM）方案连接不良率 0%、CUF+EMC 方案 13%，都达到 ≤20% 的目标；尺寸已超出 JEDEC 标准托盘。⑤成果交给有 28 家国内外企业参加的下一期「JOINT3」（做更大的面板级有机中介层），试作样品 12 月 9 日起在 SEMICON Japan 首次展出。\n为什么是好选题（厂里视角）：观众以为芯片坏在晶体管，其实先进封装最怕的是「接不上」——凸点越小，基板差几微米就悬空；基板越大，冷热一胀一缩就翘。15% 的不良率说明 10 微米间距还在研发阶段，量产要的是百万分之几。\n拍摄角度：0 秒上这张 SEM 截面图「这一排小柱子，每个只有头发的十分之一粗」→ 用「桌面不平、积木搭不稳」比喻厚度起伏 2.7 微米 → 冷热循环动画：大基板像饼干一样翘 → 结尾点出为什么日本要 14 家公司「一起」做（材料、设备、基板分开调总是互相拖后腿）。",
+      "caveat": "①15%、0%、13% 等数字均为 NEDO/力森诺科自报的研发试作结果，样本量有限（如布线只测了 60 处），不是量产良率；②「量产要求百万分之几」是行业一般说法，讲解时作背景而非引用本稿；③JOINT2 成员名单按新闻稿配图标志列举；④太阳控股×imec 500 纳米 RDL 为另一项研究（12-04 发布），只作对照背景；⑤封面为新闻稿图 2：10 微米间距微凸点接合截面 SEM 图（版权归 NEDO/力森诺科，外链引用）。",
+      "imageUrl": "https://blog.maequeen.top/topic-portal/covers/20261208a-nedo-joint2-bump.jpg",
+      "previewUrl": "https://blog.maequeen.top/topic-portal/covers/20261208a-nedo-joint2-bump.jpg",
+      "imageAlt": "灰色扫描电镜截面图：上下两层基板之间一排浅色方柱状微凸点，柱间为黑色缝隙，右下角比例尺 20.0 微米，左下角标注 TM4000 15kV",
+      "tags": [
+        "先进封装",
+        "微凸点",
+        "重布线层",
+        "中介层",
+        "CMP",
+        "底部填充",
+        "可靠性",
+        "冷热循环",
+        "日本",
+        "厂里一线",
+        "观众问题"
+      ],
+      "tagSource": "provided",
+      "curation": {
+        "baseScore": 93,
+        "baseBreakdown": {
+          "主线": 24,
+          "钩子": 16,
+          "画面": 14,
+          "来源": 15,
+          "时效": 10,
+          "大陆": 3,
+          "新颖": 4,
+          "dbskill": 7
+        },
+        "multiplier": 1.0924,
+        "finalScore": 100.0,
+        "threshold": 65,
+        "run": "2026-12-08-0840-shanghai"
+      },
+      "relatedLinks": [
+        "https://news.yahoo.co.jp/articles/dbc138b856bc6e0ff55b81931ff61dcd67d8f06a",
+        "https://technode.global/2026/12/07/taiyo-imec-500nm-rdl-12-inch-wafer/"
+      ]
+    },
+    {
+      "url": "https://k.sina.cn/article_5952915720_162d24908067058hev.html",
+      "title": "同样叫氢氟酸，为什么芯片厂用的一吨要十几万元、面板厂用的一吨不到一万？《衢州日报》12 月 7 日走进中巨芯 GR5 工厂：一桶桶「看似普通的透明液体」刻蚀液正发往国内头部芯片厂；慧聪化工网同日行业报告称，G5 级电子级氢氟酸金属杂质要压到 10 ppt（万亿分之十）以内，年内报价最高涨了约 75%",
+      "category": "半导体",
+      "source": "《衢州日报》2026-12-07《中巨芯打造集成电路 材料「供给矩阵」》（吴婧涵等，新浪新闻转载，本轮读全文）；慧聪化工网 2026-12-07《2026年电子级氢氟酸行业报告》（新浪财经转载，价格数据引买化塑研究院，本轮读全文与图表）",
+      "publishedAt": "2026-12-07",
+      "eventAt": "2026-12-04",
+      "collectedAt": "2026-12-08T00:44:14.000Z",
+      "updatedAt": "2026-12-08T00:44:14.000Z",
+      "description": "事实：①《衢州日报》：12 月 4 日中巨芯 GR5 工厂充装车间，刚下线的半导体刻蚀液自动检测、机器人入库，负责人称是国内头部芯片制造商订购的定制产品、已稳定供货；报道称刻蚀液金属杂质需控制在 ppt（万亿分之一）量级，中巨芯是国内首家实现 1x 纳米制程电子级氢氟酸量产供货的企业，产品线还包括电子级硫酸/硝酸/盐酸、六氟化钨、六氟丁二烯等特气与 TDMAT、BDEAS 等前驱体（公司自述）。②慧聪化工网报告：电子级氢氟酸主要用于晶圆湿法清洗与氧化层刻蚀；按 SEMI 标准分 G1–G5，G5 金属杂质 ≤10 ppt，用于 14 纳米及以下先进制程和 HBM，「不同等级一般不能跨级替代」。③价格（引买化塑研究院）：G5 年初 12–14 万元/吨，6 月末 19.5–21 万元/吨，下半年在 18–19.5 万元/吨；面板级 G3–G4 约 0.72–0.93 万元/吨。④报告称 3 纳米工艺氢氟酸用量约为 28 纳米的 2–3 倍，HBM 叠层越多用量越大。\n为什么是好选题（厂里视角）：湿法清洗是厂里每片晶圆要过几十上百次的工序，观众却几乎没听过；「同一个化学式，纯度差几个数量级，价格差二十倍」是天然的反直觉钩子。\n拍摄角度：0 秒「这桶透明液体，比茅台还贵？」→ ppt 换算：一个标准泳池里只允许有一滴「杂质」→ 为什么金属离子会让晶体管漏电（只讲原理）→ 湿法清洗机里晶圆怎么泡、怎么冲 → 结尾：先进制程越往下，「洗」的次数越多。",
+      "caveat": "①价格、用量倍数、产能数据来自慧聪化工网行业报告（引买化塑研究院等），属行业机构测算，不是官方统计，讲解须注明「据行业报告」；②「国内首家 1x 纳米量产供货」为《衢州日报》转述企业说法；③「一个泳池一滴」为 ppt 量级的示意换算，需按实际体积核算后再用；④只讲技术与纯度，不做股票/投资建议；⑤封面为慧聪化工网报告中的买化塑研究院「2026 年 G5 级电子级氢氟酸价格」折线图。",
+      "imageUrl": "https://blog.maequeen.top/topic-portal/covers/20261208a-g5-hf-price.jpg",
+      "previewUrl": "https://blog.maequeen.top/topic-portal/covers/20261208a-g5-hf-price.jpg",
+      "imageAlt": "白底折线图「2026 年 G5 级电子级氢氟酸价格」，单位万元/吨：1–2 月 14、3–4 月 15.5、5 月 17、6 月 19.5（年内高点）、之后 18.8、18.5、18.9、18.7，配有「韩企集中采购」「长协谈判启动」等标注，右下角买化塑研究院水印",
+      "tags": [
+        "湿法清洗",
+        "电子化学品",
+        "氢氟酸",
+        "刻蚀",
+        "纯度",
+        "ppt",
+        "国产替代",
+        "中国大陆",
+        "材料",
+        "厂里一线",
+        "观众问题"
+      ],
+      "tagSource": "provided",
+      "curation": {
+        "baseScore": 92,
+        "baseBreakdown": {
+          "主线": 23,
+          "钩子": 17,
+          "画面": 9,
+          "来源": 9,
+          "时效": 10,
+          "大陆": 10,
+          "新颖": 5,
+          "dbskill": 9
+        },
+        "multiplier": 1.0924,
+        "finalScore": 100.0,
+        "threshold": 65,
+        "run": "2026-12-08-0840-shanghai"
+      },
+      "relatedLinks": [
+        "https://finance.sina.com.cn/roll/2026-12-07/doc-inkchuwp3449675.shtml"
+      ]
+    },
+    {
+      "url": "https://www.nagoya-u.ac.jp/researchinfo/result/2026/12/20261204-imass.html",
+      "title": "做出蓝光 LED 的诺奖得主，又让一辆电动车靠「氮化镓」跑起来了：名古屋大学天野浩团队与松下 12 月宣布，全球首次用「纵向」氮化镓功率器件做成 50 kVA 牵引逆变器并装车实跑——为什么手机快充里早就有氮化镓，进电动车却这么难？",
+      "category": "半导体",
+      "source": "名古屋大学官方新闻稿 2026-12-04（未来材料・系统研究所，PDF 与配图，本轮读全文）；新潟日报 2026-12-07 经大学新闻中心转载",
+      "publishedAt": "2026-12-04",
+      "eventAt": "2026-12-04",
+      "collectedAt": "2026-12-08T00:44:14.000Z",
+      "updatedAt": "2026-12-08T00:44:14.000Z",
+      "description": "事实（名古屋大学新闻稿）：①天野浩特别教授、盐崎宏司特任教授与松下控股联合研究，用纵向 GaN 功率器件开发出输出 50 kVA 的牵引逆变器（把电池直流变成驱动电机的三相交流），装车完成电动车行驶验证，称为世界首次。②为做大电流，模块采用低电感、多并联电路设计，兼顾低导通电阻与 200 A 大电流。③新闻稿称 GaN 相比硅可把电力控制损耗降到约十分之一；GaN 逆变器在高载波频率下仍保持高效率，有利于电机小型轻量化。④与手机快充常用的「横向」GaN（HEMT）不同，纵向 GaN 像 SiC 一样让电流竖着流，更容易满足车规可靠性。⑤成果 12 月 9 日起在 SEMICON Japan 展出，论文拟在 IEEE APEC 发表；项目受日本环境省资助。\n为什么是好选题：观众手里的氮化镓充电头是最熟的「第三代半导体」，但「为什么上不了车」很少有人讲清——答案就是横向 vs 纵向结构与电流大小；天野浩（2014 年诺贝尔物理学奖，蓝光 LED）自带传播力。\n拍摄角度：0 秒上这辆绿叶涂装的「GaN Vehicle」过弯 → 「你手机充电头里的材料，能不能拉动一辆车？」→ 横向/纵向器件结构动画（电流平着走 vs 竖着走）→ 硅、SiC、GaN 三条路线对比 → 结尾提蓝光 LED 也是氮化镓。",
+      "caveat": "①「世界首次」「损耗约十分之一」为名古屋大学新闻稿说法；②新闻稿未公开续航、效率提升百分比与量产时间，不要自行补数字；③原稿 12-04 发布、12-07 起被媒体转载，本轮才首次发现；④封面为名古屋大学新闻稿配图「搭载纵向 GaN 牵引逆变器的 GaN Vehicle」（已裁去下方说明文字）。",
+      "imageUrl": "https://blog.maequeen.top/topic-portal/covers/20261208a-nagoya-gan-ev.jpg",
+      "previewUrl": "https://blog.maequeen.top/topic-portal/covers/20261208a-nagoya-gan-ev.jpg",
+      "imageAlt": "绿色树叶图案涂装的小型两厢电动车在赛道弯道行驶，车头牌照写着 ALL GaN VEHICLE，背景是白色小屋和广告牌",
+      "tags": [
+        "氮化镓",
+        "GaN",
+        "功率半导体",
+        "电动车",
+        "逆变器",
+        "天野浩",
+        "第三代半导体",
+        "SiC",
+        "日本",
+        "观众问题"
+      ],
+      "tagSource": "provided",
+      "curation": {
+        "baseScore": 85,
+        "baseBreakdown": {
+          "主线": 20,
+          "钩子": 15,
+          "画面": 14,
+          "来源": 15,
+          "时效": 8,
+          "大陆": 3,
+          "新颖": 4,
+          "dbskill": 6
+        },
+        "multiplier": 1.0924,
+        "finalScore": 92.9,
+        "threshold": 65,
+        "run": "2026-12-08-0840-shanghai"
+      }
+    },
+    {
+      "url": "https://github.com/MiniMax-AI/MFlashKV",
+      "title": "HBM 每 GB 约 1476 元、固态硬盘只要 8 元——为什么 MiniMax 敢把大模型的「记忆」从 HBM 挪进 SSD，还说速度不掉？MiniMax 12 月 5 日开源 MFlashKV（MIT 许可）并发布论文：提前两层选好要用的 KV 块，边算边从 SSD 读，在 M4 生产系统上做到「HBM 级」吞吐",
+      "category": "AI",
+      "source": "MiniMax 官方 GitHub 仓库 MiniMax-AI/MFlashKV（2026-12-05 创建，MIT 许可，README 与论文 PDF 本轮读取）；论文《MFlashKV: LLM Model and Storage Infrastructure Co-Design for High-Performance Sparse Attention Serving》（MiniMax、北京大学、中国科学院大学）；@op7418 12-07 帖（约 300 赞，附 MiniMax 中文单价图）",
+      "publishedAt": "2026-12-05",
+      "eventAt": "2026-12-07",
+      "collectedAt": "2026-12-08T00:44:14.000Z",
+      "updatedAt": "2026-12-08T00:44:14.000Z",
+      "description": "事实（论文与仓库）：①多轮智能体会话里，KV 缓存（模型对前文的「记忆」）越积越多，很快塞满 GPU 的 HBM 和昂贵的主机内存；论文图 1 给出的单价：GPU HBM 约 220 美元/GB、主机 DRAM 10–34 美元/GB、SSD 约 1.25 美元/GB（DRAM 约为 SSD 的 22 倍）。MiniMax 中文图按人民币估算：HBM 1475.61 元/GB、DRAM 67–228 元/GB、SSD 8.38 元/GB，SSD 较 HBM 容量单价降 99.4%。②关键做法：把「选哪些 KV 块」变成模型训练的一部分——训练出的两层提前量（lookahead）直接给出注意力要用的块，于是有一段窗口可以边算边读盘；索引压缩后常驻 HBM，每个缺失块正好对应一次 4 KiB 的 SSD 读取；GPU 自己批量发起读请求，读写两端都不需要 CPU 逐次参与。③结果：用于 3 万亿参数级的生产模型 MiniMax-M4，论文称精度不降、达到 HBM 级吞吐；与业界 SSD 方案 Janus 比，输出吞吐 1.5–1.8 倍、每 token 延迟降 48–52%；仓库同时支持英伟达 CUDA 与华为昇腾 950。\n为什么是好选题：观众都听说「HBM 卡脖子、HBM 贵」，这条给出一个反直觉答案——不是造更多 HBM，而是让模型「提前知道要翻哪页笔记」，把便宜的闪存用起来；顺带能讲 HBM、DRAM、NAND 三种存储芯片的成本阶梯。\n拍摄角度：0 秒上这张三根柱子的单价图 → 比喻：书桌（HBM）、书架（DRAM）、仓库（SSD），关键是提前两步让人去仓库取书 → 落到存储芯片：为什么 NAND 厂也开始盯 AI 推理。",
+      "caveat": "①单价是论文/厂商估算口径，随市场波动，不是采购价；②「HBM 级吞吐」「精度不降」为 MiniMax 自测，测试为回放录制的智能体会话；③@op7418 帖中「降低 160 倍」与论文单价不一致（按图中单价约 176 倍），本条以论文与 MiniMax 图为准；④不涉及任何投资判断；⑤封面为 MiniMax 发布的「历史 KV 存储介质单价」中文图（经 @op7418 帖取得）。",
+      "imageUrl": "https://blog.maequeen.top/topic-portal/covers/20261208a-minimax-mflashkv.jpg",
+      "previewUrl": "https://blog.maequeen.top/topic-portal/covers/20261208a-minimax-mflashkv.jpg",
+      "imageAlt": "白底柱状图，左上 MINIMAX | MFlashKV 标志，标题「历史 KV 存储介质单价」：HBM 显存 1475.61 元/GB 的高蓝柱、DRAM 内存 67.07–228.05、SSD 固态硬盘 8.38，右上大字 99.4%「SSD 较 HBM 的容量单价降幅」",
+      "tags": [
+        "KV缓存",
+        "HBM",
+        "SSD",
+        "存储/内存",
+        "AI推理",
+        "AI成本",
+        "智能体",
+        "MiniMax",
+        "昇腾",
+        "开源",
+        "观众问题"
+      ],
+      "tagSource": "provided",
+      "curation": {
+        "baseScore": 95,
+        "baseBreakdown": {
+          "主线": 21,
+          "钩子": 18,
+          "画面": 12,
+          "来源": 14,
+          "时效": 9,
+          "大陆": 9,
+          "新颖": 4,
+          "dbskill": 8
+        },
+        "multiplier": 1.0566,
+        "finalScore": 100.0,
+        "threshold": 65,
+        "run": "2026-12-08-0840-shanghai"
+      },
+      "relatedLinks": [
+        "https://raw.githubusercontent.com/MiniMax-AI/MFlashKV/main/docs/MFlashKV-MiniMax.pdf",
+        "https://x.com/op7418/status/2129974520618561947"
+      ]
+    },
+    {
+      "url": "https://x.com/OpenAIDevs/status/2130036423755780118",
+      "title": "程序员交代码，为什么开始附一段「录屏视频」了？OpenAI 12 月 7 日给 Codex 上线 Capture 插件：在对话里 @Capture 说一句「把 PR 里的新功能录下来发给 Jamie」，Codex 自己操作应用、控制节奏和取景、剪成演示视频贴进 PR",
+      "category": "AI",
+      "source": "OpenAI Developers 官方 X 帖串 2026-12-07（3 条，主帖约 3200 赞、1500 收藏、17 万曝光，附 29 秒演示视频；本轮经 X 工具读取全文并下载视频截帧）",
+      "publishedAt": "2026-12-07",
+      "eventAt": "2026-12-07",
+      "collectedAt": "2026-12-08T00:44:14.000Z",
+      "updatedAt": "2026-12-08T00:44:14.000Z",
+      "description": "事实（OpenAI Developers 帖串）：①新插件 Capture 让 Codex 把你的应用或项目「跑起来录下来」，剪好素材，生成可分享给评审、同事的演示视频。②官方说法：录一段好的屏幕录像比想象中费事——时机要对、关键细节要看得见；用 Capture 只需描述想展示什么，交互、取景和节奏由 Codex 处理。③用法：在 Codex 里安装 Capture 插件，下一次对话里 @Capture。演示视频里的流程：让 Codex 给网站头部加「Destinations」下拉菜单并开 PR（4 项测试通过、PR #128）→ 输入「@Capture 把 PR 里的新行为录下来，发给 Jamie」→ PR 评论里出现一段可播放的演示视频 → Slack 里同事回「LGTM」。\n对用户的用处（AI用法与协作）：这是「让智能体自己出演示视频」的官方做法，和你做门户、做 three.js 小游戏时「改完要录屏给人看」的需求完全一致；也能拿来想：抖音的产品演示素材，能不能交给编码智能体按脚本自动录。",
+      "caveat": "①功能说明全部来自 OpenAI 官方帖，本轮未实际安装试用，可用范围、价格与是否对中国大陆账号开放未核实；②演示中的「Blossom Bookings」网站、PR #128、Slack 对话均为官方演示素材；③封面为官方演示视频第 15 秒截帧（PR 页面里嵌着自动生成的演示视频）。",
+      "imageUrl": "https://blog.maequeen.top/topic-portal/covers/20261208a-codex-capture.jpg",
+      "previewUrl": "https://blog.maequeen.top/topic-portal/covers/20261208a-codex-capture.jpg",
+      "imageAlt": "GitHub PR 页面「Add Destinations dropdown #128」，评论区嵌入一段视频播放器，画面是 Blossom Bookings 网站「Summer in Mallorca」首页与碧绿海湾照片",
+      "tags": [
+        "AI用法与协作",
+        "Codex",
+        "OpenAI",
+        "智能体",
+        "插件",
+        "录屏",
+        "演示视频",
+        "代码评审",
+        "工作流"
+      ],
+      "tagSource": "provided",
+      "curation": {
+        "baseScore": 80,
+        "baseBreakdown": {
+          "主线": 18,
+          "钩子": 12,
+          "画面": 13,
+          "来源": 14,
+          "时效": 10,
+          "大陆": 2,
+          "新颖": 5,
+          "dbskill": 6
+        },
+        "multiplier": 1.0566,
+        "finalScore": 84.5,
+        "threshold": 65,
+        "run": "2026-12-08-0840-shanghai"
+      },
+      "relatedLinks": [
+        "https://x.com/OpenAIDevs/status/2130036435915096290",
+        "https://x.com/OpenAIDevs/status/2130036447692689726"
+      ]
+    },
     {
       "url": "https://hdopc.com/competition/",
       "title": "创作机会｜邯郸和氏璧奖：用一门手艺或一道工序讲一座城",
@@ -10,7 +252,7 @@
       "publishedAt": "2026-11-25",
       "eventAt": "2026-12-06",
       "collectedAt": "2026-12-07T12:38:55.356Z",
-      "updatedAt": "2026-12-07T12:38:55.356Z",
+      "updatedAt": "2026-12-08T00:44:14.000Z",
       "description": "公开投稿截至北京时间 2026 年 12 月 28 日 23:59。全国个人或团队均可，公开通道不收报名费，线上交作品，不必到现场拍摄。征集围绕邯郸新创的 1–10 分钟作品，须用 AIGC，工具不限，纯 AI 或 AI 与实拍结合均可。一等奖 1 名 10 万元，单项奖 10 名各 1 万元。切入建议：查透一件邯郸在地手艺或产业工序，用一段人物故事和一段结构动画讲清楚。",
       "caveat": "旧成片、参加过其他比赛的作品不符合要求。版权归作者，赛事宣传与展播可用，商业开发另议；素材须有授权。官方页面对登记流程有不同表述，最终提交以官网作品递交表为准。",
       "tags": [
@@ -23,7 +265,10 @@
       "tagSource": "provided",
       "relatedLinks": [
         "https://www.hdopc.com/guide.html"
-      ]
+      ],
+      "imageUrl": "https://blog.maequeen.top/topic-portal/covers/20261208a-hdopc-heshibi.jpg",
+      "previewUrl": "https://blog.maequeen.top/topic-portal/covers/20261208a-hdopc-heshibi.jpg",
+      "imageAlt": "深绿色海报上半部：大字「2026 AIGC 和氏璧奖 短视频创作大赛·作品征集」，下方「11 月 17 日 启动发布会·现场公布」与赛事时间 11.17、12.27、01.03、01.12（官网 og:image 裁切）"
     },
     {
       "url": "https://hd3.jstv.com/zijinaigc/index.html",
@@ -33,7 +278,7 @@
       "publishedAt": "2026-12-06",
       "eventAt": "2026-12-05",
       "collectedAt": "2026-12-07T12:38:55.356Z",
-      "updatedAt": "2026-12-07T12:38:55.356Z",
+      "updatedAt": "2026-12-08T00:44:14.000Z",
       "description": "报名和成片提交截至北京时间 2027 年 3 月 31 日 24:00。参赛类有个人大众组，短视频小于 5 分钟；初赛收 2026 年 1 月 1 日后完成的作品，并评价创意、AI 使用规范和传播效果等。创作切入：打磨一部本身就适合发布的原创故事短片，再按报名页规格准备材料。",
       "caveat": "100 万元是复赛选拔后黑客松特别大奖，仅 1 个；复赛金、银、铜奖分别为 5 万、3 万、1 万元。带备案号的已上线 AI 短剧是另一个类别。详细素材授权和生成内容比例应以正式报名须知为准，复赛充值优惠并非无条件免费算力。",
       "tags": [
@@ -46,7 +291,10 @@
       "tagSource": "provided",
       "relatedLinks": [
         "https://www.js.gov.cn/art/2026/12/6/art_84322_11871057.html"
-      ]
+      ],
+      "imageUrl": "https://blog.maequeen.top/topic-portal/covers/20261208a-jstv-zijin-aigc.jpg",
+      "previewUrl": "https://blog.maequeen.top/topic-portal/covers/20261208a-jstv-zijin-aigc.jpg",
+      "imageAlt": "黑底金色立方体标志与「紫金奖 2026–2027 ZIJIN AWARD AIGC 创意大赛」字样（活动官网品牌图）"
     },
     {
       "url": "https://www.zgkpw.org.cn/notice/content_615666.html",
@@ -77,7 +325,7 @@
       "publishedAt": "2026-12-07",
       "eventAt": "2026-12-07",
       "collectedAt": "2026-12-07T08:51:22.000Z",
-      "updatedAt": "2026-12-07T08:51:22.000Z",
+      "updatedAt": "2026-12-08T00:44:14.000Z",
       "description": "先拍三颗塑封后的裸片：实际焊盘位置各有偏移，拿同一张固定图去套，有的孔就对不准。Deca 的做法是先用光学扫描测出各颗裸片的实际位置，再在设计约束下调整每个封装单元连接焊盘的图形，交给无掩模数字光刻曝光。动画可锁住封装外侧接口，只让靠近裸片的走线端点跟焊盘重新对齐。",
       "caveat": "12 月 7 日双方签的是探讨授权的谅解备忘录，不是已签许可或联合设备量产。尼康公布的 1.0/1.0 微米线宽／线距对应现有 DSP-100 规格，不是此次合作的新实测，也不是裸片偏移能修正的极限。",
       "tags": [
@@ -90,7 +338,10 @@
       "tagSource": "provided",
       "relatedLinks": [
         "https://thinkdeca.com/adaptive-patterning-design-methodologies/"
-      ]
+      ],
+      "imageUrl": "https://blog.maequeen.top/topic-portal/covers/20261208a-nikon-deca-adaptive.jpg",
+      "previewUrl": "https://blog.maequeen.top/topic-portal/covers/20261208a-nikon-deca-adaptive.jpg",
+      "imageAlt": "尼康新闻稿配图：左侧 Deca「Adaptive Patterning」标志，右侧示意图对比两种裸片偏移条件下布线如何随芯片实际位置改道"
     },
     {
       "url": "https://www.ctee.com.tw/news/20261206700074-439901",

@@ -1,8 +1,221 @@
 {
   "exportStatus": "complete",
   "siteTotalVerified": 114,
-  "exportedCount": 808,
+  "exportedCount": 811,
   "items": [
+    {
+      "title": "【对标】300 多层的 3D NAND 要钻几十亿个深孔，怎么钻？「把晶圆冻起来」——SemiAnalysis 用 65 秒蓝图风 3D 动画讲清低温刻蚀：-60℃ 下 33 分钟挖 10 微米，常温 55 分钟只挖 7 微米，画面左右两根孔同屏赛跑",
+      "category": "video",
+      "styleFamily": "other",
+      "source": "https://x.com/SemiAnalysis_/status/2129788205088080171",
+      "previewUrl": "https://blog.maequeen.top/topic-portal/covers/20261208a-semianalysis-cryo-etch.jpg",
+      "previewType": "image",
+      "description": "为什么值得看（对标拆解）：这是专业半导体媒体把一道刻蚀工艺做成 1 分钟竖屏也能用的科普短片的样板，正好是你最擅长的题（深孔刻蚀）。①结构：「NAND 以前是平的 → 2013 年开始堆 24 层 → 现在过 300 层」→「几十亿个孔，每个深度超过宽度 70 倍」→ 痛点「孔越深、刻得越慢」→ 解法「So… freeze the wafer」→ 机制「低温下刻蚀气体粘在孔里，在离子打到的孔底反应更好；更多离子更快到底，侧壁保持干净」→ 数据对比 → 落到「一叠 NAND 再和上百颗合成一块 16TB 企业级 SSD」→「刻得快、腔体少 → 每比特更便宜」。②视觉语法：深蓝蓝图网格、半透明块体、橙色发光离子流、左右两孔同屏计时赛跑（20℃ vs -60℃，实时显示分钟数与深度），最后弹出对比条形图「+43% 更深、40% 更少时间、2–3 倍刻蚀速率」。③节奏：每句字幕一个镜头，65 秒约 20 句。对本号的用处：可直接照这个「问题→冻起来→同屏赛跑→落到你的 SSD」结构做一期，用你的厂里经验补上它没讲的东西（钝化层、弯曲/扭曲孔、静电吸盘为什么要耐低温）。库内 10-15 已有中微 Primo XD-RIE 低温刻蚀选题，可配套使用。",
+      "tool": "制作工具未声明（蓝图网格风 3D 动态图形 + 逐句字幕）",
+      "prompt": "",
+      "promptProvenance": "missing",
+      "provenanceNote": "SemiAnalysis 官方 X 帖 2026-12-07（约 160 赞、60 收藏、3.2 万曝光），本轮经 X 工具读取并下载 720p 视频逐段截帧核对字幕与数字。未公开制作工具、源文件或许可，仅外链引用。",
+      "attribution": "SemiAnalysis（半导体与 AI 产业研究机构）",
+      "sourceAuthor": "SemiAnalysis_",
+      "tags": [
+        "对标",
+        "benchmark",
+        "半导体科普",
+        "低温刻蚀",
+        "深孔刻蚀",
+        "3D NAND",
+        "高深宽比",
+        "蓝图风",
+        "3D动画",
+        "竖屏可改",
+        "SemiAnalysis"
+      ],
+      "publishedAt": "2026-12-07",
+      "collectionIds": [],
+      "collectedAt": "2026-12-08T00:44:14.000Z",
+      "updatedAt": "2026-12-08T00:44:14.000Z",
+      "verification": {
+        "checked_at": "2026-12-08T00:44:14.000Z",
+        "visually_checked": true,
+        "preview_check": "封面为本轮下载视频第 48 秒截帧（目视核验）：左右两根深孔对比，标注 20℃ 55 min·7.0 μm 与 -60℃ 33 min·10.0 μm，右侧条形图与橙色「2–3× the etch rate」，为作品真实画面。",
+        "video_check": "本轮下载 1280×720 版本（65.5 秒），每 2 秒截字幕条并在 17/19/21/33/36/38/42/45/48 秒截全帧查看；未逐帧完整播放，未核对音轨。"
+      },
+      "curation": {
+        "baseScore": 82,
+        "baseBreakdown": {
+          "实体": 18,
+          "科普": 20,
+          "溯源": 14,
+          "复现": 5,
+          "风格": 7,
+          "新颖": 9,
+          "案例做法": 0,
+          "dbskill": 9
+        },
+        "multiplier": 1.025,
+        "finalScore": 84.0,
+        "threshold": 65,
+        "run": "2026-12-08-0840-shanghai"
+      },
+      "is3d": true,
+      "videoUrl": "https://video.twimg.com/ext_tw_video/2129788142353801216/pu/vid/avc1/1280x720/cKUN2dzIq4aCqQqs.mp4",
+      "userFeedback": {
+        "liked": false,
+        "favorite": false,
+        "notInterested": false,
+        "updatedAt": null
+      },
+      "relatedLinks": [
+        "https://www.jjckb.cn/20261015/f80d0876cc1647bf8f18c1edc09fab4d/c.html",
+        "https://www.lamresearch.com/products/our-solutions/cryogenic-etching/"
+      ],
+      "aiGen": false
+    },
+    {
+      "title": "软件界面也能拍出「电影镜头」的虚焦质感：@op7418 照 Rex 设计师的做法给 Codepilot 做了一支 12 秒无限循环的界面特写片，并把整套提示词贴在自回复里——HTML 像素级重做界面 → 无头 Chrome 逐帧截图 → WebGL2 离线做景深、泛光、胶片颗粒 → AV1/H.264 编码",
+      "category": "video",
+      "styleFamily": "code_video",
+      "source": "https://x.com/op7418/status/2129777767105618183",
+      "previewUrl": "https://blog.maequeen.top/topic-portal/covers/20261208a-op7418-rex-film.jpg",
+      "previewType": "image",
+      "description": "为什么值得看：⭐案例 + 完整做法。成片是暗色界面斜拍特写，只有一条清晰对焦带、前后虚化，字发亮、黑很深、带颗粒与暖光，12 秒无缝循环；故事是「智能体请求执行命令 → 用户批准 → npm run build 运行 → 构建通过、首页图从 2.4 MB 降到 1.1」。做法要点（提示词原文已收录）：①所有画面状态由纯函数 renderAt(t) 决定，同一个 t 永远是同一帧，不用定时器——这样才能逐帧离线渲染；②镜头与焦点也是时间的纯函数 shotAt(t)，按「节拍表」移动焦点，节拍间 smoothstep，镜头叠周期 12 秒的极小正弦漂移；③循环接缝不用交叉淡化，而是在首尾把曝光压到 15%、景深放大 6 倍，在最暗那帧重置状态；④三遍合成：场景（玻璃屏 + 炭黑桌面 + 暖光斑 + 菲涅尔）→ 景深（192 次采样、按模糊半径选 mip）→ 胶片（泛光、高光压缩、暗角、每帧换种子的颗粒）；⑤已知坑：CDP 截 2880 宽图会卡死，改用 canvas.toBlob 分 4MB 取回。对本号的用处：把「刻蚀机操作界面」「MES 派工界面」按这套做成电影感特写镜头，做厂里题材的开场或转场；renderAt(t) 纯函数思路也适合你做可复现的科普动画。",
+      "tool": "编码智能体按提示词执行（作者未在帖内注明具体模型）；HTML/CSS 界面复刻 + 无头 Chrome（CDP）24fps 3 倍像素截图 + WebGL2 离线合成（光线求交、192 次黄金角螺旋景深采样、mip 泛光、ACES 式高光压缩、颗粒）+ ffmpeg（libsvtav1 AV1 10-bit / H.264）",
+      "prompt": "# 任务：为 [产品名] 做一段产品界面特写的循环短片\n\n目标画面：暗色界面的斜拍特写，镜头贴得很近；只有一条清楚的对焦带，前后都虚；\n字发亮，黑色很深；带细颗粒和一圈暖光；画面里只有一个强调色。\n参考帧：[附一张目标质感的成品图，例如 codepilot-film.webp]，做成这种质感。\n\n产品界面截图：[截图路径]\n要讲的故事：[一句话，例如「Agent 请求执行命令 → 用户批准 → 运行 → 完成」]\n\n## 总体流程（不要在网页里实时渲染，全部离线做成视频）\n1. HTML twin：用 HTML/CSS 和真实系统字体，像素级重做产品界面里「故事发生的那一块」（不是整个窗口），\n   约 1280×800pt。所有状态由一个纯函数 renderAt(t) 决定：同一个 t 永远画出同一帧，不用定时器和关键帧。\n2. 逐帧截图：用无头 Chrome（CDP）以 3 倍设备像素比截图，24fps，每帧一张 PNG。\n3. 离线合成：一个 WebGL2 页面把每帧当作纹理，贴在一块悬浮的玻璃屏上拍摄（见下面的质感参数），\n   输出 2880×1800 PNG。\n4. 编码：AV1 10-bit（libsvtav1，crf≈40，开 film-grain）做主版本，H.264 1920×1200 做兼容版本，\n   再导出一帧 WebP/AVIF 静帧。12 秒循环，AV1 目标 2MB 左右。\n\n## 故事和剧情\n- 12 秒一个循环，3～5 拍。界面本身在变（状态标签切换、卡片展开或收起、终端逐行输出、数字滚动、\n  文字逐字打出、列表重排），不要把气泡贴在一张静态截图上。\n- 只有一个强调色，只用在「需要用户注意」的那个元素上，其余全部黑白灰。\n- 可以有一个模拟鼠标指针：滑入、悬停、按下（按钮下沉 1px）、离开。\n\n## 镜头（camera 和焦点都是时间的纯函数 shotAt(t)，并且以 12 秒为周期）\n- 视场角 34°，仰角 50～58°，方位角约 -16～-18°，横滚 -3°。距离要贴近到只框住故事那一块：\n  焦点处的正文在 2880 宽的画面里至少有 20px 高。\n- 用「节拍」表定义每一拍看哪里、对焦在哪，节拍之间用 smoothstep 过渡。焦点跟着动作走，\n  比如先停在按钮上，再到终端输出，再沿着正在打出来的文字移动。\n- 镜头一直极慢地漂移：距离、仰角、方位角各叠一条周期 12 秒的正弦，幅度很小，察觉不到镜头在动。\n- 循环接缝：最后约 0.8 秒和开头约 0.6 秒，曝光压到约 15%、景深放大到约 6 倍，\n  界面状态在最暗的那一帧重置。不要用首尾交叉淡化，那会让两种状态叠在一起。\n\n## 质感参数（合成分三遍，中间结果存成 RGBA16F 并生成 mipmap）\n1. 场景：逐像素光线求交，求出玻璃屏（圆角矩形，位于 z=0）和下方的桌面（z≈-36pt，极深的炭黑，\n   屏幕下方有一圈接触阴影）。屏幕上叠一圈暖色光斑（中心在焦点左上方约 260、200pt，半径约 620pt），\n   边缘加 1.6pt 的极细反光，再加一点菲涅尔光泽 pow(1-N·V,4)。alpha 通道存深度。\n2. 景深：黄金角螺旋采样 192 次，模糊半径按「|深度 - 对焦距离| / 对焦距离」计算，\n   对焦带 ±1.2%，最大模糊为画面宽度的 4.5%。采样时按模糊半径选 mip 层级；一个采样点只有当它自己的\n   模糊圆盘覆盖到当前像素时才计入，这样不会出现清晰的光晕边。\n3. 胶片：曝光 1.75；用 mip 3/5/7 层做泛光，只让高于 0.22 的部分发光；ACES 式的高光压缩曲线；\n   暗角 0.6；每帧换一个随机种子的颗粒，强度 0.05。\n- 黑色要深：桌面和背景的环境光都要极低，不然画面会发灰、发棕。\n- 不要加子像素 RGB 条纹：除非有极近的特写（一个显示像素占 6 个画面像素以上），否则只会产生摩尔纹。\n\n## 已知坑\n- CDP 一次返回十几 MB 的数据会卡死：Page.captureScreenshot 在 2880 宽时不返回。\n  改用 canvas.toBlob 读出 base64，分 4MB 一段取回。\n- 无头 Chrome 默认就能用到真实 GPU（ANGLE Metal）。截图 PNG 要按 SRGB8_ALPHA8 上传成纹理，\n  这样在着色器里采样到的就是线性颜色。\n- ffmpeg 不一定带 AV1 解码器，检查 AV1 成片要在 Chrome 里播放，或者抽 H.264 版本的帧。\n\n## 上网页\n- <video muted loop playsinline>，先放 AV1 源（type 写 'video/mp4; codecs=\"av01.0.12M.10\"'），\n  再放 H.264 源；底下垫静帧图片，视频开始播放后再盖上去。\n- 进入视口才播放，离开就暂停；prefers-reduced-motion 下只显示静帧。\n- 必须有暂停按钮（自动播放超过 5 秒的动画要能暂停，WCAG 2.2.2）。\n\n## 验收\n- 卡片宽 650px 时，焦点处的文字能读出来；任意截一帧，都能一眼看出焦点在哪一行。\n- 循环接缝看不出来；黑色是深的，白字发亮，但不炸白。\n- 先交 4 张关键时刻的测试帧（1440 宽）给我看取景和焦点，确认后再渲染全片。\n- 整条流程用一条命令就能重新出片（例如 npm run film）。",
+      "promptProvenance": "original_public",
+      "provenanceNote": "@op7418（歸藏）X 帖 2026-12-07（约 210 赞、320 收藏、2.8 万曝光），完整提示词在作者 12-07 自回复（约 46 赞、87 收藏），并注明方法来自 Rex 设计师 @almonk 的原帖（https://x.com/almonk/status/2128782424326738428）。本轮经 X 工具读取全文与视频。提示词原样收录，版权归作者。",
+      "attribution": "歸藏 @op7418（guizang.ai）；方法来源 Rex 设计师 @almonk",
+      "sourceAuthor": "op7418",
+      "tags": [
+        "案例+做法",
+        "提示词",
+        "代码渲染",
+        "界面动画",
+        "景深",
+        "虚焦",
+        "WebGL2",
+        "无头Chrome",
+        "ffmpeg",
+        "循环视频",
+        "产品演示",
+        "Rex"
+      ],
+      "publishedAt": "2026-12-07",
+      "collectionIds": [],
+      "collectedAt": "2026-12-08T00:44:14.000Z",
+      "updatedAt": "2026-12-08T00:44:14.000Z",
+      "verification": {
+        "checked_at": "2026-12-08T00:44:14.000Z",
+        "visually_checked": true,
+        "preview_check": "封面为本轮下载 1920×1200 成片第 6 秒截帧（目视核验）：暗色终端界面斜拍，「Next.js 16.2.2 / Compiled successfully / 246 pages · 0 errors」一行清晰，前后虚化，为作品真实画面。",
+        "video_check": "本轮下载视频（36 秒，含约 3 次循环）每 2 秒截帧查看；未逐帧完整播放；未运行提示词。"
+      },
+      "curation": {
+        "baseScore": 94,
+        "baseBreakdown": {
+          "实体": 12,
+          "科普": 12,
+          "溯源": 17,
+          "复现": 15,
+          "风格": 10,
+          "新颖": 9,
+          "案例做法": 12,
+          "dbskill": 7
+        },
+        "multiplier": 1.025,
+        "finalScore": 96.3,
+        "threshold": 65,
+        "run": "2026-12-08-0840-shanghai"
+      },
+      "is3d": false,
+      "videoUrl": "https://video.twimg.com/amplify_video/2129777447239602176/vid/avc1/1920x1200/E3vEuN9GNOIOELrS.mp4",
+      "userFeedback": {
+        "liked": false,
+        "favorite": false,
+        "notInterested": false,
+        "updatedAt": null
+      },
+      "demoUrl": "https://x.com/op7418/status/2129777767105618183",
+      "tutorialUrl": "https://x.com/op7418/status/2129777851583070332",
+      "relatedLinks": [
+        "https://x.com/almonk/status/2128782424326738428",
+        "https://x.com/op7418/status/2129777921674166719"
+      ],
+      "aiGen": false
+    },
+    {
+      "title": "一块丝绸被球撞上，当场撕开一道口子——这不是视频，是浏览器里 60 帧实时算出来的：@WrongNebula 开源 TinyNeDO，整个「神经网络物理引擎」只有 26.8 KB，小到能整个塞进 GPU 片上缓存，一套权重同时驱动丝绸撕裂、96 根头发、果冻和机械手叠布",
+      "category": "3d",
+      "styleFamily": "code_video",
+      "source": "https://x.com/WrongNebula/status/2129961731015553343",
+      "previewUrl": "https://blog.maequeen.top/topic-portal/covers/20261208a-tinynedo-silk.jpg",
+      "previewType": "image",
+      "description": "为什么值得看：⭐成品 + 源码 + 技术说明全开源，完全对上用户偏好的「布料/材质做成可玩」。①是什么：传统布料、软体求解每帧要组装大稀疏矩阵、从显存来回搬数据；NeDO 用一个学出来的小网络代替线性求解，TinyNeDO v3 再把它压成 13,384 个 FP16 权重（26.8 KB），按三级多重网格（细网格 → 约 16 点一簇 → 超级簇）传力，每级权重都能常驻 GPU 工作组共享内存。②能玩什么（在线 11 个场景）：丝绸/亚麻/牛仔布切换、实时撕裂与塑性屈服、96 根 Cosserat 头发+软阴影、Neo-Hookean 果冻、布料与刚体双向耦合、拖入任意 .glb/.obj 自动烘成 64³ SDF 碰撞体、PPO 强化学习的双机械手叠布（36.9 秒训练、叠角误差 41.31→3.74 厘米，作者自测）。③怎么用：克隆仓库后 python3 -m http.server 即可跑，无需构建；Three.js 用户约 10 行把任意 BufferGeometry 接上（packages/three）。④作者说代码由 Google Neon 写、他负责指挥。对本号的用处：「为什么 AI 能当物理引擎」本身是个好科普题；做 fab 场景时，无尘服、防静电帘、晶圆盒袋这些柔性物体可以直接借它的布料求解。",
+      "tool": "WebGPU（WGSL 着色器）+ Three.js WebGPU（TSL StorageBufferAttribute 接入）；另有 Metal/CUDA/Unity/Godot/UE5 版本；作者在评论区回复「Neon 做的，我只负责指挥」（即用 Google Neon 编码模型写代码）",
+      "prompt": "",
+      "promptProvenance": "missing",
+      "provenanceNote": "@WrongNebula X 帖 2026-12-07（约 270 赞、225 收藏），作者自回复给出在线 11 场景 WebGPU 演示、交互式技术说明页与 GitHub 仓库（Apache-2.0，本轮读取 README 与 LICENSE）。基于周靖宇等人的 NeDO（Neural Deformable Optimizer）方法。",
+      "attribution": "@WrongNebula（wrong-nebula）；底层方法 NeDO（zhoujingyu.com/nedo）",
+      "sourceAuthor": "WrongNebula",
+      "tags": [
+        "案例+做法",
+        "开源",
+        "WebGPU",
+        "Three.js",
+        "布料模拟",
+        "撕裂",
+        "头发模拟",
+        "软体",
+        "神经物理",
+        "强化学习",
+        "物理引擎",
+        "可交互"
+      ],
+      "publishedAt": "2026-12-07",
+      "collectionIds": [],
+      "collectedAt": "2026-12-08T00:44:14.000Z",
+      "updatedAt": "2026-12-08T00:44:14.000Z",
+      "verification": {
+        "checked_at": "2026-12-08T00:44:14.000Z",
+        "visually_checked": true,
+        "preview_check": "封面为本轮下载演示视频（27 秒）第 10.5 秒截帧（目视核验）：粉色丝绸被白色球体撞开撕裂，左下角标签「Live Cloth Tearing」，右上「Tiny-NeDO v3 · 26.8 KB · 60 FPS WebGPU」，为作品真实画面。",
+        "video_check": "本轮下载 1920×1080 视频每 3 秒截帧查看（叠布、头发、撕裂、刚体、Three.js 披风等场景）；未在本机运行 WebGPU 演示。"
+      },
+      "curation": {
+        "baseScore": 100,
+        "baseBreakdown": {
+          "实体": 23,
+          "科普": 15,
+          "溯源": 18,
+          "复现": 14,
+          "风格": 10,
+          "新颖": 9,
+          "案例做法": 8,
+          "dbskill": 3
+        },
+        "multiplier": 1.219,
+        "finalScore": 100.0,
+        "threshold": 65,
+        "run": "2026-12-08-0840-shanghai"
+      },
+      "is3d": true,
+      "videoUrl": "https://video.twimg.com/amplify_video/2129959818593259520/vid/avc1/1920x1080/ImHkS20gTLQUbmEo.mp4",
+      "userFeedback": {
+        "liked": false,
+        "favorite": false,
+        "notInterested": false,
+        "updatedAt": null
+      },
+      "sourceCodeUrl": "https://github.com/wrong-nebula/tinyNeDO",
+      "licenseName": "Apache-2.0",
+      "licenseUrl": "https://github.com/wrong-nebula/tinyNeDO/blob/main/LICENSE",
+      "demoUrl": "https://wrong-nebula.github.io/tinyNeDO/",
+      "tutorialUrl": "https://wrong-nebula.github.io/tinyNeDO/paper.html",
+      "relatedLinks": [
+        "https://wrong-nebula.github.io/tinyNeDO/examples/three/",
+        "https://zhoujingyu.com/nedo/"
+      ],
+      "aiGen": false
+    },
     {
       "title": "「谁说 AI 只会做垃圾内容？」一位设计师用 Claude + Claude Code + Midjourney 做了三支不到一分钟的博尔赫斯短片，黑白档案、硬切、纸张网点质感——Codrops 复盘：脚本在聊天里写、剪辑写成代码、每一帧在无限画布上挑，单是《Ajedrez》一支就调用画布 2459 次",
       "category": "video",
@@ -43328,9 +43541,9 @@
     }
   ],
   "bookmarksNotInVisual": 15,
-  "note": "Codex portable export 2026-10-13 全量快照 113 条 + 未入库用户收藏 15 条（标注）。许可均待核。 | 2026-10-14 X API 补全标题/封面 | 2026-10-14-2040-shanghai 监控轮追加 9 条（带 curation 打分） | 2026-10-15-0840-shanghai 监控轮追加 7 条 | 2026-10-15-1640-shanghai 监控轮追加 4 条 | 2026-10-15-2040-shanghai 监控轮追加 4 条 | 2026-10-16-0840-shanghai 监控轮追加 9 条 | 2026-10-16-1240-shanghai 监控轮追加 1 条 | 2026-10-16 用户指定收纳 @lexnlin 2 条 | 2026-10-16 用户指定收纳 @lemomo_ai 2 条 | 2026-10-16 用户指定收纳 Lemo-Opuscar 新增 28 条、收藏 24 条 | 2026-10-16-1640-shanghai 监控轮追加 4 条 | 2026-10-16 前置用户指定 Scenario Blender 插件 1 条与审美参考 9 条，并为全库写入 is3d（3D建模 Tab） | 2026-10-16 用户指定收纳 AirsupHQ/machine-skill 置顶收藏 + @chetanankola Cozy Creek（均 is3d，封面托管） | 2026-10-16 用户指定收纳 MotionGit .motion 开放格式置顶收藏（封面托管） | 2026-10-16 用户指定收纳 NVIDIA USD BRep（SMLib）、UniForge3D、Gemini 4 Argon 公寓重建 3 条置顶收藏（封面托管） | 2026-10-16 用户指定收纳 OpenDesign Motion 与 Brendan Jowett 3D 美术/游戏资源清单 2 条置顶收藏（封面托管） | 2026-10-17-0840-shanghai 监控轮追加 4 条 | 2026-10-17-1240-shanghai 监控轮追加 3 条 | 2026-10-17 用户指定收纳 4 条置顶收藏（封面托管；@mnilax 不附猜测的 Unity-MCP 仓库链接） | 2026-10-17 用户指定收纳 3 条置顶收藏（封面托管） | 2026-10-17-1640-shanghai 监控轮追加 5 条 | 2026-10-17-2040-shanghai 监控轮追加 4 条 | 2026-10-18-0840-shanghai 监控轮追加 5 条 | 2026-10-18-1240-shanghai 监控轮追加 3 条 | 2026-10-18-1640-shanghai 监控轮追加 3 条 | 2026-10-18-2040-shanghai 监控轮追加 3 条 | 2026-10-19-0840-shanghai 监控轮追加 3 条 | 2026-10-19-1240-shanghai 监控轮追加 4 条 | 2026-10-19-1640-shanghai 监控轮追加 2 条 | 2026-10-19-2040-shanghai 监控轮追加 3 条 | 2026-10-20-0840-shanghai 监控轮追加 6 条 | 2026-10-20 用户指定收纳 @CrazyKaomei Claude 视效 Demo 合集 1 条（封面托管），并将 @leo_xiaolei 同仓库条目标为 is3d | 2026-10-20-1240-shanghai 监控轮追加 4 条 | 2026-10-20-1640-shanghai 监控轮追加 5 条 | 2026-10-20-2040-shanghai 监控轮追加 4 条 | 2026-10-21-0840-shanghai 监控轮追加 3 条 | 2026-10-21-1240-shanghai 监控轮追加 3 条 | 2026-10-21-1640-shanghai 监控轮追加 5 条 | 2026-10-21-2040-shanghai 监控轮追加 4 条 | 2026-10-22-0840-shanghai 监控轮追加 6 条 | 2026-10-22-1240-shanghai 监控轮追加 4 条 | 2026-10-22-1640-shanghai 监控轮追加 3 条 | 2026-10-22-2040-shanghai 监控轮追加 1 条 | 2026-10-23-0840-shanghai 监控轮追加 2 条 | 2026-10-23-1240-shanghai 监控轮追加 2 条 | 2026-10-23-1640-shanghai 监控轮追加 1 条 | 2026-10-23-2040-shanghai 监控轮追加 4 条 | user ingest 2026-10-24 songsong Game Art Style added 1 visual | user ingest 2026-10-24 ddjcxx Internet Archive +1 | 2026-10-24-0840-shanghai 监控轮追加 3 条 | 2026-10-24 视觉「代码」拆成 styleFamily code_video（代码视频）与 uiux（UI/UX）；user ingest Thinking Orbs +1 | user ingest 2026-10-24 techartist Wind-Up Parade +1 | user ingest 2026-10-24 MinLiBuilds Kimi K3.1 trailer +1 | 2026-10-24-1240-shanghai 监控轮追加 5 条 | 2026-10-24-1640-shanghai 监控轮追加 3 条 | 2026-10-24-2040-shanghai 监控轮追加 3 条 | 2026-10-25-0840-shanghai 监控轮追加 6 条 | 2026-10-25-1240-shanghai 监控轮追加 1 条 | 2026-10-25-1640-shanghai 监控轮追加 2 条 | 2026-10-25-2040-shanghai 监控轮追加 4 条 | 2026-10-25 user ingest threejsassets free 937 (+1 favorite) | 2026-10-25 user ingest pondline webgpu (+1 favorite) | 2026-10-26-0840-shanghai 监控轮追加 8 条 | 2026-10-26-1240-shanghai 监控轮追加 4 条 | 2026-10-26-1640-shanghai 监控轮追加 2 条 | 2026-10-26-2040-shanghai 监控轮追加 2 条 | 2026-10-27-0840-shanghai 监控轮追加 2 条 | 2026-10-27-1240-shanghai 监控轮追加 5 条 | 2026-10-27-1640-shanghai 监控轮追加 4 条 | 2026-10-27-2040-shanghai 监控轮追加 3 条 | 2026-10-28 用户指定收纳 4 条置顶收藏（Echo-3 / Iron Curtain Call / A Weird Village / UE5 Boss，封面托管） | 2026-10-28-0840-shanghai 监控轮追加 7 条 | 2026-10-28-1240-shanghai 监控轮追加 3 条 | 2026-10-28-1640-shanghai 监控轮追加 2 条 | 2026-10-28-2040-shanghai 监控轮追加 3 条 | 2026-10-29-0840-shanghai 监控轮追加 2 条 | 2026-10-29-1240-shanghai 监控轮追加 2 条 | 2026-10-29 用户指定收纳 @DilumSanjaya Backcountry 101 置顶收藏（封面托管） | 2026-10-29-1640-shanghai 监控轮追加 1 条 | 2026-10-29-2040-shanghai 监控轮追加 3 条 | 2026-10-30-0840-shanghai 监控轮追加 5 条 | 2026-10-30-1240-shanghai 监控轮追加 2 条 | 2026-10-30 用户指定收纳：@konstantinsaifo Airsup robot-cell（浏览器真实物理机器人单元）。 | 2026-10-30-1640-shanghai 监控轮追加 4 条 | 2026-10-30-2040-shanghai 监控轮追加 5 条 | 2026-10-31-0840-shanghai 监控轮追加 6 条 | 2026-10-31-1240-shanghai 监控轮追加 1 条 | 2026-10-31-1640-shanghai 监控轮追加 6 条 | 2026-10-31-2040-shanghai 监控轮追加 6 条 | 2026-11-01-0840-shanghai 监控轮追加 5 条 | 2026-11-01-1240-shanghai 监控轮追加 6 条 | 2026-11-02-1640-shanghai 监控轮追加 7 条 | 2026-11-02-2040-shanghai 监控轮追加 6 条 | 2026-11-03-0840-shanghai 监控轮追加 6 条 | 2026-11-03-1240-shanghai 监控轮追加 2 条 | 2026-11-03-1640-shanghai 监控轮追加 3 条 | 2026-11-03-2040-shanghai 监控轮追加 5 条 | 2026-11-04-0840-shanghai 监控轮追加 5 条 | 2026-11-04-1240-shanghai 监控轮追加 4 条 | 2026-11-04-1640-shanghai 监控轮追加 2 条 | 2026-11-04-2040-shanghai 监控轮追加 4 条 | 2026-11-05-0840-shanghai 监控轮追加 5 条 | 2026-11-05-1240-shanghai 监控轮追加 4 条 | 2026-11-05-1640-shanghai 监控轮追加 2 条 | 2026-11-05-2040-shanghai 监控轮追加 3 条 | 2026-11-06-0840-shanghai 监控轮追加 4 条 | 2026-11-06-1640-shanghai 监控轮追加 1 条 | 2026-11-06-2040-shanghai 监控轮追加 1 条 | 2026-11-07-0840-shanghai 监控轮追加 1 条 | 2026-11-07-1240-shanghai 监控轮追加 1 条 | 2026-11-07-1640-shanghai 监控轮追加 1 条 | 2026-11-07-2040-shanghai 监控轮追加 3 条 | 2026-11-08-0840-shanghai 监控轮追加 3 条 | 2026-11-08-1240-shanghai 监控轮追加 1 条 | 2026-11-08-1640-shanghai 监控轮追加 5 条 | 2026-11-08-2040-shanghai 监控轮追加 3 条 | 2026-11-09-0840-shanghai 监控轮追加 8 条 | 2026-11-09-1640-shanghai 监控轮追加 4 条 | 2026-11-09-2040-shanghai 监控轮追加 2 条 | 2026-11-10-0840-shanghai 监控轮追加 4 条 | 2026-11-10-1240-shanghai 监控轮追加 2 条 | 2026-11-10-1640-shanghai 监控轮追加 2 条 | 2026-11-10-2040-shanghai 监控轮追加 5 条 | 2026-11-11-0840-shanghai 监控轮追加 5 条 | 2026-11-11-1240-shanghai 监控轮追加 2 条 | 2026-11-11-1640-shanghai 监控轮追加 2 条 | 2026-11-11-2040-shanghai 监控轮追加 3 条 | 2026-11-12-0840-shanghai 监控轮追加 5 条 | 2026-11-12-1240-shanghai 监控轮追加 1 条 | 2026-11-12-1640-shanghai 监控轮追加 2 条 | 2026-11-13-0840-shanghai 监控轮追加 3 条 | 2026-11-13-1240-shanghai 监控轮追加 1 条 | 2026-11-13-1640-shanghai 监控轮追加 2 条 | 2026-11-14-0840-shanghai 监控轮追加 2 条 | 2026-11-14-1240-shanghai 监控轮追加 3 条 | 2026-11-14-1640-shanghai 监控轮追加 5 条 | 2026-11-14-2040-shanghai 监控轮追加 5 条 | 2026-11-15-0840-shanghai 监控轮追加 2 条 | 2026-11-15-1240-shanghai 监控轮追加 2 条 | 2026-11-15-1640-shanghai 监控轮追加 3 条 | 2026-11-15-2040-shanghai 监控轮追加 2 条 | 2026-11-16-0840-shanghai 监控轮追加 8 条 | 2026-11-16-1240-shanghai 监控轮追加 4 条 | 2026-11-16-1640-shanghai 监控轮追加 2 条 | 2026-11-16-2040-shanghai 监控轮追加 2 条 | 2026-11-17-0840-shanghai 监控轮追加 4 条 | 2026-11-17-1240-shanghai 监控轮追加 4 条 | 2026-11-17-1640-shanghai 监控轮追加 3 条 | 2026-11-17-2040-shanghai 监控轮追加 3 条 | 2026-11-18-0840-shanghai 监控轮追加 3 条 | 2026-11-18-1240-shanghai 监控轮追加 3 条 | 2026-11-18-1640-shanghai 监控轮追加 4 条 | 2026-11-18-2040-shanghai 监控轮追加 3 条 | 2026-11-19-0840-shanghai 监控轮追加 6 条 | 2026-11-19-1240-shanghai 监控轮追加 4 条 | 2026-11-19-1640-shanghai 监控轮追加 4 条 | 2026-11-19-2040-shanghai 监控轮追加 3 条 | 2026-11-20-0840-shanghai 监控轮追加 5 条 | 2026-11-20-1240-shanghai 监控轮追加 2 条 | 2026-11-20-1640-shanghai 监控轮追加 1 条 | 2026-11-20-2040-shanghai 监控轮追加 1 条\n[2026-11-20T17:55:00.000Z] Task3 提示词教程入库 11 条（图像 draw + 视频 video_model）：OpenAI GPT Image / Nano Banana / FLUX / Seedream / WolfRiccardo / Veo3.1 / Seedance2.5 / Kling / Runway Gen-4 / 万相3 / mixailab10；Midjourney 与 Sora 仅报告未入库（MJ 封面被 CF 挡；Sora API 2026-09-24 停服）。run=2026-11-20-0955-la | 2026-11-21-0840-shanghai 监控轮追加 2 条 | 2026-11-22-0840-shanghai 监控轮追加 3 条 | 2026-11-23-0840-shanghai 监控轮追加 3 条 | 2026-11-24-0840-shanghai 监控轮追加 9 条 | 2026-11-25-0840-shanghai 监控轮追加 7 条 | 2026-11-26-0840-shanghai 监控轮追加 2 条 | 2026-11-27-0840-shanghai 监控轮追加 5 条 | 2026-11-28-0840-shanghai 监控轮追加 2 条 | 2026-11-29-0840-shanghai 监控轮追加 1 条 | 2026-11-29 用户指定收纳 @Rubzem EBB 变形水物理平台游戏 1 条置顶收藏（封面托管） | 2026-11-30-0840-shanghai 监控轮追加 1 条 | 2026-12-01-0840-shanghai 监控轮追加 1 条 | 2026-12-02-0840-shanghai 监控轮追加 1 条 | 2026-12-03-0840-shanghai 监控轮追加 2 条 | 2026-12-04-0840-shanghai 监控轮追加 3 条 | 2026-12-06-0840-shanghai 监控轮追加 3 条 | 2026-12-07-0840-shanghai 监控轮追加 1 条",
-  "updatedAt": "2026-12-07T00:42:24.000Z",
-  "totalItems": 808,
+  "note": "Codex portable export 2026-10-13 全量快照 113 条 + 未入库用户收藏 15 条（标注）。许可均待核。 | 2026-10-14 X API 补全标题/封面 | 2026-10-14-2040-shanghai 监控轮追加 9 条（带 curation 打分） | 2026-10-15-0840-shanghai 监控轮追加 7 条 | 2026-10-15-1640-shanghai 监控轮追加 4 条 | 2026-10-15-2040-shanghai 监控轮追加 4 条 | 2026-10-16-0840-shanghai 监控轮追加 9 条 | 2026-10-16-1240-shanghai 监控轮追加 1 条 | 2026-10-16 用户指定收纳 @lexnlin 2 条 | 2026-10-16 用户指定收纳 @lemomo_ai 2 条 | 2026-10-16 用户指定收纳 Lemo-Opuscar 新增 28 条、收藏 24 条 | 2026-10-16-1640-shanghai 监控轮追加 4 条 | 2026-10-16 前置用户指定 Scenario Blender 插件 1 条与审美参考 9 条，并为全库写入 is3d（3D建模 Tab） | 2026-10-16 用户指定收纳 AirsupHQ/machine-skill 置顶收藏 + @chetanankola Cozy Creek（均 is3d，封面托管） | 2026-10-16 用户指定收纳 MotionGit .motion 开放格式置顶收藏（封面托管） | 2026-10-16 用户指定收纳 NVIDIA USD BRep（SMLib）、UniForge3D、Gemini 4 Argon 公寓重建 3 条置顶收藏（封面托管） | 2026-10-16 用户指定收纳 OpenDesign Motion 与 Brendan Jowett 3D 美术/游戏资源清单 2 条置顶收藏（封面托管） | 2026-10-17-0840-shanghai 监控轮追加 4 条 | 2026-10-17-1240-shanghai 监控轮追加 3 条 | 2026-10-17 用户指定收纳 4 条置顶收藏（封面托管；@mnilax 不附猜测的 Unity-MCP 仓库链接） | 2026-10-17 用户指定收纳 3 条置顶收藏（封面托管） | 2026-10-17-1640-shanghai 监控轮追加 5 条 | 2026-10-17-2040-shanghai 监控轮追加 4 条 | 2026-10-18-0840-shanghai 监控轮追加 5 条 | 2026-10-18-1240-shanghai 监控轮追加 3 条 | 2026-10-18-1640-shanghai 监控轮追加 3 条 | 2026-10-18-2040-shanghai 监控轮追加 3 条 | 2026-10-19-0840-shanghai 监控轮追加 3 条 | 2026-10-19-1240-shanghai 监控轮追加 4 条 | 2026-10-19-1640-shanghai 监控轮追加 2 条 | 2026-10-19-2040-shanghai 监控轮追加 3 条 | 2026-10-20-0840-shanghai 监控轮追加 6 条 | 2026-10-20 用户指定收纳 @CrazyKaomei Claude 视效 Demo 合集 1 条（封面托管），并将 @leo_xiaolei 同仓库条目标为 is3d | 2026-10-20-1240-shanghai 监控轮追加 4 条 | 2026-10-20-1640-shanghai 监控轮追加 5 条 | 2026-10-20-2040-shanghai 监控轮追加 4 条 | 2026-10-21-0840-shanghai 监控轮追加 3 条 | 2026-10-21-1240-shanghai 监控轮追加 3 条 | 2026-10-21-1640-shanghai 监控轮追加 5 条 | 2026-10-21-2040-shanghai 监控轮追加 4 条 | 2026-10-22-0840-shanghai 监控轮追加 6 条 | 2026-10-22-1240-shanghai 监控轮追加 4 条 | 2026-10-22-1640-shanghai 监控轮追加 3 条 | 2026-10-22-2040-shanghai 监控轮追加 1 条 | 2026-10-23-0840-shanghai 监控轮追加 2 条 | 2026-10-23-1240-shanghai 监控轮追加 2 条 | 2026-10-23-1640-shanghai 监控轮追加 1 条 | 2026-10-23-2040-shanghai 监控轮追加 4 条 | user ingest 2026-10-24 songsong Game Art Style added 1 visual | user ingest 2026-10-24 ddjcxx Internet Archive +1 | 2026-10-24-0840-shanghai 监控轮追加 3 条 | 2026-10-24 视觉「代码」拆成 styleFamily code_video（代码视频）与 uiux（UI/UX）；user ingest Thinking Orbs +1 | user ingest 2026-10-24 techartist Wind-Up Parade +1 | user ingest 2026-10-24 MinLiBuilds Kimi K3.1 trailer +1 | 2026-10-24-1240-shanghai 监控轮追加 5 条 | 2026-10-24-1640-shanghai 监控轮追加 3 条 | 2026-10-24-2040-shanghai 监控轮追加 3 条 | 2026-10-25-0840-shanghai 监控轮追加 6 条 | 2026-10-25-1240-shanghai 监控轮追加 1 条 | 2026-10-25-1640-shanghai 监控轮追加 2 条 | 2026-10-25-2040-shanghai 监控轮追加 4 条 | 2026-10-25 user ingest threejsassets free 937 (+1 favorite) | 2026-10-25 user ingest pondline webgpu (+1 favorite) | 2026-10-26-0840-shanghai 监控轮追加 8 条 | 2026-10-26-1240-shanghai 监控轮追加 4 条 | 2026-10-26-1640-shanghai 监控轮追加 2 条 | 2026-10-26-2040-shanghai 监控轮追加 2 条 | 2026-10-27-0840-shanghai 监控轮追加 2 条 | 2026-10-27-1240-shanghai 监控轮追加 5 条 | 2026-10-27-1640-shanghai 监控轮追加 4 条 | 2026-10-27-2040-shanghai 监控轮追加 3 条 | 2026-10-28 用户指定收纳 4 条置顶收藏（Echo-3 / Iron Curtain Call / A Weird Village / UE5 Boss，封面托管） | 2026-10-28-0840-shanghai 监控轮追加 7 条 | 2026-10-28-1240-shanghai 监控轮追加 3 条 | 2026-10-28-1640-shanghai 监控轮追加 2 条 | 2026-10-28-2040-shanghai 监控轮追加 3 条 | 2026-10-29-0840-shanghai 监控轮追加 2 条 | 2026-10-29-1240-shanghai 监控轮追加 2 条 | 2026-10-29 用户指定收纳 @DilumSanjaya Backcountry 101 置顶收藏（封面托管） | 2026-10-29-1640-shanghai 监控轮追加 1 条 | 2026-10-29-2040-shanghai 监控轮追加 3 条 | 2026-10-30-0840-shanghai 监控轮追加 5 条 | 2026-10-30-1240-shanghai 监控轮追加 2 条 | 2026-10-30 用户指定收纳：@konstantinsaifo Airsup robot-cell（浏览器真实物理机器人单元）。 | 2026-10-30-1640-shanghai 监控轮追加 4 条 | 2026-10-30-2040-shanghai 监控轮追加 5 条 | 2026-10-31-0840-shanghai 监控轮追加 6 条 | 2026-10-31-1240-shanghai 监控轮追加 1 条 | 2026-10-31-1640-shanghai 监控轮追加 6 条 | 2026-10-31-2040-shanghai 监控轮追加 6 条 | 2026-11-01-0840-shanghai 监控轮追加 5 条 | 2026-11-01-1240-shanghai 监控轮追加 6 条 | 2026-11-02-1640-shanghai 监控轮追加 7 条 | 2026-11-02-2040-shanghai 监控轮追加 6 条 | 2026-11-03-0840-shanghai 监控轮追加 6 条 | 2026-11-03-1240-shanghai 监控轮追加 2 条 | 2026-11-03-1640-shanghai 监控轮追加 3 条 | 2026-11-03-2040-shanghai 监控轮追加 5 条 | 2026-11-04-0840-shanghai 监控轮追加 5 条 | 2026-11-04-1240-shanghai 监控轮追加 4 条 | 2026-11-04-1640-shanghai 监控轮追加 2 条 | 2026-11-04-2040-shanghai 监控轮追加 4 条 | 2026-11-05-0840-shanghai 监控轮追加 5 条 | 2026-11-05-1240-shanghai 监控轮追加 4 条 | 2026-11-05-1640-shanghai 监控轮追加 2 条 | 2026-11-05-2040-shanghai 监控轮追加 3 条 | 2026-11-06-0840-shanghai 监控轮追加 4 条 | 2026-11-06-1640-shanghai 监控轮追加 1 条 | 2026-11-06-2040-shanghai 监控轮追加 1 条 | 2026-11-07-0840-shanghai 监控轮追加 1 条 | 2026-11-07-1240-shanghai 监控轮追加 1 条 | 2026-11-07-1640-shanghai 监控轮追加 1 条 | 2026-11-07-2040-shanghai 监控轮追加 3 条 | 2026-11-08-0840-shanghai 监控轮追加 3 条 | 2026-11-08-1240-shanghai 监控轮追加 1 条 | 2026-11-08-1640-shanghai 监控轮追加 5 条 | 2026-11-08-2040-shanghai 监控轮追加 3 条 | 2026-11-09-0840-shanghai 监控轮追加 8 条 | 2026-11-09-1640-shanghai 监控轮追加 4 条 | 2026-11-09-2040-shanghai 监控轮追加 2 条 | 2026-11-10-0840-shanghai 监控轮追加 4 条 | 2026-11-10-1240-shanghai 监控轮追加 2 条 | 2026-11-10-1640-shanghai 监控轮追加 2 条 | 2026-11-10-2040-shanghai 监控轮追加 5 条 | 2026-11-11-0840-shanghai 监控轮追加 5 条 | 2026-11-11-1240-shanghai 监控轮追加 2 条 | 2026-11-11-1640-shanghai 监控轮追加 2 条 | 2026-11-11-2040-shanghai 监控轮追加 3 条 | 2026-11-12-0840-shanghai 监控轮追加 5 条 | 2026-11-12-1240-shanghai 监控轮追加 1 条 | 2026-11-12-1640-shanghai 监控轮追加 2 条 | 2026-11-13-0840-shanghai 监控轮追加 3 条 | 2026-11-13-1240-shanghai 监控轮追加 1 条 | 2026-11-13-1640-shanghai 监控轮追加 2 条 | 2026-11-14-0840-shanghai 监控轮追加 2 条 | 2026-11-14-1240-shanghai 监控轮追加 3 条 | 2026-11-14-1640-shanghai 监控轮追加 5 条 | 2026-11-14-2040-shanghai 监控轮追加 5 条 | 2026-11-15-0840-shanghai 监控轮追加 2 条 | 2026-11-15-1240-shanghai 监控轮追加 2 条 | 2026-11-15-1640-shanghai 监控轮追加 3 条 | 2026-11-15-2040-shanghai 监控轮追加 2 条 | 2026-11-16-0840-shanghai 监控轮追加 8 条 | 2026-11-16-1240-shanghai 监控轮追加 4 条 | 2026-11-16-1640-shanghai 监控轮追加 2 条 | 2026-11-16-2040-shanghai 监控轮追加 2 条 | 2026-11-17-0840-shanghai 监控轮追加 4 条 | 2026-11-17-1240-shanghai 监控轮追加 4 条 | 2026-11-17-1640-shanghai 监控轮追加 3 条 | 2026-11-17-2040-shanghai 监控轮追加 3 条 | 2026-11-18-0840-shanghai 监控轮追加 3 条 | 2026-11-18-1240-shanghai 监控轮追加 3 条 | 2026-11-18-1640-shanghai 监控轮追加 4 条 | 2026-11-18-2040-shanghai 监控轮追加 3 条 | 2026-11-19-0840-shanghai 监控轮追加 6 条 | 2026-11-19-1240-shanghai 监控轮追加 4 条 | 2026-11-19-1640-shanghai 监控轮追加 4 条 | 2026-11-19-2040-shanghai 监控轮追加 3 条 | 2026-11-20-0840-shanghai 监控轮追加 5 条 | 2026-11-20-1240-shanghai 监控轮追加 2 条 | 2026-11-20-1640-shanghai 监控轮追加 1 条 | 2026-11-20-2040-shanghai 监控轮追加 1 条\n[2026-11-20T17:55:00.000Z] Task3 提示词教程入库 11 条（图像 draw + 视频 video_model）：OpenAI GPT Image / Nano Banana / FLUX / Seedream / WolfRiccardo / Veo3.1 / Seedance2.5 / Kling / Runway Gen-4 / 万相3 / mixailab10；Midjourney 与 Sora 仅报告未入库（MJ 封面被 CF 挡；Sora API 2026-09-24 停服）。run=2026-11-20-0955-la | 2026-11-21-0840-shanghai 监控轮追加 2 条 | 2026-11-22-0840-shanghai 监控轮追加 3 条 | 2026-11-23-0840-shanghai 监控轮追加 3 条 | 2026-11-24-0840-shanghai 监控轮追加 9 条 | 2026-11-25-0840-shanghai 监控轮追加 7 条 | 2026-11-26-0840-shanghai 监控轮追加 2 条 | 2026-11-27-0840-shanghai 监控轮追加 5 条 | 2026-11-28-0840-shanghai 监控轮追加 2 条 | 2026-11-29-0840-shanghai 监控轮追加 1 条 | 2026-11-29 用户指定收纳 @Rubzem EBB 变形水物理平台游戏 1 条置顶收藏（封面托管） | 2026-11-30-0840-shanghai 监控轮追加 1 条 | 2026-12-01-0840-shanghai 监控轮追加 1 条 | 2026-12-02-0840-shanghai 监控轮追加 1 条 | 2026-12-03-0840-shanghai 监控轮追加 2 条 | 2026-12-04-0840-shanghai 监控轮追加 3 条 | 2026-12-06-0840-shanghai 监控轮追加 3 条 | 2026-12-07-0840-shanghai 监控轮追加 1 条 | 2026-12-08-0840-shanghai 监控轮追加 3 条",
+  "updatedAt": "2026-12-08T00:44:14.000Z",
+  "totalItems": 811,
   "is3dRule": "is3d 为布尔字段，每条视觉素材都写明 true 或 false，门户「3D建模」只读 is3d===true，不从 视觉素材 移除。true 的判定：styleFamily 为 model_3d，一律 true；其余仅当 title/tags/description/tool 的主题明确是 3D 建模、Blender、Tripo、three.js 场景、GLB/glTF、mesh、SDF、体素、程序化 3D、Unity 或游戏资产。顺带提及不算：粒子光标、网页截图层飞越、单独的材质球清漆演示、评论 Three.js 的帖子、只夸 three.js 的学科模拟、Canvas 假厚度、移轴「看起来像模型」、风格标签里的「材质与 3D」、SVG 讲解、2D 等距信息图、文生图微缩、2D 傅里叶作画、水彩纸高度着色、抽丝卡片，以及工具清单里顺带出现 Blender 的纸面科普片。",
   "aiGenRule": "aiGen 为可选布尔字段，aiGenKinds 为数组，取值 image（AI 生图/改图）、video（AI 生视频）、prompt（提示词/教程/官方指南/风格库）、news（资讯，仅 news_topics 用）。门户「AI 生图/视频」读 aiGen===true；未写 aiGen 字段时兜底：视觉素材 styleFamily 为 draw→image、video_model→video；选题标题含 Sora/Veo/Kling/可灵/Seedance/Seedream/即梦/Midjourney/Nano Banana/FLUX/Runway/海螺/万相/文生图/文生视频/图生视频 等模型名→news。写 aiGen:false 可显式排除。判定：作品或流程里实际用了生图/生视频模型（Midjourney、GPT Image、Nano Banana、FLUX、Seedream/即梦、Qwen Image、Veo、Seedance、可灵、Runway、万相、MiniMax H 系、Higgsfield 等）即算；标题写「没用生图/视频模型、纯代码渲染」的不算。不从视觉素材或 3D建模 移除。"
 }
