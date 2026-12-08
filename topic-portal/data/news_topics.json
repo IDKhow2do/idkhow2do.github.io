@@ -1,7 +1,55 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-08T00:44:14.000Z",
+  "updatedAt": "2026-12-08T09:07:14.388Z",
   "topics": [
+    {
+      "url": "https://www.unesco.org/zh/articles/disanjierangwenhuayichanhuoqilaiweishipinzhengjigonggao",
+      "title": "创作机会｜怎么用一段拆解动画，讲活一门传统手艺？",
+      "category": "社会生活",
+      "source": "联合国教科文组织东亚地区办事处等｜第三届微视频征集公告",
+      "publishedAt": "2026-11-10",
+      "eventAt": "2026-10-12",
+      "collectedAt": "2026-12-08T09:07:14.388Z",
+      "updatedAt": "2026-12-08T09:07:14.388Z",
+      "description": "个人可投一部原创微视频，作品提交截至 2027 年 1 月 15 日，公告未注明时刻。1–5 分钟、1080p 起、中英双语字幕，视频和签字申报表按公告发邮件。「数智与焕新」欢迎 AI 辅助动画。可从磁州窑切入：用标明为演绎的画面开场，再用原创剖面解释为什么刮掉花纹外的深色层，最后用有出处的当代传承实践把技艺带回今天。",
+      "caveat": "主办方未列现金奖金或报名费；公布的激励包括证书与展播。AI 内容须区分纪实和演绎，片头显著标识至少 3 秒，片尾注明工具、版本和比例；核心 AI 画面时长占比达 60% 须投「数智与焕新」。投稿允许主办方公益展播、二次剪辑与翻译；第三方素材需授权。不要把这项征集当作其他比赛同片可投的许可。",
+      "tags": [
+        "创作机会",
+        "非遗",
+        "AIGC",
+        "微视频",
+        "个人可报"
+      ],
+      "tagSource": "provided",
+      "relatedLinks": [
+        "https://www.sinowh.org.cn/Mobile/Article?ArticleId=c58b4c86-c3a2-4145-a28b-cec13a820953",
+        "https://www.ihchina.cn/ccr_detail/3200.html",
+        "https://whly.hebei.gov.cn/c/2026-05-29/585276.html"
+      ]
+    },
+    {
+      "url": "https://ai.codefather.cn/post/2054722828762107905",
+      "title": "私域运营｜免费样课，能不能让第一次来的读者直接做到第一步？",
+      "category": "AI",
+      "source": "程序员鱼皮｜免费与付费资源的作者说明",
+      "publishedAt": "2026-05-14",
+      "eventAt": "2026-05-14",
+      "collectedAt": "2026-12-08T09:07:14.388Z",
+      "updatedAt": "2026-12-08T09:07:14.388Z",
+      "description": "常青案例：作者把免费入门教程和付费实战资源分开说明，GitHub 上可直接打开入门第一章。可借鉴的不是再多建个群，而是给博客一个直达练习的入口：打开一页入门练习，跟着保存一个 HTML，再离开聊天窗口独立打开它。找几位没学过的读者用手机从入口点进去，先量无需帮助打开练习的比例，再量实际开始的人里有多少独立完成。",
+      "caveat": "作者自述案例，未验证成交规模或转化效果。只链接公开原作，不把其中正文和图片搬进收费课程。",
+      "tags": [
+        "私域运营",
+        "课程设计",
+        "免费样课",
+        "AI 实操",
+        "常青案例"
+      ],
+      "tagSource": "provided",
+      "relatedLinks": [
+        "https://github.com/liyupi/ai-guide/blob/main/Vibe%20Coding%20%E9%9B%B6%E5%9F%BA%E7%A1%80%E6%95%99%E7%A8%8B/01%20%E5%BF%AB%E9%80%9F%E4%B8%8A%E6%89%8B%20Vibe%20Coding.md"
+      ]
+    },
     {
       "url": "https://www.nedo.go.jp/news/press/AA5_101984.html",
       "title": "芯片封装里「每 100 个焊点坏 15 个」，为什么日本 14 家公司反而当成果发布？NEDO 与力森诺科（Resonac）12 月 7 日公布 JOINT2 联盟成果：10 微米间距的微凸点接合，连接不良率从 59% 降到 15%；300 毫米晶圆上做出线宽线距 1/1 微米的布线，60 处测量零短路；140 毫米见方的大封装基板扛过 1000 次 -55～125℃ 冷热循环",
