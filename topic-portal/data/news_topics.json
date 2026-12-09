@@ -1,7 +1,107 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-08T09:07:14.388Z",
+  "updatedAt": "2026-12-09T00:43:43.000Z",
   "topics": [
+    {
+      "url": "https://www.egr.uh.edu/news/202612/cullen-researchers-bring-new-dimension-semiconductor-manufacturing",
+      "title": "芯片只能在「平面」晶圆上做，为什么休斯顿大学让一片薄膜自己「弹」成了穹顶？休斯顿大学 12 月 8 日介绍「立体书式（pop-up）」工艺：在硅片上涂聚酰亚胺膜，用无掩模光刻画图案、氧和六氟化硫等离子体反应离子刻蚀刻出缝隙，再把膜从晶圆上剥下、机械展开，一张平片就变成预定的球面、双穹顶甚至角膜形状；膜里每个约 0.2 毫米的小方格有两个稳定状态，展开后自己「咔哒」锁住",
+      "category": "半导体",
+      "source": "休斯顿大学库伦工程学院新闻 2026-12-08《Cullen Researchers Bring New Dimension to Semiconductor Manufacturing》（发布时间 2026-12-08 11:36 美国中部时间 = 17:36 UTC）；论文 Nature Communications 17, 9047 (2026)《Deployable 3D architectures from wafer-fabricated precursors》，2026-07-25 在线发表，含 3 段补充视频",
+      "publishedAt": "2026-12-08",
+      "eventAt": "2026-12-08",
+      "collectedAt": "2026-12-09T00:43:43.000Z",
+      "updatedAt": "2026-12-09T00:43:43.000Z",
+      "description": "事实（大学新闻 + 论文）：①要解决的问题：晶圆是平的，所以器件也默认做成平面；研究想用「现成的平面晶圆工艺」做出有正负高斯曲率的、能自立的双曲面 3D 结构。②设计：先把目标 3D 曲面「保角展平」到平面，再按每个位置需要的膨胀量，逐个调整小方格（双稳、拉胀单元）的尺寸，让它的第二个稳定状态正好对应这个膨胀量；于是得到一张各处图案不一样的平面「前驱片」。③工艺：硅片上涂两层聚酰亚胺（PI-2611，各 6 微米）和光刻胶（AZ 12XT-20PL）；无掩模光刻把微结构图案做到光刻胶上；用氧 + SF6 等离子体反应离子刻蚀（RIE）先刻掉上层聚酰亚胺约 75% 厚度，不刻穿；从边缘轻轻把上层膜从下层膜上剥下来（利用两层聚酰亚胺之间附着力低，不用牺牲层）；再补刻 15 分钟、翻面刻 3 分钟把缝隙完全打开；丙酮去掉残胶。论文称整个流程约两天。④展开：剥下的平片机械展开（如压痕）成预定 3D 形状，小方格（约 0.2 毫米）翻到第二个稳定状态锁住形状。⑤演示：球面穹顶、双穹顶、带孔圆环等 5 种形状；微型曲面反光镜；贴在 3D 打印眼球上的角膜形状贴片。团队还在用 NASA 经费把同一设计原则放大到米级航天展开结构，UH 已提交临时专利申请。\n为什么是好选题（刻蚀视角）：观众熟悉「立体书一翻就立起来」，却不知道晶圆厂也能玩这一手。关键在刻蚀的「分寸」：第一次刻蚀故意只刻 75%、不刻穿，是为了剥膜时缝隙处不产生应力集中；刻蚀气体是氧 + SF6，刻的是聚合物膜。\n拍摄角度：0 秒上「平圆片 → 穹顶」对比图（论文图 4）「这张平片，一按就变成了碗」→ 动画：保角展平，把碗「摊平」成圆盘 → 刻蚀剖面动画：只刻 75%、剥膜、再刻穿 → 小方格双稳「咔哒」锁定 → 结尾：贴在眼球模型上的角膜贴片，点出用途（曲面光学、天线、贴合皮肤/眼睛的传感器）。",
+      "caveat": "①论文 2026-07-25 已在线发表，本轮收录依据是休斯顿大学 12 月 8 日的新闻稿（窗口内）；②这是实验室微加工演示（单元约 0.2 毫米、毫米到厘米级结构），不是量产芯片工艺，讲解时不要说成「芯片厂已经在量产」；③「0.2 毫米」来自大学新闻对小方格尺寸的描述；④封面为论文图 4 上部裁切：左列目标 3D 形状、中列平面前驱片、右列展开后的实物（版权 Springer Nature，CC BY 许可，外链引用）。",
+      "imageUrl": "https://blog.maequeen.top/topic-portal/covers/20261209a-uh-popup-wafer-3d.jpg",
+      "previewUrl": "https://blog.maequeen.top/topic-portal/covers/20261209a-uh-popup-wafer-3d.jpg",
+      "imageAlt": "论文图 4 上部：三列对比，左「Target 3D shape」紫色穹顶与双穹顶模型，中「2D precursor」黄色圆盘与花生形平面薄膜，右「Deployed structure」展开成穹顶和双穹顶的网格状实物",
+      "tags": [
+        "半导体",
+        "光刻",
+        "无掩模光刻",
+        "反应离子刻蚀",
+        "RIE",
+        "聚酰亚胺",
+        "三维结构",
+        "立体书",
+        "微加工",
+        "休斯顿大学",
+        "观众问题"
+      ],
+      "tagSource": "provided",
+      "curation": {
+        "baseScore": 102,
+        "baseBreakdown": {
+          "主线": 21,
+          "钩子": 18,
+          "画面": 15,
+          "来源": 15,
+          "时效": 10,
+          "大陆": 3,
+          "新颖": 5,
+          "案例做法": 0,
+          "dbskill": 15
+        },
+        "multiplier": 1.0924,
+        "finalScore": 100.0,
+        "threshold": 65,
+        "run": "2026-12-09-0840-shanghai"
+      },
+      "relatedLinks": [
+        "https://www.nature.com/articles/s41467-026-76052-y"
+      ]
+    },
+    {
+      "url": "https://microsoft.github.io/FreeHand/",
+      "title": "给 AI 智能体的「规矩」越多越好？微软研究院等的 Freehand 反着来：系统提示只留约 200 词、只给一个 bash、让模型自己改对话记录、自己定每条命令超时——在 5 类任务、3 家前沿模型的 11 组对比里，全部超过各家自家的 Codex、Claude Code、Gemini CLI，平均高 5.1 分、成本低 45%；但换成较弱的模型，结果反过来，老牌框架又赢了",
+      "category": "AI",
+      "source": "Freehand 项目页（微软研究院等，页面标注 December 2026）；论文 arXiv 2612.02442《Freehand: The Bitter Lesson Comes to Agent Harnesses》（2026-12-01 提交）；GitHub microsoft/FreeHand（MIT，2026-12-08 发布 0.1.4 Preview，README 同步修订版论文）",
+      "publishedAt": "2026-12-01",
+      "eventAt": "2026-12-08",
+      "collectedAt": "2026-12-09T00:43:43.000Z",
+      "updatedAt": "2026-12-09T00:43:43.000Z",
+      "description": "事实（项目页 + 论文摘要 + 仓库）：①观点：主流智能体框架替模型做了很多决定——提示词规定怎么做题、预设工具和超时规定怎么动手、到阈值自动压缩决定记住什么；这些决定都在模型看到任务之前就定死了。对弱模型是「拐杖」，对前沿模型变成「笼子」。②Freehand 只保留三样：约 200 词、只描述运行环境的提示（没有流程、行为规则、运行时提醒）；单一 bash 接口，每条命令的超时由模型自己定，需要的脚本和工具自己写；上下文自我管理——对话历史是一个文件，模型可以用 bash 自己删掉过时输出，没有固定阈值的自动压缩；外加一个显示上下文、成本、时间的「计量条」。③结果（作者自报）：5 个领域、3 家前沿模型共 11 组设置，Freehand 全部得分最高、成本最低，比各家自家框架平均高 5.1 分、成本低 45%，平均也最快（并排重跑时其他框架慢 17–62%）；在 3 个较弱模型上，自家框架反而领先 5.1–6.7 分。④案例：OSWorld 订票任务，Codex 用 20 多个图形界面工具逐次点击，430 次调用、57.45 美元、订票失败；Freehand 自己写脚本批量操作并清理旧截图，9.95 美元订成。Terminal-Bench 某任务，mini-swe-agent 固定 30 秒超时导致模型轮询 334 次，403 次调用、71.45 美元；Freehand 自己把超时设长，一次调用最多等 24 分钟，42 次调用、2.47 美元。\n为什么值得看（AI用法与协作）：对重度用 Claude Code/Codex 的人是一个可检验的提醒——规则文件、预设工具不一定越多越好，要看模型强弱。仓库 MIT 开源，可以自己装来对比。\n可借鉴做法：把「流程规定」从系统提示里拿掉，只描述环境；让模型自己决定命令超时；把对话历史当文件让模型自己清理。",
+      "caveat": "①所有分数、成本、耗时均为论文作者自报的评测结果，本轮未复现；②「11/11」指作者选的 11 组设置；③论文 12 月 1 日提交，仓库 12 月 8 日有修订（README 写明修正了成本数字），时效按修订计为窗口内、但论文本身已 7 天；④「弱模型更需要预设」也是作者结论，讲解时两边都要说；⑤封面为项目页对比示意图：左「Mainstream harnesses」详细指令 + 20 多个预设工具 + 固定阈值自动压缩，右「Freehand」约 200 词运行环境描述 + 单一 bash + 模型自管理上下文。",
+      "imageUrl": "https://blog.maequeen.top/topic-portal/covers/20261209a-freehand-harness.jpg",
+      "previewUrl": "https://blog.maequeen.top/topic-portal/covers/20261209a-freehand-harness.jpg",
+      "imageAlt": "左右对比示意图：左侧 Mainstream harnesses（Codex、Claude Code、Gemini CLI 等）给模型详细指令、20 多个预设工具、到 90% 阈值自动压缩记忆；右侧 Freehand 只有约 200 词运行环境描述、一个 bash 工具、模型自己通过 bash 修剪历史",
+      "tags": [
+        "AI用法与协作",
+        "智能体",
+        "agent harness",
+        "Claude Code",
+        "Codex",
+        "Gemini CLI",
+        "系统提示",
+        "token 成本",
+        "开源",
+        "微软研究院"
+      ],
+      "tagSource": "provided",
+      "curation": {
+        "baseScore": 93,
+        "baseBreakdown": {
+          "主线": 19,
+          "钩子": 16,
+          "画面": 13,
+          "来源": 15,
+          "时效": 8,
+          "大陆": 4,
+          "新颖": 5,
+          "案例做法": 6,
+          "dbskill": 7
+        },
+        "multiplier": 1.0566,
+        "finalScore": 98.3,
+        "threshold": 65,
+        "run": "2026-12-09-0840-shanghai"
+      },
+      "relatedLinks": [
+        "https://arxiv.org/abs/2612.02442",
+        "https://github.com/microsoft/FreeHand"
+      ]
+    },
     {
       "url": "https://www.unesco.org/zh/articles/disanjierangwenhuayichanhuoqilaiweishipinzhengjigonggao",
       "title": "创作机会｜怎么用一段拆解动画，讲活一门传统手艺？",
@@ -10,7 +110,7 @@
       "publishedAt": "2026-11-10",
       "eventAt": "2026-10-12",
       "collectedAt": "2026-12-08T09:07:14.388Z",
-      "updatedAt": "2026-12-08T09:07:14.388Z",
+      "updatedAt": "2026-12-09T00:43:43.000Z",
       "description": "个人可投一部原创微视频，作品提交截至 2027 年 1 月 15 日，公告未注明时刻。1–5 分钟、1080p 起、中英双语字幕，视频和签字申报表按公告发邮件。「数智与焕新」欢迎 AI 辅助动画。可从磁州窑切入：用标明为演绎的画面开场，再用原创剖面解释为什么刮掉花纹外的深色层，最后用有出处的当代传承实践把技艺带回今天。",
       "caveat": "主办方未列现金奖金或报名费；公布的激励包括证书与展播。AI 内容须区分纪实和演绎，片头显著标识至少 3 秒，片尾注明工具、版本和比例；核心 AI 画面时长占比达 60% 须投「数智与焕新」。投稿允许主办方公益展播、二次剪辑与翻译；第三方素材需授权。不要把这项征集当作其他比赛同片可投的许可。",
       "tags": [
@@ -25,7 +125,10 @@
         "https://www.sinowh.org.cn/Mobile/Article?ArticleId=c58b4c86-c3a2-4145-a28b-cec13a820953",
         "https://www.ihchina.cn/ccr_detail/3200.html",
         "https://whly.hebei.gov.cn/c/2026-05-29/585276.html"
-      ]
+      ],
+      "imageUrl": "https://blog.maequeen.top/topic-portal/covers/20261209a-unesco-heritage-video.jpg",
+      "previewUrl": "https://blog.maequeen.top/topic-portal/covers/20261209a-unesco-heritage-video.jpg",
+      "imageAlt": "米黄色活动海报：书法大字「第三届让文化遗产“活”起来 微视频征集活动」，英文副题 3RD CALL FOR SHORT VIDEOS “BRINGING CULTURAL HERITAGE BACK TO LIFE”，下方长城、古桥、亭子与胶片带插画，左上联合国教科文组织等标志（公告正文配图）"
     },
     {
       "url": "https://ai.codefather.cn/post/2054722828762107905",
@@ -35,7 +138,7 @@
       "publishedAt": "2026-05-14",
       "eventAt": "2026-05-14",
       "collectedAt": "2026-12-08T09:07:14.388Z",
-      "updatedAt": "2026-12-08T09:07:14.388Z",
+      "updatedAt": "2026-12-09T00:43:43.000Z",
       "description": "常青案例：作者把免费入门教程和付费实战资源分开说明，GitHub 上可直接打开入门第一章。可借鉴的不是再多建个群，而是给博客一个直达练习的入口：打开一页入门练习，跟着保存一个 HTML，再离开聊天窗口独立打开它。找几位没学过的读者用手机从入口点进去，先量无需帮助打开练习的比例，再量实际开始的人里有多少独立完成。",
       "caveat": "作者自述案例，未验证成交规模或转化效果。只链接公开原作，不把其中正文和图片搬进收费课程。",
       "tags": [
@@ -48,7 +151,10 @@
       "tagSource": "provided",
       "relatedLinks": [
         "https://github.com/liyupi/ai-guide/blob/main/Vibe%20Coding%20%E9%9B%B6%E5%9F%BA%E7%A1%80%E6%95%99%E7%A8%8B/01%20%E5%BF%AB%E9%80%9F%E4%B8%8A%E6%89%8B%20Vibe%20Coding.md"
-      ]
+      ],
+      "imageUrl": "https://blog.maequeen.top/topic-portal/covers/20261209a-codefather-aiyupi-github.jpg",
+      "previewUrl": "https://blog.maequeen.top/topic-portal/covers/20261209a-codefather-aiyupi-github.jpg",
+      "imageAlt": "GitHub 仓库卡片「liyupi/ai-guide」：简介「程序员鱼皮的 AI 资源大全 + Vibe Coding 零基础教程……」，23k Stars、2k Forks，右上作者头像（条目 relatedLinks 所指向仓库的 GitHub OpenGraph 图）"
     },
     {
       "url": "https://www.nedo.go.jp/news/press/AA5_101984.html",
