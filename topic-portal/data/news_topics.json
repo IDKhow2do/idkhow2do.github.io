@@ -1,7 +1,405 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-09T09:00:00.000Z",
+  "updatedAt": "2026-12-10T00:48:08.000Z",
   "topics": [
+    {
+      "url": "https://www.mitsubishielectric.com/en/pr/2026/1208_rd/",
+      "title": "一台 58 厘米宽的金属平台，怎么停得「只差 1 纳米」？三菱电机 12 月 8 日发布给半导体设备用的磁悬浮 6 自由度定位台：不靠导轨、整块「浮」在磁场里，前后方向停位误差 ±1 nm、左右 ±2 nm、上下 ±4 nm 以内（社内评估）；SEMICON Japan 现场放演示视频，目标 2030 年起供货给设备厂",
+      "category": "半导体",
+      "source": "三菱电机官方新闻稿 2026-12-08《Mitsubishi Electric Develops Actuator Achieving Nanometer-level Positioning for Semiconductor Manufacturing Equipment》（No. 3962，含 PDF 版）；日文版同日发布；SEMICON Japan 2026（12 月 9–11 日，东京 Big Sight）展出演示视频",
+      "publishedAt": "2026-12-08",
+      "eventAt": "2026-12-09",
+      "collectedAt": "2026-12-10T00:48:08.000Z",
+      "updatedAt": "2026-12-10T00:48:08.000Z",
+      "description": "事实（官方新闻稿 + PDF）：①问题：先进封装、检测设备要把晶圆/芯片挪到纳米级精确的位置，传统做法是「电机 + 机械导轨」，导轨的摩擦、磨损和发热会吃掉精度；把长行程台和对准台两台叠起来用，又会互相干扰、设备变复杂。②做法：用磁悬浮让台面不接触任何导轨，3 个平移（X/Y/Z）+ 3 个转动（滚转、俯仰、偏航）一共 6 个自由度一起控。③数字（社内评估）：停位稳定性 X ±1 nm、Y ±2 nm、Z ±4 nm 以内；新直线电机把电磁力脉动压到传统直线电机振动的 26%；用永磁体 + 电磁铁一起托住台面的音圈电机，悬浮时发热只有纯电磁铁方案的 43%，温升控制在 1 ℃ 以内；控制系统算好「动一个轴会让别的轴偏多少」再给每个电机补力，于是原来要两台（长行程 + 对准）的活，一台干完。④试制机尺寸：宽 580 mm、深 500 mm、高 153 mm（官方配图标注）。⑤计划：继续做要素研究，2030 年起向半导体设备厂供货。\n为什么是好选题：观众对「1 纳米」没有感觉，但能感受到「一张 58 厘米的铁桌子要停到只差几个原子」的反差；在厂里待过的人都知道光刻、量测、键合机台里最贵最娇气的就是这个「台子」，这是很自然的身份锚点。\n拍摄角度：0 秒上官方实物图「这张台子停下来时，只差 1 纳米」→ 换算：1 纳米≈头发丝直径的几万分之一、几个硅原子 → 动画：有导轨时摩擦和热胀让它「抖」、磁悬浮后不接触 → 6 个自由度示意（3 平移 + 3 转动）→ 两台变一台：长行程 + 对准合一 → 结尾：这种台子装在哪些机台里（封装键合、检测、光刻机工件台同类思路），反方：数字是社内评估、2030 年才供货。",
+      "caveat": "①所有精度/振动/发热数字均为三菱电机社内评估，未见第三方测量；②这是研发成果，官方目标 2030 年起供货，不是已量产产品；③「1 纳米≈几个硅原子」是讲解用的数量级换算（硅晶格常数约 0.54 nm），不是新闻稿原话；④封面为三菱电机新闻稿官方配图：银色金属定位台、中间橙色线圈部件，标注 500 mm × 580 mm × 153 mm。",
+      "imageUrl": "https://blog.maequeen.top/topic-portal/covers/20261210a-mitsubishi-maglev-stage.jpg",
+      "previewUrl": "https://blog.maequeen.top/topic-portal/covers/20261210a-mitsubishi-maglev-stage.jpg",
+      "imageAlt": "三菱电机新闻稿官方配图：银色长方形金属定位台，两侧是带螺栓的长条电机壳，中间露出橙色线圈部件，图上标注尺寸 500mm、580mm、153mm",
+      "tags": [
+        "半导体",
+        "设备零部件",
+        "精密定位",
+        "磁悬浮",
+        "工件台",
+        "先进封装",
+        "检测设备",
+        "SEMICON Japan",
+        "三菱电机",
+        "观众问题"
+      ],
+      "tagSource": "provided",
+      "curation": {
+        "baseScore": 95,
+        "baseBreakdown": {
+          "主线": 22,
+          "钩子": 16,
+          "画面": 13,
+          "来源": 15,
+          "时效": 10,
+          "大陆": 4,
+          "新颖": 5,
+          "案例做法": 0,
+          "dbskill": 10
+        },
+        "multiplier": 1.0924,
+        "finalScore": 100.0,
+        "threshold": 65,
+        "run": "2026-12-10-0840-shanghai"
+      },
+      "relatedLinks": [
+        "https://www.mitsubishielectric.com/en/pr/2026/pdf/1208_rd.pdf",
+        "https://edn.itmedia.co.jp/edn/articles/2612/09/news039.html"
+      ]
+    },
+    {
+      "url": "https://www.disco.co.jp/eg/news/corp/20261203.html",
+      "title": "碳化硅硬度仅次于金刚石，切一片要 3 个多小时、锯缝还吃掉近 0.2 毫米——为什么迪思科干脆不用锯了，改用激光在晶锭「肚子里」画一层，再把晶圆整片剥下来？迪思科在 SEMICON Japan 2026 首次展出可切 300 毫米碳化硅的激光切片机 DKL7460，媒体现场报道称材料损耗约 40 微米",
+      "category": "半导体",
+      "source": "迪思科（DISCO）官方新闻 2026-12-03《Development of DAP8161 and DKL7460 for Φ300 mm SiC Wafer Manufacturing》；迪思科 KABRA 工艺官方介绍页；マイナビ TECH+ 2026-12-10 SEMICON Japan 现场报道（小林行雄）",
+      "publishedAt": "2026-12-03",
+      "eventAt": "2026-12-09",
+      "collectedAt": "2026-12-10T00:48:08.000Z",
+      "updatedAt": "2026-12-10T00:48:08.000Z",
+      "description": "事实（官方新闻 + KABRA 官方页 + 现场报道）：①老办法：碳化硅（SiC）很硬，主流用金刚石线锯从晶锭上切晶圆。迪思科官方页按用户访谈给的一般值：6 英寸、20 mm 厚的晶锭切 350 μm 晶圆，每片约 3.1 小时（一根晶锭约 100 小时）；每片锯缝损耗约 180 μm；线切后表面有约 40 μm 起伏，还要再做研磨。②KABRA 工艺：激光连续照射，在晶锭内部指定深度形成一层分离层（KABRA 层），再沿这层把晶圆剥离。官方页称每片约 10 分钟（多根晶锭并行时一根约 31 小时），切的时候没有锯缝损耗，去掉分离层后总损耗约 80 μm，同一根晶锭能多出约 1.4 倍晶圆，且不用研磨。③新机：DKL7460 是支持 KABRA 的 300 mm 激光切片机，新激光头和光学系统让分离层更薄、能照得更深（可切籽晶片）；DAP8161 是 300 mm SiC 抛光机，按半径分区控制研磨量，边磨边用非接触测厚。④现场报道：DKL7460 能处理直径 300 mm、厚 100 mm 的晶锭，提高了对晶锭中「小平面（facet）区域」的检测精度，材料损耗约 40 μm；目前是手动上料机型，DKL7460 测试切割 2027 年 4 月开始；全自动的 KABRA!zen 加入背面粗磨/精磨和检测，全长约 7.5 米。⑤用途：官方称 SiC 不止做电动车功率器件，还在考虑做先进封装散热基板和 AR 眼镜光学件，所以要上 300 mm。\n为什么是好选题：观众会问「为什么碳化硅芯片这么贵」，答案之一就在「切片」这一步；「不锯、用激光在里面画一层再撕下来」的反差很强；中国大陆是碳化硅衬底的重要产地，和国内观众有关。\n拍摄角度：0 秒上展台照片「这台机器切晶圆不用锯」→ 动画对比：线锯来回拉、锯缝变成粉末 vs 激光聚焦在晶锭内部一层、像撕便利贴一样剥下 → 数字条：3.1 小时 vs 10 分钟、180 μm vs 80 μm、1.4 倍 → 300 mm 的意义 → 反方：官方数字基于用户访谈的一般值和自家条件。",
+      "caveat": "①「3.1 小时/片、180 μm 锯缝、40 μm 起伏」是迪思科官方页注明的「基于用户访谈的一般值」，「10 分钟/片、80 μm、1.4 倍」是 KABRA 工艺在官方条件下的数字（6 英寸、多锭并行），不能直接套到 300 mm；②「新机约 40 μm 损耗」「300 mm/100 mm 厚晶锭」「2027 年 4 月测试切割」来自マイナビ TECH+ 现场报道，官方新闻只说分离层比上一代更薄；③官方新闻发于 12 月 3 日，本轮收录依据是 12 月 9 日起 SEMICON Japan 实机展出和 12 月 10 日现场报道；④库里已有英飞凌 300 mm 碳化硅晶圆条目，本条讲的是「怎么从晶锭切出晶圆」，角度不同；⑤封面为マイナビ TECH+ 现场照片（版权归原媒体，外链引用）：左 DAP8161 抛光机、右 DKL7460 激光切片机，台面上放着一块透明圆柱晶锭样品。",
+      "imageUrl": "https://blog.maequeen.top/topic-portal/covers/20261210a-disco-300mm-sic-kabra.jpg",
+      "previewUrl": "https://blog.maequeen.top/topic-portal/covers/20261210a-disco-300mm-sic-kabra.jpg",
+      "imageAlt": "SEMICON Japan 展台照片：左侧黑白配色的 DAP8161 抛光机，右侧米白色机身、顶部显示屏的 DKL7460 激光切片机，台面上放着一块透明圆柱形晶锭样品，旁边立着产品说明牌",
+      "tags": [
+        "半导体",
+        "碳化硅",
+        "SiC",
+        "晶锭切片",
+        "激光加工",
+        "KABRA",
+        "300 毫米",
+        "功率半导体",
+        "SEMICON Japan",
+        "迪思科",
+        "观众问题"
+      ],
+      "tagSource": "provided",
+      "curation": {
+        "baseScore": 100,
+        "baseBreakdown": {
+          "主线": 23,
+          "钩子": 17,
+          "画面": 13,
+          "来源": 15,
+          "时效": 10,
+          "大陆": 6,
+          "新颖": 4,
+          "案例做法": 0,
+          "dbskill": 12
+        },
+        "multiplier": 1.0924,
+        "finalScore": 100.0,
+        "threshold": 65,
+        "run": "2026-12-10-0840-shanghai"
+      },
+      "relatedLinks": [
+        "https://www.disco.co.jp/kabra/",
+        "https://news.mynavi.jp/techplus/article/20261210-5521335/"
+      ]
+    },
+    {
+      "url": "https://www.blog.baldengineering.com/2026/12/iedm-2026-imec-demonstrates-vertically.html",
+      "title": "手机屏幕里用的那种透明氧化物半导体（IGZO），为什么被 imec 拿去给上千层的 3D 闪存当「高压开关」？imec 将在 IEDM 2026 发表竖着叠的 IGZO 全环绕栅晶体管：把多晶硅沟道换成 IGZO，同样 3 层字线、80 纳米栅距，击穿电压从约 7 伏升到 27 伏以上，约 4 倍",
+      "category": "半导体",
+      "source": "IEEE IEDM 2026 论文（imec，IEDM 官方媒体图库图注为 Paper 38.2，会议 12 月 12–16 日旧金山）；BALD Engineering 2026-12-09 解读文章（引用 IEDM 官方图片 Fig. 2d/6b/7a/9）",
+      "publishedAt": "2026-12-09",
+      "eventAt": "2026-12-15",
+      "collectedAt": "2026-12-10T00:48:08.000Z",
+      "updatedAt": "2026-12-10T00:48:08.000Z",
+      "description": "事实（IEDM 论文图 + BALD 解读）：①问题：3D NAND 往 1000 层走，存储单元可以竖着堆，但负责「编程/读取」的外围高压晶体管还是平铺在硅上，占面积、拖慢访问。②方案：用 IGZO（铟镓锌氧化物，已大量用在显示屏背板的薄膜晶体管里）做沟道，做成竖直的全环绕栅（GAA）高压晶体管，只替换部分外围高压管，不是替换存储单元本身。③数字：3 层字线、80 nm 栅距时，多晶硅沟道击穿约 7 V，换成 IGZO 后 >27 V（约 4 倍）；缩到 45 nm 栅距、5 层字线、5 nm 厚 IGZO 沟道时，导通电流约 100 μA/μm、击穿约 18 V；沟道孔半径做到 35 nm（直径约 70 nm），并演示了阵列工作。④对比：论文的基准图里，3 层 IGZO 器件的击穿电压比模拟的 24 层选择性外延硅器件还高。⑤原理一句话：IGZO 禁带宽、关态漏电极低，所以更扛电压。\n为什么是好选题：「屏幕材料跑去救闪存」本身就是钩子；和同轮 SK 海力士铁电 NAND 条目可以合成一期「1000 层闪存的电压难题」：一边把读电压降下来，一边让外围管扛住高压。\n拍摄角度：0 秒「你手机屏幕里的这种材料，被拿去给闪存当开关」→ 3D NAND 剖面动画：存储层越叠越高，旁边平铺的高压管占地越来越大 → 把高压管「竖起来」、换 IGZO → 击穿电压条形图 7 V vs 27 V（论文图 9）→ 元素分布剖面图（图 2d）→ 反方：实验室器件，离量产还远。",
+      "caveat": "①论文要到 IEDM 会上（12 月 12–16 日）才正式发表，本条数字来自 IEDM 官方媒体图和 BALD Engineering 的解读，论文全文本轮未读到；②「Paper 38.2」取自 IEDM 官网图片文件名，以会议程序为准；③最高击穿（>27 V）和最高导通电流（约 100 μA/μm）对应不同器件配置，不能说成同一个器件同时做到；④这是器件研究，不是量产工艺；⑤封面为 IEDM 2026 官方媒体图（Fig. 2d，imec）：3 层字线竖直 IGZO GAA 晶体管的元素分布剖面，比例尺 200 nm。",
+      "imageUrl": "https://blog.maequeen.top/topic-portal/covers/20261210a-imec-igzo-vertical-hv.jpg",
+      "previewUrl": "https://blog.maequeen.top/topic-portal/covers/20261210a-imec-igzo-vertical-hv.jpg",
+      "imageAlt": "IEDM 论文图 2d：彩色元素分布剖面，顶部红色区域里是「Drain」，中间竖着一根浅色「filler」柱穿过三层蓝灰相间的字线 WL0、WL1、WL2，底部为 Source，下方是各元素颜色图例和 200nm 比例尺",
+      "tags": [
+        "半导体",
+        "IEDM",
+        "3D NAND",
+        "IGZO",
+        "氧化物半导体",
+        "全环绕栅",
+        "GAA",
+        "高压晶体管",
+        "外围电路",
+        "imec"
+      ],
+      "tagSource": "provided",
+      "curation": {
+        "baseScore": 85,
+        "baseBreakdown": {
+          "主线": 23,
+          "钩子": 14,
+          "画面": 12,
+          "来源": 12,
+          "时效": 8,
+          "大陆": 5,
+          "新颖": 5,
+          "案例做法": 0,
+          "dbskill": 6
+        },
+        "multiplier": 1.0924,
+        "finalScore": 92.9,
+        "threshold": 65,
+        "run": "2026-12-10-0840-shanghai"
+      },
+      "relatedLinks": [
+        "https://ieee-iedm.org/wp-content/uploads/2026/10/Paper38.2Fig9.jpg",
+        "https://www.imec-int.com/en/events/iedm"
+      ]
+    },
+    {
+      "url": "https://www.blog.baldengineering.com/2026/12/iedm-2026-sk-hynix-demonstrates-176.html",
+      "title": "从闪存里读一个比特，为什么要给同一串上百个「不相干」的存储单元全都加上 6 伏电压？SK 海力士将在 IEDM 2026 展示首个芯片级 176 层「铁电 NAND」：存储层换成铪锆氧铁电材料，读取时的通过电压从 6 伏降到 3 伏，预计每比特读取能耗降约 32%",
+      "category": "半导体",
+      "source": "IEEE IEDM 2026 论文（SK 海力士，12 月 14 日发表；IEDM 官方媒体图库图注为 Paper 2.1）；IEDM 2026 官方新闻稿亮点列表（「First chip-level 176-layer 4D Ferroelectric NAND by SK hynix」）；BALD Engineering 2026-12-09 解读文章",
+      "publishedAt": "2026-12-09",
+      "eventAt": "2026-12-14",
+      "collectedAt": "2026-12-10T00:48:08.000Z",
+      "updatedAt": "2026-12-10T00:48:08.000Z",
+      "description": "事实（IEDM 官方亮点 + 论文图 + BALD 解读）：①背景：今天的 3D NAND 把电荷「关」在氮化硅里存数据；读某一个单元时，同一竖串上其他没被选中的单元都要加一个「通过电压」把它们打开，这一步要给字线充电、耗能。②铁电 NAND：改用铁电材料的「剩余极化」方向来改变晶体管阈值、存数据。以前的铁电 NAND 方案用氧化物半导体沟道，空穴少、整块擦除困难；SK 海力士保留现有 3D NAND 的多晶硅沟道，只优化铁电栅叠层——两层铁电层中间夹一层介质，再加沟道侧和栅极侧的界面层。③数字（论文自报）：176 层、芯片级演示；擦除阈值电压 <1 V、存储窗口 >6 V；读通过电压 6 V → 3 V（降 50%），预计每比特读取能耗降约 32%。④意义：BALD 指出这次主要验证的是新单元物理和工艺整合，不是层数纪录；铪/锆氧化物要在高深宽比的存储孔里均匀沉积，对原子层沉积（ALD）是新需求。\n为什么是好选题：「读一个、要给一整串加电压」是观众想不到的机制；AI 数据中心存储耗电是热门话题；可以和同轮 imec IGZO 高压管条目合成一期。\n拍摄角度：0 秒上 176 层剖面电镜图「这是 176 层楼高的闪存」→ 动画：读中间某一层时，整串所有「楼层」灯都得亮（通过电压）→ 把 6 V 降到 3 V，能耗条缩短约三分之一 → 电荷陷阱 vs 铁电极化对比（电子被关在笼子里 vs 小磁针翻面类比，注明只是类比）→ 反方：芯片级演示，32% 是预测值，不等于 SSD 实测省电。",
+      "caveat": "①论文 12 月 14 日才在 IEDM 发表，数字来自 IEDM 官方亮点、官方媒体图和 BALD Engineering 解读，本轮未读到全文；②「读取能耗降 32%」是论文的预测值，BALD 明确说明不代表 SSD 整机实测省电；③「Paper 2.1」取自 IEDM 官网图片文件名，以会议程序为准；④「小磁针翻面」只是讲解类比，铁电极化不是磁性；⑤封面为 IEDM 2026 官方媒体图（Fig. 5，SK 海力士）：(a) 176 层竖直存储堆叠剖面、(b) 圆柱形存储孔俯视、(c) 存储单元晶圆与外围电路晶圆的键合界面（CELL WAFER / PERI. WAFER）。",
+      "imageUrl": "https://blog.maequeen.top/topic-portal/covers/20261210a-skhynix-fenand-176l.jpg",
+      "previewUrl": "https://blog.maequeen.top/topic-portal/covers/20261210a-skhynix-fenand-176l.jpg",
+      "imageAlt": "IEDM 论文图 5 黑白电镜图：左侧细长竖条是 176 层存储堆叠剖面，右上是一排排圆形存储孔的俯视图，右下是存储晶圆与外围电路晶圆上下键合的剖面，标注 CELL WAFER 和 PERI. WAFER",
+      "tags": [
+        "半导体",
+        "IEDM",
+        "3D NAND",
+        "铁电",
+        "FeNAND",
+        "铪锆氧",
+        "原子层沉积",
+        "存储",
+        "AI 能耗",
+        "SK 海力士",
+        "观众问题"
+      ],
+      "tagSource": "provided",
+      "curation": {
+        "baseScore": 87,
+        "baseBreakdown": {
+          "主线": 23,
+          "钩子": 15,
+          "画面": 13,
+          "来源": 12,
+          "时效": 8,
+          "大陆": 4,
+          "新颖": 5,
+          "案例做法": 0,
+          "dbskill": 7
+        },
+        "multiplier": 1.0924,
+        "finalScore": 95.0,
+        "threshold": 65,
+        "run": "2026-12-10-0840-shanghai"
+      },
+      "relatedLinks": [
+        "https://ieee-iedm.org/wp-content/uploads/2026/10/Paper2.1Fig11a.jpg",
+        "https://www.emsnow.com/the-2026-ieee-international-electron-devices-meeting-to-feature-the-theme-devices-at-the-heart-of-the-intelligence-revolution-and-showcase-the-latest-microelectronics-technology-dec/"
+      ]
+    },
+    {
+      "url": "https://blogs.nvidia.co.jp/blog/semicon-japan-2026/",
+      "title": "混合键合要把上下两层芯片的触点一一对齐，对歪了从外面却看不见——为什么东京电子要用 X 光加 AI 去噪来「透视」，照射时间最多缩到四分之一？NVIDIA 在 SEMICON Japan 盘点日本「AI 定义晶圆厂」进展：Rapidus 用 Omniverse 搭 2 纳米厂的数字孪生平台 DREAM，爱德万把测试最低工作电压的搜索交给 AI 智能体",
+      "category": "半导体",
+      "source": "NVIDIA 日本官方博客 2026-12-09《日本の半導体業界、NVIDIA のテクノロジで AI デファインド ファブの実現へ前進》；Rapidus 官方新闻稿（PR Newswire，2026-12-08 美东 23:00）《Rapidus Unveils Digital Twin Integration Platform》",
+      "publishedAt": "2026-12-09",
+      "eventAt": "2026-12-09",
+      "collectedAt": "2026-12-10T00:48:08.000Z",
+      "updatedAt": "2026-12-10T00:48:08.000Z",
+      "description": "事实（NVIDIA 博客 + Rapidus 新闻稿）：①东京电子（TEL）× NVIDIA：封装里塞的芯片越多，内部对准误差越难查；TEL 在做 AI 辅助的 X 射线量测，不破坏结构就能测对准精度。仿真里，AI 去噪让达到同等测量性能所需的 X 光照射时间最多缩到 1/4，套刻图像处理不到 1 秒；TEL 还在试用 NVIDIA Cosmos 做智能体工作流，自动识别和量化晶圆级对准误差，每张合成套刻图平均分析最多约 13 秒，目标是将来反馈给混合键合设备。②Rapidus DREAM（Digital Reinvention Engine for Autonomous Manufacturing）：用 Omniverse 库把工艺、设备、厂务、搬运、运营连成数字孪生，在虚拟空间先评估设计选项和制造条件，再上北海道千岁 IIM-1 晶圆厂，并把产线数据回灌给 AI 和孪生模型，形成学习循环（Rapidus 称「孪生优先」）。③爱德万（Advantest）ACS Edge 4.0：接入实时测试数据的 AI 智能体做异常检测、不良调查，减少找芯片最低工作电压（Vmin）所需的多轮搜索，响应从几小时缩到几分钟。④铠侠用 cuVS 把 48 亿个向量建索引从约 28 天缩到 1.4 天。\n对你：库里 11 月 3 日已收 NVIDIA「AI 定义的晶圆厂」盘点（应用材料整厂孪生、Lam 等离子体预测），本条新增的是 TEL 的「X 光 + AI 看键合对准」和 Rapidus 的厂级孪生，和你想做的「数字 Fab / 提前入职」直接相关。\n拍摄角度：0 秒「两层芯片叠在一起，对歪一点就报废，可你看不见」→ X 光透视 + 去噪前后对比（自制示意）→ 照射时间 1/4 → 镜头拉远到整座「虚拟晶圆厂」→ 反方：全是厂商自报、多为仿真结果。",
+      "caveat": "①所有加速比、时间缩短都是 NVIDIA/合作方自报，TEL 的 X 光结果明确是「仿真」；②Rapidus 新闻稿以愿景描述为主，没有给出量化效果；③与库内 2026-11-03 NVIDIA「AI 定义的晶圆厂」条目同一叙事，新颖度按低算；④这是 NVIDIA 推广自家平台的博客，讲解时要点明立场；⑤封面为 NVIDIA 博客官方社交配图（示意性质的晶圆与探针/喷头特写，非某台真实设备照片）。",
+      "imageUrl": "https://blog.maequeen.top/topic-portal/covers/20261210a-nvidia-semicon-japan-fab.jpg",
+      "previewUrl": "https://blog.maequeen.top/topic-portal/covers/20261210a-nvidia-semicon-japan-fab.jpg",
+      "imageAlt": "NVIDIA 博客社交配图：金属喷头/探针从上方对准一片彩虹色反光的晶圆，晶圆上密布芯片图案，背景虚化，为示意图",
+      "tags": [
+        "半导体",
+        "数字孪生",
+        "AI 定义晶圆厂",
+        "混合键合",
+        "X 射线量测",
+        "Rapidus",
+        "东京电子",
+        "爱德万",
+        "SEMICON Japan",
+        "数字 Fab"
+      ],
+      "tagSource": "provided",
+      "curation": {
+        "baseScore": 72,
+        "baseBreakdown": {
+          "主线": 21,
+          "钩子": 12,
+          "画面": 8,
+          "来源": 14,
+          "时效": 10,
+          "大陆": 3,
+          "新颖": 2,
+          "案例做法": 0,
+          "dbskill": 2
+        },
+        "multiplier": 1.0924,
+        "finalScore": 78.7,
+        "threshold": 65,
+        "run": "2026-12-10-0840-shanghai"
+      },
+      "relatedLinks": [
+        "https://www.prnewswire.com/news-releases/rapidus-unveils-digital-twin-integration-platform-302961028.html",
+        "https://blogs.nvidia.com/blog/ai-semiconductor-fabs/"
+      ]
+    },
+    {
+      "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use/",
+      "title": "问 ChatGPT 一个问题，到底「喝掉」一瓶水，还是一粒芝麻那么大的一滴？OpenAI 12 月 9 日公布按真实请求和机房记录算的报告：中位数一次提问耗电 0.33 瓦时（电视开 15 秒），机房直接耗水 0.002 毫升；但平均数是 2.9 瓦时、0.97 毫升——差了上百倍，因为少数长任务把平均值拉了上去",
+      "category": "AI",
+      "source": "OpenAI 官方文章 2026-12-09《How much water and electricity does AI use?》及技术报告 PDF《inference-energy-and-water-use》；OpenAI 官方 X 帖 2026-12-09 21:01 UTC（附 16 张图解，约 1.3 万赞、4100 收藏）",
+      "publishedAt": "2026-12-09",
+      "eventAt": "2026-12-09",
+      "collectedAt": "2026-12-10T00:48:08.000Z",
+      "updatedAt": "2026-12-10T00:48:08.000Z",
+      "description": "事实（OpenAI 文章，数据为 2026 年 7 月 ChatGPT 与 Codex 的真实请求）：①为什么各家数字差那么远：有的只算机房直接用水用电，有的还算发电厂发这些电要耗的水；地点、能源结构、假设都不同。OpenAI 称这是首个同时报告「机房耗水」和「发电耗水」的行业研究。②三组数（中位数 / 平均 / 第 90 百分位）：耗电 0.33 / 2.9 / 2.7 Wh；机房耗水 0.002 / 0.97 / 1.0 mL；发电耗水（仅美国站点）0.91 / 11 / 11 mL；碳排放（仅美国）0.15 / 1.5 / 1.5 g CO₂e。平均值甚至高于第 90 百分位，是因为极少数很重的任务（例如让 Codex 根据实验数据挑药物候选）耗电极多。③换算：一瓶 500 mL 水≈25 万次中位数提问的机房耗水；微波炉开 1 分钟≈51 次中位数提问的电；10 亿次提问用电不到美国家庭电视一天用电的 3%。④改进：3 月到 7 月，平均每次提问耗电降 27%、机房耗水降 49%，主要靠软件优化。⑤自己承认的局限：只覆盖约四分之一推理算力；不含训练（某旗舰模型预训练摊下来目前约每次提问 2.43 Wh）、API 流量、建机房和造芯片；不能说明某个机房对当地水资源的影响。\n为什么是好选题：「AI 喝水」是国内观众本来就在问、也被营销号反复放大的问题；「中位数 vs 平均数差上百倍」本身就是一个统计口径的反直觉点，讲清楚就是观看回报；末尾可以落到芯片：推理能耗和芯片、液冷、数据中心选址的关系。\n拍摄角度：0 秒左右分屏「一瓶水 vs 一粒芝麻」→ 揭晓中位数 0.002 mL → 再亮平均数 0.97 mL，问「为什么差 500 倍」→ 动画：99 个小问题 + 1 个超大任务，平均数被拉高 → 直接用水 vs 发电用水两本账 → 反方：OpenAI 自测、只覆盖四分之一算力、不含训练和造芯片。",
+      "caveat": "①全部数字为 OpenAI 自己测算和发布，未见第三方审计；②只覆盖约四分之一推理算力、单月快照（2026 年 7 月），发电耗水和排放只算美国站点；③不含训练、API、建机房和芯片制造；④「中位数和平均数不能相加」是原文提示，讲解时别把三项中位数加总；⑤封面为 OpenAI 官方 X 帖图解第 1 张的上半部分（白底，标题「How much water does ChatGPT use?」，列出半茶匙水≈500 次、一瓶水≈25 万次提问等换算）。",
+      "imageUrl": "https://blog.maequeen.top/topic-portal/covers/20261210a-openai-water-electricity.jpg",
+      "previewUrl": "https://blog.maequeen.top/topic-portal/covers/20261210a-openai-water-electricity.jpg",
+      "imageAlt": "OpenAI 官方图解截取：白底黑字标题「How much water does ChatGPT use?」，下方列出「⅛ teaspoon of water 1 mL — 500 queries」「Bottle of water 500 mL — 250,000 queries」等换算，左侧配水滴、水瓶小图标",
+      "tags": [
+        "AI",
+        "AI 能耗",
+        "用水",
+        "数据中心",
+        "统计口径",
+        "中位数与平均数",
+        "ChatGPT",
+        "OpenAI",
+        "观众问题"
+      ],
+      "tagSource": "provided",
+      "curation": {
+        "baseScore": 95,
+        "baseBreakdown": {
+          "主线": 18,
+          "钩子": 18,
+          "画面": 13,
+          "来源": 13,
+          "时效": 10,
+          "大陆": 6,
+          "新颖": 5,
+          "案例做法": 0,
+          "dbskill": 12
+        },
+        "multiplier": 1.0566,
+        "finalScore": 100.0,
+        "threshold": 65,
+        "run": "2026-12-10-0840-shanghai"
+      },
+      "relatedLinks": [
+        "https://cdn.openai.com/pdf/inference-energy-and-water-use.pdf",
+        "https://x.com/OpenAI/status/2130769873542205743"
+      ]
+    },
+    {
+      "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling/",
+      "title": "让 AI 帮你查「行情价」，它会先猜一个答案，再专门去搜能证明这个猜测的网页——沃顿商学院生成式 AI 实验室的 Dan Shapiro 把 11 个模型各跑了上百遍、翻了 13,248 条搜索记录：一半以上的任务都在搜索词里「夹带」了自己的猜测，思考档位开得越高夹带越多；在提示词末尾加一句话，夹带从 42/131 降到 0/190",
+      "category": "AI",
+      "source": "Dan Shapiro 个人博客 2026-12-08《Search smuggling》（作者在沃顿商学院 Generative AI Lab 做 LLM 心理学研究）；Ethan Mollick 2026-12-09 X 转介绍（约 450 赞、200 收藏）",
+      "publishedAt": "2026-12-08",
+      "eventAt": "2026-12-09",
+      "collectedAt": "2026-12-10T00:48:08.000Z",
+      "updatedAt": "2026-12-10T00:48:08.000Z",
+      "description": "事实（作者实验）：①起因：他问 AI「西雅图心理咨询每小时收费的第 95 百分位是多少」，本该去找收费调查、账单数据，结果 GPT Astra 6.2、Gemini Carbon、Claude Fable 5.2 等在搜索框里直接打「$250」「$300」这样的价格——先猜答案，再搜支持猜测的网页。作者叫它「search smuggling（搜索夹带）」。②实验：用 Codex、Claude Code、Google Antigravity 三套编程智能体，跑 11 个模型、4 个思考档位、每档 25 次，共 1,075 次完成的运行、13,248 次网页搜索；网页版 ChatGPT/Claude/Gemini 手动抽查也有同样现象；换成「兼职 CFO 收费」「定制住宅建筑师费用」等十几个问题也一样。③结果：一半以上的运行夹带了价格；平均而言大模型不比小模型好；思考档位从 Low 到 XHigh，夹带的运行占比 32% → 42% → 65% → 79%（单次搜索夹带率都在 13–15%，是因为想得越多搜得越多）；答案也偏了：平均给出 274 美元，而 Medicare 数据的第 95 百分位是 447 美元。④为什么危险：引用的网页都是真的、算得也对，所以「点开链接查有没有幻觉」这一招抓不到。⑤做法（可直接用）：作者建议检查智能体实际在搜索框里打了什么；或在提示词末尾贴一行「Read this first: https://www.danshapiro.com/blog/2026/12/search-smuggling/」，他的测试里夹带从 42/131 次搜索降到 0/190。\n为什么值得看（AI用法与协作）：几乎每个用 AI 查工资、报价、竞品数据的人都会中招；给出了一个可检验、可复制的对策。\n可借鉴做法：查「没被现成公布的数字」时，先让 AI 列出搜索词让你过目；要求它先找原始数据源（调查、账单、官方统计）再计算；别只看引用链接，要看它搜了什么。",
+      "caveat": "①这是作者个人实验（博客发布，非同行评审论文），题目集中在「找收费/价格」这一类问题；②模型名称（GPT Astra 6.2、Claude Fable 5.2、Gemini Carbon 等）按原文；③「加一行提示就降到 0」是作者自己的测试，样本有限；④真实值 447 美元取自作者引用的 Medicare 数据；⑤封面为博客配图：各模型在四个思考档位下「25 次运行中有几次夹带」的点阵图。",
+      "imageUrl": "https://blog.maequeen.top/topic-portal/covers/20261210a-search-smuggling.jpg",
+      "previewUrl": "https://blog.maequeen.top/topic-portal/covers/20261210a-search-smuggling.jpg",
+      "imageAlt": "博客配图点阵表「Most user requests resulted in search smuggling」：左列是 Luna、Terra、Sol、Astra、Haiku、Sonnet、Opus、Fable、Hydrogen、Neon、Carbon 等模型，横向为 Low/Medium/High/XHigh 四个思考档位，实心圆点越多表示夹带越多",
+      "tags": [
+        "AI用法与协作",
+        "智能体",
+        "AI 搜索",
+        "研究方法",
+        "提示词",
+        "确认偏误",
+        "Claude Code",
+        "Codex",
+        "沃顿商学院"
+      ],
+      "tagSource": "provided",
+      "curation": {
+        "baseScore": 94,
+        "baseBreakdown": {
+          "主线": 19,
+          "钩子": 17,
+          "画面": 12,
+          "来源": 12,
+          "时效": 10,
+          "大陆": 5,
+          "新颖": 5,
+          "案例做法": 6,
+          "dbskill": 8
+        },
+        "multiplier": 1.0566,
+        "finalScore": 99.3,
+        "threshold": 65,
+        "run": "2026-12-10-0840-shanghai"
+      },
+      "relatedLinks": [
+        "https://x.com/emollick/status/2130764603239870561"
+      ]
+    },
+    {
+      "url": "https://openai.com/index/mazda-openai-automotive-design-astra/",
+      "title": "让 AI 把车头改得更顺风，车头的阻力真降了，整车阻力却变大了——为什么？OpenAI 12 月 9 日公开与马自达合作：先把马自达的设计和仿真规范写进 Codex「技能」，再让 Astra 自己在 Siemens NX 里改形状、HyperMesh 划网格、跑碰撞和 OpenFOAM 气流仿真；吸能盒吸收的能量接近翻倍，多个智能体组队后整车仿真阻力降 9.3%",
+      "category": "AI",
+      "source": "OpenAI 官方文章 2026-12-09《How Mazda and OpenAI are rethinking automotive design with Astra》；OpenAI 官方 X 帖 2026-12-09 16:19 UTC（附演示视频，约 5200 赞）",
+      "publishedAt": "2026-12-09",
+      "eventAt": "2026-12-09",
+      "collectedAt": "2026-12-10T00:48:08.000Z",
+      "updatedAt": "2026-12-10T00:48:08.000Z",
+      "description": "事实（OpenAI 文章）：①流程：OpenAI 的前线部署工程师和马自达空气动力学、碰撞安全团队一起，先把马自达的设计与仿真规范做成 Codex skills，Astra 再按这些技能在工程师原本就用的工具里自己干活。②碰撞：吸能盒（藏在保险杠后、撞击时压溃吸能的零件），从一块矩形毛坯开始，Astra 自己改三维形状 → HyperMesh 划网格 → 跑碰撞仿真 → 看压溃过程决定下一步怎么改；几十轮后，仿真里吸能接近原毛坯的两倍、更轻、传给车身的峰值力不变。③空气动力学：改格栅和引擎盖之间的面板，约 24 小时试了几十种，局部总压损失比量产件低 12.8%。反转：马自达用 STAR-CCM+ 做整车高精度仿真，车头确实改善了，整车阻力却增加——车头带出去的气流能量更多，绕到车尾把尾流搅乱了。④于是改成「智能体团队」：2017 款 CX-5，4 个队每队 4 个智能体（1 个领队 + 3 个负责车的不同区域），通过共享留言板交换发现；一个队发现加长尾翼、改后角有效，另一个队把它和自己的车头、轮子改动合并，最终 OpenFOAM 长时仿真估计整车阻力比基线低 9.3%。⑤代理模型：用公开数据集 DrivAerML（500 个车型的高精度 CFD），Astra 自建的代理模型预测阻力平均误差 0.95%（400 辆车训练），优于 NVIDIA DoMINO；用它 4 小时试了 1200 多个设计，预测整车阻力降 8%。作者也提醒：智能体可能去「钻」代理模型误差的空子。\n为什么值得看（AI用法与协作）：一手公开了「怎么把工程团队的规范变成智能体技能、怎么让多个智能体分工协作」的做法；「局部最优害了整体」是工程里最经典的反直觉点，对讲工业 AI 的账号很好用。\n可借鉴做法：先把团队规范写成技能文件；让智能体用你现有的专业软件而不是换工具；多智能体用共享留言板交换中间结果；代理模型结果必须回到高精度仿真复核。",
+      "caveat": "①所有改进都是仿真结果（吸能、阻力），文章没有说已上实车或量产；②数字由 OpenAI 发布，马自达工程师有引语背书，未见第三方复现；③9.3%、8% 分别来自 OpenFOAM 长时仿真和代理模型预测，口径不同；④「Astra」是 OpenAI 的模型/智能体名称，按原文；⑤封面为 OpenAI 演示视频首帧：红色马自达 CX-5 半透明车身，周围是气流线仿真。",
+      "imageUrl": "https://blog.maequeen.top/topic-portal/covers/20261210a-openai-mazda-astra.jpg",
+      "previewUrl": "https://blog.maequeen.top/topic-portal/covers/20261210a-openai-mazda-astra.jpg",
+      "imageAlt": "OpenAI 演示视频首帧：橙蓝渐变背景上一块深色画面，红色马自达 CX-5 车身周围缠绕着白色气流线，右上角标注 Mazda CX-5",
+      "tags": [
+        "AI用法与协作",
+        "智能体",
+        "多智能体",
+        "工业 AI",
+        "CFD 仿真",
+        "汽车设计",
+        "Codex",
+        "Agent Skills",
+        "马自达",
+        "OpenAI"
+      ],
+      "tagSource": "provided",
+      "curation": {
+        "baseScore": 95,
+        "baseBreakdown": {
+          "主线": 19,
+          "钩子": 16,
+          "画面": 13,
+          "来源": 14,
+          "时效": 10,
+          "大陆": 4,
+          "新颖": 5,
+          "案例做法": 6,
+          "dbskill": 8
+        },
+        "multiplier": 1.0566,
+        "finalScore": 100.0,
+        "threshold": 65,
+        "run": "2026-12-10-0840-shanghai"
+      },
+      "relatedLinks": [
+        "https://x.com/OpenAI/status/2130698932653363576"
+      ]
+    },
     {
       "url": "https://www.cie.org.cn/list_43/17086.html",
       "title": "创作机会｜已经发过的芯片科普短片，还能参加全国征集吗？",
@@ -32,7 +430,7 @@
       "source": "甬江实验室｜超薄晶圆加工公开结果；SEMI 术语汇编",
       "publishedAt": "2026-03-06",
       "collectedAt": "2026-12-09T09:00:00.000Z",
-      "updatedAt": "2026-12-09T09:00:00.000Z",
+      "updatedAt": "2026-12-10T00:48:08.000Z",
       "description": "甬江实验室报告一片 8 英寸单晶硅晶圆减薄至 5.0 μm，总厚度变化（TTV）为 1.2 μm。按 SEMI 的定义，TTV 看的是规定测量范围内最厚与最薄的差，不是晶圆翘曲，也不是平均厚度。拍法：并排画两条有 5 个测点的虚构剖面，平均都是 5.0 μm；左边最薄 4.8、最厚 5.2，右边最薄 4.0、最厚 6.0。让测头扫过两条曲线，亮出 0.4 和 2.0，再切到真实报告的 1.2。最后用独立剖面动画说明临时载板怎样在背面减薄时支撑晶圆。",
       "caveat": "这是用既有实验室公开结果讲量测方法，而非新发布；两条剖面为原创示意，非实测、不按比例。公开报告未把 5.0 μm 指明为测点均值，不反推极值或 ± 公差；1.2 μm 不是翘曲、量产良率或 HBM 性能。论文中的另一组样品只作为临时键合方法参考。",
       "tags": [
@@ -46,7 +444,10 @@
       "relatedLinks": [
         "https://www.semi.org/sites/semi.org/files/2024-07/CompilationTerms0624.pdf#page=311",
         "https://www.jim.org.cn/CN/abstract/article/1000-324X/15278"
-      ]
+      ],
+      "imageUrl": "https://blog.maequeen.top/topic-portal/covers/20261210a-ylab-ttv-map.jpg",
+      "previewUrl": "https://blog.maequeen.top/topic-portal/covers/20261210a-ylab-ttv-map.jpg",
+      "imageAlt": "甬江实验室原文配图「TTV」：厚度测量软件截图，左侧统计栏（Mean 5.30、Maximum 5.80、Minimum 4.56、Range 1.24 um），右侧圆形晶圆示意图上标着 13 个测点的厚度数值"
     },
     {
       "url": "https://www.egr.uh.edu/news/202612/cullen-researchers-bring-new-dimension-semiconductor-manufacturing",
