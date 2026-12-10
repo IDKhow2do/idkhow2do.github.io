@@ -1,7 +1,52 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-10T00:48:08.000Z",
+  "updatedAt": "2026-12-10T08:39:31.775Z",
   "topics": [
+    {
+      "url": "https://www.tsmc.com/english/dedicatedFoundry/services/apm_intelligent_packaging_fab/intelligentFab_automation",
+      "title": "晶圆切成小块以后，怎么知道这颗芯片原来在哪？",
+      "category": "半导体",
+      "source": "台积电｜先进封装智能制造与自动化（官网未标日期）",
+      "publishedAt": null,
+      "eventAt": null,
+      "collectedAt": "2026-12-10T08:39:31.775Z",
+      "updatedAt": "2026-12-10T08:39:31.775Z",
+      "tagSource": "provided",
+      "description": "台积电介绍了一种先进封装追溯流程：为每个封装生成独立的二维标记，并与封装的光刻图形集成。封装里的单颗裸片仍可映射回原晶圆位置；系统读入标记后可检索工艺记录。拍法：画两片晶圆，各有一个 A3。读一个虚构的封装编号，只亮起正确那片晶圆的 A3。再把一颗裸片的来源记录断开，提示「来源未记录」。",
+      "caveat": "这是台积电公开描述的流程，不是新品发布或行业通用做法。标记可以帮助检索，不等于全部日志都写在码里或向公众开放；有无匹配也不能单独证明良率、缺陷原因或放行资格。",
+      "tags": [
+        "先进封装",
+        "晶粒追溯",
+        "晶圆地图",
+        "原理科普"
+      ],
+      "relatedLinks": [
+        "https://store-us.semi.org/products/e14200-semi-e142-specification-for-substrate-mapping"
+      ]
+    },
+    {
+      "url": "https://rbhrc.pku.edu.cn/info/1211/2939.htm",
+      "title": "龙脊梯田怎么用一道刻槽，把溪水分给不同的田？",
+      "category": "社会生活",
+      "source": "北京大学建筑与景观设计学院流域人居系统研究中心｜龙脊村案例 PE-011；FAO 农业遗产申报材料",
+      "publishedAt": "2025-07-10",
+      "eventAt": null,
+      "collectedAt": "2026-12-10T08:39:31.775Z",
+      "updatedAt": "2026-12-10T08:39:31.775Z",
+      "tagSource": "provided",
+      "description": "龙脊的山涧水和径流经主渠、支渠送进梯田。龙脊村案例记载，分水器用宽窄不同的槽，把水引向面积不同的稻田，沟渠和设施由村寨共同维护。拍法：先看一股水到两个槽口后分成两路，再拉远到两块田，最后才给梯田全景。可以先用透明浅盘试拍，标注是桌面示意。",
+      "caveat": "常青文旅科普，不是参赛公告。资料有石质和木刻记载，不推断每块田都用同一种。不能只靠槽宽算出实际分流比例，桌面演示不是现场测量。",
+      "tags": [
+        "文旅科普",
+        "农业文化遗产",
+        "广西龙脊",
+        "重力灌溉"
+      ],
+      "relatedLinks": [
+        "https://www.fao.org/giahs/giahs-around-the-world/china-rice-terraces-mountainous/en",
+        "https://www.fao.org/fileadmin/templates/giahs_assets/GIAHS_test/02_GIAHS_around_the_world/01_Designated_sites/02_Asia_and_the_Pacific/02_China/15_Rice_Terraces/01_Proposal/Rice_Terraces_System_in_Southern_Mountainous_and_Hilly_Areas_of_China-20180201.pdf#page=65"
+      ]
+    },
     {
       "url": "https://www.mitsubishielectric.com/en/pr/2026/1208_rd/",
       "title": "一台 58 厘米宽的金属平台，怎么停得「只差 1 纳米」？三菱电机 12 月 8 日发布给半导体设备用的磁悬浮 6 自由度定位台：不靠导轨、整块「浮」在磁场里，前后方向停位误差 ±1 nm、左右 ±2 nm、上下 ±4 nm 以内（社内评估）；SEMICON Japan 现场放演示视频，目标 2030 年起供货给设备厂",
