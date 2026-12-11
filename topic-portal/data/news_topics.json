@@ -1,7 +1,504 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-10T08:39:31.775Z",
+  "updatedAt": "2026-12-11T00:42:11.000Z",
   "topics": [
+    {
+      "url": "https://www.nedo.go.jp/news/press/AA5_101985.html",
+      "title": "两片晶圆面对面一压就「长」在一起——不用焊锡、不用胶，铜线直接对铜线，为什么非得把温度压在 200℃ 以下、连切芯片都要改用等离子体「蚀」开？NEDO 与日本 RaaS（SCREEN、大金、富士胶片、松下）12 月 9 日宣布 300 mm 直接键合 3D 堆叠基础技术打通：上下对准误差 200 nm 以内、无空洞、每小时 20 片以上",
+      "category": "半导体",
+      "source": "NEDO（日本新能源产业技术综合开发机构）与先端系统技术研究组合（RaaS）官方新闻稿 2026-12-09《先端半導体を支えるダイレクト接合3D積層技術を確立しました》；EE Times Japan 2026-12-10 报道（永山準）",
+      "publishedAt": "2026-12-09",
+      "eventAt": "2026-12-09",
+      "collectedAt": "2026-12-11T00:42:11.000Z",
+      "updatedAt": "2026-12-11T00:42:11.000Z",
+      "description": "事实（NEDO 官方新闻稿 + EE Times Japan）：①为什么要「直接键合」：把多颗芯片或多层电路上下叠起来，铜线对铜线直接接上，芯片之间的连线最短，所以又快又省电；难点是线越细，对歪一点就掉性能，温度高了会伤芯片，接合面上沾一粒灰就是一个空洞（不良）。②四家分工：SCREEN 做晶圆对晶圆（WoW）的直接键合机——先用等离子体把表面「活化」，200℃ 以下键合，键合后上下重合误差 200 nm 以内，300 mm 晶圆无空洞，产能每小时 20 片以上；大金做一种只长在绝缘层上的有机分子膜，用于金属和绝缘层同时接合的混合键合，接触电阻 10 mΩ 级，200℃ 以下也够牢；富士胶片做芯片对晶圆（CoW）用的无机各向异性导电膜 i-ACF：绝缘膜里竖着长满铜纳米柱，只在厚度方向导电，160–200℃、5 分钟以内接好，高散热版导热率 80 W/m·K；松下做等离子切割机：不用刀片锯，用等离子体把硅「刻」穿，几乎不产生碎屑，量产机刻蚀速率 31.4 μm/min、片内均匀性 ±2.3%，能把整片 300 mm、150 μm 厚的硅切开，切出的芯片强度与产品级相当。③产综研和东京大学做了带 1 μm 级焊盘的铜堆叠测试器件（TEG），给这些设备材料统一打分。④下一步：各家推进量产应用，目标 AI 芯片、HPC、数据中心先进封装和芯粒。\n为什么是好选题：观众听过「芯片叠起来」，但想不到连接处没有焊锡，而且「一粒灰 = 一个空洞」逼得连切芯片都得改用刻蚀——这正是做过刻蚀/等离子体工艺的人才讲得出的反转。\n拍摄角度：0 秒上官方流程图「两片晶圆面对面一压就粘住」→ 为什么要直接键合（导线最短）→ 三个敌人：对不准、怕热、怕灰 → 等离子活化让表面「饿」得想抓住对方 → 灰从哪来？刀片锯晶圆的碎屑 → 所以改用等离子切割（与本号刻蚀背景直接挂钩）→ 结尾：国内中微 11 月也发布了等离子体晶圆切割设备，各国都在补这一环。",
+      "caveat": "①各项数字为 NEDO/RaaS 公布的研发成果，属于「基础技术确立」，尚未量产；②「表面活化后更容易结合」是对等离子体表面活化原理的通俗讲法，新闻稿未展开机理；③中微 PrimoMatrix 等离子体晶圆切割设备为其 2026-11-10 发布，与本项目无关，仅作国内对照；④封面为 NEDO 新闻稿官方图 1：等离子体活化→湿处理→翻转晶圆→对准与键合的流程示意。",
+      "imageUrl": "https://blog.maequeen.top/topic-portal/covers/20261211a-nedo-direct-bonding.jpg",
+      "previewUrl": "https://blog.maequeen.top/topic-portal/covers/20261211a-nedo-direct-bonding.jpg",
+      "imageAlt": "NEDO 新闻稿图 1：深蓝底流程示意，上下两路晶圆分别经过等离子体活化腔、湿处理/清洗腔，上片翻转后在键合单元里与下片对准贴合",
+      "tags": [
+        "半导体",
+        "先进封装",
+        "混合键合",
+        "直接键合",
+        "3D 堆叠",
+        "等离子体",
+        "等离子切割",
+        "晶圆键合",
+        "NEDO",
+        "观众问题"
+      ],
+      "tagSource": "provided",
+      "curation": {
+        "baseScore": 99,
+        "baseBreakdown": {
+          "主线": 25,
+          "钩子": 16,
+          "画面": 13,
+          "来源": 15,
+          "时效": 10,
+          "大陆": 4,
+          "新颖": 4,
+          "案例做法": 0,
+          "dbskill": 12
+        },
+        "multiplier": 1.0924,
+        "finalScore": 100.0,
+        "threshold": 65,
+        "run": "2026-12-11-0840-shanghai"
+      },
+      "relatedLinks": [
+        "https://eetimes.itmedia.co.jp/ee/articles/2612/09/news075.html",
+        "https://tiisys.com/blog/2026/12/09/post-216718/"
+      ]
+    },
+    {
+      "url": "https://www.azbil.com/jp/corporate/pr/library/review/2025/tech202504_10.html",
+      "title": "芯片厂沉积机、刻蚀机上的压力计，为什么会越用越不准？因为它自己也被「镀」了一层膜：膜一长，测压的蓝宝石薄片就被拉弯、零点跑偏。阿自倍尔（azbil）的办法是在薄片上刻满约 6 μm 宽的细槽——比气体分子平均飞行距离（约 50 μm）窄得多，分子很难钻进去，膜就被「切」成碎块；官方实测 SiO₂ CVD 下零点漂移降到传统平膜的 1/10 以下（SEMICON Japan 2026 展出）",
+      "category": "半导体",
+      "source": "阿自倍尔（azbil）官方技术刊物 azbil Technical Review 2025《サファイア隔膜真空計（形V8）の開発》；azbil 2023-01-24 产品新闻稿；オートメーション新聞 2026-12-10 SEMICON Japan 2026 展位报道",
+      "publishedAt": "2025-04-11",
+      "eventAt": "2026-12-09",
+      "collectedAt": "2026-12-11T00:42:11.000Z",
+      "updatedAt": "2026-12-11T00:42:11.000Z",
+      "description": "事实（azbil 官方技术刊物 + 展会报道）：①这是什么：成膜、刻蚀机台腔体上装的「隔膜真空计」，核心是一片约 8 mm 直径的蓝宝石薄膜片和下面的电极，压力一变薄片就弯，电容跟着变，以此读出腔体压力；蓝宝石耐氟、氯这类腐蚀气体。②毛病：工艺里产生的副产物也会沉积到薄片上，膜的应力把薄片拉弯，于是没有压力变化也读出变化——「零点漂移」，机台得频繁校零、影响排产。③对策一「凹凸传感器」（主要针对 CVD 这类膜）：用 MEMS 工艺在薄片上刻出宽约 6 μm 的细槽；典型成膜工艺下气体分子平均自由程约 50 μm，比槽宽大得多，分子很少能进到槽里，膜在槽处断开，对薄片的影响被分散；官方 SiO₂-CVD 实测：零点漂移降到传统平面薄片的 1/10 以下（论文图里传统传感器每轮工艺后台阶式往下掉，改进版几乎是平的）。④对策二「力矩平衡结构」（主要针对 ALD 这类均匀长满的膜）：用仿真把接触气体一侧的半径做得比固定处大，让膜应力造成的变形相互抵消；模拟 Al₂O₃ ALD（TMA 与水交替通入）前后零点基本不动。⑤另有分离式型号耐温到 250℃，适配高温 ALD。\n为什么是好选题：观众会觉得「仪表也会被镀膜」很反常；而「刻槽让膜长不连续」与本号讲过的深孔刻蚀/台阶覆盖是同一套物理（平均自由程、深宽比），只有在厂里修过机台的人才会注意到这个细节，身份锚点强。\n拍摄角度：0 秒上官方曲线「每跑一轮工艺，压力计读数就往下掉一截」→ 类比：体重秤上粘了一层越积越厚的胶，秤自己就弯了 → 蓝宝石薄片怎么测压（电容）→ 为什么会被镀：腔体里所有表面都在长膜 → 6 μm 细槽 vs 50 μm 平均自由程：分子「拐不进去」→ 对比曲线：红线台阶下坠、蓝线平直 → 结尾：同样的道理也是深孔里膜为什么长不均匀。",
+      "caveat": "①技术细节与 1/10 数据来自 azbil 自家技术刊物（2025 年）与 2023 年新品新闻稿，产品不是本周新发布，2026-12-10 的报道是 SEMICON Japan 展出信息；②「约 50 μm 平均自由程」是 azbil 文中对典型成膜工艺的估计，实际随压力、温度变化；③体重秤类比为讲解用；④封面为 azbil 技术刊物官方图拼接：上为凹凸薄片截面显微照片（槽宽约 6.36 μm），下为 SiO₂-CVD 过程中改进传感器与传统传感器输出对比曲线。",
+      "imageUrl": "https://blog.maequeen.top/topic-portal/covers/20261211a-azbil-depo-gauge.jpg",
+      "previewUrl": "https://blog.maequeen.top/topic-portal/covers/20261211a-azbil-depo-gauge.jpg",
+      "imageAlt": "azbil 技术刊物配图拼接：上方是传感器薄片截面显微照片，标注 21.16 μm、15.36 μm、6.36 μm 的细槽尺寸和蓝宝石传感器示意；下方折线图标题 Sensor output signal during SiO2-CVD process，红线传统传感器每段工艺后台阶式下降，蓝线改进传感器接近水平",
+      "tags": [
+        "半导体",
+        "设备零部件",
+        "真空计",
+        "沉积",
+        "CVD",
+        "ALD",
+        "刻蚀",
+        "平均自由程",
+        "SEMICON Japan",
+        "观众问题"
+      ],
+      "tagSource": "provided",
+      "curation": {
+        "baseScore": 97,
+        "baseBreakdown": {
+          "主线": 25,
+          "钩子": 17,
+          "画面": 13,
+          "来源": 15,
+          "时效": 6,
+          "大陆": 4,
+          "新颖": 5,
+          "案例做法": 0,
+          "dbskill": 12
+        },
+        "multiplier": 1.0924,
+        "finalScore": 100.0,
+        "threshold": 65,
+        "run": "2026-12-11-0840-shanghai"
+      },
+      "relatedLinks": [
+        "https://www.automation-news.jp/2026/12/111363/",
+        "https://www.azbil.com/jp/news/230124.html",
+        "https://aa-industrial.azbil.com/ja/products/temperature-humidity/pressure/v8"
+      ]
+    },
+    {
+      "url": "https://www.horiba.com/int/process-and-environmental/news-event/news/detail/news/12/2026/20261201-df-100/",
+      "title": "同一瓶刻蚀气，为什么进腔体前还要被拆成 3–4 路、按比例分别吹向晶圆中心和边缘？因为晶圆中间和边缘「吃气」不一样，刻深、膜厚就会差——堀场（HORIBA）12 月 1 日发售压力式动态分流器 DF-100：分流比例 0.2%–100% 可调（例如 1000 sccm 拆成 2:198:800），重复性 ±0.05%，1 秒内切换比例，SEMICON Japan 2026 展出",
+      "category": "半导体",
+      "source": "HORIBA 官方新闻稿 2026-12-01《Release of the DF-100 Pressure-based Dynamic Flow Splitter》（日文版同日 PR TIMES）；マイナビ TECH+ 2026-12-09 SEMICON Japan 现场报道；Response.jp 2026-12-04",
+      "publishedAt": "2026-12-01",
+      "eventAt": "2026-12-09",
+      "collectedAt": "2026-12-11T00:42:11.000Z",
+      "updatedAt": "2026-12-11T00:42:11.000Z",
+      "description": "事实（官方新闻稿 + 媒体报道）：①问题：刻蚀和成膜时，工艺气体在腔体里怎么分布，直接决定晶圆面内均匀性——刻蚀深度、膜厚、图形尺寸是不是处处一样。所以气体在质量流量控制器（MFC）混好之后，常被分成几路，分别送到喷淋头的中心区、外圈等不同区域。②DF-100 做什么：装在 MFC 混气管路下游，把一路气按比例分成 3 或 4 路；比例范围 0.2%–100%（报道举例：1000 sccm 可分成 2:198:800），同条件反复设定同一比例时的偏差 ±0.05%，用自研控制算法 1 秒内完成比例切换，减少换工艺步骤时的时间损失和过渡波动。③设计要点：因为装在低压的下游，控制阀、压力传感器、层流节流元件都专门设计，用来在高流导下测出很小的压力变化；每一路出口都有压力传感器，可以持续监控、提前发现异常。④在 SEMICON Japan 2026（12 月 9–11 日）展出；マイナビ报道里 HORIBA 还称其 MFC 国内产能可扩到最多 3 倍、仍在考虑进一步增产（AI 需求）。\n为什么是好选题：「中心快、边缘慢」是刻蚀工程师每天调的东西，外人完全不知道一瓶气还要「分着吹」；能自然带出本号刻蚀身份。\n拍摄角度：0 秒上动画：一片晶圆中间刻深、边上刻浅（颜色热图）→ 问：为什么同一个腔里会不一样？→ 气流、等离子体密度、边缘效应 → 解决：喷淋头分区，中心/边缘各给多少气 → DF-100 实物图：一路进、三四路出 → 0.2% 到 100% 的比例、1 秒切换意味着每个工艺步骤都能重新「配方」→ 结尾：均匀性就是良率。",
+      "caveat": "①所有性能数字均来自 HORIBA 官方新闻稿，未见第三方测试；②「中心/边缘分区进气」是业内常见做法的通俗讲法，新闻稿只写「分成多路供给腔体、改善面内均匀性」，未点名具体机台；③1000 sccm 拆成 2:198:800 的例子来自 Response.jp 报道；④封面为 HORIBA 官方产品图：红色方形 DF-100 本体。",
+      "imageUrl": "https://blog.maequeen.top/topic-portal/covers/20261211a-horiba-df100.jpg",
+      "previewUrl": "https://blog.maequeen.top/topic-portal/covers/20261211a-horiba-df100.jpg",
+      "imageAlt": "HORIBA 官方产品图：白底上一台红色方形金属盒 DF-100，侧面有 HORIBA 标识和接口，底部伸出不锈钢气体接头",
+      "tags": [
+        "半导体",
+        "刻蚀",
+        "沉积",
+        "面内均匀性",
+        "气体流量",
+        "MFC",
+        "设备零部件",
+        "SEMICON Japan",
+        "HORIBA",
+        "良率"
+      ],
+      "tagSource": "provided",
+      "curation": {
+        "baseScore": 88,
+        "baseBreakdown": {
+          "主线": 25,
+          "钩子": 14,
+          "画面": 10,
+          "来源": 15,
+          "时效": 7,
+          "大陆": 4,
+          "新颖": 5,
+          "案例做法": 0,
+          "dbskill": 8
+        },
+        "multiplier": 1.0924,
+        "finalScore": 96.1,
+        "threshold": 65,
+        "run": "2026-12-11-0840-shanghai"
+      },
+      "relatedLinks": [
+        "https://prtimes.jp/main/html/rd/p/000000066.000103757.html",
+        "https://news.mynavi.jp/techplus/article/20261210-5521524/",
+        "https://response.jp/article/2026/12/04/419812.html"
+      ]
+    },
+    {
+      "url": "https://newsletter.semianalysis.com/p/vlsi2026",
+      "title": "最贵的 High-NA EUV 光刻机，一次反而只能曝「半张」——那 AI 大芯片怎么办？在中间缝一刀：两次曝光在接缝处的导线只重叠约 10 纳米，imec 在 VLSI 2026 首次做了电学验证，24 nm 线距下接缝处和普通区域的良率走势一样；SemiAnalysis 12 月 10 日 VLSI 2026 综述",
+      "category": "半导体",
+      "source": "SemiAnalysis 2026-12-10《VLSI 2026: TSMC A16, Intel 18A-P, CFETs and High-NA EUV》（综述，部分付费）；所引一手论文：imec「First Demonstration of Metal Interconnect At-Resolution Stitching with 0.55NA EUV Lithography for A10 Node and Beyond」（VLSI 2026, T10.1）；ASML「Stitching: High NA results」（SPIE AL&P 2026）",
+      "publishedAt": "2026-12-10",
+      "eventAt": "2026-06-15",
+      "collectedAt": "2026-12-11T00:42:11.000Z",
+      "updatedAt": "2026-12-11T00:42:11.000Z",
+      "description": "事实（SemiAnalysis 综述转述 imec/ASML 论文与幻灯片）：①为什么只能曝半张：High-NA（0.55 NA）EUV 镜头在一个方向上缩小 8 倍（以前是 4 倍），同样 6 英寸掩模版，能曝的面积只有低 NA EUV 的一半（26×16.5 mm 半场）。②麻烦：一颗大 AI 芯片放不进半场，就得把两次曝光「缝」起来；另外关键层用 High-NA，其他层还是全场，如果 Y 方向芯片数是奇数，半场对不齐芯片边界，可能多出最多 50% 的 High-NA 曝光次数。③两种缝法：保守做法是走线避开接缝、在别的层「搭桥」，牺牲面积；imec 研究的是更难的「不管设计直接缝」——金属线在接缝处全线距直接接上。④结果：ASML/imec 此前已证明成像上接缝几乎看不出来；VLSI 2026 上 imec 用单大马士革钨测试结构做电学验证，线距从 36 nm 测到 24 nm：24 nm 线距在 ±0.7 nm 线宽窗口内，接缝处与普通区域的综合良率相近；26 nm 窗口扩到 ±1.4 nm；28/36 nm 接近 100%。⑤套刻：两次曝光场重叠约 1.5 μm，但接缝处导线重叠只有约 10 nm；X 方向偏移 ±4 nm 内良率不明显下降（到 26 nm 线距），Y 方向更不对称，24 nm 线距下窗口收窄到 ±3 nm。⑥对照：台积电 CoWoS-S 硅中介层早就靠拼接做到 3.3 倍光罩，Cerebras 晶圆级芯片拼了 84 个曝光场，但那是微米级粗线；imec 是在 24 nm 精细线距上缝。\n为什么是好选题：观众默认「越贵的光刻机越强」，反转是它一次只能拍半张；「拼图缝合处的线只重叠 10 纳米」画面感强，且延续库里台积电大掩模、9 倍光罩条目的追问。\n拍摄角度：0 秒上 imec 幻灯片「为什么要拼接」：同一张掩模版，0.33NA 拍整张、0.55NA 只拍半张 → 类比：相机换了长焦镜头，一张拍不下全景只好拼 → 接缝处两次曝光导线必须对上 → 10 纳米重叠 vs 1.5 微米场重叠 → 测出来：接缝处坏得不比别处多 → 结尾：AI 大芯片还能做「单片巨芯」。",
+      "caveat": "①本条主要依据 SemiAnalysis 对 VLSI 2026（2026 年 6 月）论文的二次综述，文章部分内容付费；论文本身未在本轮读到原文；②良率为测试结构（单大马士革钨）结果，不是量产芯片；③「最多多 50% 曝光次数」是 SemiAnalysis 对奇数芯片排布的估算；④封面为 SemiAnalysis 文中转载的 imec VLSI 2026 T10.1 幻灯片「0.55NA EUV – Why Stitching?」。",
+      "imageUrl": "https://blog.maequeen.top/topic-portal/covers/20261211a-imec-highna-stitching.jpg",
+      "previewUrl": "https://blog.maequeen.top/topic-portal/covers/20261211a-imec-highna-stitching.jpg",
+      "imageAlt": "imec VLSI 2026 幻灯片：标题 0.55NA EUV – Why Stitching?，左边 0.33NA EUV 用 6 英寸掩模版 4 倍缩小曝出整张猫头鹰图，右边 0.55NA 在 Y 方向 8 倍缩小，需要上下两张半幅拼成",
+      "tags": [
+        "半导体",
+        "光刻",
+        "High-NA EUV",
+        "拼接",
+        "套刻",
+        "良率",
+        "imec",
+        "VLSI 2026",
+        "大芯片",
+        "观众问题"
+      ],
+      "tagSource": "provided",
+      "curation": {
+        "baseScore": 87,
+        "baseBreakdown": {
+          "主线": 25,
+          "钩子": 17,
+          "画面": 14,
+          "来源": 10,
+          "时效": 7,
+          "大陆": 3,
+          "新颖": 3,
+          "案例做法": 0,
+          "dbskill": 8
+        },
+        "multiplier": 1.0924,
+        "finalScore": 95.0,
+        "threshold": 65,
+        "run": "2026-12-11-0840-shanghai"
+      },
+      "relatedLinks": [
+        "https://x.com/SemiAnalysis_/status/2130864050804261143",
+        "https://pr.tsmc.com/english/news/3338"
+      ]
+    },
+    {
+      "url": "https://newsletter.semianalysis.com/p/vlsi2026#kioxia-1000l",
+      "title": "固态硬盘的闪存要堆到 1000 层，为什么不一口气刻 1000 层，而是把好几片 400 层的晶圆「摞」起来？铠侠测算：单片从 400 层堆到 1600 层，存储单元电流掉到 1/4、晶圆翘曲变 4 倍；三星试着叠两片 450 层，翘得太厉害的晶圆连吸盘都吸不住——SemiAnalysis：这条路目前还不省钱",
+      "category": "半导体",
+      "source": "SemiAnalysis 2026-12-10《VLSI 2026: TSMC A16, Intel 18A-P, CFETs and High-NA EUV》NAND 章节；所引一手论文：Kioxia/SanDisk「A Multi-Stacked Cell Array Architecture with Wafer-to-Wafer Cu Direct Bonding for Ultra-High-Density 3D Flash Memory beyond 1,000 Word Lines」（VLSI 2026, T1.4）；Samsung「Demonstration of Cell Multi-Bonding Technology for Future Vertical NAND over 1k-Layer」（VLSI 2026, TFS1.3）",
+      "publishedAt": "2026-12-10",
+      "eventAt": "2026-06-15",
+      "collectedAt": "2026-12-11T00:42:11.000Z",
+      "updatedAt": "2026-12-11T00:42:11.000Z",
+      "description": "事实（SemiAnalysis 综述转述铠侠、三星 VLSI 2026 论文）：①现状：如今的先进 3D NAND 已经是「两片晶圆」——存储阵列一片、外围电路一片，分别做好再混合键合（CBA）。②为什么不继续往高刻：超过约 500 层后单片阵列越来越难；铠侠测算把单片从 400 层拉到 1600 层，单元电流降到 1/4，晶圆翘曲和块大小都变 4 倍，功耗到 2.2 倍、晶圆厂周期到 1.8 倍。③铠侠方案 MSA-CBA：每片阵列保持 400 层，先面对面、再背对面，把多片阵列依次键合到同一片外围电路晶圆上，几片阵列可以并行生产；难点是每加一片都要去掉硅衬底，源极线被刻穿后留下微米级台阶，破坏下一次键合，于是补了二氧化硅填充 + 全面平坦化。演示：两片 218 层阵列叠到外围电路上（共 436 层）只验证了对准和翘曲，电学测试只用了很浅的双 17 层样品。④三星方案 CMB：机械样品叠了两片各 450 层的阵列晶圆；上吸盘能吸住 X-Y 翘曲差超过 400 μm 的马鞍形晶圆，但任一方向正翘曲超过 350 μm 就会失败；第二片对准时用的是已被第一次键合扭曲的对准标记，未补偿时错位达 200 nm，按片校正+配对后接近常规水平；每次键合都要再修一次晶圆边缘，可用芯片数变少。⑤结论（SemiAnalysis）：多片阵列混合键合仍在探索期，由于重复的阵列晶圆成本和尚不成熟的键合良率，目前并不降低成本。\n为什么是好选题：观众买固态硬盘时只关心「层数越多越好」，反转是层数不能无限往上刻，最后变成「摞晶圆」；这直接接上本号播放最高的「深孔刻蚀」——越高的孔越难刻、电流越小、晶圆越翘。\n拍摄角度：0 秒上铠侠幻灯片三张曲线（电流往下、翘曲往上、块大小往上）→ 「再高就刻不动了」：深孔刻蚀的深宽比极限 → 改成盖好几栋 400 层的楼再摞起来 → 新麻烦：每摞一层都要削掉地基、填平台阶、对准 → 三星：晶圆翘成马鞍，吸盘都吸不住 → 结尾：所以 1000 层闪存不会马上让硬盘变便宜。",
+      "caveat": "①依据 SemiAnalysis 对 VLSI 2026（2026 年 6 月）论文的综述，文章部分付费，论文原文本轮未读；②「400→1600 层」各项倍数是铠侠的预测/模型，不是实测；③「不降低成本」是 SemiAnalysis 的判断；④与本轮另一条「NAND 比 DRAM 先见顶」同出 SemiAnalysis，但一条讲结构、一条讲供需；⑤封面为 SemiAnalysis 文中转载的铠侠 VLSI 2026 T1.4 幻灯片「Scaling crisis – Why we need a new architecture」。",
+      "imageUrl": "https://blog.maequeen.top/topic-portal/covers/20261211a-kioxia-1000l-nand.jpg",
+      "previewUrl": "https://blog.maequeen.top/topic-portal/covers/20261211a-kioxia-1000l-nand.jpg",
+      "imageAlt": "铠侠 VLSI 2026 幻灯片：标题 Scaling crisis – Why we need a new architecture，三张折线图分别显示随堆叠字线数增加单元电流下降、晶圆翘曲上升、块大小上升，红色虚线标出不可接受区域",
+      "tags": [
+        "半导体",
+        "3D NAND",
+        "深孔刻蚀",
+        "混合键合",
+        "晶圆翘曲",
+        "存储",
+        "铠侠",
+        "三星",
+        "VLSI 2026",
+        "观众问题"
+      ],
+      "tagSource": "provided",
+      "curation": {
+        "baseScore": 93,
+        "baseBreakdown": {
+          "主线": 25,
+          "钩子": 17,
+          "画面": 14,
+          "来源": 10,
+          "时效": 7,
+          "大陆": 6,
+          "新颖": 4,
+          "案例做法": 0,
+          "dbskill": 10
+        },
+        "multiplier": 1.0924,
+        "finalScore": 100.0,
+        "threshold": 65,
+        "run": "2026-12-11-0840-shanghai"
+      }
+    },
+    {
+      "url": "https://x.com/SemiAnalysis_/status/2130846898147713328",
+      "title": "内存条和固态硬盘这两年一起涨，为什么分析师说固态硬盘会先「见顶」？SemiAnalysis 12 月 10 日给了三个原因：闪存靠往上叠层就能长容量——2022–2025 年 NAND 晶圆产能降了约 17%，出货比特数反而涨了约 52%；而 HBM 生产同样多的比特要吃掉 3–4 倍晶圆，2025 年只占 DRAM 比特约 7%、却占了约 18% 的 DRAM 晶圆",
+      "category": "半导体",
+      "source": "SemiAnalysis 官方 X 帖串 2026-12-10（1/4–4/4）「Why is NAND more vulnerable than DRAM in this downcycle?」，附 NAND vs DRAM 价格走势图；完整预测在其付费 Memory Model",
+      "publishedAt": "2026-12-10",
+      "eventAt": "2026-12-10",
+      "collectedAt": "2026-12-11T00:42:11.000Z",
+      "updatedAt": "2026-12-11T00:42:11.000Z",
+      "description": "事实（SemiAnalysis 帖串原文）：①需求侧：DRAM 是加速卡和服务器「开机就必须有」的；NAND 新增需求（比如把 KV 缓存挪到闪存、新的存储层级）更多是为了提效和并发，预算一紧，客户会先保 DRAM。②供给侧一：进入 10 nm 级以后，DRAM 每代工艺带来的比特增长放缓；NAND 能靠堆更多层、多段串堆叠、CMOS 键合阵列往上长，所以厂商少投片也能靠工艺升级多出比特——2022 到 2025 年 NAND 晶圆产能降约 17%，比特出货涨约 52%。③供给侧二：HBM 生产同样比特要用 3–4 倍晶圆，HBM 占比越高，越拖住 DRAM 总比特供给；2025 年 HBM 约占 DRAM 比特 7%、却占晶圆约 18%，且还会升；NAND 没有类似的「晶圆黑洞」产品。④结论：NAND 价格会比 DRAM 更早见顶（帖子称价格预测需订阅其模型）。约 400 赞、250 收藏、8.9 万曝光（本轮读取时）。\n为什么是好选题：几乎每个装机、买手机的人都在问「内存/硬盘还要涨多久」；答案落在「闪存能盖楼、内存不能」「HBM 是晶圆黑洞」这两个制造层面的机制，是本号能讲透的。\n拍摄角度：0 秒上 SemiAnalysis 两条价格曲线「同样是存储，一条先拐头」→ 原因一：服务器离不开内存 → 原因二：闪存盖楼（层数）vs 内存缩线宽（越来越难）→ 原因三：一颗 HBM 是好几片 DRAM 叠起来、还有良率损失，所以吃晶圆 → 结尾：这是对行业周期的推测，不是买卖建议。",
+      "caveat": "①全部为 SemiAnalysis 的分析和估算，「先见顶」是预测，具体价格预测在付费模型里，本条不给任何数字或购买/投资建议；②17%、52%、7%、18%、3–4 倍均为帖中数字，未见原始统计口径；③「HBM 为什么吃晶圆」中的叠层与良率解释为讲解补充，帖中只写了 3–4 倍；④封面为帖子原图：NAND vs DRAM 价格走势示意（右侧为预测区）。",
+      "imageUrl": "https://blog.maequeen.top/topic-portal/covers/20261211a-semianalysis-nand-dram.jpg",
+      "previewUrl": "https://blog.maequeen.top/topic-portal/covers/20261211a-semianalysis-nand-dram.jpg",
+      "imageAlt": "SemiAnalysis 帖子配图：黑底两张并排折线图，左为 DRAM、右为 NAND 价格走势，右端标注 FORECAST 预测区，NAND 曲线较早拐头",
+      "tags": [
+        "半导体",
+        "存储",
+        "NAND",
+        "DRAM",
+        "HBM",
+        "内存涨价",
+        "固态硬盘",
+        "SemiAnalysis",
+        "数字生活",
+        "观众问题"
+      ],
+      "tagSource": "provided",
+      "curation": {
+        "baseScore": 90,
+        "baseBreakdown": {
+          "主线": 22,
+          "钩子": 16,
+          "画面": 12,
+          "来源": 10,
+          "时效": 10,
+          "大陆": 7,
+          "新颖": 4,
+          "案例做法": 0,
+          "dbskill": 9
+        },
+        "multiplier": 1.0743,
+        "finalScore": 96.7,
+        "threshold": 65,
+        "run": "2026-12-11-0840-shanghai"
+      },
+      "relatedLinks": [
+        "https://x.com/SemiAnalysis_/status/2130846899825512567",
+        "https://x.com/SemiAnalysis_/status/2130846900991455635"
+      ]
+    },
+    {
+      "url": "https://institute.anthropic.com/your-thoughts-on-ai/",
+      "title": "说到自己，76% 的人觉得 AI 让日子变好了；说到身边的人，八成以上的故事却是「被 AI 害了」——Anthropic 12 月 10 日公布约 50 万人、180 个国家的访谈结果，并放出 18.7 万份经同意公开的原始访谈：全球最想要「更安全的 AI」，非洲、拉美最想要「用得起」；东亚人最不想让 AI 改变的是艺术",
+      "category": "AI",
+      "source": "Anthropic 官方页面 2026-12-10《Your thoughts on AI 2026》（2026 年 10 月访谈）；Anthropic 官方 X 帖 2026-12-10",
+      "publishedAt": "2026-12-10",
+      "eventAt": "2026-10-01",
+      "collectedAt": "2026-12-11T00:42:11.000Z",
+      "updatedAt": "2026-12-11T00:42:11.000Z",
+      "description": "事实（官方页面原文）：①规模：2026 年 10 月，近 50 万人、180 个国家受访，谈 AI 怎么改变生活、希望 AI 公司怎么做；公开 187,098 份经本人同意的访谈记录，可在线检索。②对 Anthropic 的头号诉求：全球是「更安全」（北美、欧洲、东亚最突出），另一类是「更好的可用性」——功能不够、额度不够、太贵，非洲、拉美最突出；非洲受访者说「太贵」的概率是北美的 4 倍。③自己 vs 别人：谈到自身经济处境的人里，76% 说 AI 让自己变好（找到新工作、开副业），24% 说变差（客户被 AI 抢走、岗位被自动化）；但讲到身边人的故事时，80% 以上是「被 AI 弄得更糟」。④行业差异：艺术、设计、媒体从业者把 AI 说成坏处的概率是其他行业的两倍；软件工程师一半一半。⑤最不想被 AI 改变的：工作、友谊、艺术——北美和西欧最常答友谊与社交，东亚和东欧是艺术，其他地区是工作；最想被 AI 改变的：教育、工作、政府办事。\n为什么是好选题：「我自己还好，别人都惨」是每个人刷到 AI 失业新闻时的真实心态，问句天然来自观众；有官方数字、有地区对比，3 分钟能讲完。\n拍摄角度：0 秒上两个数字对撞「76% 说自己变好 / 80% 说别人变差」→ 为什么会这样：自己的故事看得到细节，别人的故事只剩新闻标题（讲解推测）→ 地区差异：东亚最想守住的是艺术 → 艺术设计从业者是其他行业 2 倍 → 结尾：这份数据本身也有偏差——受访者是愿意跟 AI 聊天的人。",
+      "caveat": "①样本是 Anthropic 自己邀请、多为其用户的人群，不代表全体人口；②「自己 vs 别人」差异的原因解释（可得性、新闻效应）是讲解推测，页面未给原因；③中国大陆不在 Claude 服务范围，页面未单列中国大陆数据，「东亚」口径以官方为准；④封面为官方页面分享图「Your thoughts on AI 2026」与一排人物剪影。",
+      "imageUrl": "https://blog.maequeen.top/topic-portal/covers/20261211a-anthropic-ai-survey.jpg",
+      "previewUrl": "https://blog.maequeen.top/topic-portal/covers/20261211a-anthropic-ai-survey.jpg",
+      "imageAlt": "Anthropic 官方分享图：米色背景上写着 Your thoughts on AI 2026，下面整齐排列多行灰色小人剪影",
+      "tags": [
+        "AI",
+        "AI 与生活",
+        "调查数据",
+        "统计口径",
+        "就业",
+        "Anthropic",
+        "数字生活",
+        "观众问题"
+      ],
+      "tagSource": "provided",
+      "curation": {
+        "baseScore": 90,
+        "baseBreakdown": {
+          "主线": 20,
+          "钩子": 18,
+          "画面": 10,
+          "来源": 15,
+          "时效": 10,
+          "大陆": 5,
+          "新颖": 5,
+          "案例做法": 0,
+          "dbskill": 7
+        },
+        "multiplier": 1.0566,
+        "finalScore": 95.1,
+        "threshold": 65,
+        "run": "2026-12-11-0840-shanghai"
+      },
+      "relatedLinks": [
+        "https://x.com/AnthropicAI/status/2131077830750732795"
+      ]
+    },
+    {
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+      "title": "AI 修图为什么总是「改一处、全图重画」？谷歌 12 月 8 日发布 Nano Banana 3：先认出画里每个物体，把一张平图拆成背景、物体、文字几层，还会补画被挡住的部分，再单独改一层；支持透明背景、按色号改色、SVG 可编辑文字、放大到 8K——发布两天，玩家已拿它把一张照片拆层做成 three.js 3D 场景",
+      "category": "AI",
+      "source": "Google 官方博客 2026-12-08《Introducing Nano Banana 3》；Google Cloud 博客同日；用户案例：@emollick X 帖 2026-12-10（单次提示词海报）、GitHub paolotosolini/nano-banana-3-layer-explode（MIT）、@egeozin Open Scenes（MIT，见视觉库）",
+      "publishedAt": "2026-12-08",
+      "eventAt": "2026-12-08",
+      "collectedAt": "2026-12-11T00:42:11.000Z",
+      "updatedAt": "2026-12-11T00:42:11.000Z",
+      "description": "事实（官方博客）：①核心变化：模型能识别画面里的单个物体、人物和细节，点一下、圈一下或用文字描述就能抠出像素边界，只改这一个物体，其余不动。②分层：一句提示把平面图拆成背景、物体、文字等独立图层，并补出被遮挡的部分。③其他：按十六进制色号改色、按字体名改字；透明背景贴纸/图标；API 与 Google Flow 可输出 SVG，文字可编辑、阴影和反射会随场景变化；多轮编辑保持角色与产品一致；原生 1K/2K，可放大到 4K/8K；多张参考图保持统一风格；所有生成/编辑图带不可见水印 SynthID。④上线：Gemini 应用、Google AI Studio、Gemini API、Flow，以及 Adobe、Figma、Comfy、Unreal Engine 等集成。\n⭐ 案例 + 做法（本轮核验）：(a) @emollick 用一句提示「a stunning poster for hamlet, made completely out of the text in act 3 scene 1」单次出 4000×6000 海报，整幕原文拼成人脸与骷髅（约 830 赞）；(b) Paolo Tosolini 开源 Layer Explode（MIT）：上传照片，NB3 拆成深度图层，在 three.js 里像扑克牌一样炸开、可环绕查看，README 写清安装与 API 用法；(c) ege oz 的 Open Scenes 用 NB3 输出法线、深度、分层光照，把一张图变成 60 fps 可交互 WebGPU 场景（已单独收进视觉库）。\n为什么值得收：用户在练 AI 生图，「分层 + 补全被挡住的部分」正好能把一张晶圆厂设备照片拆成可动的科普镜头。",
+      "caveat": "①能力描述来自谷歌官方博客，未逐项实测；②Gemini/NB3 在中国大陆无法直接使用，需注意可用性；③Layer Explode 需付费层 Gemini API key；④X 上大量「NB3 vs GPT Image 同提示词」对比帖结论不一，本条不下「谁更强」的结论；⑤封面为谷歌官方博客头图：Nano Banana 3 标题与示例图层拼贴。",
+      "imageUrl": "https://blog.maequeen.top/topic-portal/covers/20261211a-nano-banana-3.jpg",
+      "previewUrl": "https://blog.maequeen.top/topic-portal/covers/20261211a-nano-banana-3.jpg",
+      "imageAlt": "谷歌官方博客头图：浅色背景左上写着 Nano Banana 3，右侧是一位穿黄色长裙的女子站在彩色布料前，左侧几块被拆开的图层小卡片",
+      "tags": [
+        "AI",
+        "AI绘图",
+        "Nano Banana 3",
+        "图层编辑",
+        "提示词",
+        "案例+做法",
+        "Gemini",
+        "Three.js"
+      ],
+      "tagSource": "provided",
+      "curation": {
+        "baseScore": 96,
+        "baseBreakdown": {
+          "主线": 20,
+          "钩子": 14,
+          "画面": 15,
+          "来源": 15,
+          "时效": 10,
+          "大陆": 4,
+          "新颖": 5,
+          "案例做法": 10,
+          "dbskill": 3
+        },
+        "multiplier": 1.0566,
+        "finalScore": 100.0,
+        "threshold": 65,
+        "run": "2026-12-11-0840-shanghai"
+      },
+      "aiGen": true,
+      "aiGenKinds": [
+        "news",
+        "image",
+        "prompt"
+      ],
+      "relatedLinks": [
+        "https://x.com/emollick/status/2131131371724959961",
+        "https://github.com/paolotosolini/nano-banana-3-layer-explode",
+        "https://x.com/tosolini/status/2130915803692228861",
+        "https://cloud.google.com/blog/products/ai-machine-learning/announcing-nano-banana-3"
+      ]
+    },
+    {
+      "url": "https://x.com/sahkho/status/2131060501841113418",
+      "title": "OpenAI 内部的 IT 智能体每天处理上百张工单，却总是「一有点难就转人工」——查下来大半不是模型笨，而是外壳代码碍事：提示词太长、技能说明绕、工具连不上还没人发现，甚至用户刚喊人工，定时器 1 小时后还发「还在吗」。OpenAI 员工 Sahil 公开整套评测做法：先亲手读线上记录、按失败类型归类、先修外壳、再写评测、用人工标注校准 AI 评委",
+      "category": "AI",
+      "source": "OpenAI 员工 Sahil（@sahkho）X 帖串 2026-12-10「Here’s a peek into how we do evals at OpenAI」（1/–10/ 及作者自回复）；Hamel Husain 转评",
+      "publishedAt": "2026-12-10",
+      "eventAt": "2026-12-10",
+      "collectedAt": "2026-12-11T00:42:11.000Z",
+      "updatedAt": "2026-12-11T00:42:11.000Z",
+      "description": "事实（帖串原文，⭐ 有完整做法）：①背景：OpenAI 内部 IT 智能体每天处理数百张工单（换硬件、开权限、装软件），最初基于 Agents SDK，有工具、技能和审批流程。②症状：太快转给人工；不懂工作「单元」（理解请求→找审批人→催）；人工已接手时不知道该不该插话。团队锁定一个失败类型：「过早升级」——本来能办，却转了人。③人工读数据后发现原因：系统提示太长、技能里的流程说明太绕、工具调用不可靠（连接器掉了授权导致查询工具「隐身」；调对了工具但工具内部出错；工具描述没用）。另一个例子：通用的 1 小时「等待请求人」定时器，在对方刚要求人工后照样发「just checking in」。④先修外壳：从自写循环换到 Agents API 上的持久 Codex 会话 + 托管沙箱，Slack、Jira、审批等事件都流进同一会话，每条指令有固定归属。⑤再建评测：两类评分器——用 Decisions API 的 LLM 评委打「过早升级」；确定性评分器统计解决时长、首响时长、升级前轮数、交接次数。⑥评委可信吗：人工标注工单当基准，逐条读分歧，改评分细则后重跑；再拿 20–50 张评委没见过的工单验证。⑦实验：让 Codex 用校准后的评委，在同一批真实工单上跑不同版本智能体，看哪个改动减少过早升级且不引入新问题。TL;DR：读线上记录→真的去读、别外包→归类失败→先修外壳→为在乎的行为写评测→用人工标注校准评委→循环。作者自回复补充：可以让 agent 帮忙读和归类，但 agent 会过度关注你不在乎的失败，子 agent 层层总结也会丢掉细节。主帖约 1600 赞、2400 收藏。\n对用户的用处：Musk 团队的多 agent 流程（含本监控）同样会「转人工/停下」，这套「先读记录、先修外壳、再校准评委」可直接照搬。",
+      "caveat": "①来自 OpenAI 员工个人帖串，不是 OpenAI 官方博客；未公布具体改善百分比，本条不写效果数字；②Decisions API、Agents API 等名称按帖文原样转述；③封面为帖串首条动图截帧：六步流程卡片（读线上记录、归类错误、修外壳、查数据、校准评委、写针对性评测）。",
+      "imageUrl": "https://blog.maequeen.top/topic-portal/covers/20261211a-openai-it-agent-evals.jpg",
+      "previewUrl": "https://blog.maequeen.top/topic-portal/covers/20261211a-openai-it-agent-evals.jpg",
+      "imageAlt": "帖串首条动图截帧：浅色背景上六张小卡片，配可爱云朵图标，依次写着 Read real traces、Group similar errors、Fix the harness、Check fresh data、Calibrate the judge、Write focused evals，并用箭头连成循环",
+      "tags": [
+        "AI用法与协作",
+        "智能体",
+        "评测",
+        "LLM 评委",
+        "Codex",
+        "OpenAI",
+        "工作流",
+        "案例+做法"
+      ],
+      "tagSource": "provided",
+      "curation": {
+        "baseScore": 93,
+        "baseBreakdown": {
+          "主线": 20,
+          "钩子": 16,
+          "画面": 13,
+          "来源": 12,
+          "时效": 10,
+          "大陆": 4,
+          "新颖": 5,
+          "案例做法": 10,
+          "dbskill": 3
+        },
+        "multiplier": 1.0566,
+        "finalScore": 98.3,
+        "threshold": 65,
+        "run": "2026-12-11-0840-shanghai"
+      },
+      "relatedLinks": [
+        "https://x.com/sahkho/status/2131060530592829854",
+        "https://x.com/sahkho/status/2131104502157869258",
+        "https://x.com/HamelHusain/status/2131065165756166563"
+      ]
+    },
+    {
+      "url": "https://nextjs.org/blog/how-nextjs-makes-your-apps-safer-faster-and-better-with-every-release",
+      "title": "同一批 AI 编程模型，旧考卷上接近满分，换成「第一次就得做对一整个应用」立刻崩盘：小模型从接近 100% 掉到 0%，最强模型只剩 10%–41%——Vercel/Next.js 12 月 10 日公开他们怎么给 AI 编程代理出考题：题目来自内部真实踩过的坑、题库不公开防污染、人类专家把关，再用 Agent 自动二分找出拖慢框架的那次提交",
+      "category": "AI",
+      "source": "Next.js 官方博客 2026-12-10《How Next.js makes your apps safer, faster, and better with every release》；Guillermo Rauch（Vercel CEO）X 帖 2026-12-10；@nextjs X 帖",
+      "publishedAt": "2026-12-10",
+      "eventAt": "2026-12-10",
+      "collectedAt": "2026-12-11T00:42:11.000Z",
+      "updatedAt": "2026-12-11T00:42:11.000Z",
+      "description": "事实（官方博客）：①为什么要考 AI：编程代理能随时生成和改代码后，框架的价值变成「每次升级都更安全、更快、更好」，所以要验证三件事：安全、性能基准、以及代理用 Next.js 做真实应用的能力。②旧考卷饱和：Next.js 16 推出训练数据里没有的新 API 时，模型不看文档只有 53% 能过；后来前沿模型不给文档也 100%，小模型配文档索引也接近满分——小题考不出差距，但在浏览器里打开代理做的应用，还是有布局跳动、路由切换慢、缓存过期。③新考卷：围绕完整应用（电商、内容站、仪表盘、智能体应用），任务包括加功能、修 bug、优化性能、升级代码；题目来自线上代理反馈和过往评测记录里的反复问题；用 Harbor 打包、在 Vercel Sandbox 里并行跑；题库保密防污染；有产品/框架专家在环，提示词按开发者真实说法写、不泄露评分阈值。④更严的标准：旧的是 4 次里过 1 次就算；新的是第一次就要通过全部功能和体验检查。结果：小模型从接近 100% 跌到 0%，前沿模型 10%–41%。⑤用法：在 PR、文档、skills 变更上做配对对比，例如加一条警告后「看到警告的代理都修好了布局跳动」，某布局跳动任务通过率 18%→50%；5 个前沿模型在 16.3.8/16.4.6 上 15%，16.5.1 上 22%。⑥性能：每日金丝雀基准设约 2.5% 告警缓冲，另做每周对比抓「每次 1%–2% 的慢性变慢」；回归时由维护者 Agent 自动二分定位 PR 并在 Slack 通知。Rauch 帖：团队工作从「开发体验工程」转向「评测工程」。\n对用户的用处：给自己的 agent 团队出考题时，「pass@4 改 pass^1」「题库不公开」「人类把关 UX」都可照搬。",
+      "caveat": "①所有分数来自 Next.js 团队自建评测，官方称早期置信区间仍宽；②Rauch 帖中对具体模型的排名属个人表述，本条不转述；③封面为官方博客分享图：黑底白字标题，右侧 Evals / Benchmarks / Security 三个标签。",
+      "imageUrl": "https://blog.maequeen.top/topic-portal/covers/20261211a-nextjs-agent-evals.jpg",
+      "previewUrl": "https://blog.maequeen.top/topic-portal/covers/20261211a-nextjs-agent-evals.jpg",
+      "imageAlt": "Next.js 官方博客分享图：黑色背景左侧白字 How Next.js makes your apps safer, faster, and better with every release，右侧三块斜面标签写着 Evals、Benchmarks、Security",
+      "tags": [
+        "AI用法与协作",
+        "智能体",
+        "评测",
+        "AI 编程",
+        "Next.js",
+        "Vercel",
+        "工作流"
+      ],
+      "tagSource": "provided",
+      "curation": {
+        "baseScore": 89,
+        "baseBreakdown": {
+          "主线": 20,
+          "钩子": 17,
+          "画面": 10,
+          "来源": 15,
+          "时效": 10,
+          "大陆": 4,
+          "新颖": 5,
+          "案例做法": 5,
+          "dbskill": 3
+        },
+        "multiplier": 1.0566,
+        "finalScore": 94.0,
+        "threshold": 65,
+        "run": "2026-12-11-0840-shanghai"
+      },
+      "relatedLinks": [
+        "https://x.com/rauchg/status/2131082259918938388",
+        "https://x.com/nextjs/status/2131067771027124295"
+      ]
+    },
     {
       "url": "https://www.tsmc.com/english/dedicatedFoundry/services/apm_intelligent_packaging_fab/intelligentFab_automation",
       "title": "晶圆切成小块以后，怎么知道这颗芯片原来在哪？",
