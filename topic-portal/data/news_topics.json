@@ -1,7 +1,30 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-12T00:45:21.000Z",
+  "updatedAt": "2026-12-12T08:38:17.420Z",
   "topics": [
+    {
+      "url": "https://www.taiyo-hd.co.jp/en/news/news20261204000001/main/0/link/en20261204_01.pdf",
+      "title": "封装里的铜线，为什么要先把整面镀满，再磨掉？",
+      "category": "半导体",
+      "source": "Taiyo Holdings 12 月 4 日公告；Taiyo 与 imec 在 IEEE EPTC 2026 的联合研究",
+      "publishedAt": "2026-12-04",
+      "eventAt": "2026-12-04",
+      "collectedAt": "2026-12-12T08:38:17.420Z",
+      "updatedAt": "2026-12-12T08:38:17.420Z",
+      "description": "先在绝缘材料里做出沟槽，填入铜，再用化学机械平坦化（CMP）清掉表面多余金属。铜留在沟槽里，原本连成一片的铜表面就分成独立导线。Taiyo 与 imec 在 12 英寸晶圆上验证了最小关键尺寸 500 nm 的再布线层（RDL），公告第二页有抛光后俯视图和截面图，并报告了该尺寸测试结构的电阻表现。\n拍法：固定同一视角，先给绝缘层开三道槽，再让铜覆盖整面，最后移去表面多余的铜，只留槽里三条铜线。这个画面讲的是用抛光把金属线分开，不是另一条 JOINT2 选题里为微凸点接合整平基板。",
+      "caveat": "500 nm 是最小关键尺寸，不是节距或良率。公告是工艺研究，不是量产资格；该尺寸含通孔的多层结构与温湿循环等可靠性仍待验证。动画只讲机制，不代表实际配方。",
+      "tags": [
+        "半导体",
+        "先进封装",
+        "RDL",
+        "CMP",
+        "镶嵌铜互连"
+      ],
+      "tagSource": "provided",
+      "relatedLinks": [
+        "https://www.imec-int.com/en/articles/chiplets-piecing-together-next-generation-chips-part-i"
+      ]
+    },
     {
       "url": "https://www.trumpf.com/en_INT/newsroom/global-press-releases/press-release-detail-page/release/semicon-japan-trumpf-paves-the-way-for-diamonds-in-the-chip-industry-10505/",
       "title": "钻石是最好的散热材料，可它不导电，怎么当芯片之间的「转接板」？德国通快（TRUMPF）在 SEMICON Japan 发布新激光工艺：超短脉冲激光打进合成钻石内部，把局部碳原子「改」成能导电的石墨，相当于直接在钻石里「写」导线——现场 Demo 一按钻石，LED 就亮了",
