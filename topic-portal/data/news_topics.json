@@ -1,7 +1,258 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-11T08:39:12.010Z",
+  "updatedAt": "2026-12-12T00:45:21.000Z",
   "topics": [
+    {
+      "url": "https://www.trumpf.com/en_INT/newsroom/global-press-releases/press-release-detail-page/release/semicon-japan-trumpf-paves-the-way-for-diamonds-in-the-chip-industry-10505/",
+      "title": "钻石是最好的散热材料，可它不导电，怎么当芯片之间的「转接板」？德国通快（TRUMPF）在 SEMICON Japan 发布新激光工艺：超短脉冲激光打进合成钻石内部，把局部碳原子「改」成能导电的石墨，相当于直接在钻石里「写」导线——现场 Demo 一按钻石，LED 就亮了",
+      "category": "半导体",
+      "source": "TRUMPF 官方新闻稿 2026-12-10（Ditzingen/东京）《Semicon Japan: TRUMPF Paves the Way for Diamonds in the Chip Industry》；マイナビ TECH+ 2026-12-11 记者说明会报道（小林行雄）；经济日报/联合报 2026-12-11 报道（简永祥）",
+      "publishedAt": "2026-12-10",
+      "eventAt": "2026-12-10",
+      "collectedAt": "2026-12-12T00:45:21.000Z",
+      "updatedAt": "2026-12-12T00:45:21.000Z",
+      "description": "事实（TRUMPF 新闻稿 + 两篇说明会报道）：①问题：AI 加速器越做越强、3D 堆叠把算力和热量挤进更小空间，散热开始限制可用算力；合成钻石导热极好，但它是绝缘体，没法顺便传信号。②做法：用超短脉冲激光把能量精确打到将来要走线的位置，局部改变碳的结构，把不导电的金刚石变成导电的石墨化结构；导电路径既能在表面也能在钻石内部「写」出来，尺寸在微米级（マイナビ）。目标是让钻石兼做中介层（interposer）：既在芯片之间传电信号，又把热量导走。合作方是德国合成钻石厂 Iplas（供基板）。③现场演示：一块电路板中间放着加工过的钻石样品当开关，手指一按，电流沿激光写出的路径流过，LED 点亮。④还没解决的：钻石与硅器件怎么接合、接合时的应力，正与伙伴研究实装；CTO Berthold Schmidt 说从工艺开发到导入一般要 2–3 年，先进封装竞争激烈可能缩到约 1 年（工艺已证实可行，处于优化阶段）。⑤同场另一项：CPO 用玻璃光学件——超短脉冲激光直接焊玻璃取代胶水，CO₂ 激光把玻璃表面粗糙度降低 90% 以上。⑥顺带的行业信号（マイナビ）：通快的半导体相关年收入已超 10 亿欧元，刻蚀/沉积用的等离子体电源订单最近几个月涨到 3 倍，过去半年电源产量翻倍。\n为什么是好选题：观众都知道「钻石最硬、最导热」，但没想过「激光能把钻石局部变回石墨」——这正好是同一种碳的两种晶体结构，一句话就能讲清，还能顺势讲到 AI 芯片为什么热到需要钻石。\n拍摄角度：0 秒上官方示意图「激光在钻石上写线」→ LED 按下就亮的 Demo → 钻石和铅笔芯是同一种碳（sp3 vs sp2）→ 为什么 AI 芯片需要又导热又走线的中介层 → 难点：钻石和硅怎么粘、热胀冷缩不一样 → 结尾彩蛋：做刻蚀的人最熟的「等离子体电源」订单涨到 3 倍，说明厂里正在疯狂扩产。",
+      "caveat": "①工艺处于优化阶段，尚无量产时间表；「2–3 年 / 约 1 年」是 CTO 的一般性判断。②导电路径「微米级」来自マイナビ报道，新闻稿未给出电阻率等数值。③「钻石与石墨是同一种碳的不同结构（sp3/sp2）」是通用材料学背景，非新闻稿原文。④通快半导体收入、电源订单 3 倍等为公司在说明会上的自述。⑤封面为 TRUMPF 提供、マイナビ文中转载的说明会幻灯片（左：手持合成钻石基板；右：超短脉冲激光在基板上写出导电路径示意）。",
+      "imageUrl": "https://blog.maequeen.top/topic-portal/covers/20261212a-trumpf-diamond-interposer.jpg",
+      "previewUrl": "https://blog.maequeen.top/topic-portal/covers/20261212a-trumpf-diamond-interposer.jpg",
+      "imageAlt": "TRUMPF 幻灯片「Managing Heat – Functionalizing diamond with ultra short pulse lasers」：左边洁净服研究员用镊子举起一小片合成钻石基板，右边示意一束红色超短脉冲激光照在板上，画出黑色导电路径，标注 Laser Written Conductive Paths",
+      "tags": [
+        "半导体",
+        "先进封装",
+        "散热",
+        "金刚石",
+        "激光加工",
+        "中介层",
+        "CPO",
+        "SEMICON Japan",
+        "AI 芯片",
+        "观众问题"
+      ],
+      "tagSource": "provided",
+      "curation": {
+        "baseScore": 100,
+        "baseBreakdown": {
+          "主线": 24,
+          "钩子": 18,
+          "画面": 15,
+          "来源": 15,
+          "时效": 10,
+          "大陆": 4,
+          "新颖": 4,
+          "案例做法": 0,
+          "dbskill": 10
+        },
+        "multiplier": 1.0924,
+        "finalScore": 100.0,
+        "threshold": 65,
+        "run": "2026-12-12-0840-shanghai"
+      },
+      "relatedLinks": [
+        "https://news.mynavi.jp/techplus/article/20261211-5526168/",
+        "https://money.udn.com/money/story/5612/9934615"
+      ]
+    },
+    {
+      "url": "https://www.nature.com/articles/s41928-026-01762-6",
+      "title": "只有 3 个原子厚的二硫化钼，高 κ 介质为什么「长不上去」？同一场 IEDM，台积电先垫一层 1 纳米的氮化铝再长，三星却说一层都不要：先用温和的氮等离子体把表面的硫原子「换」成氮，再原子层沉积 HfO₂——二维环栅晶体管跑出 846 μA/μm 的纪录电流",
+      "category": "半导体",
+      "source": "Nature Electronics 研究亮点 2026-12-11（Yan Huang）《Interfacing MoS₂ with oxide dielectrics in gate-all-around transistors》；IEDM 2026 论文 12-1（三星综合技术院 SAIT、延世大学，12 月 15 日宣讲）及同场 12-2（台积电）摘要",
+      "publishedAt": "2026-12-11",
+      "eventAt": "2026-12-15",
+      "collectedAt": "2026-12-12T00:45:21.000Z",
+      "updatedAt": "2026-12-12T00:45:21.000Z",
+      "description": "事实（Nature Electronics 亮点 + IEDM 2026 议程摘要）：①背景：硅之后的候选沟道之一是单层二硫化钼（MoS₂）这类二维材料；它表面「太干净」、没有悬挂键，原子层沉积（ALD）的前驱体抓不住，介质长不均匀；常见做法是先垫一层界面层，但界面层会削弱栅极对沟道的控制。②三星做法：先在温和的氮基等离子体里处理 MoS₂，把表层的硫换成氮，再用 ALD 长 HfO₂；得到的 HfO₂ 无针孔、上下两面都包得很贴（环栅），保留了原本的范德华界面。③结果：栅长 50 nm 时，最大开态电流 846 μA/μm（1 V 电源下 262 μA/μm），亚阈值摆幅 61 mV/dec（接近室温理论极限 60），DIBL 仅 4 mV/V。④对照：同一分会（Session 12）台积电的 MoS₂ n 沟道 / WSe₂ p 沟道纳米片研究，走的是相反路线——在 HfO₂ 前先垫一层约 1 nm 的 AlN 界面层，用来抑制介质陷阱引起的回滞，并称没有损伤纳米片沟道。\n为什么是好选题：「表面太干净反而长不上东西」本身就反直觉；再加上两大厂同一场会给出相反答案（垫一层 vs 一层都不要），观众天然想知道谁对。全过程是等离子体处理 + ALD，正是厂里薄膜/刻蚀人的本行。\n拍摄角度：0 秒上 TEM 剖面——一条亮线被上下两层介质夹住 → 为什么二维材料「不粘」（没悬挂键）→ 台积电：垫 1 nm AlN 当「底漆」→ 三星：用氮等离子体把表面「挖个钩子」→ 846 μA/μm 和 60 mV/dec 极限是什么概念 → 结尾：这些还都是实验室器件，离量产很远。",
+      "caveat": "①均为 IEDM 研究论文与期刊编辑写的亮点，非量产工艺；论文全文将在 12 月 15 日宣讲后进入 IEEE Xplore。②「没有悬挂键所以 ALD 难成核」是二维材料领域通用背景，用来解释，不是本文原话。③台积电一条只引用议程摘要，未与三星结果做同条件对比，讲时不要说谁「赢了」。④库内 2026-10-19 有「煤制碳点当种子层」同类问题条目，本条换的是「不要种子层」的反方向做法。⑤封面为 Nature Electronics 亮点配图（论文透射电镜剖面：单层 MoS₂ 被上下 HfO₂ 包住）。",
+      "imageUrl": "https://blog.maequeen.top/topic-portal/covers/20261212a-samsung-mos2-gaafet.jpg",
+      "previewUrl": "https://blog.maequeen.top/topic-portal/covers/20261212a-samsung-mos2-gaafet.jpg",
+      "imageAlt": "黑白透射电镜剖面图：灰色颗粒背景中一条细亮的水平线（单层二硫化钼），上下两侧被均匀的深色介质层包住",
+      "tags": [
+        "半导体",
+        "IEDM",
+        "二维材料",
+        "MoS₂",
+        "环栅",
+        "GAA",
+        "原子层沉积",
+        "ALD",
+        "等离子体",
+        "三星",
+        "台积电",
+        "观众问题"
+      ],
+      "tagSource": "provided",
+      "curation": {
+        "baseScore": 91,
+        "baseBreakdown": {
+          "主线": 25,
+          "钩子": 15,
+          "画面": 12,
+          "来源": 15,
+          "时效": 10,
+          "大陆": 3,
+          "新颖": 3,
+          "案例做法": 0,
+          "dbskill": 8
+        },
+        "multiplier": 1.0924,
+        "finalScore": 99.4,
+        "threshold": 65,
+        "run": "2026-12-12-0840-shanghai"
+      },
+      "relatedLinks": [
+        "https://ieee-iedm.org/wp-content/uploads/2026/11/2026_IEDM_Program_v3.pdf"
+      ]
+    },
+    {
+      "url": "https://www.prnewswire.com/news-releases/synopsys-announces-next-generation-tcad-platform-to-advance-semiconductor-rd-and-manufacturing-302963412.html",
+      "title": "开发一道新工艺，要先拿一批真晶圆做实验（DOE），一轮就是几周——为什么芯片厂越来越多地先在电脑里把工艺「刻」一遍？新思科技发布新一代工艺/器件仿真平台 Sentaurus II：把 TCAD 和 Ansys 多物理场拼到一起，再加上会自己排仿真任务的 AI 智能体，三星说已经在用 AI 助手带新人",
+      "category": "半导体",
+      "source": "新思科技（Synopsys）官方新闻稿 2026-12-10（PRNewswire）；首尔经济日报 2026-12-11 跟进报道",
+      "publishedAt": "2026-12-10",
+      "eventAt": "2026-12-10",
+      "collectedAt": "2026-12-12T00:45:21.000Z",
+      "updatedAt": "2026-12-12T00:45:21.000Z",
+      "description": "事实（新思科技新闻稿）：①TCAD 是什么：用电脑模拟工艺（刻蚀、沉积、注入、退火后长成什么形状）和器件（这个形状的晶体管电性如何），用来少做昂贵的「真晶圆实验」（wafer-based DOE），帮工艺开发走向量产；适用节点探索、3D 堆叠、HBM 集成等。②Sentaurus II 新在哪：基于 Python 的可扩展框架；把新思的 TCAD 和收购来的 Ansys 多物理场（电、热、机械、光）接在一起，从纳米级器件一直算到封装；新的直接求解器、网格器和 GPU 加速，能跑更大的曲线形 3D 仿真；对宽禁带功率器件，新的 CPU 直接求解器分布式运行，官方称快 10 倍以上。③AI 两件套：用经晶圆厂验证的 TCAD 仿真训练「物理-AI 代理模型」，官方称可探索的设计空间扩大 100 倍；「智能体工作流」从问题定义、仿真设置一路做到与厂内数据校准，与代理模型配合官方称把耗时从几天缩到几小时。④客户说法：Atomera 称 beta 测试新求解器提速最高 20 倍；三星计算科学负责人说双方合作的生成式 AI「Sentaurus 知识助手」已帮初级 TCAD 工程师更快学会最佳实践；格芯也背书。⑤上市：早期客户现可用，首批功能 2027 年初正式发布。\n为什么是好选题：观众默认「芯片是试出来的」，但真实厂里每片实验晶圆都很贵，于是先在电脑里「虚拟流片」；如今连「设参数、跑仿真、对数据」都交给 AI 智能体——这是厂里人才讲得清的「AI 进晶圆厂」新场景，也贴着做刻蚀工艺仿真的本行。\n拍摄角度：0 秒上官方渲染图（晶圆上浮起一层发光的芯片结构）→ 一轮真实 DOE 要烧多少片、等多久（讲行业常识，不编数字）→ TCAD 怎么「先刻一遍」→ AI 代理模型：先学几千次仿真，再秒出答案 → 智能体自己排仿真、校准 → 三星用它带新人 → 结尾：仿真再准，最后还得上真机台验证。",
+      "caveat": "①10 倍、100 倍、20 倍均为厂商自比（相对不带 Sentaurus II 功能的新思自家工具或旧版），非第三方测试。②新闻稿未披露代理模型误差范围。③「一轮 DOE 几周」为行业一般经验，讲解时作为背景、不要给具体片数或金额。④新闻稿发布于 12-10（上轮窗口内未收），本轮以 12-11 跟进报道收录。⑤封面为新闻稿官方配图。",
+      "imageUrl": "https://blog.maequeen.top/topic-portal/covers/20261212a-synopsys-sentaurus2.jpg",
+      "previewUrl": "https://blog.maequeen.top/topic-portal/covers/20261212a-synopsys-sentaurus2.jpg",
+      "imageAlt": "新思科技官方宣传图：深紫色背景上一片晶圆，晶圆上方浮着一层发光的蓝色芯片结构和红色热点，标题 Sentaurus II Next-Generation TCAD Platform for Semiconductor R&D",
+      "tags": [
+        "半导体",
+        "TCAD",
+        "工艺仿真",
+        "器件仿真",
+        "智能体",
+        "AI 进晶圆厂",
+        "代理模型",
+        "新思科技",
+        "三星",
+        "观众问题"
+      ],
+      "tagSource": "provided",
+      "curation": {
+        "baseScore": 86,
+        "baseBreakdown": {
+          "主线": 23,
+          "钩子": 13,
+          "画面": 10,
+          "来源": 15,
+          "时效": 10,
+          "大陆": 4,
+          "新颖": 5,
+          "案例做法": 0,
+          "dbskill": 6
+        },
+        "multiplier": 1.0743,
+        "finalScore": 92.4,
+        "threshold": 65,
+        "run": "2026-12-12-0840-shanghai"
+      },
+      "relatedLinks": [
+        "https://en.sedaily.com/business/2026/12/11/ai-gives-wings-to-chip-rd-as-virtual-testing-speeds-mass",
+        "https://www.synopsys.com/manufacturing/tcad.html"
+      ]
+    },
+    {
+      "url": "https://eetimes.itmedia.co.jp/ee/articles/2612/10/news055.html",
+      "title": "一块 60 厘米见方的板子上，排着 121 套「2 颗算力芯片 + 8 颗 HBM」——日本 Rapidus 为什么不在圆晶圆上做 AI 芯片封装，而是改用方形大面板？社长小池淳义在 SEMICON Japan 首次展示「接近产品状态」的 600 mm 再布线层（RDL）中介层面板",
+      "category": "半导体",
+      "source": "EE Times Japan 2026-12-10（杉山康介）SEMICON Japan 2026 研讨会报道；日经 xTECH 2026-12-11 报道（付费）",
+      "publishedAt": "2026-12-10",
+      "eventAt": "2026-12-10",
+      "collectedAt": "2026-12-12T00:45:21.000Z",
+      "updatedAt": "2026-12-12T00:45:21.000Z",
+      "description": "事实（EE Times Japan）：①Rapidus 在 SEMICON Japan 2026（12 月 9–11 日，东京 Big Sight）研讨会「Rapidus 的进化与下一步」上，社长兼 CEO 小池淳义展示了用 600 mm 见方 RDL 中介层面板做出的芯片模组。②每个模组 50×52 mm，装 2 颗逻辑芯片和 8 颗高带宽内存（HBM），一块面板做出 121 个。③2025 年 SEMICON Japan 只展示了面板试制品（第一阶段）；小池称今年是首次展示「接近产品」的东西。④Rapidus 的模式「RUMS」从设计支援到前道、后道一条龙；前道「为 2027 年末量产全力以赴」。\n为什么是好选题：观众心里芯片都是「圆片上切出来的」，可 AI 芯片封装越做越大，圆形边角放方块越来越浪费——于是后道开始从「圆」换「方」。一块板 121 套的实物画面很有冲击力。\n拍摄角度：0 秒上小池举着那块铜色方板 → 一个模组 50×52 mm 有多大（比一张银行卡还宽一圈，推算）→ 为什么圆晶圆装大方块浪费：600 mm 方板面积约为 300 mm 晶圆的 5 倍（按面积推算）→ 中介层是什么：芯片和 HBM 之间的「转接板」→ 与库内 K&S 面板级键合机条目串成「封装从圆到方」系列 → 结尾：面板的难点在于大板翘曲和对准（行业常识）。",
+      "caveat": "①121 个/片、50×52 mm、2+8 配置均来自 Rapidus 研讨会口述与展品，未公布良率、材料和量产时间；「接近产品」是小池原话。②「面积约 5 倍」「比银行卡宽」为按尺寸推算，非 Rapidus 数据。③库内 2026-11-19 已有 K&S「从圆晶圆换成方面板」条目，本条是另一家（Rapidus）的新实物进展，钩子有重叠，已在新颖度上扣分。④EE Times Japan 稿件发布于 12-10，本轮按 12-11 日经 xTECH 跟进报道收录。⑤封面为 EE Times Japan 现场照片（Rapidus 人员举起排满模组的方形面板）。",
+      "imageUrl": "https://blog.maequeen.top/topic-portal/covers/20261212a-rapidus-600mm-panel.jpg",
+      "previewUrl": "https://blog.maequeen.top/topic-portal/covers/20261212a-rapidus-600mm-panel.jpg",
+      "imageAlt": "SEMICON Japan 讲台上，两名穿西装的人举着一块白框装裱的方形铜色面板，面板上整齐排列着一格格芯片模组，右下角印有 Rapidus 标志",
+      "tags": [
+        "半导体",
+        "先进封装",
+        "面板级封装",
+        "中介层",
+        "RDL",
+        "HBM",
+        "Rapidus",
+        "SEMICON Japan",
+        "芯粒",
+        "观众问题"
+      ],
+      "tagSource": "provided",
+      "curation": {
+        "baseScore": 81,
+        "baseBreakdown": {
+          "主线": 25,
+          "钩子": 12,
+          "画面": 13,
+          "来源": 10,
+          "时效": 10,
+          "大陆": 3,
+          "新颖": 2,
+          "案例做法": 0,
+          "dbskill": 6
+        },
+        "multiplier": 1.0924,
+        "finalScore": 88.5,
+        "threshold": 65,
+        "run": "2026-12-12-0840-shanghai"
+      },
+      "relatedLinks": [
+        "https://xtech.nikkei.com/atcl/nxt/column/18/03836/120900007/"
+      ]
+    },
+    {
+      "url": "https://x.com/dkundel/status/2131522632688291959",
+      "title": "OpenAI 新模型 GPT-6.3 Astra 的发布视频，是它自己做的：一个 Codex 线程里，它 18 分钟想出 14 个点子、23 分钟出第一版 52 秒成片（含音效）；晚上下班前给它一句「你有 6.5 小时，可以开子智能体分头干」，5.5 小时后两个版本准时交稿——OpenAI 员工 Dominik Kundel 公开全部做法和提示词",
+      "category": "AI",
+      "source": "OpenAI 开发者体验负责人 Dominik Kundel（@dkundel）X 长文 2026-12-11《What it’s like to direct a launch video with GPT-6.3 Astra》（@OpenAIDevs 转发）；OpenAI 官方博客 2026-12-11《Introducing GPT-6.3 Astra》",
+      "publishedAt": "2026-12-11",
+      "eventAt": "2026-12-11",
+      "collectedAt": "2026-12-12T00:45:21.000Z",
+      "updatedAt": "2026-12-12T00:45:21.000Z",
+      "description": "⭐「案例 + 做法」——作者把关键提示词原文都贴出来了。做法（作者长文）：①先给概念：用一段话描述整支片子的运镜（从频道里的一帧画面拉出到 Codex 界面→切模型 6.2→6.3→发任务→再演示两个例子→最后切到持续模式），让模型去公司 Slack 的作品分享频道里找合适的 Demo；它 18 分钟给回 14 个点子，其中一个是把创意组的「雨中红色跑车」镜头接到测试者做的赛车游戏上（提示词就一句「Turn this shot into a racing game. Keep the rain.」）。②用「批注」在回答里圈选 4 个点子写意见，再把 Codex 应用、源码和自己攒的「动效库」交给它——动效库是从 GPT-6 时代起，让模型看过去的动效视频、拆成一个个场景组件攒下的（作者原话：给 Codex 看以前光标怎么动，比描述它该怎么动容易得多）。③第一版 52 秒带音效，23 分钟后发给团队；花了 3000 万 token（含调研 4000 万）；界面动画用 Python 写，3D 镜头用 Blender。④持续模式（新功能）：能感知时间、可以给截止时间。作者晚上 8 分钟连发 5 条修改意见，最后一句是「可以用子智能体分头干，所有事总共 6.5 小时」，5.5 小时后两版都好了。⑤人在外面办事时用手机 Codex remote 语音口述改需求；让它先用 ImageGen 生成实验室参考图，再回 Blender 对窗外光线和景深（它自己算出对焦点在砝码「1 kg」刻字后约 1 cm）。⑥把线程接到内部视频审片工具，按时间码圈点批注；模型自己「看」成片时发现钢琴手部动画是 24 fps 塞在 60 fps 视频里导致卡顿并修掉。⑦另开线程挑配乐并 @ 主线程互通，用电脑操作功能翻公司曲库，按画面节奏和 BPM 选曲、调转场。\n官方博客要点（模型本身）：GPT-6.3 Astra 原生「听」音频、「看」视频——演示里给它一段 AI 生成的单机位网球视频，它靠击球声和球员动作，就还原出球的三维飞行轨迹；持续模式每题最多给 24 小时，在一组提出时尚未解决的数学研究题上做到 78.5%（最高推理档 67.3%）；官方称 Terminal-Bench 4.1 得分高于 Gemini 4 Neon 和 Claude Fable 5.2，单题花费约为 Fable 的十分之一；ChatGPT Plus/Pro/Business 用量为 GPT-6.2 Astra 的 3 倍。\n对本号的用处：你做视频的流程能直接借三招——攒自己的「动效/镜头组件库」给模型看；给截止时间让它夜里跑；配乐单开线程并和主线程互通。也能做一期「AI 给自己拍发布片」的选题。",
+      "caveat": "①14 个点子、23 分钟、3000 万 token、6.5/5.5 小时等均为作者自述，属于 OpenAI 内部早期使用，外部用户额度和速度可能不同。②官方跑分为 OpenAI 自测；「十分之一花费」按其表格每题花费计算。③动效库、审片工具、曲库都是 OpenAI 内部资源，个人复现要换成自己的素材库。④GPT-6.3 Astra 在中国大陆不能直接使用，讲解时注意。⑤封面为作者长文的封面图（GPT-6.3 Astra 字样，下方为片中赛车雨夜、机械臂实验室、钢琴手等镜头拼贴）。",
+      "imageUrl": "https://blog.maequeen.top/topic-portal/covers/20261212a-astra-launch-video.jpg",
+      "previewUrl": "https://blog.maequeen.top/topic-portal/covers/20261212a-astra-launch-video.jpg",
+      "imageAlt": "深蓝星空背景中央写着白色大字 GPT-6.3 Astra，下方一排斜放的画面：机械臂实验室、雨夜赛道上的红色跑车游戏界面、透明双手弹钢琴，上方漂浮着修图界面和明信片等小卡片",
+      "tags": [
+        "AI用法与协作",
+        "智能体",
+        "AI 视频制作",
+        "Codex",
+        "持续模式",
+        "工作流",
+        "提示词",
+        "案例+做法",
+        "OpenAI",
+        "Blender"
+      ],
+      "tagSource": "provided",
+      "curation": {
+        "baseScore": 101,
+        "baseBreakdown": {
+          "主线": 20,
+          "钩子": 17,
+          "画面": 15,
+          "来源": 15,
+          "时效": 10,
+          "大陆": 3,
+          "新颖": 5,
+          "案例做法": 10,
+          "dbskill": 6
+        },
+        "multiplier": 1.0566,
+        "finalScore": 100.0,
+        "threshold": 65,
+        "run": "2026-12-12-0840-shanghai"
+      },
+      "relatedLinks": [
+        "https://openai.com/index/introducing-gpt-6-3-astra/",
+        "https://x.com/OpenAIDevs/status/2131537032006762719",
+        "https://learn.chatgpt.com/docs/long-running-work?surface=app#app-use-persistent-mode"
+      ]
+    },
     {
       "url": "https://www.usst.edu.cn/2026/1208/c929a71602/page.htm",
       "title": "不拍照片，机器怎么读出盲文的凸点？",
