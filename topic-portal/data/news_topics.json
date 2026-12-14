@@ -1,7 +1,54 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-13T08:38:20.430Z",
+  "updatedAt": "2026-12-14T08:38:38.597Z",
   "topics": [
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9078033/",
+      "title": "晶圆往上提，水膜为什么往下跑？",
+      "category": "半导体",
+      "source": "清华大学团队 2018 年 RSC Advances 原论文，图 1",
+      "publishedAt": "2018-01-24",
+      "eventAt": null,
+      "collectedAt": "2026-12-14T08:38:38.597Z",
+      "updatedAt": "2026-12-14T08:38:38.597Z",
+      "description": "清洗后把晶圆从去离子水槽里垂直提起，晶圆会带起一层水。在一种马兰戈尼干燥装置中，液面附近的有机蒸气造成表面张力差，驱动接触线附近的水沿弯曲液面向水槽流动，减薄跟着晶圆上升的水膜。\n拍法：左右分屏用同样的速度提起晶圆，左边保留随晶圆上升的蓝色水膜，右边在弯液面旁画出水流回槽的路径。先不配旁白，让观众一眼读出哪一个向上、哪一个向下。",
+      "caveat": "常青工艺题，不是新发论文。只讲一种垂直提拉干燥方式，不是所有清洗机都这样；不能用更快蒸发替代流动机理。论文的膜厚结果来自特定条件的数值模型，不作为实厂数字或良率结论。",
+      "tags": [
+        "湿法清洗",
+        "晶圆干燥",
+        "马兰戈尼效应",
+        "常青选题"
+      ],
+      "tagSource": "provided",
+      "relatedLinks": [
+        "https://pubs.rsc.org/en/content/articlelanding/2018/ra/c7ra13533e",
+        "https://newetds.lib.tsinghua.edu.cn/qh/paper/summary?dbCode=ETDQH&sysId=255848"
+      ]
+    },
+    {
+      "url": "https://www.wfcmw.cn/334165/2026/11/45559397.html",
+      "title": "创作机会｜潍坊 AIGC 征集：一条龙形风筝，为什么要拆成许多节？",
+      "category": "社会生活",
+      "source": "主办方潍坊市融媒体中心 11 月 13 日征集方案；中国非遗数字博物馆",
+      "publishedAt": "2026-11-13",
+      "eventAt": null,
+      "collectedAt": "2026-12-14T08:38:38.597Z",
+      "updatedAt": "2026-12-14T08:38:38.597Z",
+      "description": "个人或团队可投，不收报名费；公告写北京时间 2026 年 12 月底截止，未给具体时刻或另列报名截止。报名资料和成片同批邮件提交，邮箱与报名表见主办方原公告。短片 30–180 秒、横屏 16:9、1080P 起、500 MB 以内，MP4 或 MOV，须配字幕并标注 AI 使用环节及工具，未指定付费创作平台。\n低成本切口：用原创侧视图把立体龙头和几片躯干分开放，再用线串起来，看一列小风筝如何变成一条龙。非遗资料可核结构，不必生成一整座虚构古城。",
+      "caveat": "须用未公开的原创作品，禁止一稿多投，参赛期间不得自行公开或授权第三方使用。入围及获奖作品授予主办方永久、免费、非独家的公益使用权；获奖后商用、转让和再参赛另受书面许可限制。现金奖设一等 1 名、二等 3 名、三等 5 名，未公布金额。若希望保留商业复用，优先选其他机会。",
+      "tags": [
+        "创作机会",
+        "非遗",
+        "AIGC",
+        "短视频",
+        "潍坊"
+      ],
+      "tagSource": "provided",
+      "relatedLinks": [
+        "https://www.ihchina.cn/art/detail/id/27609.html",
+        "https://shandong-chorography.org/database/c71/section/1/article/226/"
+      ]
+    },
     {
       "url": "https://wnlo.hust.edu.cn/info/1751/13917.htm",
       "title": "镜子只在直线移动，为什么反射光斑会转？",
