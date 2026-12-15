@@ -1,7 +1,30 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-14T08:38:38.597Z",
+  "updatedAt": "2026-12-15T08:38:18.000Z",
   "topics": [
+    {
+      "url": "https://www.axcelis.com/wp-content/uploads/2026/11/Tkach_Purion-H6-Next-Generation-High-Current-Ion-Implanter.pdf#page=2",
+      "title": "离子束突然变强，为什么晶圆反而要走快一点？",
+      "category": "半导体",
+      "source": "Axcelis Purion H6 技术论文 II.A；IIT 2026 海报 P-14",
+      "publishedAt": null,
+      "eventAt": "2026-09-21",
+      "collectedAt": "2026-12-15T08:38:18.000Z",
+      "updatedAt": "2026-12-15T08:38:18.000Z",
+      "description": "离子注入要控制的是每单位面积收到的离子数。Axcelis 的 H6 设计在离子束横向扫描时监测束流变化，同步调整晶圆的纵向扫速。束流增强时，晶圆走快一点，同一小块面积暴露的时间就短一点。\n拍法：同屏画两块同面积的晶圆条。先等速扫描，第二条的示意落点从 8 变成 16；再回放，让强束流那条停留的时间减半，两条都停在 8。把横扫的束和纵向走的晶圆画成两根不同方向的箭头。",
+      "caveat": "2026 年 9 月 21 日为会议海报日，不是新品上市日；PDF 未标具体公开日。8、16、8 是假设离子电荷态和束形不变的示意计数，不是设备设定或生产数据，也不代表注入深度、激活率或良率。",
+      "tags": [
+        "离子注入",
+        "注入剂量",
+        "束流漂移",
+        "闭环控制",
+        "常青选题"
+      ],
+      "tagSource": "provided",
+      "relatedLinks": [
+        "https://www.iitvillach2026.com/conference-detailed-program/"
+      ]
+    },
     {
       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9078033/",
       "title": "晶圆往上提，水膜为什么往下跑？",
