@@ -1,6 +1,8 @@
 /**
- * 选题 · 视觉合并入口 — 只读静态预览
- * 数据来自 portal/data/*.json（handoff 复制）；不写回、不请求凭据。
+ * [INPUT]: 依赖 data/*.json（选题、视觉、Fable 视频、反馈）、data/cover_map.json（图片 → R2）、x-bookmarks/ 沙箱 iframe
+ * [OUTPUT]: 门户页面行为：五个 tab 的统一「左栏 + 纸面」版式、卡片渲染、详情抽屉、本机反馈导出、打分口令代存
+ * [POS]: topic-portal 的唯一脚本；与 x-bookmarks 经 postMessage 协作（topic-bookmarks-layout / -theme / -rating-key）
+ * [PROTOCOL]: 变更时更新此头部，然后检查 CLAUDE.md
  */
 (() => {
   "use strict";
@@ -11,6 +13,7 @@
     visuals: "data/visual_items.json",
     manifest: "data/manifest.json",
     fable52: "data/fable52_videos.json",
+    coverMap: "data/cover_map.json",
   };
 
   const CATEGORIES = ["全部", "AI", "半导体", "科技产品", "社会生活", "其他"];
@@ -102,7 +105,15 @@
   const $$ = (sel, root = document) => [...root.querySelectorAll(sel)];
 
   async function loadJSON(url) {
-    const res = await fetch(url);
+    // 每次向服务器确认新旧（没变只回 304）：数据每天更新，浏览器启发式缓存会让人看到旧数据
+    let res;
+    try {
+      res = await fetch(url, { cache: "no-cache" });
+    } catch {
+      // 偶发网络中断（如页面刚切换、本地服务关连接）：稍等重试一次
+      await new Promise((r) => setTimeout(r, 400));
+      res = await fetch(url, { cache: "no-cache" });
+    }
     if (!res.ok) throw new Error(`加载失败 ${url}: ${res.status}`);
     return res.json();
   }
@@ -360,9 +371,10 @@
         {transform:pose(end)},
       ], {duration});
       content = panel.animate([
-        {opacity:.45, transform:`${shift}(${10 * dir}px)`},
+        {opacity:0, transform:`${shift}(${18 * dir}px)`},
         {opacity:1, transform:`${shift}(0)`},
-      ], {duration:Math.round(duration*.6), easing:settle});
+      ], {duration:Math.round(duration*1.35), easing:settle});
+      staggerIn(panel);
     }
     tabs.forEach((button, i) => {
       button.addEventListener("click", (event) => activate(button, !event.detail, event.isTrusted));
@@ -375,6 +387,143 @@
         next.focus();
       });
     });
+  }
+
+  /* —— 转场细节：首屏卡片错落入场；图片加载前显示骨架、加载后淡入；截断标题悬停看全文 —— */
+  /* ==== 统一版式：其余四个 tab 套用选题页的「左栏 + 纸面」结构 ====
+     只搬运已有节点（id 不变），渲染函数无需感知布局。 */
+  const PANEL_SHELLS = [
+    { panel:"visuals", name:"视觉图鉴", note:"值得拆解的画面、动效与界面。", chips:"visualCategoryChips", search:"visualSearch", hint:"visualsHint", label:"视觉素材" },
+    { panel:"models", name:"建模手册", note:"从参考到成品的 3D 工作流。", chips:"modelCategoryChips", search:"modelSearch", hint:"modelsHint", label:"3D 建模" },
+    { panel:"aigen", name:"生成实验室", note:"AI 生图与视频的做法和提示词。", chips:"aigenChips", search:"aigenSearch", hint:"aigenHint", label:"AI 生图/视频" },
+    { panel:"fable52", name:"Fable 放映室", note:"Fable 5.2 视频用例与教程。", chips:"fable52Chips", search:"fable52Search", hint:"fable52Hint", label:"Fable 5.2 视频" },
+  ];
+  function makeEl(tag, cls, text) {
+    const n=document.createElement(tag);
+    if (cls) n.className=cls;
+    if (text!==undefined) n.textContent=text;
+    return n;
+  }
+  // 「标签 123」拆成两段，左栏里数字右对齐
+  function splitChipCounts(host) {
+    for (const btn of host.querySelectorAll(".chip")) {
+      if (btn.querySelector("span")) continue;
+      const m=btn.textContent.trim().match(/^(.*?)\s+(\d+(?:\/\d+)?)$/);
+      if (!m) continue;
+      btn.textContent="";
+      btn.append(makeEl("span","",m[1]),makeEl("span","",m[2]));
+    }
+  }
+  const datelineFmt = new Intl.DateTimeFormat("zh-CN", {month:"long", day:"numeric", weekday:"long", timeZone:"Asia/Shanghai"});
+  function addKicker(label, name) {
+    if (label.querySelector(".editorial-kicker")) return;
+    const k = makeEl("p", "editorial-kicker");
+    k.append(makeEl("span", "", name), makeEl("span", "", datelineFmt.format(new Date())));
+    label.prepend(k);
+  }
+  function unifyPanels() {
+    const topicLabel = document.querySelector("#editorialPublic .editorial-content-label");
+    if (topicLabel) addKicker(topicLabel, "选题日刊");
+    for (const def of PANEL_SHELLS) {
+      const panel=document.getElementById(`panel-${def.panel}`);
+      const chips=document.getElementById(def.chips), search=document.getElementById(def.search);
+      if (!panel || !chips || panel.querySelector(".editorial-shell")) continue;
+      const rail=makeEl("aside","editorial-rail panel-rail");
+      rail.setAttribute("aria-label",`${def.label}导航`);
+      const head=makeEl("div","editorial-masthead"), mark=makeEl("a","editorial-wordmark",def.name);
+      mark.href=`#panel-${def.panel}`;
+      mark.append(makeEl("span","","."));
+      head.append(mark,makeEl("p","",def.note));
+      const nav=makeEl("section","editorial-dates");
+      nav.append(makeEl("p","editorial-label","分类"));
+      chips.classList.add("editorial-topics-nav");
+      nav.append(chips);
+      const searchWrap=search.closest(".search-wrap");
+      searchWrap.classList.add("panel-rail-search");
+      const foot=makeEl("div","editorial-rail-foot");
+      const theme=makeEl("button","editorial-theme");
+      theme.type="button";
+      theme.setAttribute("aria-label","切换深色模式");
+      theme.innerHTML='<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M13.7 9.7A6 6 0 0 1 6.3 2.3a6 6 0 1 0 7.4 7.4Z"/></svg>';
+      theme.addEventListener("click",()=>$("#topicTheme").click());
+      foot.append(theme);
+      rail.append(head,searchWrap,nav,foot);
+
+      const work=makeEl("div","editorial-workspace");
+      const bar=makeEl("div","toolbar editorial-toolbar"), label=makeEl("div","editorial-content-label");
+      const h2=makeEl("h2","",`全部${def.label}`);
+      const hint=document.getElementById(def.hint);
+      hint.classList.add("editorial-hint");
+      label.append(h2,hint);
+      addKicker(label, def.name);
+      bar.append(label);
+      panel.querySelector(".toolbar")?.remove();
+      work.append(bar,...[...panel.children]);
+      const shell=makeEl("div","editorial-shell panel-shell");
+      shell.append(rail,work);
+      panel.append(shell);
+      // 分类重绘后：拆数字、标题跟随当前分类
+      const sync=()=>{
+        splitChipCounts(chips);
+        const active=chips.querySelector(".chip.is-active span:first-child")?.textContent;
+        h2.textContent=!active||active==="全部"?`全部${def.label}`:active;
+      };
+      new MutationObserver(sync).observe(chips,{childList:true});
+      sync();
+    }
+  }
+
+  function staggerIn(root) {
+    if (!canMove || reduceMotion.matches) return;
+    const cards = [...root.querySelectorAll(".card, .editorial-spotlight")]
+      .filter((c) => !c.classList.contains("is-motion-exit") && inFrame(c.getBoundingClientRect()))
+      .slice(0, 16);
+    cards.forEach((card, i) => card.animate(
+      [{opacity:0, transform:"translateY(16px)"}, {opacity:1, transform:"none"}],
+      {duration:timing(460, 380), delay:Math.min(240, i * 26), easing:settle, fill:"backwards"},
+    ));
+  }
+  function setupImageFade() {
+    // load / error 不冒泡，用捕获阶段统一接住；CSS 另有 4 秒兜底，避免图片永远透明
+    const done = (event) => {
+      if (event.target instanceof HTMLImageElement) event.target.classList.add("is-loaded");
+    };
+    document.addEventListener("load", done, true);
+    document.addEventListener("error", done, true);
+  }
+  function setupTitleTips() {
+    const SEL = ".card-title, .editorial-spotlight-copy";
+    const tip = document.createElement("div");
+    tip.className = "title-tip";
+    tip.setAttribute("role", "tooltip");
+    tip.hidden = true;
+    document.body.append(tip);
+    let current = null, timer = 0;
+    const truncated = (el) => el.scrollHeight > el.clientHeight + 1 || el.scrollWidth > el.clientWidth + 1;
+    const hide = () => { clearTimeout(timer); current = null; tip.classList.remove("is-on"); tip.hidden = true; };
+    const show = (el) => {
+      tip.textContent = el.textContent.trim();
+      tip.hidden = false;
+      const r = el.getBoundingClientRect(), t = tip.getBoundingClientRect();
+      const x = Math.min(Math.max(8, r.left - 4), innerWidth - t.width - 8);
+      const y = r.top - t.height - 10 >= 8 ? r.top - t.height - 10 : r.bottom + 10;
+      tip.style.transform = `translate(${Math.round(x)}px,${Math.round(y)}px)`;
+      requestAnimationFrame(() => tip.classList.add("is-on"));
+    };
+    document.addEventListener("pointerover", (event) => {
+      if (event.pointerType === "touch") return;
+      const el = event.target.closest?.(SEL);
+      if (el === current) return;
+      hide();
+      if (!el || !truncated(el) || !el.textContent.trim()) return;
+      current = el;
+      timer = setTimeout(() => show(el), 260);
+    });
+    document.addEventListener("pointerout", (event) => {
+      if (current && !current.contains(event.relatedTarget)) hide();
+    });
+    document.addEventListener("pointerdown", hide);
+    addEventListener("scroll", hide, {passive:true, capture:true});
   }
 
   function changeTab(button, tabs, panels) {
@@ -525,6 +674,26 @@
     const day = new Date(`${key}T00:00:00+08:00`);
     return Number.isNaN(day.valueOf()) ? "" : dateFmt.format(day);
   }
+  // 卡片日期：优先原文发布日，没有再用收录日；悬停给出两者
+  function dayKey(value) {
+    if (!value) return "";
+    if (/^\d{4}-\d{2}-\d{2}$/.test(value)) return value;
+    const d = new Date(value);
+    return Number.isNaN(d.valueOf()) ? "" : dateKeyFmt.format(d);
+  }
+  function dayText(key) {
+    const text = shortDay(key);
+    if (!text) return "";
+    return key.slice(0,4) === dateKeyFmt.format(new Date()).slice(0,4) ? text : `${key.slice(0,4)}年${text}`;
+  }
+  function itemDates(item) {
+    const pub = dayKey(item.publishedAt), got = dayKey(item.collectedAt);
+    return {
+      key: pub || got,
+      text: pub ? `发布 ${dayText(pub)}` : got ? `收录 ${dayText(got)}` : "",
+      full: [pub && `原文发布 ${pub}`, got && `收录 ${got}`].filter(Boolean).join(" · "),
+    };
+  }
   function topicDates() {
     const counts = new Map();
     for (const topic of state.topics) {
@@ -646,16 +815,51 @@
         type:"topic-bookmarks-layout",
         rail:Math.round(railBox.width), offset:Math.round(tabs.getBoundingClientRect().bottom-box.top+18),
         compact:matchMedia("(max-width:740px)").matches,
-        theme:document.body.classList.contains("editorial-dark")?"dark":"light"
+        theme:document.body.classList.contains("editorial-dark")?"dark":"light",
+        ratingKey:readRatingKey()
       },"*");
     }
     frame.addEventListener("load",updateBookmarkFrame);
+    // 收藏页约 900KB 内联数据，首次打开要解析一会儿：先铺骨架，加载完再淡出
+    function showFrameSkeleton() {
+      const host=frame.parentElement;
+      if (host.querySelector(".frame-skeleton")) return;
+      const sk=document.createElement("div");
+      sk.className="frame-skeleton";
+      sk.setAttribute("aria-hidden","true");
+      const head=document.createElement("div");head.className="sk-head";
+      const grid=document.createElement("div");grid.className="sk-grid";
+      [1.3,.9,1.15,.8,1,1.25,.85,1.1].forEach((h,i)=>{
+        const card=document.createElement("div");card.className="sk-card";
+        card.style.setProperty("--h",h);card.style.setProperty("--i",i);
+        card.append(document.createElement("i"),document.createElement("b"),document.createElement("b"));
+        grid.append(card);
+      });
+      sk.append(head,grid);
+      host.append(sk);
+      // 骨架只盖正文区：左侧留给门户自己的导航栏
+      const hb=host.getBoundingClientRect(), rb=rail.getBoundingClientRect();
+      if (rb.width && rb.right>hb.left && !matchMedia("(max-width:740px)").matches) sk.style.left=Math.round(rb.right-hb.left+14)+"px";
+      frame.classList.add("is-loading");
+      frame.addEventListener("load",()=>{
+        frame.classList.remove("is-loading");
+        const out=canMove&&!reduceMotion.matches?sk.animate([{opacity:1},{opacity:0}],{duration:260,easing:settle}):null;
+        if(out) out.onfinish=()=>sk.remove(); else sk.remove();
+      },{once:true});
+    }
     if(typeof ResizeObserver==="function"){
       const bookmarkSize=new ResizeObserver(updateBookmarkFrame);
       [frame,tabs,rail].forEach(node=>bookmarkSize.observe(node));
     }
+    // 收藏页在沙箱 iframe 里没有 localStorage，打分同步口令由门户代存，随布局消息回传
+    const RATING_KEY_STORE="topicPortal.ratingKey.v1";
+    function readRatingKey() { try { return localStorage.getItem(RATING_KEY_STORE)||""; } catch { return ""; } }
     window.addEventListener("message",event=>{
       if(event.source!==frame.contentWindow||event.origin!=="null"||!shell.classList.contains("is-private"))return;
+      if(event.data?.type==="topic-bookmarks-rating-key"&&typeof event.data.key==="string"&&event.data.key.length<=200){
+        try { event.data.key?localStorage.setItem(RATING_KEY_STORE,event.data.key):localStorage.removeItem(RATING_KEY_STORE); } catch {}
+        return;
+      }
       if(event.data?.type!=="topic-bookmarks-theme"||!["dark","light"].includes(event.data.theme))return;
       setTopicTheme(event.data.theme==="dark");
     });
@@ -678,7 +882,17 @@
       }
       dates.inert=privateOn;views.inert=privateOn;
       $(".editorial-shell").classList.toggle("is-private",privateOn);
-      if (privateOn && !frame.hasAttribute("src")) frame.src="x-bookmarks/index.html?v=x-card-depth-20261203";
+      if (privateOn && !frame.hasAttribute("src")) {
+        showFrameSkeleton();
+        frame.src="x-bookmarks/index.html?v=x-texture2-20261216";
+      }
+      if (canMove && !reduceMotion.matches) {
+        document.getElementById(id).animate(
+          [{opacity:0, transform:"translateY(12px)"}, {opacity:1, transform:"none"}],
+          {duration:timing(440, 360), easing:settle},
+        );
+        if (!privateOn) staggerIn(document.getElementById(id));
+      }
       if (privateOn) updateBookmarkFrame();
       if (!privateOn) {
         const host=$("#topicsGrid");
@@ -725,6 +939,19 @@
   }
   function sourceDomain(topic) {
     try { return new URL(topic.url).hostname.replace(/^www\./,""); } catch { return "原始出处"; }
+  }
+  /* 图片走 R2：data/cover_map.json 由 tools/x-feed/relay.py 维护（规范见 COVERS.md）。
+     查不到时用原地址，写入方刚提交、还没中转的图也能直接显示。 */
+  const SITE_HOSTS = new Set(["blog.maequeen.top", "idkhow2do.github.io"]);
+  function coverSrc(value) {
+    if (!value) return "";
+    let url;
+    try { url = new URL(value, location.href); } catch { return ""; }
+    const canon = SITE_HOSTS.has(url.hostname) && url.pathname.startsWith("/topic-portal/")
+      ? `https://blog.maequeen.top${url.pathname}` : url.href;
+    const key = state.coverMap?.map?.[canon];
+    if (key) return `${state.coverMap.origin}/${key}`;
+    return cardImageUrl(value);
   }
   function cardImageUrl(value) {
     if (!value) return "";
@@ -876,9 +1103,9 @@
     const catName = topic.category || "其他";
     if (topic.imageUrl) {
       const img = document.createElement("img");
-      img.src = editorial ? cardImageUrl(topic.imageUrl) : topic.imageUrl;
-      img.alt = topic.imageAlt || "";
       img.loading = "lazy";
+      img.src = coverSrc(topic.imageUrl);
+      img.alt = topic.imageAlt || "";
       img.referrerPolicy = "no-referrer";
       img.addEventListener("error", () => {
         preview.innerHTML = "";
@@ -902,10 +1129,10 @@
     title.textContent=editorial?editorialTitle(topic):topic.title;
     if (editorial) {
       const source=document.createElement("p"),copy=document.createElement("p");
-      const domain=document.createElement("span"),stamp=document.createElement("time"),date=topicDate(topic);
+      const domain=document.createElement("span"),stamp=document.createElement("time"),date=itemDates(topic);
       source.className="editorial-source";
       domain.textContent=sourceDomain(topic);
-      if (date) {stamp.dateTime=date;stamp.textContent=shortDay(date);}
+      if (date.key) {stamp.dateTime=date.key;stamp.textContent=date.text;stamp.title=date.full;}
       source.append(domain,stamp);
       copy.className="editorial-copy";copy.textContent=editorialCopy(topic);
       title.before(source);title.after(copy);
@@ -953,11 +1180,18 @@
     return btn;
   }
 
+  // 反馈按钮用细线图标：字形 ♥★✕ 在不同字体里粗细不一，显得廉价
+  const IND_ICONS = {
+    like: '<path d="M8 13.2S2.5 10 2.5 6.1A2.8 2.8 0 0 1 8 4.9a2.8 2.8 0 0 1 5.5 1.2C13.5 10 8 13.2 8 13.2Z"/>',
+    fav: '<path d="M4.5 2.5h7v11L8 10.8l-3.5 2.7Z"/>',
+    nope: '<path d="M4.5 4.5l7 7M11.5 4.5l-7 7"/>',
+  };
   function makeInd(symbol, kind, on, onClick) {
     const el = document.createElement("button");
     el.type = "button";
     el.className = `ind interactive ${kind}` + (on ? " is-on" : "");
-    el.textContent = symbol;
+    if (IND_ICONS[kind]) el.innerHTML = `<svg viewBox="0 0 16 16" aria-hidden="true">${IND_ICONS[kind]}</svg>`;
+    else el.textContent = symbol;
     el.setAttribute("aria-pressed", String(!!on));
     el.title = kind === "like" ? "赞（保存在本机浏览器）" : kind === "fav" ? "收藏（保存在本机浏览器）" : "不感兴趣（保存在本机浏览器）";
     el.addEventListener("click", onClick);
@@ -995,7 +1229,7 @@
     media.innerHTML = "";
     if (topic.imageUrl) {
       const img = document.createElement("img");
-      img.src = cardImageUrl(topic.imageUrl);
+      img.src = coverSrc(topic.imageUrl);
       img.alt = topic.imageAlt || "";
       img.referrerPolicy = "no-referrer";
       img.addEventListener("error", () => {
@@ -1365,9 +1599,9 @@
     const phOpts = { seed, mark: visualMark(item) };
     if (item.previewUrl) {
       const img = document.createElement("img");
-      img.src = item.previewUrl;
-      img.alt = "";
       img.loading = "lazy";
+      img.src = coverSrc(item.previewUrl);
+      img.alt = "";
       img.referrerPolicy = "no-referrer";
       img.addEventListener("error", () => {
         preview.innerHTML = "";
@@ -1384,6 +1618,15 @@
     title.className = "card-title";
     title.textContent = displayVisualTitle(item);
     if (item.hook) title.title = item.hook;
+    const when = itemDates(item);
+    if (when.key) {
+      const stamp = document.createElement("time");
+      stamp.className = "card-date";
+      stamp.dateTime = when.key;
+      stamp.textContent = when.text;
+      stamp.title = when.full;
+      body.appendChild(stamp);
+    }
     body.appendChild(title);
 
     const meta = document.createElement("div");
@@ -1597,7 +1840,7 @@
     media.innerHTML = "";
     if (item.previewUrl) {
       const img = document.createElement("img");
-      img.src = item.previewUrl;
+      img.src = coverSrc(item.previewUrl);
       img.alt = "";
       img.referrerPolicy = "no-referrer";
       img.addEventListener("error", () => {
@@ -2013,8 +2256,11 @@
       $("#snapshotMeta").textContent = "快照未加载";
       return;
     }
-    const created = formatShanghai(state.topicsUpdatedAt || m?.createdAtUTC);
-    $("#snapshotMeta").textContent = `${created} · ${state.topics.length} 条选题`;
+    const latest = [...state.topics, ...(state.visuals?.items || [])]
+      .flatMap((x) => [x.updatedAt, x.collectedAt]).filter(Boolean)
+      .sort((a, b) => Date.parse(a) - Date.parse(b)).at(-1);
+    const created = formatShanghai(latest || state.topicsUpdatedAt || m?.createdAtUTC);
+    $("#snapshotMeta").textContent = `更新于 ${created} · ${state.topics.length} 条选题`;
   }
 
   async function init() {
@@ -2022,12 +2268,17 @@
     const exp = document.getElementById("exportFeedback");
     if (exp) exp.addEventListener("click", exportFeedback);
     updateExportCount();
+    setupImageFade();
+    setupTitleTips();
+    unifyPanels();
     setupTabs();
     setupEditorial();
     setupDrawer();
     setupFilters();
 
     try {
+      // 映射缺失不阻塞页面：退回原地址
+      const coverMapLoad = loadJSON(DATA.coverMap).catch(() => null);
       const [topicsPack, feedbackPack, visuals, manifest, fable52] = await Promise.all([
         loadJSON(DATA.topics),
         loadJSON(DATA.feedback),
@@ -2036,6 +2287,7 @@
         loadJSON(DATA.fable52),
       ]);
 
+      state.coverMap = await coverMapLoad;
       state.feedback = feedbackPack.feedback || {};
       state.topics = mergeFeedback(topicsPack.topics || [], state.feedback);
       state.topicsUpdatedAt = topicsPack.updatedAt;
@@ -2063,6 +2315,7 @@
     } catch (err) {
       console.error(err);
       $("#snapshotMeta").textContent = "数据加载失败";
+      $("#snapshotMeta").title = String(err?.stack || err);
       $("#topicsEmpty").classList.remove("hidden");
       $("#topicsEmpty").querySelector("h2").textContent = "无法加载快照数据";
       $("#topicsEmpty").querySelector("p").textContent =

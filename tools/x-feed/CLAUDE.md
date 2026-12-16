@@ -1,0 +1,35 @@
+# tools/x-feed — X 收藏增量同步、五星打分、门户图片中转与写入门禁
+
+父级：仓库根 `AGENTS.md`（尚无 L1 地图）。服务对象：`topic-portal/`（见 `topic-portal/CLAUDE.md`）。
+
+## 成员
+- `sync.py`：唯一入口 CLI（collect / covers / publish / all / ratings），增量写台账和页面内联数据，拉打分到本机。
+- `relay.py`：门户图片中转 CLI（`--dry-run` / `--prune`）。扫描数据 JSON 的 `imageUrl`/`previewUrl`、仓库图片和 x-bookmarks 的 base64 封面，压成 webp 后用 `wrangler r2 bulk put` 上传，写 `topic-portal/data/cover_map.json`。复用 `sync.py` 的 `compress`。
+- `check_portal.py`：写入门禁 CLI。对照 `origin/master` 只检查新增或改过的条目，另外整体检查仓库图片、base64 图和 x-bookmarks 的 CSP 哈希；有错误时退出码 1。
+- `worker/src/index.js`：Cloudflare Worker。`GET /covers/<source>/<id>.webp` 只读封面；`GET/PUT /ratings` 读写打分，Bearer 口令校验。
+- `worker/wrangler.toml`：Worker 名 `topic-portal-covers`。R2 绑定 `COVERS` → 桶 `topic-portal-covers`；D1 绑定 `DB` → 库 `topic-portal-feed`。
+- `worker/migrations/0001_ratings.sql`：D1 表 `ratings`（item_key 主键，stars 1–5）。
+- `.gitignore`：忽略 wrangler 和 Python 缓存。
+
+## 数据流
+1. collect：ego lite 登录态打开 X 收藏页滚动。连续 8 条已知（台账 + 页面 + 旧 bookmarks.json）即停。结果写 `topic-portal/data/x_feed.json`。
+2. covers：挑首图（大图）或外链卡片图 → Pillow 压成 webp（≤960×1600，q75，只缩不放）→ `wrangler r2 object put` 上传。
+3. publish：台账条目写入 `x-bookmarks/index.html` 的 `published-collection`，按 URL 去重。
+4. 打分：页面点星 → 先记 localStorage → 有口令时 `PUT /ratings` 进 D1。打开页面时 `GET /ratings` 以服务端为准，未同步的本地改动补推。
+5. ratings：`sync.py ratings` 拉全部打分到 `~/.cache/x-feed/ratings.json`，作推荐引擎输入。
+6. 收藏日：X 不提供收藏时间。台账记录 `last_run_at`；新条目记 `saved_after` 为上次同步时间，publish 时写 `savedAt` 为发现日（上海时区）。首轮回填的条目没有下界，所以不写 `savedAt`。
+7. relay：门户所有图片进 R2，键为 `covers/portal/<内容 sha1 前 16 位>.webp`，按内容去重。
+
+## 与页面的契约
+- 卡片字段 `coverUrl` 必须来自 `COVER_ORIGIN`。页面 `cleanCover()` 只认这个源的 webp。
+- 页面 CSP：`img-src` 与 `connect-src` 都要包含 Worker 源。改页面内联脚本或样式后，重算 `script-src` / `style-src` 的 sha256。
+- 打分键 = 页面 `canonical(url)`：X 帖子为 `x:<id>`，其余为规范化 URL。0 星表示删除。
+- 口令：Worker secret `RATING_TOKEN`；本机副本 `~/.config/x-feed/rating-token`（600）。独立打开存页面 localStorage；门户沙箱 iframe 无 localStorage，由门户 `app.js` 代存（`topicPortal.ratingKey.v1`），经 `topic-bookmarks-layout` 消息下发。
+- 本工具写的卡片 `evidence` 以「收藏原文摘录」开头。publish 只重建这类卡片。人工整理后改掉 evidence，即脱离同步。
+- 打分是私人数据：只在 D1 和本机缓存，不写进公开仓库。
+
+## 依赖
+- 本机：ego lite（`ego-browser` 在 PATH），Python 3 + Pillow，`npx wrangler`（已登录）。
+- 远程 Topic monitor 不写本模块的文件，也不写 `x_feed.json`。
+- 图片规范见 `topic-portal/COVERS.md`：仓库不存图，统一进 R2。
+- monitor 管的文件不由本工具写：`news_topics.json`、`pending.json`、`visual_items.json`、`covers/`。
