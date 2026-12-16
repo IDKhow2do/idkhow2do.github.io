@@ -1442,3 +1442,64 @@ body.is-editorial.editorial-dark {
 @media(prefers-reduced-motion:reduce) { .is-editorial .card-preview img { transition:none; } .is-editorial .card:hover .card-preview img { transform:none; } }
 /* 深色时声明 color-scheme：否则浏览器会给深色 iframe 垫一层不透明底，收藏页四周出现色差框 */
 body.is-editorial.editorial-dark, body.is-editorial.editorial-dark .editorial-bookmarks-frame { color-scheme:dark; }
+
+/* ==========================================================================
+ * 五星打分 + 为你推荐（ratings.js / recommend.js）
+ * 星星：没打分时很淡，悬停卡片才显出来；打过分的常亮朱红
+ * ======================================================================== */
+.stars { display:inline-flex; align-items:center; margin-left:auto; line-height:1; }
+.stars .star {
+  border:0; background:none; padding:2px 1px; border-radius:4px; cursor:pointer;
+  font-size:12px; line-height:1; color:color-mix(in srgb, var(--desk-quiet, #8b877e) 45%, transparent);
+  transition:color 120ms, transform 140ms cubic-bezier(.32,.72,0,1);
+}
+.stars .star::before { content:"\2605"; }
+.stars .star[aria-pressed=true] { color:var(--desk-accent, #a2462c); }
+.stars .star:focus-visible { outline:1.5px solid var(--desk-accent, #a2462c); outline-offset:1px; }
+@media(hover:hover) and (pointer:fine) {
+  .stars:hover .star { color:var(--desk-accent, #a2462c); }
+  .stars .star:hover ~ .star { color:color-mix(in srgb, var(--desk-quiet, #8b877e) 45%, transparent); }
+  .stars .star:hover { transform:scale(1.22); }
+  .card .stars:not(.is-rated) { opacity:0; transition:opacity 160ms; }
+  .card:hover .stars:not(.is-rated), .card:focus-within .stars:not(.is-rated) { opacity:1; }
+}
+.card-meta .stars + .indicators { margin-left:2px; }
+.stars.is-large .star { font-size:20px; padding:2px 3px; }
+
+/* 抽屉里的评分行 */
+.drawer-rate { display:flex; align-items:center; gap:12px; margin:6px 0 2px; }
+.drawer-rate[hidden] { display:none; }
+.drawer-rate .stars { margin-left:0; }
+.drawer-rate-label { font-size:.74rem; letter-spacing:.14em; color:var(--desk-quiet, #8b877e); }
+
+/* 推荐理由：卡片标题上方一行小字 */
+.rec-reason {
+  display:flex; align-items:baseline; gap:7px; margin:0; min-width:0;
+  font-size:11px; line-height:1.4; color:var(--desk-copy, #5d5a53);
+}
+.rec-reason span:last-child { overflow:hidden; text-overflow:ellipsis; white-space:nowrap; }
+.rec-kind {
+  flex:none; font-family:var(--desk-mono, ui-monospace, monospace); font-size:10px; letter-spacing:.08em;
+  color:var(--desk-accent, #a2462c);
+}
+
+/* 「按新打分重排」：打过分后才提示 */
+.rec-refresh {
+  margin:6px 0 0; padding:4px 10px; border-radius:999px; font-size:.74rem;
+  border:1px solid var(--desk-line, #e0dcd2); background:transparent; color:var(--desk-copy, #5d5a53); cursor:pointer;
+  transition:background 160ms, color 160ms, border-color 160ms;
+}
+.rec-refresh:hover { background:var(--desk-tint); color:var(--desk-ink); }
+.rec-refresh.is-due { border-color:var(--desk-accent, #a2462c); color:var(--desk-accent, #a2462c); }
+
+/* 左栏底部的同步状态 */
+.rec-sync { display:flex; align-items:center; gap:7px; flex:1; min-width:0; margin:0; font-size:.72rem; color:var(--desk-quiet, #8b877e); }
+.rec-sync span:last-child { overflow:hidden; text-overflow:ellipsis; white-space:nowrap; }
+.rec-sync-dot { flex:none; width:6px; height:6px; border-radius:50%; background:var(--desk-line, #e0dcd2); }
+.rec-sync-dot.is-on { background:#5f8a5a; box-shadow:0 0 0 3px rgb(95 138 90 / 16%); }
+#panel-recs .editorial-rail-foot { align-items:center; }
+/* 星星占位后分类徽章不折行；卡片太窄时星星整体换到下一行 */
+.card-meta { flex-wrap:wrap; row-gap:2px; }
+.card-meta .badge { white-space:nowrap; }
+.card-meta { column-gap:6px; }
+.card-meta .stars .star { padding:2px 0; font-size:11.5px; }

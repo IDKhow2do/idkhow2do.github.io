@@ -17,7 +17,7 @@
 | `x-bookmarks/index.html` 内联 `published-collection` | ButWAI 整理卡片；`tools/x-feed/sync.py` 只写 evidence 以「收藏原文摘录」开头的卡 | 不改别人的卡 |
 | `data/x_feed.json` | `tools/x-feed/sync.py` | 只读 |
 | `data/cover_map.json` | `tools/x-feed/relay.py` | 只读 |
-| `index.html`、`app.js`、`styles.css`、`x-bookmarks/` 的样式与脚本 | 本机开发 | 不改界面代码；发现界面问题写进 PR 描述 |
+| `index.html`、`app.js`、`styles.css`、`ratings.js`、`recommend.js`、`x-bookmarks/` 的样式与脚本 | 本机开发 | 不改界面代码；发现界面问题写进 PR 描述 |
 
 ## 3. 条目字段
 
@@ -54,7 +54,15 @@
 - 推送前运行 `python3 tools/x-feed/check_portal.py`，退出码必须是 0。它只检查新增或改过的条目，历史条目不会让你过不去。
 - 提 PR 时，GitHub Action 会自动跑同一个检查。推送到 master 后，Action 会把新图转存到 R2，并提交一个 `relay covers` 提交。下次推送前记得先 `git pull --rebase`。
 
-## 7. 推送前自检
+## 7. 给 Dots 的每日任务（可直接粘贴）
+> 每天 08:40（上海）运行。仓库 IDKhow2do/idkhow2do.github.io。先读根目录 `AGENTS.md`、`topic-portal/AGENTS.md`、`topic-portal/COVERS.md`。
+> 1. 收集今天值得做选题的新闻 ≥ 5 条，写进 `topic-portal/data/news_topics.json` 的 `topics[]`；视觉素材 ≥ 2 条，写进 `visual_items.json`。字段和日期按第 3、4 节。
+> 2. 图片只写原图地址；没有公开原图的，压缩后放 `topic-portal/inbox/`。
+> 3. 更新 `news_topics.json` 顶层 `lastRun` 和 `updatedAt`。没找到内容也要写 `lastRun`，`added: 0`，`note` 写原因。
+> 4. 新建分支，提交说明写「今日选题 N 条、视觉 M 条」，向 master 提 PR。PR 检查通过后合并。
+> 5. 不改 `index.html`、`app.js`、`styles.css`、`ratings.js`、`recommend.js` 和 `x-bookmarks/` 的界面代码。
+
+## 8. 推送前自检
 - [ ] `check_portal.py` 通过。
 - [ ] 提交说明写了今天的条数；没有内容时，`lastRun` 已更新。
 - [ ] 没有新增图片文件（`inbox/` 除外），也没有 base64 图。
