@@ -1503,3 +1503,20 @@ body.is-editorial.editorial-dark, body.is-editorial.editorial-dark .editorial-bo
 .card-meta .badge { white-space:nowrap; }
 .card-meta { column-gap:6px; }
 .card-meta .stars .star { padding:2px 0; font-size:11.5px; }
+
+/* 推荐页左栏：连上云端的口令框（没连上或口令不对时才出现） */
+.rec-connect { display:grid; gap:7px; margin:auto 0 0; padding:12px 0 2px; }
+.rec-connect[hidden] { display:none; }
+.rec-connect + .editorial-rail-foot { margin-top:10px; }
+.rec-connect-label { font-size:.72rem; line-height:1.45; color:var(--desk-copy, #5d5a53); }
+.rec-connect-row { display:flex; gap:6px; }
+.rec-connect input[type=password] {
+  flex:1; min-width:0; padding:6px 10px; border-radius:999px; font-size:.8rem;
+  border:1px solid var(--desk-line, #e0dcd2); background:var(--desk-paper); color:var(--desk-ink);
+}
+.rec-connect button {
+  flex:none; padding:6px 12px; border-radius:999px; border:0; cursor:pointer; font-size:.78rem;
+  background:var(--desk-ink); color:var(--desk-paper);
+}
+.rec-connect { grid-template-columns:minmax(0,1fr); }
+.rec-connect-row > * { min-width:0; }

@@ -6,7 +6,7 @@
 ## 成员
 - `index.html`：页面骨架，六个 tab（含「为你推荐」）；`styles.css`、`ratings.js`、`recommend.js`、`app.js` 带 `?v=` 版本号，改动后要同步改版本号。
 - `app.js`：主脚本。负责统一版式、卡片渲染、详情抽屉、本机反馈和「为你推荐」面板；图片经 `coverSrc()` 查 `data/cover_map.json`。
-- `ratings.js`：五星打分。`window.PortalRatings` 管本机存储、云端同步（Worker `/ratings`）和星星控件；键用 `canonical()`，与收藏页一致。打开 `#ratingKey=<口令>` 一次即存入本机并抹掉地址。
+- `ratings.js`：云端个人数据。五星打分，加赞 / 收藏 / 不感兴趣的云端副本（`pushMark`、`pullMarks`）。`window.PortalRatings` 管本机存储、云端同步（Worker `/ratings`）和星星控件；键用 `canonical()`，与收藏页一致。打开 `#ratingKey=<口令>` 一次即存入本机并抹掉地址。
 - `recommend.js`：推荐算法，纯函数。`window.PortalRecs` 提供 TF-IDF 索引（中文字二元组、英文词、标签）、正负画像余弦打分、多样性重排和推荐理由。
 - `styles.css`：唯一样式表。纸色编辑部 tokens 为 `--desk-*`，后写的块覆盖前面的块。
 - `x-bookmarks/index.html`：X 收藏页，自带内联数据、样式和脚本，以沙箱 iframe 嵌入。CSP 用 sha256，改内联样式或脚本后要重算哈希。
@@ -25,7 +25,8 @@
 3. 页面 `loadJSON()` 用 `cache: "no-cache"` 拉数据，每次向服务器确认新旧。`coverSrc()` 优先用 R2 地址，查不到就用原地址。
 4. `tools/x-feed/check_portal.py` 做推送前门禁：只拦新增或改过的条目，以及仓库图片、base64 图和 CSP 哈希。
 5. 打分：卡片和抽屉里点星 → `ratings.js` 写本机 → 有口令时 PUT 到 D1。收藏页 iframe 打的分也进同一张表，门户启动时 GET 汇总。
-6. 推荐：首次打开「为你推荐」时，`app.js` 取回 `x-bookmarks/index.html` 解析内联数据，与选题、视觉、Fable 合成约 2600 条文档交给 `recommend.js`。信号是五星加本机赞 / 收藏 / 不感兴趣，已有信号的条目不再推荐。
+6. 赞 / 收藏 / 不感兴趣：本机 `topicPortal.feedback.v1` 即时生效，同时 `PUT /marks` 到 D1。启动时 `GET /marks` 回填本机，较新的一方保留。每台浏览器第一次连上云端时，把本机已有标记传上去。
+7. 推荐：首次打开「为你推荐」时，`app.js` 取回 `x-bookmarks/index.html` 解析内联数据，与选题、视觉、Fable 合成约 2600 条文档交给 `recommend.js`。信号是五星加本机赞 / 收藏 / 不感兴趣，已有信号的条目不再推荐。
 
 ## 依赖
 - 图片和打分服务：Cloudflare Worker `topic-portal-covers`，代码见 `tools/x-feed/worker/`。

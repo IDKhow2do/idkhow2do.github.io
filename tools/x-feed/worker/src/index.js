@@ -1,6 +1,6 @@
 /**
- * [INPUT]: 依赖 R2 绑定 COVERS 存取封面，D1 绑定 DB 存打分，secret RATING_TOKEN 校验打分，secret UPLOAD_TOKEN 校验封面上传
- * [OUTPUT]: 提供 GET/HEAD /covers/<source>/<id>.webp 读封面、PUT 同路径上传 webp（仅中转用）；GET/PUT /ratings 五星打分读写
+ * [INPUT]: 依赖 R2 绑定 COVERS 存取封面，D1 绑定 DB 存打分和赞 / 收藏，secret RATING_TOKEN 校验打分与标记，secret UPLOAD_TOKEN 校验封面上传
+ * [OUTPUT]: 提供 GET/HEAD /covers/<source>/<id>.webp 读封面、PUT 同路径上传 webp（仅中转用）；GET/PUT /ratings 五星打分读写；GET/PUT /marks 赞 / 收藏 / 不感兴趣读写
  * [POS]: 在 tools/x-feed 中负责对外服务：relay.py（GitHub Action）经 PUT 上传封面，页面读封面、读写打分，推荐脚本读打分
  * [PROTOCOL]: 变更时更新此头部，然后检查 CLAUDE.md
  */
@@ -26,6 +26,7 @@ export default {
   async fetch(request, env) {
     const path = new URL(request.url).pathname;
     if (path === "/ratings") return handleRatings(request, env);
+    if (path === "/marks") return handleMarks(request, env);
     return handleCover(request, env, path);
   },
 };
@@ -110,6 +111,37 @@ async function putRating(request, env) {
   ).bind(key, url, text(body.title, LIMITS.title), text(body.category, LIMITS.category),
     text(body.author, LIMITS.author), stars, updatedAt).run();
   return json({ key, stars, updatedAt });
+}
+
+// ---------------------------------------------------------------- 赞 / 收藏 / 不感兴趣
+// 与打分同一口令；取消时写 0 不删行，好覆盖数据快照里自带的旧赞
+async function handleMarks(request, env) {
+  if (request.method === "OPTIONS") return new Response(null, { status: 204, headers: CORS });
+  if (!env.RATING_TOKEN) return json({ error: "rating token not configured" }, 503);
+  if (!(await authorized(request, env.RATING_TOKEN))) return json({ error: "unauthorized" }, 401);
+  if (request.method === "GET") {
+    const { results } = await env.DB.prepare(
+      "SELECT item_key AS key, url, kind, title, category, author, liked, saved, nope AS notInterested, updated_at AS updatedAt FROM marks ORDER BY updated_at DESC",
+    ).all();
+    return json({ items: results.map((r) => ({ ...r, liked: !!r.liked, saved: !!r.saved, notInterested: !!r.notInterested })) });
+  }
+  if (request.method !== "PUT") return json({ error: "method not allowed" }, 405, { allow: "GET, PUT, OPTIONS" });
+
+  const raw = await request.text();
+  if (raw.length > MAX_BODY_BYTES) return json({ error: "body too large" }, 413);
+  let body;
+  try { body = JSON.parse(raw); } catch { return json({ error: "invalid json" }, 400); }
+  const key = text(body?.key, LIMITS.key), url = text(body?.url, LIMITS.url), kind = body?.kind;
+  if (!key || !/^https?:\/\//.test(url) || !["news", "visual"].includes(kind)) return json({ error: "invalid mark" }, 400);
+  const flag = (v) => (v === true ? 1 : 0);
+  const updatedAt = new Date().toISOString();
+  await env.DB.prepare(
+    `INSERT INTO marks (item_key, url, kind, title, category, author, liked, saved, nope, updated_at) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+     ON CONFLICT(item_key) DO UPDATE SET url = excluded.url, kind = excluded.kind, title = excluded.title, category = excluded.category,
+       author = excluded.author, liked = excluded.liked, saved = excluded.saved, nope = excluded.nope, updated_at = excluded.updated_at`,
+  ).bind(key, url, kind, text(body.title, LIMITS.title), text(body.category, LIMITS.category), text(body.author, LIMITS.author),
+    flag(body.liked), flag(body.saved), flag(body.notInterested), updatedAt).run();
+  return json({ key, updatedAt });
 }
 
 // 摘要后比较，长度不同也不提前返回，避免计时侧信道

@@ -1,6 +1,6 @@
 /**
  * [INPUT]: 依赖 data/*.json（选题、视觉、Fable 视频、反馈）、data/cover_map.json（图片 → R2）、x-bookmarks/ 沙箱 iframe 与其内联数据、ratings.js（五星）、recommend.js（推荐算法）
- * [OUTPUT]: 门户页面行为：六个 tab 的统一「左栏 + 纸面」版式、卡片渲染（含五星）、详情抽屉、「为你推荐」面板、本机反馈导出、打分口令代存
+ * [OUTPUT]: 门户页面行为：六个 tab 的统一「左栏 + 纸面」版式、卡片渲染（含五星）、详情抽屉、「为你推荐」面板（含我的收藏、我的打分、云端口令框）、反馈本机 + 云端双存、本机反馈导出、打分口令代存
  * [POS]: topic-portal 的唯一脚本；与 x-bookmarks 经 postMessage 协作（topic-bookmarks-layout / -theme / -rating-key）
  * [PROTOCOL]: 变更时更新此头部，然后检查 CLAUDE.md
  */
@@ -1202,7 +1202,7 @@
   }
 
   function toggleTopic(url, field) {
-    const base = state.topics.find((t) => t.url === url);
+    const base = state.topics.find((t) => t.url === url) || xTopicByUrl(url);
     const cur = state.topicOverrides[url] || {
       liked: base?.liked,
       saved: base?.saved,
@@ -1211,9 +1211,11 @@
     const next = { ...cur, [field]: !cur[field], ts: new Date().toISOString() };
     state.topicOverrides[url] = next;
     saveStoredFeedback();
+    cloudMark("news", url);
     state.feedbackMotionDuration = timing(200, 135);
     renderTopics();
     renderAigen();
+    if (state.tab === "recs") renderRecs();
     state.feedbackMotionDuration = undefined;
     // refresh drawer if open for this topic
     const drawer = $("#drawer");
@@ -1713,11 +1715,13 @@
       ts: new Date().toISOString(),
     };
     saveStoredFeedback();
+    cloudMark("visual", key);
     state.feedbackMotionDuration = timing(200, 135);
     renderVisuals();
     renderModels();
     renderAigen();
     renderFable52();
+    if (state.tab === "recs") renderRecs();
     state.feedbackMotionDuration = undefined;
     if (open) {
       const again = (openKind === "fable52" ? fableItem : visualItem) || visualItem || fableItem;
@@ -2265,7 +2269,7 @@
    * ======================================================================== */
   const Ratings = window.PortalRatings;
   const Recs = window.PortalRecs;
-  const REC_VIEWS = [["all","全部"],["topic","选题"],["visual","视觉"],["x","X 收藏"],["rated","我的打分"]];
+  const REC_VIEWS = [["all","全部"],["topic","选题"],["visual","视觉"],["x","X 收藏"],["saved","我的收藏"],["rated","我的打分"]];
   const REC_KIND_LABEL = {topic:"选题", visual:"视觉", fable:"Fable", x:"X 收藏"};
   const recs = {view:"all", docs:null, ix:null, list:null, loading:null, stale:false};
 
@@ -2347,8 +2351,7 @@
       sig.set(key, {...s, liked:!!fb.liked, saved:!!(fb.saved || fb.favorite), notInterested:!!fb.notInterested});
     };
     for (const d of recs.docs || []) {
-      if (d.kind === "topic") merge(d.key, effectiveTopicFb(d.item));
-      else if (d.kind !== "x") merge(d.key, effectiveVisualFb(d.item));
+      merge(d.key, docFb(d));
     }
     return sig;
   }
@@ -2383,22 +2386,95 @@
       const b = makeEl("button", "chip" + (recs.view === id ? " is-active" : ""));
       b.type = "button";
       b.setAttribute("aria-pressed", String(recs.view === id));
-      const n = id === "rated" ? rated : id === "all" ? (recs.docs?.length || 0) : (recs.docs || []).filter((d) => recKindMatch(d, id)).length;
+      const n = id === "rated" ? rated : id === "saved" ? (recs.docs || []).filter(isSavedDoc).length : id === "all" ? (recs.docs?.length || 0) : (recs.docs || []).filter((d) => recKindMatch(d, id)).length;
       b.textContent = `${label} ${n}`;
       b.addEventListener("click", () => { recs.view = id; renderRecs(); });
       host.append(b);
     }
   }
-  const recKindMatch = (d, view) => view === "all" || view === "rated" || (view === "visual" ? d.kind === "visual" || d.kind === "fable" : d.kind === view);
+  const recKindMatch = (d, view) => view === "all" || view === "rated" || view === "saved" || (view === "visual" ? d.kind === "visual" || d.kind === "fable" : d.kind === view);
 
+  // 选题与 X 收藏走选题反馈，视觉与 Fable 走视觉反馈
+  const isTopicLike = (d) => d.kind === "topic" || d.kind === "x";
+  const docFb = (d) => isTopicLike(d) ? effectiveTopicFb(d.item) : effectiveVisualFb(d.item);
+  const isSavedDoc = (d) => { const f = docFb(d); return !!(f.saved || f.favorite); };
+  const markTs = (d) => (isTopicLike(d) ? state.topicOverrides[d.item.url] : state.visualOverrides[itemFeedbackKey(d.item)])?.ts || "";
+  function xTopicByUrl(url) {
+    return recs.docs?.find((d) => d.kind === "x" && d.item.url === url)?.item;
+  }
+
+  // ---- 赞 / 收藏 / 不感兴趣的云端副本：本机照旧即时生效，云端只做备份和跨设备
+  function cloudMark(kind, rawKey) {
+    const o = (kind === "news" ? state.topicOverrides : state.visualOverrides)[rawKey];
+    if (!Ratings || !o) return;
+    let info = {};
+    if (kind === "news") {
+      const t = state.topics.find((x) => x.url === rawKey) || xTopicByUrl(rawKey);
+      if (t) info = {title:t.title, category:t.category, author:t.source};
+    } else {
+      const it = findItemByKey(state.visuals?.items, rawKey) || findItemByKey(state.fable52?.items, rawKey);
+      if (it) info = {title:displayVisualTitle(it), category:it.styleFamily || it.category, author:it.sourceAuthor};
+    }
+    Ratings.pushMark({
+      key:Ratings.canonical(rawKey), url:rawKey, kind,
+      liked:!!o.liked, saved:!!(kind === "news" ? o.saved : o.favorite), notInterested:!!o.notInterested,
+      title:info.title || "", category:info.category || "", author:info.author || "",
+    });
+  }
+  const MARKS_MIGRATED = "topicPortal.marksMigrated.v1";
+  async function syncCloudMarks() {
+    const items = await Ratings?.pullMarks();
+    if (!items) return;
+    const cloud = new Map(items.map((i) => [i.key, i]));
+    // 这台浏览器第一次连上云端：把本机已有的标记传上去，云端更新的不覆盖
+    let migrated = true;
+    try { migrated = !!localStorage.getItem(MARKS_MIGRATED); } catch {}
+    if (!migrated) {
+      for (const [kind, map] of [["news", state.topicOverrides], ["visual", state.visualOverrides]])
+        for (const [raw, o] of Object.entries(map)) {
+          const c = cloud.get(Ratings.canonical(raw));
+          if (!c || (o.ts || "") > c.updatedAt) cloudMark(kind, raw);
+        }
+      try { localStorage.setItem(MARKS_MIGRATED, "1"); } catch {}
+    }
+    // 云端回填本机：本机更新的保留
+    for (const i of items) {
+      const map = i.kind === "news" ? state.topicOverrides : state.visualOverrides;
+      if ((map[i.url]?.ts || "") > i.updatedAt) continue;
+      map[i.url] = i.kind === "news"
+        ? {liked:i.liked, saved:i.saved, notInterested:i.notInterested, ts:i.updatedAt}
+        : {liked:i.liked, favorite:i.saved, notInterested:i.notInterested, ts:i.updatedAt};
+    }
+    saveStoredFeedback();
+    renderTopics(); renderVisuals(); renderModels(); renderAigen(); renderFable52();
+    if (state.tab === "recs") renderRecs();
+  }
+
+  // ---- 左栏底部：同步状态；没连上时给一个口令框
+  // 用 username + password 表单：Chrome 会提示保存口令，并经 Google 账号同步到其他设备，换电脑自动填
   function renderRecSync() {
     const host = $("#recsSync");
     if (!host || !Ratings) return;
+    const on = Ratings.hasKey(), bad = /口令不对/.test(Ratings.status());
     host.innerHTML = "";
-    const on = Ratings.hasKey();
-    const dot = makeEl("span", "rec-sync-dot" + (on ? " is-on" : ""));
-    host.append(dot, makeEl("span", "", on ? (Ratings.status() || "云端同步中…") : "打分只存在这个浏览器"));
-    host.title = on ? "打分已连到云端，换设备也在" : "星星照常能点；连上云端后换设备也能看到";
+    host.append(makeEl("span", "rec-sync-dot" + (on && !bad ? " is-on" : "")),
+      makeEl("span", "", on ? (Ratings.status() || "云端同步中…") : "只存在这个浏览器"));
+    host.title = on && !bad ? "打分、赞和收藏都存在云端，换设备也在" : "连上云端后，打分、赞和收藏换设备也在";
+    const form = $("#recsConnect");
+    if (form) form.hidden = on && !bad;
+  }
+  function setupRecConnect() {
+    const form = $("#recsConnect");
+    if (!form) return;
+    $("#panel-recs .editorial-rail-foot")?.before(form);
+    form.addEventListener("submit", async (event) => {
+      event.preventDefault();
+      const key = form.querySelector("input[type=password]").value.trim();
+      if (!key) return;
+      await Ratings.setKey(key);
+      renderRecSync();
+      if (!/口令不对|失败/.test(Ratings.status())) syncCloudMarks();
+    });
   }
 
   function renderRecs() {
@@ -2411,7 +2487,11 @@
     const q = (state.recsQuery || "").trim().toLowerCase();
     const hit = (d) => !q || `${d.title} ${d.body} ${(d.tags || []).join(" ")} ${d.author || ""}`.toLowerCase().includes(q);
     let rows;
-    if (recs.view === "rated") {
+    if (recs.view === "saved") {
+      const saved = recs.docs.filter((d) => isSavedDoc(d) && hit(d)).sort((a, b) => markTs(b).localeCompare(markTs(a)) || b.date - a.date);
+      rows = saved.map((d) => recDocRow(d, "已收藏"));
+      hint.textContent = `你收藏的 ${saved.length} 条，最近收藏的在前 · ` + (Ratings.hasKey() ? "已存云端，换设备也在" : "只在这个浏览器，连上云端后换设备也在");
+    } else if (recs.view === "rated") {
       const rated = recs.docs.filter((d) => Ratings.get(d.key) && hit(d))
         .sort((a, b) => Ratings.get(b.key) - Ratings.get(a.key) || b.date - a.date);
       rows = rated.map((d) => recDocRow(d, `${Ratings.get(d.key)} 星`));
@@ -2459,7 +2539,8 @@
       if (recs.view === "rated") renderRecs(); else $("#recsRefresh")?.classList.add("is-due");
     });
     $("#recsRefresh")?.addEventListener("click", () => $("#recsRefresh").classList.remove("is-due"));
-    Ratings.sync();
+    setupRecConnect();
+    Ratings.sync().then(syncCloudMarks);
   }
 
   function renderMeta() {
@@ -2521,7 +2602,8 @@
       renderFable52Chips();
       renderFable52();
       setupRecs();
-      if (location.hash === "#recs" || location.hash === "#for-you") $("#tab-recs")?.click();
+      if (location.hash === "#saved") { recs.view = "saved"; $("#tab-recs")?.click(); }
+      else if (location.hash === "#recs" || location.hash === "#for-you") $("#tab-recs")?.click();
       else if (location.hash === "#visuals") $("#tab-visuals")?.click();
       else if (location.hash === "#3d" || location.hash === "#models") $("#tab-models")?.click();
       else if (location.hash === "#aigen" || location.hash === "#ai") $("#tab-aigen")?.click();

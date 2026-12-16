@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>选题 · 视觉 · 3D建模 · AI 生图/视频 · Fable 5.2</title>
-  <link rel="stylesheet" href="styles.css?v=portal-recs-20261216" />
+  <link rel="stylesheet" href="styles.css?v=portal-marks-20261216" />
 </head>
 <body class="is-editorial">
   <div class="app">
@@ -116,6 +116,14 @@
       <p class="filter-hint" id="recsHint"></p>
       <button type="button" class="rec-refresh" id="recsRefresh">按新打分重排</button>
       <p class="rec-sync" id="recsSync"></p>
+      <form class="rec-connect" id="recsConnect" hidden autocomplete="on">
+        <label class="rec-connect-label" for="recsKey">连上云端：打分、赞和收藏换设备也在</label>
+        <input class="sr-only" type="text" name="username" value="topic-portal" autocomplete="username" readonly tabindex="-1" aria-hidden="true" />
+        <div class="rec-connect-row">
+          <input id="recsKey" type="password" name="password" autocomplete="current-password" placeholder="同步口令" />
+          <button type="submit">连接</button>
+        </div>
+      </form>
       <div class="card-grid" id="recsGrid"></div>
       <div class="empty-state hidden" id="recsEmpty">
         <div class="empty-icon" aria-hidden="true">◇</div>
@@ -260,8 +268,8 @@
     </div>
   </aside>
 
-  <script src="ratings.js?v=portal-recs-20261216"></script>
-  <script src="recommend.js?v=portal-recs-20261216"></script>
-  <script src="app.js?v=portal-recs-20261216"></script>
+  <script src="ratings.js?v=portal-marks-20261216"></script>
+  <script src="recommend.js?v=portal-marks-20261216"></script>
+  <script src="app.js?v=portal-marks-20261216"></script>
 </body>
 </html>
