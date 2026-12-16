@@ -1,7 +1,7 @@
 /**
- * [INPUT]: 依赖 Worker /ratings（Bearer 口令，D1 表 ratings）与浏览器 localStorage
- * [OUTPUT]: window.PortalRatings = { canonical, get, all, set, starControl, paintAll, sync, hasKey, setKey, status, onChange }
- * [POS]: 门户卡片与抽屉的五星打分。与 x-bookmarks 共用同一张 D1 表和 canonical 键；口令存 topicPortal.ratingKey.v1，app.js 再转交收藏 iframe
+ * [INPUT]: 依赖 Worker /ratings 与 /marks（Bearer 口令，D1 表 ratings、marks）与浏览器 localStorage
+ * [OUTPUT]: window.PortalRatings = { canonical, get, all, set, starControl, paintAll, sync, hasKey, setKey, status, onChange, pushMark, pullMarks }
+ * [POS]: 门户的云端个人数据：五星打分，以及赞 / 收藏 / 不感兴趣的云端副本。与 x-bookmarks 共用 D1 和 canonical 键；口令存 topicPortal.ratingKey.v1，app.js 再转交收藏 iframe
  * [PROTOCOL]: 变更时更新此头部，然后检查 CLAUDE.md
  */
 (() => {
@@ -11,6 +11,8 @@
   const STORE = "topicPortal.ratings.v1";
   const PENDING_STORE = "topicPortal.ratingsPending.v1";
   const KEY_STORE = "topicPortal.ratingKey.v1";
+  const MARKS_API = API.replace(/\/ratings$/, "/marks");
+  const MARK_PENDING_STORE = "topicPortal.marksPending.v1";
 
   const store = (() => {
     try { const t = "__r"; localStorage.setItem(t, t); localStorage.removeItem(t); return localStorage; } catch { return null; }
@@ -97,6 +99,43 @@
     } catch { setStatus("同步失败，分数先记在本机"); }
   }
 
+  // ---------------------------------------------------------------- 赞 / 收藏 / 不感兴趣
+  // 本机状态由 app.js 管；这里只负责云端副本。没口令或失败时记进待传队列，下次同步补上
+  function readMarkPending() { try { return JSON.parse(store?.getItem(MARK_PENDING_STORE) || "{}"); } catch { return {}; } }
+  function writeMarkPending(map) { try { store?.setItem(MARK_PENDING_STORE, JSON.stringify(map)); } catch {} }
+  async function sendMark(rec) {
+    const res = await fetch(MARKS_API, {
+      method: "PUT",
+      headers: { authorization: "Bearer " + readKey(), "content-type": "application/json" },
+      body: JSON.stringify(rec),
+    });
+    if (!res.ok) throw Error(res.status);
+  }
+  // rec: {key,url,kind:'news'|'visual',liked,saved,notInterested,title,category,author}
+  async function pushMark(rec) {
+    if (!rec?.key || !/^https?:\/\//.test(rec.url || "")) return;
+    const pend = readMarkPending();
+    pend[rec.key] = rec;
+    writeMarkPending(pend);
+    if (!readKey()) return;
+    try {
+      await sendMark(rec);
+      const now = readMarkPending();
+      if (JSON.stringify(now[rec.key]) === JSON.stringify(rec)) { delete now[rec.key]; writeMarkPending(now); }
+    } catch {}
+  }
+  // 返回云端全部标记（不含本机还没传上去的键），并补传待传队列；没口令或失败返回 null
+  async function pullMarks() {
+    if (!readKey()) return null;
+    try {
+      const res = await fetch(MARKS_API, { headers: { authorization: "Bearer " + readKey() }, cache: "no-store" });
+      if (!res.ok) throw Error(res.status);
+      const { items } = await res.json(), pend = readMarkPending();
+      for (const rec of Object.values(pend)) pushMark(rec);
+      return (items || []).filter((i) => i && typeof i.key === "string" && !pend[i.key]);
+    } catch { return null; }
+  }
+
   // ---------------------------------------------------------------- 读写
   function set(key, stars, meta) {
     if (!key) return;
@@ -151,7 +190,9 @@
     paintAll,
     sync,
     hasKey: () => !!readKey(),
-    setKey: (key) => { setKey(key); sync(); },
+    setKey: (key) => { setKey(key); return sync(); },
+    pushMark,
+    pullMarks,
     status: () => statusText,
     onChange: (fn) => listeners.add(fn),
   };
