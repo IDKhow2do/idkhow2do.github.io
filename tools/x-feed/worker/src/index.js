@@ -1,0 +1,115 @@
+/**
+ * [INPUT]: 依赖 R2 绑定 COVERS 读封面，D1 绑定 DB 存打分，secret RATING_TOKEN 校验写入方
+ * [OUTPUT]: 提供 GET/HEAD /covers/<source>/<id>.webp 只读封面；GET/PUT /ratings 五星打分读写
+ * [POS]: 在 tools/x-feed 中负责对外服务：sync.py 上传封面，x-bookmarks 页面读封面、读写打分，推荐脚本读打分
+ * [PROTOCOL]: 变更时更新此头部，然后检查 CLAUDE.md
+ */
+
+// 只放行 sync.py 生成的键格式，其余一律 404，避免桶被当成任意文件服务
+const KEY_PATTERN = /^covers\/[a-z0-9-]+\/[A-Za-z0-9_-]+\.webp$/;
+const ONE_YEAR_SECONDS = 31536000;
+
+// ---------------------------------------------------------------- 打分约束
+const MAX_BODY_BYTES = 4096;
+const LIMITS = { key: 300, url: 600, title: 240, category: 40, author: 100 };
+// 页面跑在 GitHub Pages、本地预览和门户的沙箱 iframe（Origin: null）里，统一用 * 放行；
+// 不带 cookie，安全只靠 Bearer 口令
+const CORS = {
+  "access-control-allow-origin": "*",
+  "access-control-allow-methods": "GET, PUT, OPTIONS",
+  "access-control-allow-headers": "authorization, content-type",
+  "access-control-max-age": "86400",
+};
+
+export default {
+  async fetch(request, env) {
+    const path = new URL(request.url).pathname;
+    if (path === "/ratings") return handleRatings(request, env);
+    return handleCover(request, env, path);
+  },
+};
+
+// ---------------------------------------------------------------- 封面
+async function handleCover(request, env, path) {
+  if (request.method !== "GET" && request.method !== "HEAD") {
+    return new Response("Method Not Allowed", { status: 405, headers: { allow: "GET, HEAD" } });
+  }
+  const key = decodeURIComponent(path.slice(1));
+  if (!KEY_PATTERN.test(key)) return new Response("Not Found", { status: 404 });
+
+  const object = await env.COVERS.get(key);
+  if (!object) return new Response("Not Found", { status: 404 });
+
+  const headers = new Headers();
+  object.writeHttpMetadata(headers);
+  headers.set("etag", object.httpEtag);
+  headers.set("content-type", "image/webp");
+  // 封面键按帖子 ID 命名、内容不再变，可长期缓存
+  headers.set("cache-control", `public, max-age=${ONE_YEAR_SECONDS}, immutable`);
+  headers.set("access-control-allow-origin", "*");
+  headers.set("x-content-type-options", "nosniff");
+  return new Response(request.method === "HEAD" ? null : object.body, { headers });
+}
+
+// ---------------------------------------------------------------- 打分
+async function handleRatings(request, env) {
+  if (request.method === "OPTIONS") return new Response(null, { status: 204, headers: CORS });
+  if (!env.RATING_TOKEN) return json({ error: "rating token not configured" }, 503);
+  if (!(await authorized(request, env.RATING_TOKEN))) return json({ error: "unauthorized" }, 401);
+
+  if (request.method === "GET") {
+    const { results } = await env.DB.prepare(
+      "SELECT item_key AS key, url, title, category, author, stars, updated_at AS updatedAt FROM ratings ORDER BY updated_at DESC",
+    ).all();
+    return json({ items: results });
+  }
+  if (request.method === "PUT") return putRating(request, env);
+  return json({ error: "method not allowed" }, 405, { allow: "GET, PUT, OPTIONS" });
+}
+
+async function putRating(request, env) {
+  const raw = await request.text();
+  if (raw.length > MAX_BODY_BYTES) return json({ error: "body too large" }, 413);
+  let body;
+  try { body = JSON.parse(raw); } catch { return json({ error: "invalid json" }, 400); }
+
+  const key = text(body?.key, LIMITS.key);
+  const stars = body?.stars;
+  if (!key || !Number.isInteger(stars) || stars < 0 || stars > 5) return json({ error: "invalid rating" }, 400);
+
+  // 0 星 = 取消打分
+  if (stars === 0) {
+    await env.DB.prepare("DELETE FROM ratings WHERE item_key = ?").bind(key).run();
+    return json({ key, stars: 0 });
+  }
+  const url = text(body.url, LIMITS.url);
+  if (!/^https?:\/\//.test(url)) return json({ error: "invalid url" }, 400);
+  const updatedAt = new Date().toISOString();
+  await env.DB.prepare(
+    `INSERT INTO ratings (item_key, url, title, category, author, stars, updated_at) VALUES (?, ?, ?, ?, ?, ?, ?)
+     ON CONFLICT(item_key) DO UPDATE SET url = excluded.url, title = excluded.title, category = excluded.category,
+       author = excluded.author, stars = excluded.stars, updated_at = excluded.updated_at`,
+  ).bind(key, url, text(body.title, LIMITS.title), text(body.category, LIMITS.category),
+    text(body.author, LIMITS.author), stars, updatedAt).run();
+  return json({ key, stars, updatedAt });
+}
+
+// 摘要后比较，长度不同也不提前返回，避免计时侧信道
+async function authorized(request, token) {
+  const given = (request.headers.get("authorization") || "").replace(/^Bearer\s+/i, "");
+  const enc = new TextEncoder();
+  const [a, b] = await Promise.all([
+    crypto.subtle.digest("SHA-256", enc.encode(given)),
+    crypto.subtle.digest("SHA-256", enc.encode(token)),
+  ]);
+  return crypto.subtle.timingSafeEqual(a, b);
+}
+
+const text = (value, max) => (typeof value === "string" ? value.trim().slice(0, max) : "");
+
+function json(data, status = 200, extra = {}) {
+  return new Response(JSON.stringify(data), {
+    status,
+    headers: { ...CORS, "content-type": "application/json; charset=utf-8", "cache-control": "no-store", ...extra },
+  });
+}

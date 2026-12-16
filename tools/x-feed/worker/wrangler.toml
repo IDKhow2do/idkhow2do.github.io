@@ -1,0 +1,16 @@
+# 收藏服务 Worker：从 R2 读封面，用 D1 存五星打分，走 workers.dev 免费地址
+name = "topic-portal-covers"
+main = "src/index.js"
+compatibility_date = "2026-12-01"
+
+[[r2_buckets]]
+binding = "COVERS"
+bucket_name = "topic-portal-covers"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "topic-portal-feed"
+database_id = "6420ace5-557a-415d-8005-8675417a61c4"
+migrations_dir = "migrations"
+
+# 写打分需要的口令放在 secret RATING_TOKEN，不进仓库
