@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>选题 · 视觉 · 3D建模 · AI 生图/视频 · Fable 5.2</title>
-  <link rel="stylesheet" href="styles.css?v=portal-texture2-20261216" />
+  <link rel="stylesheet" href="styles.css?v=portal-recs-20261216" />
 </head>
 <body class="is-editorial">
   <div class="app">
@@ -22,6 +22,9 @@
       <button class="tab is-active" role="tab" aria-selected="true" data-tab="topics" id="tab-topics" aria-controls="panel-topics">
         选题
         <span class="tab-count" id="topicsCount"></span>
+      </button>
+      <button class="tab" role="tab" aria-selected="false" data-tab="recs" id="tab-recs" aria-controls="panel-recs">
+        为你推荐
       </button>
       <button class="tab" role="tab" aria-selected="false" data-tab="visuals" id="tab-visuals" aria-controls="panel-visuals">
         视觉素材
@@ -96,6 +99,28 @@
             <iframe id="bookmarkWorkbench" class="editorial-bookmarks-frame" title="X 收藏工作台" sandbox="allow-scripts allow-downloads allow-popups allow-popups-to-escape-sandbox" allow="clipboard-write *" referrerpolicy="no-referrer"></iframe>
           </section>
         </div>
+      </div>
+    </section>
+
+    <!-- 为你推荐：打分 + 赞 / 收藏 → recommend.js 排序，候选来自全部 tab 和 X 收藏 -->
+    <section class="panel" id="panel-recs" role="tabpanel" aria-labelledby="tab-recs" hidden>
+      <div class="toolbar">
+        <div class="chips" id="recsChips" role="group" aria-label="推荐范围"></div>
+        <div class="toolbar-right">
+          <label class="search-wrap">
+            <span class="sr-only">在推荐里搜索</span>
+            <input type="search" id="recsSearch" placeholder="在推荐里搜…" autocomplete="off" />
+          </label>
+        </div>
+      </div>
+      <p class="filter-hint" id="recsHint"></p>
+      <button type="button" class="rec-refresh" id="recsRefresh">按新打分重排</button>
+      <p class="rec-sync" id="recsSync"></p>
+      <div class="card-grid" id="recsGrid"></div>
+      <div class="empty-state hidden" id="recsEmpty">
+        <div class="empty-icon" aria-hidden="true">◇</div>
+        <h2>这里暂时没有可推荐的内容</h2>
+        <p>换一个范围，或清空搜索。</p>
       </div>
     </section>
 
@@ -224,6 +249,7 @@
         <h3>来源与许可</h3>
         <p id="drawerAttr"></p>
       </div>
+      <div class="drawer-rate" id="drawerRate" hidden></div>
       <div class="drawer-actions">
         <a class="btn-primary" id="drawerLink" href="#" target="_blank" rel="noopener noreferrer">打开原文</a>
         <a class="btn-ghost" id="drawerTutorialLink" target="_blank" rel="noopener noreferrer" hidden>打开教程</a>
@@ -234,6 +260,8 @@
     </div>
   </aside>
 
-  <script src="app.js?v=portal-texture2-20261216"></script>
+  <script src="ratings.js?v=portal-recs-20261216"></script>
+  <script src="recommend.js?v=portal-recs-20261216"></script>
+  <script src="app.js?v=portal-recs-20261216"></script>
 </body>
 </html>

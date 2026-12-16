@@ -1,6 +1,6 @@
 /**
- * [INPUT]: 依赖 data/*.json（选题、视觉、Fable 视频、反馈）、data/cover_map.json（图片 → R2）、x-bookmarks/ 沙箱 iframe
- * [OUTPUT]: 门户页面行为：五个 tab 的统一「左栏 + 纸面」版式、卡片渲染、详情抽屉、本机反馈导出、打分口令代存
+ * [INPUT]: 依赖 data/*.json（选题、视觉、Fable 视频、反馈）、data/cover_map.json（图片 → R2）、x-bookmarks/ 沙箱 iframe 与其内联数据、ratings.js（五星）、recommend.js（推荐算法）
+ * [OUTPUT]: 门户页面行为：六个 tab 的统一「左栏 + 纸面」版式、卡片渲染（含五星）、详情抽屉、「为你推荐」面板、本机反馈导出、打分口令代存
  * [POS]: topic-portal 的唯一脚本；与 x-bookmarks 经 postMessage 协作（topic-bookmarks-layout / -theme / -rating-key）
  * [PROTOCOL]: 变更时更新此头部，然后检查 CLAUDE.md
  */
@@ -393,6 +393,7 @@
   /* ==== 统一版式：其余四个 tab 套用选题页的「左栏 + 纸面」结构 ====
      只搬运已有节点（id 不变），渲染函数无需感知布局。 */
   const PANEL_SHELLS = [
+    { panel:"recs", name:"为你推荐", note:"按你的打分和赞，从全部内容里挑。", chips:"recsChips", search:"recsSearch", hint:"recsHint", label:"推荐" },
     { panel:"visuals", name:"视觉图鉴", note:"值得拆解的画面、动效与界面。", chips:"visualCategoryChips", search:"visualSearch", hint:"visualsHint", label:"视觉素材" },
     { panel:"models", name:"建模手册", note:"从参考到成品的 3D 工作流。", chips:"modelCategoryChips", search:"modelSearch", hint:"modelsHint", label:"3D 建模" },
     { panel:"aigen", name:"生成实验室", note:"AI 生图与视频的做法和提示词。", chips:"aigenChips", search:"aigenSearch", hint:"aigenHint", label:"AI 生图/视频" },
@@ -1159,6 +1160,8 @@
     oldBadge.replaceWith(left);
 
     const inds = body.querySelector(".indicators");
+    const topicStars = starsFor(topic.url, {title:topic.title, category:catName, author:topic.source||""});
+    if (topicStars) inds.before(topicStars);
     inds.appendChild(makeInd("♥", "like", fb.liked, (e) => {
       e.stopPropagation();
       toggleTopic(topic.url, "liked");
@@ -1288,6 +1291,7 @@
       e.stopPropagation();
       toggleTopic(topic.url, "notInterested");
     }));
+    fillDrawerStars(topic.url, {title:topic.title, category:topic.category||"", author:topic.source||""});
 
     showDrawer(trigger);
   }
@@ -1652,6 +1656,8 @@
       left.appendChild(tut);
     }
     meta.appendChild(left);
+    const visualStars = starsFor(item.source, {title:displayVisualTitle(item), category:item.styleFamily||item.category||"", author:item.sourceAuthor||""});
+    if (visualStars) meta.appendChild(visualStars);
 
     const inds = document.createElement("div");
     inds.className = "indicators";
@@ -1905,6 +1911,7 @@
       e.stopPropagation();
       toggleVisual(key, "notInterested");
     }));
+    fillDrawerStars(item.source, {title:displayVisualTitle(item), category:item.styleFamily||item.category||"", author:item.sourceAuthor||""});
 
     showDrawer(trigger);
   }
@@ -2134,6 +2141,7 @@
     bindSearch("#modelSearch", "modelQuery", renderModels);
     bindSearch("#aigenSearch", "aigenQuery", renderAigen);
     bindSearch("#fable52Search", "fable52Query", renderFable52);
+    bindSearch("#recsSearch", "recsQuery", renderRecs);
     $("#likedOnly").addEventListener("click", () => {
       state.likedOnly = !state.likedOnly;
       state.topicVisible = 36;
@@ -2250,6 +2258,210 @@
     reconcileCards(grid, distinctRows(items.map((item) => visualRow(item, {showTutorialBadge:true, drawerKind:"fable52"}))), state.feedbackMotionDuration);
   }
 
+  /* ==========================================================================
+   * 打分与「为你推荐」
+   * - 星星：ratings.js 管存取和云端同步，这里只负责放进卡片和抽屉
+   * - 推荐：recommend.js 是纯算法；这里把选题、视觉、Fable、X 收藏统一成文档，渲染结果
+   * ======================================================================== */
+  const Ratings = window.PortalRatings;
+  const Recs = window.PortalRecs;
+  const REC_VIEWS = [["all","全部"],["topic","选题"],["visual","视觉"],["x","X 收藏"],["rated","我的打分"]];
+  const REC_KIND_LABEL = {topic:"选题", visual:"视觉", fable:"Fable", x:"X 收藏"};
+  const recs = {view:"all", docs:null, ix:null, list:null, loading:null, stale:false};
+
+  function starsFor(url, meta) {
+    return Ratings ? Ratings.starControl(url, meta) : null;
+  }
+  function fillDrawerStars(url, meta) {
+    const host = $("#drawerRate");
+    if (!host) return;
+    host.innerHTML = "";
+    const stars = Ratings?.starControl(url, meta, "is-large");
+    host.hidden = !stars;
+    if (!stars) return;
+    host.append(makeEl("span", "drawer-rate-label", "我的评分"), stars);
+  }
+
+  // 收藏页数据内联在 x-bookmarks/index.html 里：取回文本，只解析那一段 JSON
+  async function loadXItems() {
+    try {
+      const res = await fetch("x-bookmarks/index.html", {cache:"no-cache"});
+      if (!res.ok) return [];
+      const html = await res.text();
+      const m = html.match(/<script type="application\/json" id="published-collection">([\s\S]*?)<\/script>/);
+      return m ? (JSON.parse(m[1]).items || []) : [];
+    } catch (err) {
+      console.warn("X 收藏数据读取失败", err);
+      return [];
+    }
+  }
+  // X 收藏条目借用选题卡片和抽屉：字段对齐到选题的形状
+  function xAsTopic(x) {
+    const terms = Array.isArray(x.terms) ? x.terms.map((t) => t?.term).filter(Boolean) : [];
+    return {
+      url:x.url, title:x.title, category:x.category && x.category !== "待读" ? x.category : "X 收藏",
+      source:x.author || "", description:[x.summary, x.application].filter(Boolean).join("\n\n"),
+      caveat:x.evidence || "", publishedAt:x.date || "", tags:terms,
+      imageUrl:typeof x.coverUrl === "string" ? x.coverUrl : "", imageAlt:x.coverAlt || "",
+      score:Number(x.score) || 0,
+    };
+  }
+  const toTime = (v) => { const t = Date.parse(v || ""); return Number.isFinite(t) ? t : 0; };
+  const clip = (s, n) => String(s || "").slice(0, n);
+
+  async function buildRecDocs() {
+    const xs = (await loadXItems()).map(xAsTopic);
+    const docs = [], seen = new Set();
+    const push = (doc) => {
+      if (!doc.key || seen.has(doc.key)) return;
+      seen.add(doc.key);
+      docs.push(doc);
+    };
+    const visualDoc = (item, kind) => ({
+      key:Ratings.canonical(item.source), kind, item,
+      title:displayVisualTitle(item), body:clip([item.description, item.tool, item.hook].filter(Boolean).join(" "), 600),
+      tags:item.tags, category:item.styleFamily || item.category, author:item.sourceAuthor,
+      date:toTime(item.publishedAt || item.collectedAt), prior:(item.curation?.baseScore || 0) / 100,
+    });
+    for (const item of state.visuals?.items || []) push(visualDoc(item, "visual"));
+    for (const item of state.fable52?.items || []) push(visualDoc(item, "fable"));
+    for (const t of state.topics) push({
+      key:Ratings.canonical(t.url), kind:"topic", item:t,
+      title:t.title, body:clip(t.description, 600), tags:t.tags, category:t.category, author:t.source,
+      date:toTime(t.publishedAt || t.collectedAt), prior:(t.curation?.finalScore || 0) / 100,
+    });
+    for (const t of xs) push({
+      key:Ratings.canonical(t.url), kind:"x", item:t,
+      title:t.title, body:clip(t.description, 600), tags:t.tags, category:t.category === "X 收藏" ? "" : t.category, author:t.source,
+      date:toTime(t.publishedAt), prior:t.score / 100,
+    });
+    return docs;
+  }
+
+  // 信号 = 五星 + 本机的赞 / 收藏 / 不感兴趣
+  function recSignals() {
+    const sig = new Map(Ratings ? [...Ratings.all()].map(([k, stars]) => [k, {stars}]) : []);
+    const merge = (key, fb) => {
+      if (!key || !(fb.liked || fb.saved || fb.favorite || fb.notInterested)) return;
+      const s = sig.get(key) || {};
+      sig.set(key, {...s, liked:!!fb.liked, saved:!!(fb.saved || fb.favorite), notInterested:!!fb.notInterested});
+    };
+    for (const d of recs.docs || []) {
+      if (d.kind === "topic") merge(d.key, effectiveTopicFb(d.item));
+      else if (d.kind !== "x") merge(d.key, effectiveVisualFb(d.item));
+    }
+    return sig;
+  }
+
+  function recDocRow(doc, note) {
+    const base = doc.kind === "visual" ? visualRow(doc.item)
+      : doc.kind === "fable" ? visualRow(doc.item, {showTutorialBadge:true, drawerKind:"fable52"})
+      : topicRow(doc.item);
+    return {...base, key:`rec:${doc.key}`, build:() => {
+      const card = base.build();
+      const line = makeEl("p", "rec-reason");
+      line.append(makeEl("span", "rec-kind", REC_KIND_LABEL[doc.kind] || ""), makeEl("span", "", note));
+      const title = card.querySelector(".card-title");
+      title ? title.before(line) : card.querySelector(".card-body")?.prepend(line);
+      return card;
+    }};
+  }
+  function reasonText(entry) {
+    if (entry.cold) return "编辑精选";
+    const seed = entry.reason && recs.ix.docs[recs.ix.byKey.get(entry.reason.key)];
+    if (seed) return `像你${entry.reason.stars ? `打了 ${entry.reason.stars} 星` : "赞过"}的「${clip(seed.title, 18)}${seed.title.length > 18 ? "…" : ""}」`;
+    if (entry.tag) return `你常看 #${entry.tag}`;
+    return "可能合你口味";
+  }
+
+  function renderRecChips() {
+    const host = $("#recsChips");
+    if (!host) return;
+    const rated = recs.docs ? recs.docs.filter((d) => Ratings?.get(d.key)).length : 0;
+    host.innerHTML = "";
+    for (const [id, label] of REC_VIEWS) {
+      const b = makeEl("button", "chip" + (recs.view === id ? " is-active" : ""));
+      b.type = "button";
+      b.setAttribute("aria-pressed", String(recs.view === id));
+      const n = id === "rated" ? rated : id === "all" ? (recs.docs?.length || 0) : (recs.docs || []).filter((d) => recKindMatch(d, id)).length;
+      b.textContent = `${label} ${n}`;
+      b.addEventListener("click", () => { recs.view = id; renderRecs(); });
+      host.append(b);
+    }
+  }
+  const recKindMatch = (d, view) => view === "all" || view === "rated" || (view === "visual" ? d.kind === "visual" || d.kind === "fable" : d.kind === view);
+
+  function renderRecSync() {
+    const host = $("#recsSync");
+    if (!host || !Ratings) return;
+    host.innerHTML = "";
+    const on = Ratings.hasKey();
+    const dot = makeEl("span", "rec-sync-dot" + (on ? " is-on" : ""));
+    host.append(dot, makeEl("span", "", on ? (Ratings.status() || "云端同步中…") : "打分只存在这个浏览器"));
+    host.title = on ? "打分已连到云端，换设备也在" : "星星照常能点；连上云端后换设备也能看到";
+  }
+
+  function renderRecs() {
+    const grid = $("#recsGrid"), hint = $("#recsHint"), empty = $("#recsEmpty");
+    if (!grid) return;
+    renderRecSync();
+    if (!recs.docs) { hint.textContent = "正在整理全部内容…"; return; }
+    const sig = recSignals();
+    renderRecChips();
+    const q = (state.recsQuery || "").trim().toLowerCase();
+    const hit = (d) => !q || `${d.title} ${d.body} ${(d.tags || []).join(" ")} ${d.author || ""}`.toLowerCase().includes(q);
+    let rows;
+    if (recs.view === "rated") {
+      const rated = recs.docs.filter((d) => Ratings.get(d.key) && hit(d))
+        .sort((a, b) => Ratings.get(b.key) - Ratings.get(a.key) || b.date - a.date);
+      rows = rated.map((d) => recDocRow(d, `${Ratings.get(d.key)} 星`));
+      hint.textContent = `你打过分的 ${rated.length} 条，按星级排`;
+    } else {
+      if (!recs.list || recs.stale) {
+        recs.list = Recs.rank(recs.ix, sig, {limit:240});
+        recs.stale = false;
+      }
+      const list = recs.list.filter((e) => { const d = recs.ix.docs[recs.ix.byKey.get(e.key)]; return recKindMatch(d, recs.view) && hit(d); }).slice(0, 60);
+      rows = list.map((e) => recDocRow(recs.ix.docs[recs.ix.byKey.get(e.key)], reasonText(e)));
+      let stars = 0, fbs = 0;
+      for (const s of sig.values()) { if (s.stars) stars++; if (s.liked || s.saved) fbs++; }
+      hint.textContent = list[0]?.cold
+        ? "还没有你的打分：先按编辑分和新鲜度排。给几条打星，推荐就会跟着你走"
+        : `依据你的 ${stars} 条打分、${fbs} 个赞 / 收藏 · 已打过分的不再出现`;
+    }
+    empty.classList.toggle("hidden", !!rows.length);
+    reconcileCards(grid, distinctRows(rows), state.feedbackMotionDuration);
+  }
+
+  async function ensureRecs() {
+    if (recs.docs || !Recs || !Ratings) return renderRecs();
+    recs.loading ||= buildRecDocs().then((docs) => {
+      recs.docs = docs;
+      recs.ix = Recs.index(docs);
+    });
+    renderRecs();
+    await recs.loading;
+    renderRecs();
+  }
+
+  function setupRecs() {
+    const tab = $("#tab-recs");
+    if (!tab || !Ratings || !Recs) { tab?.remove(); return; }
+    // 同步状态放左栏底部，「重排」按钮跟在标题说明后面
+    $("#panel-recs .editorial-rail-foot")?.prepend($("#recsSync"));
+    $("#panel-recs .editorial-content-label")?.append($("#recsRefresh"));
+    tab.addEventListener("click", ensureRecs);
+    $("#recsRefresh")?.addEventListener("click", () => { recs.stale = true; renderRecs(); });
+    // 打分后不立刻重排：卡片还在原位，按「按新打分重排」再换一批
+    Ratings.onChange(() => {
+      if (state.tab !== "recs") { recs.stale = true; return; }
+      renderRecSync();
+      if (recs.view === "rated") renderRecs(); else $("#recsRefresh")?.classList.add("is-due");
+    });
+    $("#recsRefresh")?.addEventListener("click", () => $("#recsRefresh").classList.remove("is-due"));
+    Ratings.sync();
+  }
+
   function renderMeta() {
     const m = state.manifest;
     if (!m && !state.topicsUpdatedAt) {
@@ -2308,7 +2520,9 @@
       renderFable52Intro();
       renderFable52Chips();
       renderFable52();
-      if (location.hash === "#visuals") $("#tab-visuals")?.click();
+      setupRecs();
+      if (location.hash === "#recs" || location.hash === "#for-you") $("#tab-recs")?.click();
+      else if (location.hash === "#visuals") $("#tab-visuals")?.click();
       else if (location.hash === "#3d" || location.hash === "#models") $("#tab-models")?.click();
       else if (location.hash === "#aigen" || location.hash === "#ai") $("#tab-aigen")?.click();
       else if (location.hash === "#fable52" || location.hash === "#fable") $("#tab-fable52")?.click();
