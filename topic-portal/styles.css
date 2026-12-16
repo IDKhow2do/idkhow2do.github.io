@@ -1520,3 +1520,7 @@ body.is-editorial.editorial-dark, body.is-editorial.editorial-dark .editorial-bo
 }
 .rec-connect { grid-template-columns:minmax(0,1fr); }
 .rec-connect-row > * { min-width:0; }
+
+/* 归档室：收纳类别切换时隐藏 Fable 的分类和导语 */
+.panel-shell .editorial-dates[hidden], #fable52Intro[hidden] { display:none; }
+.archive-views { margin-bottom:6px; }
