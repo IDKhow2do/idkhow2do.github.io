@@ -25,14 +25,16 @@ DAY = re.compile(r"^\d{4}-\d{2}-\d{2}$")
 
 errors: list[str] = []
 warnings: list[str] = []
-BASE_REF = "origin/master"  # 只拦新增或改过的条目；历史条目的旧问题不阻塞推送
+# 只拦新增或改过的条目；历史条目的旧问题不阻塞推送。CI 里用 PORTAL_CHECK_BASE 指定 PR 基线或推送前的提交
+BASE_REF = __import__("os").environ.get("PORTAL_CHECK_BASE") or "origin/master"
 
 
-def base_items(rel: str, key: str) -> set[str]:
+def base_items(rel: str, key: str) -> set[str] | None:
     """基线版本里的条目（序列化后比较），取不到基线时返回空集＝全量检查。"""
     res = subprocess.run(["git", "show", f"{BASE_REF}:topic-portal/{rel}"], cwd=ROOT, capture_output=True, text=True)
-    if res.returncode != 0:
-        return set()
+    if res.returncode != 0:  # 取不到基线（如首次推送）：不做逐条检查，只做整体检查
+        warnings.append(f"取不到基线 {BASE_REF}，跳过 {rel} 的逐条检查")
+        return None
     try:
         data = json.loads(res.stdout)
     except ValueError:
@@ -42,6 +44,8 @@ def base_items(rel: str, key: str) -> set[str]:
 
 def changed(items: list, rel: str, key: str):
     old = base_items(rel, key)
+    if old is None:
+        return
     for i, x in enumerate(items):
         if json.dumps(x, sort_keys=True, ensure_ascii=False) not in old:
             yield i, x

@@ -1,6 +1,6 @@
 # topic-portal 图片规范（给所有写入方）
 
-状态：中转脚本 `tools/x-feed/relay.py` 和页面映射已完成。存量 1,824 张图已迁到 R2，仓库内的图片已删除（推送后生效）。自动监听（GitHub Action）还没接，目前在本机手动跑中转。
+状态：已上线。存量 1,824 张图已迁到 R2，仓库内的图片已删除。GitHub Action `.github/workflows/portal-covers.yml` 监听推送，自动中转。
 
 适用对象：远程 Topic monitor、云端 bot（OpenAI / Grok 等）、本机 `tools/x-feed`，以及任何往 `topic-portal/data/*.json` 写条目的程序或人。
 
@@ -34,7 +34,7 @@
 
 ## 4. 中转（relay）做什么
 - 命令：`python3 tools/x-feed/relay.py [--dry-run] [--prune]`。`--prune` 会删除已进 R2 的仓库图片。
-- 触发：目前在本机手动运行。下一步接 GitHub Action，监听 master 上 `topic-portal/data/*.json` 和 `topic-portal/inbox/**` 的推送，跑同一个命令。
+- 触发：推送到 master 并改到 `topic-portal/data/**`、`inbox/**`、`covers/**` 或 x-bookmarks 页面时，Action 自动跑 `relay.py --prune` 并把结果提交回来。PR 只跑 `check_portal.py` 门禁。本机也能手动跑。
 - 步骤：
   1. 扫描所有条目的 `previewUrl` / `imageUrl`，找出还没进 R2 的地址。
   2. 下载：只接受 http(s)，用浏览器 UA，超时 20 秒，上限 15 MB，`content-type` 必须是 `image/*`。
@@ -53,9 +53,9 @@
 - 图片加载失败时，回退到文字封面。
 
 ## 6. 凭据
-- Cloudflare 令牌只放两处：GitHub 仓库 Secret（给 Action 用）和本机 wrangler 登录。
-- 令牌权限只给这一个 R2 桶的写入。
-- 写入方和云端 bot 拿不到任何 Cloudflare 凭据，也不需要。
+- 中转不用 Cloudflare 账号令牌。它调用 Worker 的 `PUT /covers/<源>/<键>.webp`，只能写 `covers/` 下的 webp，单张不超过 3 MB，文件头必须是 WEBP。
+- 上传口令是随机生成的，存在三处：Worker secret `UPLOAD_TOKEN`、GitHub Secret `COVER_UPLOAD_TOKEN`、本机 `~/.config/x-feed/upload-token`（600 权限）。
+- 写入方和云端 bot 拿不到任何口令，也不需要。
 
 ## 7. 存量迁移
 - 已完成：去重后 1,615 个 webp 进 R2，共 2,169 个地址有映射。逐个 HEAD 检查都返回 200。

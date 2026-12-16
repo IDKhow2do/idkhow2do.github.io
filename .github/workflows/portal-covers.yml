@@ -1,0 +1,76 @@
+# 门户图片中转与写入门禁（规范见 topic-portal/COVERS.md、topic-portal/AGENTS.md）
+# - PR：只跑 check_portal.py，拦住新条目缺字段、往仓库塞图、base64 图、CSP 哈希没重算
+# - 推送到 master：relay.py 把新图压成 webp 经 Worker 传 R2，写 cover_map.json，删仓库里的图，再提交回来
+name: portal covers
+
+on:
+  push:
+    branches: [master]
+    paths:
+      - "topic-portal/data/**"
+      - "topic-portal/inbox/**"
+      - "topic-portal/covers/**"
+      - "topic-portal/x-bookmarks/index.html"
+      - "tools/x-feed/**"
+      - ".github/workflows/portal-covers.yml"
+  pull_request:
+    paths:
+      - "topic-portal/**"
+      - "tools/x-feed/**"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: portal-covers-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  check:
+    if: github.event_name == 'pull_request'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install --quiet pillow
+      - name: 写入门禁
+        env:
+          PORTAL_CHECK_BASE: origin/${{ github.base_ref }}
+        run: python3 tools/x-feed/check_portal.py
+
+  relay:
+    if: github.event_name != 'pull_request'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install --quiet pillow
+      - name: 图片转存 R2
+        env:
+          COVER_UPLOAD_TOKEN: ${{ secrets.COVER_UPLOAD_TOKEN }}
+        run: python3 tools/x-feed/relay.py --prune
+      - name: 提交中转结果
+        run: |
+          git config user.name "portal-relay[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A topic-portal
+          if git diff --cached --quiet; then
+            echo "没有需要中转的图片"
+            exit 0
+          fi
+          git commit -m "relay covers: 新图转存 R2，更新 cover_map.json"
+          git pull --rebase origin master
+          git push origin HEAD:master
+      - name: 写入门禁（推送后报告）
+        env:
+          PORTAL_CHECK_BASE: ${{ github.event.before }}
+        run: python3 tools/x-feed/check_portal.py

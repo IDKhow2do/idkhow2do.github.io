@@ -1,13 +1,14 @@
 /**
- * [INPUT]: 依赖 R2 绑定 COVERS 读封面，D1 绑定 DB 存打分，secret RATING_TOKEN 校验写入方
- * [OUTPUT]: 提供 GET/HEAD /covers/<source>/<id>.webp 只读封面；GET/PUT /ratings 五星打分读写
- * [POS]: 在 tools/x-feed 中负责对外服务：sync.py 上传封面，x-bookmarks 页面读封面、读写打分，推荐脚本读打分
+ * [INPUT]: 依赖 R2 绑定 COVERS 存取封面，D1 绑定 DB 存打分，secret RATING_TOKEN 校验打分，secret UPLOAD_TOKEN 校验封面上传
+ * [OUTPUT]: 提供 GET/HEAD /covers/<source>/<id>.webp 读封面、PUT 同路径上传 webp（仅中转用）；GET/PUT /ratings 五星打分读写
+ * [POS]: 在 tools/x-feed 中负责对外服务：relay.py（GitHub Action）经 PUT 上传封面，页面读封面、读写打分，推荐脚本读打分
  * [PROTOCOL]: 变更时更新此头部，然后检查 CLAUDE.md
  */
 
 // 只放行 sync.py 生成的键格式，其余一律 404，避免桶被当成任意文件服务
 const KEY_PATTERN = /^covers\/[a-z0-9-]+\/[A-Za-z0-9_-]+\.webp$/;
 const ONE_YEAR_SECONDS = 31536000;
+const MAX_COVER_BYTES = 3 * 1024 * 1024; // relay 压缩后单张通常 < 200KB
 
 // ---------------------------------------------------------------- 打分约束
 const MAX_BODY_BYTES = 4096;
@@ -31,10 +32,11 @@ export default {
 
 // ---------------------------------------------------------------- 封面
 async function handleCover(request, env, path) {
-  if (request.method !== "GET" && request.method !== "HEAD") {
-    return new Response("Method Not Allowed", { status: 405, headers: { allow: "GET, HEAD" } });
-  }
   const key = decodeURIComponent(path.slice(1));
+  if (request.method === "PUT") return putCover(request, env, key);
+  if (request.method !== "GET" && request.method !== "HEAD") {
+    return new Response("Method Not Allowed", { status: 405, headers: { allow: "GET, HEAD, PUT" } });
+  }
   if (!KEY_PATTERN.test(key)) return new Response("Not Found", { status: 404 });
 
   const object = await env.COVERS.get(key);
@@ -49,6 +51,22 @@ async function handleCover(request, env, path) {
   headers.set("access-control-allow-origin", "*");
   headers.set("x-content-type-options", "nosniff");
   return new Response(request.method === "HEAD" ? null : object.body, { headers });
+}
+
+// 上传口令只给 GitHub Action 的中转用：只能写 covers/ 下的 webp，写不了别的键
+async function putCover(request, env, key) {
+  if (!env.UPLOAD_TOKEN) return json({ error: "upload token not configured" }, 503);
+  if (!(await authorized(request, env.UPLOAD_TOKEN))) return json({ error: "unauthorized" }, 401);
+  if (!KEY_PATTERN.test(key)) return json({ error: "invalid key" }, 400);
+  const body = new Uint8Array(await request.arrayBuffer());
+  if (body.byteLength === 0 || body.byteLength > MAX_COVER_BYTES) return json({ error: "invalid size" }, 413);
+  // RIFF....WEBP 文件头，防止把别的格式塞进 .webp
+  const tag = (a, b) => String.fromCharCode(...body.subarray(a, b));
+  if (tag(0, 4) !== "RIFF" || tag(8, 12) !== "WEBP") return json({ error: "not webp" }, 415);
+  await env.COVERS.put(key, body, {
+    httpMetadata: { contentType: "image/webp", cacheControl: `public, max-age=${ONE_YEAR_SECONDS}, immutable` },
+  });
+  return json({ key, bytes: body.byteLength }, 201);
 }
 
 // ---------------------------------------------------------------- 打分

@@ -52,6 +52,7 @@
 - 一个提交只做一件事。提交说明写清楚：新增几条选题、几条视觉，改了哪几张卡。
 - JSON 保持 2 空格缩进，中文不转义，不重排已有条目。
 - 推送前运行 `python3 tools/x-feed/check_portal.py`，退出码必须是 0。它只检查新增或改过的条目，历史条目不会让你过不去。
+- 提 PR 时，GitHub Action 会自动跑同一个检查。推送到 master 后，Action 会把新图转存到 R2，并提交一个 `relay covers` 提交。下次推送前记得先 `git pull --rebase`。
 
 ## 7. 推送前自检
 - [ ] `check_portal.py` 通过。

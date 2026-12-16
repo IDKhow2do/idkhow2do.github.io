@@ -6,7 +6,7 @@
 - `sync.py`：唯一入口 CLI（collect / covers / publish / all / ratings），增量写台账和页面内联数据，拉打分到本机。
 - `relay.py`：门户图片中转 CLI（`--dry-run` / `--prune`）。扫描数据 JSON 的 `imageUrl`/`previewUrl`、仓库图片和 x-bookmarks 的 base64 封面，压成 webp 后用 `wrangler r2 bulk put` 上传，写 `topic-portal/data/cover_map.json`。复用 `sync.py` 的 `compress`。
 - `check_portal.py`：写入门禁 CLI。对照 `origin/master` 只检查新增或改过的条目，另外整体检查仓库图片、base64 图和 x-bookmarks 的 CSP 哈希；有错误时退出码 1。
-- `worker/src/index.js`：Cloudflare Worker。`GET /covers/<source>/<id>.webp` 只读封面；`GET/PUT /ratings` 读写打分，Bearer 口令校验。
+- `worker/src/index.js`：Cloudflare Worker。`GET/HEAD /covers/<source>/<id>.webp` 读封面；`PUT` 同路径用 `UPLOAD_TOKEN` 上传 webp（只给中转用）；`GET/PUT /ratings` 读写打分，用 `RATING_TOKEN` 校验。
 - `worker/wrangler.toml`：Worker 名 `topic-portal-covers`。R2 绑定 `COVERS` → 桶 `topic-portal-covers`；D1 绑定 `DB` → 库 `topic-portal-feed`。
 - `worker/migrations/0001_ratings.sql`：D1 表 `ratings`（item_key 主键，stars 1–5）。
 - `.gitignore`：忽略 wrangler 和 Python 缓存。
@@ -18,7 +18,8 @@
 4. 打分：页面点星 → 先记 localStorage → 有口令时 `PUT /ratings` 进 D1。打开页面时 `GET /ratings` 以服务端为准，未同步的本地改动补推。
 5. ratings：`sync.py ratings` 拉全部打分到 `~/.cache/x-feed/ratings.json`，作推荐引擎输入。
 6. 收藏日：X 不提供收藏时间。台账记录 `last_run_at`；新条目记 `saved_after` 为上次同步时间，publish 时写 `savedAt` 为发现日（上海时区）。首轮回填的条目没有下界，所以不写 `savedAt`。
-7. relay：门户所有图片进 R2，键为 `covers/portal/<内容 sha1 前 16 位>.webp`，按内容去重。
+7. relay：门户所有图片进 R2，键为 `covers/portal/<内容 sha1 前 16 位>.webp`，按内容去重。优先经 Worker PUT 上传（`COVER_UPLOAD_TOKEN` 环境变量或 `~/.config/x-feed/upload-token`），都没有时退回 wrangler。
+8. CI：仓库根目录 `.github/workflows/portal-covers.yml`。PR 跑 `check_portal.py`，基线是 PR 的目标分支；推送到 master 跑 `relay.py --prune` 并提交回来，然后用推送前的提交作基线再跑一次门禁。
 
 ## 与页面的契约
 - 卡片字段 `coverUrl` 必须来自 `COVER_ORIGIN`。页面 `cleanCover()` 只认这个源的 webp。

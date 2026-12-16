@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-[INPUT]: 依赖 sync.py 的 compress / BUCKET / COVER_ORIGIN / UA，npx wrangler r2 bulk put 上传 R2
+[INPUT]: 依赖 sync.py 的 compress / BUCKET / COVER_ORIGIN / UA；上传走 Worker 的 PUT /covers（口令来自环境变量 COVER_UPLOAD_TOKEN 或 ~/.config/x-feed/upload-token），都没有时退回 npx wrangler r2 bulk put
 [OUTPUT]: CLI `relay.py [--dry-run] [--prune]`；写 topic-portal/data/cover_map.json，改写 x-bookmarks 内联 base64 封面
 [POS]: 在 tools/x-feed 中负责门户图片中转：写入方只写原图地址或放 inbox/，本脚本统一压成 webp 进 R2
 [PROTOCOL]: 变更时更新此头部，然后检查 CLAUDE.md
@@ -11,6 +11,7 @@ import argparse
 import base64
 import hashlib
 import json
+import os
 import re
 import subprocess
 import sys
@@ -35,6 +36,7 @@ MAX_DOWNLOAD = 15 * 1024 * 1024
 RETRY_AFTER = timedelta(hours=24)
 MAX_TRIES = 3
 DOWNLOAD_WORKERS = 8
+UPLOAD_TOKEN_FILE = Path.home() / ".config/x-feed/upload-token"  # 本机副本，600 权限
 
 
 # ============================================================
@@ -108,8 +110,32 @@ def prepare(raw: bytes, outdir: Path) -> tuple[str, Path]:
     return key, out
 
 
+def upload_token() -> str | None:
+    token = os.environ.get("COVER_UPLOAD_TOKEN", "").strip()
+    if not token and UPLOAD_TOKEN_FILE.exists():
+        token = UPLOAD_TOKEN_FILE.read_text().strip()
+    return token or None
+
+
+def put_cover(key: str, path: Path, token: str) -> str | None:
+    req = urllib.request.Request(f"{COVER_ORIGIN}/{key}", data=path.read_bytes(), method="PUT", headers={
+        "Authorization": f"Bearer {token}", "Content-Type": "image/webp", "User-Agent": UA})
+    try:
+        with urllib.request.urlopen(req, timeout=60) as res:
+            return None if res.status == 201 else f"HTTP {res.status}"
+    except Exception as e:
+        return f"{type(e).__name__}: {str(e)[:120]}"
+
+
 def bulk_upload(pairs: dict[str, Path]) -> None:
     if not pairs:
+        return
+    token = upload_token()
+    if token:  # GitHub Action 与本机都优先走 Worker 上传，无需 Cloudflare 账号凭据
+        with ThreadPoolExecutor(DOWNLOAD_WORKERS) as pool:
+            errs = [e for e in pool.map(lambda kv: put_cover(kv[0], kv[1], token), pairs.items()) if e]
+        if errs:
+            raise RuntimeError(f"{len(errs)} 个上传失败，例如 {errs[0]}")
         return
     with tempfile.NamedTemporaryFile("w", suffix=".json", delete=False) as f:
         json.dump([{"key": k, "file": str(p)} for k, p in pairs.items()], f)
@@ -192,9 +218,10 @@ def run(dry: bool, prune: bool) -> None:
     for canon, key in done.items():
         mapped[canon] = key
         failed.pop(canon, None)
-    state["updatedAt"] = now_iso()
-    state["map"] = dict(sorted(mapped.items()))
-    MAP_FILE.write_text(json.dumps(state, ensure_ascii=False, indent=1) + "\n")
+    if todo:
+        state["updatedAt"] = now_iso()
+        state["map"] = dict(sorted(mapped.items()))
+        MAP_FILE.write_text(json.dumps(state, ensure_ascii=False, indent=1) + "\n")
     log(f"x-bookmarks 内联封面迁移 {relay_inline_covers(outdir, False)} 张")
 
     if prune:
