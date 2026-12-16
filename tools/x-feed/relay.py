@@ -23,7 +23,7 @@ from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from sync import BUCKET, COVER_ORIGIN, PAGE, PUBLISHED_RE, ROOT, UA, compress, log, now_iso  # noqa: E402
+from sync import BUCKET, COVER_ORIGIN, PAGE, PUBLISHED_RE, ROOT, UA, compress, log, now_iso, put_cover, upload_token  # noqa: E402
 
 PORTAL = ROOT / "topic-portal"
 MAP_FILE = PORTAL / "data/cover_map.json"
@@ -36,7 +36,6 @@ MAX_DOWNLOAD = 15 * 1024 * 1024
 RETRY_AFTER = timedelta(hours=24)
 MAX_TRIES = 3
 DOWNLOAD_WORKERS = 8
-UPLOAD_TOKEN_FILE = Path.home() / ".config/x-feed/upload-token"  # 本机副本，600 权限
 
 
 # ============================================================
@@ -110,30 +109,13 @@ def prepare(raw: bytes, outdir: Path) -> tuple[str, Path]:
     return key, out
 
 
-def upload_token() -> str | None:
-    token = os.environ.get("COVER_UPLOAD_TOKEN", "").strip()
-    if not token and UPLOAD_TOKEN_FILE.exists():
-        token = UPLOAD_TOKEN_FILE.read_text().strip()
-    return token or None
-
-
-def put_cover(key: str, path: Path, token: str) -> str | None:
-    req = urllib.request.Request(f"{COVER_ORIGIN}/{key}", data=path.read_bytes(), method="PUT", headers={
-        "Authorization": f"Bearer {token}", "Content-Type": "image/webp", "User-Agent": UA})
-    try:
-        with urllib.request.urlopen(req, timeout=60) as res:
-            return None if res.status == 201 else f"HTTP {res.status}"
-    except Exception as e:
-        return f"{type(e).__name__}: {str(e)[:120]}"
-
-
 def bulk_upload(pairs: dict[str, Path]) -> None:
     if not pairs:
         return
     token = upload_token()
     if token:  # GitHub Action 与本机都优先走 Worker 上传，无需 Cloudflare 账号凭据
         with ThreadPoolExecutor(DOWNLOAD_WORKERS) as pool:
-            errs = [e for e in pool.map(lambda kv: put_cover(kv[0], kv[1], token), pairs.items()) if e]
+            errs = [e for e in pool.map(lambda kv: put_cover(kv[0], kv[1].read_bytes(), token), pairs.items()) if e]
         if errs:
             raise RuntimeError(f"{len(errs)} 个上传失败，例如 {errs[0]}")
         return

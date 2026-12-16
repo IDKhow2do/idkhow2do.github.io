@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """
-[INPUT]: 依赖 ego-browser（ego lite 登录态）读 X 收藏页，Pillow 压缩封面，npx wrangler 上传 R2
-[OUTPUT]: 提供 CLI：collect / covers / publish / all / ratings，增量写 topic-portal/data/x_feed.json 与 x-bookmarks 页内联数据（含收藏日 savedAt），拉五星打分到本机缓存；导出 compress / BUCKET / COVER_ORIGIN 等给 relay.py
+[INPUT]: 依赖 ego-browser（ego lite 登录态）读 X 收藏页，Pillow 压缩封面，Worker PUT 上传 R2（无口令时退回 npx wrangler）
+[OUTPUT]: 提供 CLI：collect / covers / publish / all / ratings，增量写 topic-portal/data/x_feed.json 与 x-bookmarks 页内联数据（含收藏日 savedAt），拉五星打分到本机缓存；导出 compress / put_cover / upload_token / BUCKET / COVER_ORIGIN 等给 relay.py
 [POS]: 在 tools/x-feed 中是 X 收藏的入口；relay.py 复用这里的 compress 与常量；worker/ 负责对外出封面，页面经 coverUrl 引用
 [PROTOCOL]: 变更时更新此头部，然后检查 CLAUDE.md
 
@@ -18,10 +18,12 @@ import argparse
 import datetime as dt
 import io
 import json
+import os
 import re
 import subprocess
 import sys
 import tempfile
+import threading
 import urllib.request
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
@@ -45,6 +47,7 @@ UPLOAD_WORKERS = 4
 SPACE_NAME = "x bookmarks sync"
 BOOKMARKS_URL = "https://x.com/i/bookmarks"  # 现会跳到 /i/history 的 Bookmarks 标签
 UA = "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko)"
+UPLOAD_TOKEN_FILE = Path.home() / ".config/x-feed/upload-token"  # 本机副本，600 权限；CI 用环境变量 COVER_UPLOAD_TOKEN
 OWN_MARK = "收藏原文摘录"  # 本工具写入的卡片标记；人工整理后改掉 evidence 即脱离同步
 PUBLISHED_RE = re.compile(r'(<script type="application/json" id="published-collection">)(.*?)(</script>)', re.S)
 STATUS_RE = re.compile(r"/status/(\d+)")
@@ -248,8 +251,36 @@ def compress(raw: bytes) -> bytes:
     return buf.getvalue()
 
 
+def upload_token() -> str | None:
+    token = os.environ.get("COVER_UPLOAD_TOKEN", "").strip()
+    if not token and UPLOAD_TOKEN_FILE.exists():
+        token = UPLOAD_TOKEN_FILE.read_text().strip()
+    return token or None
+
+
+def put_cover(key: str, data: bytes, token: str) -> str | None:
+    """经 Worker PUT 上传一张 webp；成功返回 None，失败返回原因。"""
+    req = urllib.request.Request(f"{COVER_ORIGIN}/{key}", data=data, method="PUT", headers={
+        "Authorization": f"Bearer {token}", "Content-Type": "image/webp", "User-Agent": UA})
+    try:
+        with urllib.request.urlopen(req, timeout=60) as res:
+            return None if res.status == 201 else f"HTTP {res.status}"
+    except Exception as e:
+        return f"{type(e).__name__}: {str(e)[:120]}"
+
+
+# 多个 npx wrangler 同时跑会争抢 npx 缓存目录（rename 冲突），退回 wrangler 时一次只跑一个
+_WRANGLER_LOCK = threading.Lock()
+
+
 def upload(key: str, data: bytes) -> None:
-    with tempfile.NamedTemporaryFile(suffix=".webp") as f:
+    token = upload_token()
+    if token:
+        err = put_cover(key, data, token)
+        if err:
+            raise RuntimeError(err)
+        return
+    with _WRANGLER_LOCK, tempfile.NamedTemporaryFile(suffix=".webp") as f:
         f.write(data)
         f.flush()
         res = subprocess.run(
