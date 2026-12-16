@@ -1848,6 +1848,7 @@
   "https://blog.maequeen.top/topic-portal/data/covers/fable52-seiru-blender.jpg": "covers/portal/8e528ca403e5205a.webp",
   "https://blog.maequeen.top/topic-portal/data/covers/fable52-suzacque-balls.jpg": "covers/portal/c7af13e10409d267.webp",
   "https://blog.maequeen.top/topic-portal/data/covers/fable52-techfren-flock.jpg": "covers/portal/a9d522d761a578d3.webp",
+  "https://blog.maequeen.top/topic-portal/inbox/20261216a-relay-selftest.png": "covers/portal/fc447ef3c13f3f5f.webp",
   "https://blogs.nvidia.com/wp-content/uploads/2026/10/Copy-of-nvidia-ov-x-astra-4up-KV-r1-press-4k-r2-1680x945.png": "covers/portal/fc4af620ff71639f.webp",
   "https://blogs.nvidia.com/wp-content/uploads/2026/10/image1-1280x720.png": "covers/portal/aa250a27389ca755.webp",
   "https://blogs.nvidia.com/wp-content/uploads/2026/10/nv-blog-1280x680-1.jpg": "covers/portal/3ef7f69861a61edd.webp",
@@ -2238,5 +2239,5 @@
    "reason": "HTTPError: HTTP Error 404: Not Found"
   }
  },
- "updatedAt": "2026-12-16T02:30:19Z"
+ "updatedAt": "2026-12-16T08:17:05Z"
 }
