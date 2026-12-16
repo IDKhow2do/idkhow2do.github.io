@@ -1,6 +1,6 @@
 /**
  * [INPUT]: 依赖 data/*.json（选题、视觉、Fable 视频、反馈）、data/cover_map.json（图片 → R2）、x-bookmarks/ 沙箱 iframe 与其内联数据、ratings.js（五星）、recommend.js（推荐算法）
- * [OUTPUT]: 门户页面行为：六个 tab 的统一「左栏 + 纸面」版式、卡片渲染（含五星）、详情抽屉、「为你推荐」面板（含我的收藏、我的打分、云端口令框）、反馈本机 + 云端双存、本机反馈导出、打分口令代存
+ * [OUTPUT]: 门户页面行为：六个 tab 的统一「左栏 + 纸面」版式、卡片渲染（含五星）、详情抽屉、「为你推荐」面板（含我的收藏、我的打分、云端口令框）、「归档」tab（Fable 5.2 + archived 条目）、反馈本机 + 云端双存、本机反馈导出、打分口令代存
  * [POS]: topic-portal 的唯一脚本；与 x-bookmarks 经 postMessage 协作（topic-bookmarks-layout / -theme / -rating-key）
  * [PROTOCOL]: 变更时更新此头部，然后检查 CLAUDE.md
  */
@@ -42,6 +42,9 @@
     fable52: null,
     fable52Filter: "全部",
     fable52Query: "",
+    archiveView: "fable",   // 归档页当前看哪一类：fable / topics / visuals
+    archivedTopics: [],
+    archivedVisuals: [],
     visualOverrides: {}, // persisted to localStorage
     topicOverrides: {},
   };
@@ -397,7 +400,7 @@
     { panel:"visuals", name:"视觉图鉴", note:"值得拆解的画面、动效与界面。", chips:"visualCategoryChips", search:"visualSearch", hint:"visualsHint", label:"视觉素材" },
     { panel:"models", name:"建模手册", note:"从参考到成品的 3D 工作流。", chips:"modelCategoryChips", search:"modelSearch", hint:"modelsHint", label:"3D 建模" },
     { panel:"aigen", name:"生成实验室", note:"AI 生图与视频的做法和提示词。", chips:"aigenChips", search:"aigenSearch", hint:"aigenHint", label:"AI 生图/视频" },
-    { panel:"fable52", name:"Fable 放映室", note:"Fable 5.2 视频用例与教程。", chips:"fable52Chips", search:"fable52Search", hint:"fable52Hint", label:"Fable 5.2 视频" },
+    { panel:"fable52", name:"归档室", note:"过时的专题和条目收在这里，不删除。", chips:"fable52Chips", search:"fable52Search", hint:"fable52Hint", label:"Fable 5.2 视频" },
   ];
   function makeEl(tag, cls, text) {
     const n=document.createElement(tag);
@@ -2249,6 +2252,7 @@
   function renderFable52() {
     const grid = $("#fable52Grid");
     if (!grid) return;
+    if (state.archiveView !== "fable") return renderArchivedItems();
     const data = state.fable52;
     const all = fablePool();
     const total = data ? (data.itemCount ?? all.length) : 0;
@@ -2260,6 +2264,75 @@
     const empty = $("#fable52Empty");
     if (empty) empty.classList.toggle("hidden", !!items.length);
     reconcileCards(grid, distinctRows(items.map((item) => visualRow(item, {showTutorialBadge:true, drawerKind:"fable52"}))), state.feedbackMotionDuration);
+  }
+
+  /* ==========================================================================
+   * 归档室：Fable 5.2 专题整体收纳 + 各数据文件里标了 archived 的过时条目
+   * 写入方只给条目加 archived / archivedAt / archiveReason，不删除（规则见 AGENTS.md）
+   * ======================================================================== */
+  const ARCHIVE_VIEWS = [["fable","Fable 5.2 视频"],["topics","过时选题"],["visuals","过时视觉"]];
+  function archiveCount(view) {
+    return view === "fable" ? fablePool().length : view === "topics" ? state.archivedTopics.length : state.archivedVisuals.length;
+  }
+  function renderArchiveViews() {
+    const host = $("#archiveViews");
+    if (!host) return;
+    host.innerHTML = "";
+    for (const [id, label] of ARCHIVE_VIEWS) {
+      const b = makeEl("button", "chip" + (state.archiveView === id ? " is-active" : ""));
+      b.type = "button";
+      b.setAttribute("aria-pressed", String(state.archiveView === id));
+      b.append(makeEl("span", "", label), makeEl("span", "", String(archiveCount(id))));
+      // 只在回到 Fable 时重绘它的分类：分类重绘会触发标题同步，盖掉「过时选题」
+      b.addEventListener("click", () => { state.archiveView = id; renderArchiveViews(); if (id === "fable") renderFable52Chips(); renderFable52(); });
+      host.append(b);
+    }
+    const fable = state.archiveView === "fable";
+    $("#fable52Chips")?.closest(".editorial-dates")?.toggleAttribute("hidden", !fable);
+    $("#fable52Intro")?.toggleAttribute("hidden", !fable);
+    const total = ARCHIVE_VIEWS.reduce((n, [id]) => n + archiveCount(id), 0);
+    const countEl = $("#fable52Count");
+    if (countEl) countEl.textContent = String(total);
+  }
+  function renderArchivedItems() {
+    const grid = $("#fable52Grid"), hint = $("#fable52Hint"), empty = $("#fable52Empty");
+    const topics = state.archiveView === "topics";
+    const list = topics ? state.archivedTopics : state.archivedVisuals;
+    const q = state.fable52Query.trim().toLowerCase();
+    const shown = list.filter((it) => !q || `${it.title || ""} ${it.description || ""} ${it.archiveReason || ""}`.toLowerCase().includes(q))
+      .sort((a, b) => String(b.archivedAt || "").localeCompare(String(a.archivedAt || "")));
+    const h2 = $("#panel-fable52 .editorial-content-label h2");
+    if (h2) h2.textContent = topics ? "过时选题" : "过时视觉";
+    hint.textContent = list.length ? `已收纳 ${list.length} 条，最近收纳的在前；不进推荐，仍可搜索和打开` : "还没有收纳的条目";
+    empty.classList.toggle("hidden", !!shown.length);
+    const rows = shown.map((it) => {
+      const base = topics ? topicRow(it) : visualRow(it);
+      return {...base, key:`archive:${base.key}`, build:() => {
+        const card = base.build();
+        const line = makeEl("p", "rec-reason");
+        const when = dayKey(it.archivedAt);
+        line.append(makeEl("span", "rec-kind", when ? `${dayText(when)}收纳` : "已收纳"), makeEl("span", "", it.archiveReason || ""));
+        line.title = it.archiveReason || "";
+        const title = card.querySelector(".card-title");
+        title ? title.before(line) : card.querySelector(".card-body")?.prepend(line);
+        return card;
+      }};
+    });
+    reconcileCards(grid, distinctRows(rows), state.feedbackMotionDuration);
+  }
+  function setupArchive() {
+    const nav = $("#fable52Chips")?.closest(".editorial-dates");
+    if (!nav || $("#archiveViews")) return renderArchiveViews();
+    const section = makeEl("section", "editorial-dates archive-views");
+    section.append(makeEl("p", "editorial-label", "收纳"));
+    const host = makeEl("div", "chips editorial-topics-nav");
+    host.id = "archiveViews";
+    host.setAttribute("role", "group");
+    host.setAttribute("aria-label", "归档类别");
+    section.append(host);
+    nav.before(section);
+    nav.querySelector(".editorial-label").textContent = "Fable 5.2 分类";
+    renderArchiveViews();
   }
 
   /* ==========================================================================
@@ -2328,11 +2401,17 @@
       date:toTime(item.publishedAt || item.collectedAt), prior:(item.curation?.baseScore || 0) / 100,
     });
     for (const item of state.visuals?.items || []) push(visualDoc(item, "visual"));
-    for (const item of state.fable52?.items || []) push(visualDoc(item, "fable"));
+    for (const item of state.fable52?.items || []) push({...visualDoc(item, "fable"), archived:true});
+    for (const item of state.archivedVisuals) push({...visualDoc(item, "visual"), archived:true});
     for (const t of state.topics) push({
       key:Ratings.canonical(t.url), kind:"topic", item:t,
       title:t.title, body:clip(t.description, 600), tags:t.tags, category:t.category, author:t.source,
       date:toTime(t.publishedAt || t.collectedAt), prior:(t.curation?.finalScore || 0) / 100,
+    });
+    for (const t of state.archivedTopics) push({
+      key:Ratings.canonical(t.url), kind:"topic", item:t, archived:true,
+      title:t.title, body:clip(t.description, 600), tags:t.tags, category:t.category, author:t.source,
+      date:toTime(t.publishedAt || t.collectedAt), prior:0,
     });
     for (const t of xs) push({
       key:Ratings.canonical(t.url), kind:"x", item:t,
@@ -2386,7 +2465,8 @@
       const b = makeEl("button", "chip" + (recs.view === id ? " is-active" : ""));
       b.type = "button";
       b.setAttribute("aria-pressed", String(recs.view === id));
-      const n = id === "rated" ? rated : id === "saved" ? (recs.docs || []).filter(isSavedDoc).length : id === "all" ? (recs.docs?.length || 0) : (recs.docs || []).filter((d) => recKindMatch(d, id)).length;
+      const live = (recs.docs || []).filter((d) => !d.archived);
+      const n = id === "rated" ? rated : id === "saved" ? (recs.docs || []).filter(isSavedDoc).length : id === "all" ? live.length : live.filter((d) => recKindMatch(d, id)).length;
       b.textContent = `${label} ${n}`;
       b.addEventListener("click", () => { recs.view = id; renderRecs(); });
       host.append(b);
@@ -2498,7 +2578,7 @@
       hint.textContent = `你打过分的 ${rated.length} 条，按星级排`;
     } else {
       if (!recs.list || recs.stale) {
-        recs.list = Recs.rank(recs.ix, sig, {limit:240});
+        recs.list = Recs.rank(recs.ix, sig, {limit:240, filter:(d) => !d.archived});
         recs.stale = false;
       }
       const list = recs.list.filter((e) => { const d = recs.ix.docs[recs.ix.byKey.get(e.key)]; return recKindMatch(d, recs.view) && hit(d); }).slice(0, 60);
@@ -2582,7 +2662,14 @@
 
       state.coverMap = await coverMapLoad;
       state.feedback = feedbackPack.feedback || {};
-      state.topics = mergeFeedback(topicsPack.topics || [], state.feedback);
+      // 标了 archived 的条目不进主列表和推荐，只在「归档」里看
+      const allTopics = mergeFeedback(topicsPack.topics || [], state.feedback);
+      state.topics = allTopics.filter((t) => !t.archived);
+      state.archivedTopics = allTopics.filter((t) => t.archived);
+      if (Array.isArray(visuals?.items)) {
+        state.archivedVisuals = visuals.items.filter((i) => i.archived);
+        visuals.items = visuals.items.filter((i) => !i.archived);
+      }
       state.topicsUpdatedAt = topicsPack.updatedAt;
       state.visuals = visuals;
       state.manifest = manifest;
@@ -2601,13 +2688,14 @@
       renderFable52Intro();
       renderFable52Chips();
       renderFable52();
+      setupArchive();
       setupRecs();
       if (location.hash === "#saved") { recs.view = "saved"; $("#tab-recs")?.click(); }
       else if (location.hash === "#recs" || location.hash === "#for-you") $("#tab-recs")?.click();
       else if (location.hash === "#visuals") $("#tab-visuals")?.click();
       else if (location.hash === "#3d" || location.hash === "#models") $("#tab-models")?.click();
       else if (location.hash === "#aigen" || location.hash === "#ai") $("#tab-aigen")?.click();
-      else if (location.hash === "#fable52" || location.hash === "#fable") $("#tab-fable52")?.click();
+      else if (["#fable52", "#fable", "#archive"].includes(location.hash)) $("#tab-fable52")?.click();
     } catch (err) {
       console.error(err);
       $("#snapshotMeta").textContent = "数据加载失败";

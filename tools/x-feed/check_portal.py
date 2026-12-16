@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """
 [INPUT]: 依赖 topic-portal/data/*.json、x-bookmarks/index.html、inbox/ 的当前内容；Pillow（可选，量 inbox 图尺寸）
-[OUTPUT]: CLI `check_portal.py`：违反 AGENTS.md / COVERS.md 的硬规则时退出码 1，软问题只警告
+[OUTPUT]: CLI `check_portal.py`：违反 AGENTS.md / COVERS.md 的硬规则时退出码 1，软问题只警告。硬规则含跨文件去重、归档字段、Fable 5.2 冻结
 [POS]: 在 tools/x-feed 中负责门户写入门禁：所有写入方推送前跑一遍，GitHub Action 也跑同一个
 [PROTOCOL]: 变更时更新此头部，然后检查 CLAUDE.md
 """
@@ -15,6 +15,7 @@ import subprocess
 import sys
 from datetime import datetime
 from pathlib import Path
+from urllib.parse import parse_qsl, urlencode, urlsplit
 
 ROOT = Path(__file__).resolve().parents[2]
 PORTAL = ROOT / "topic-portal"
@@ -22,6 +23,8 @@ TOPIC_CATEGORIES = {"AI", "半导体", "科技产品", "社会生活", "其他"}
 INBOX_MAX_BYTES = 400 * 1024
 INBOX_MAX_EDGE = 1600
 DAY = re.compile(r"^\d{4}-\d{2}-\d{2}$")
+# 跟踪参数不影响内容，去重时去掉
+TRACKING = re.compile(r"^(utm_\w+|ref|ref_src|s|t|spm|from|share_\w+|si|fbclid|gclid)$", re.I)
 
 errors: list[str] = []
 warnings: list[str] = []
@@ -60,6 +63,30 @@ def iso(value) -> datetime | None:
         return None
 
 
+def canon(url) -> str:
+    """去重键：X 帖子归一为 x:<id>；其余去协议、www、末尾斜杠、跟踪参数和 #hash。"""
+    if not isinstance(url, str) or not url.strip():
+        return ""
+    u = urlsplit(url.strip())
+    host = u.netloc.lower().removeprefix("www.")
+    if host in {"x.com", "twitter.com", "mobile.twitter.com"}:
+        m = re.match(r"^/(?:[^/]+|i/web)/status/(\d+)", u.path)
+        if m:
+            return "x:" + m.group(1)
+    query = urlencode([(k, v) for k, v in parse_qsl(u.query) if not TRACKING.match(k)])
+    return f"{host}{u.path.rstrip('/')}" + (f"?{query}" if query else "")
+
+
+def check_archive(where: str, it: dict) -> None:
+    """归档只标记不删除：archived 为真时必须写归档时间和原因。"""
+    if not it.get("archived"):
+        return
+    if not iso(it.get("archivedAt")):
+        errors.append(f"{where}: archived 为真时要写 archivedAt（ISO 时间）")
+    if not str(it.get("archiveReason", "")).strip():
+        errors.append(f"{where}: archived 为真时要写 archiveReason（一句话说明为什么过时）")
+
+
 def load(rel: str):
     try:
         return json.loads((PORTAL / rel).read_text())
@@ -92,6 +119,7 @@ def check_topics(rel: str, key: str, strict_category: bool) -> None:
             errors.append(f"{where}: publishedAt 应为 YYYY-MM-DD")
         if not pub:
             warnings.append(f"{where}: 缺 publishedAt（查不到请在 caveat 说明）")
+        check_archive(where, it)
     top = iso(data.get("updatedAt"))
     if latest and (top is None or top < latest):
         errors.append(f"{rel}: 顶层 updatedAt 早于最新条目 collectedAt，写入后要同步更新")
@@ -108,6 +136,81 @@ def check_visuals() -> None:
                 errors.append(f"{where}: 缺 {field}")
         if it.get("collectedAt") and not iso(it["collectedAt"]):
             errors.append(f"{where}: collectedAt 不是 ISO 时间")
+        check_archive(where, it)
+
+
+# ============================================================
+# 去重：Muse、Dots 各找各的来源，同一内容只能收一次
+# ============================================================
+# (文件, 条目数组键, 链接字段)；pending 的条目可能包在 record 里
+SOURCES = [
+    ("data/news_topics.json", "topics", "url"),
+    ("data/pending.json", "items", "url"),
+    ("data/visual_items.json", "items", "source"),
+    ("data/fable52_videos.json", "items", "source"),
+]
+
+
+def bigrams(text: str) -> set[str]:
+    t = re.sub(r"[\s\W_]+", "", str(text).lower())
+    return {t[i:i + 2] for i in range(len(t) - 1)}
+
+
+def similar(a: set[str], b: set[str]) -> float:
+    return len(a & b) / len(a | b) if a and b else 0.0
+
+
+def check_duplicates() -> None:
+    """同链接：报错，除非新条目用 sourceReuse 说明是同一来源的另一个角度。
+    不同链接但标题很像：警告，多半是同一件事的不同报道，写入方必须人工确认。"""
+    index: dict[str, list[str]] = {}
+    fresh: list[tuple[str, str, dict]] = []
+    titles: list[tuple[str, set[str]]] = []
+    for rel, key, field in SOURCES:
+        data = load(rel)
+        if data is None:
+            continue
+        items = data.get(key, [])
+        new = {i for i, _ in changed(items, rel, key)}
+        for i, raw in enumerate(items):
+            it = raw.get("record", raw)
+            k = canon(it.get(field))
+            if not k:
+                continue
+            label = f"{rel}[{i}]「{str(it.get('title', ''))[:20]}」"
+            index.setdefault(k, []).append(label)
+            titles.append((label, bigrams(it.get("title", ""))))
+            if i in new:
+                fresh.append((k, label, it))
+    xb = bookmark_keys()
+    for k, label, it in fresh:
+        others = [o for o in index[k] if o != label]
+        if others and not str(it.get("sourceReuse", "")).strip():
+            errors.append(f"{label} 重复：同一链接已在 {others[0]}。补充原条目；确是同一来源的另一个角度，写 sourceReuse 说明")
+        elif not others and k in xb:
+            warnings.append(f"{label} 已在 X 收藏里，确认是否值得重复收录")
+        mine = bigrams(it.get("title", ""))
+        near = [o for o, b in titles if o != label and similar(mine, b) >= 0.45]
+        if near:
+            warnings.append(f"{label} 标题与 {near[0]} 很像，确认不是同一件事")
+
+
+def bookmark_keys() -> set[str]:
+    html = (PORTAL / "x-bookmarks/index.html").read_text()
+    m = re.search(r'<script type="application/json" id="published-collection">(.*?)</script>', html, re.S)
+    try:
+        return {canon(it.get("url")) for it in json.loads(m.group(1))["items"]} if m else set()
+    except ValueError:
+        return set()
+
+
+def check_frozen() -> None:
+    """Fable 5.2 专题已归档：不再新增或修改条目。"""
+    data = load("data/fable52_videos.json")
+    if data is None:
+        return
+    for i, it in changed(data.get("items", []), "data/fable52_videos.json", "items"):
+        errors.append(f"fable52_videos[{i}]「{str(it.get('title', ''))[:20]}」：Fable 5.2 专题已归档，新内容写进 visual_items.json")
 
 
 # ============================================================
@@ -172,6 +275,8 @@ def main() -> int:
     check_topics("data/news_topics.json", "topics", strict_category=True)
     check_topics("data/pending.json", "items", strict_category=False)  # 待核区也收视觉候选，分类更杂
     check_visuals()
+    check_duplicates()
+    check_frozen()
     check_images()
     check_bookmarks_page()
     for w in warnings[:20]:
