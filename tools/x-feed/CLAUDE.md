@@ -15,7 +15,7 @@
 
 ## 数据流
 1. collect：ego lite 登录态打开 X 收藏页滚动。连续 8 条已知（台账 + 页面 + 旧 bookmarks.json）即停。结果写 `topic-portal/data/x_feed.json`。
-2. covers：挑首图（大图）或外链卡片图 → Pillow 压成 webp（≤960×1600，q75，只缩不放）→ `wrangler r2 object put` 上传。
+2. covers：挑首图（大图）或外链卡片图 → Pillow 压成 webp（≤960×1600，q75，只缩不放）→ 经 Worker `PUT` 上传（上传口令同 relay）。没有口令时退回 `wrangler r2 object put`，一次只跑一个，避免 npx 缓存冲突。
 3. publish：台账条目写入 `x-bookmarks/index.html` 的 `published-collection`，按 URL 去重。
 4. 打分：页面点星 → 先记 localStorage → 有口令时 `PUT /ratings` 进 D1。打开页面时 `GET /ratings` 以服务端为准，未同步的本地改动补推。
 5. ratings：`sync.py ratings` 拉全部打分到 `~/.cache/x-feed/ratings.json`，作推荐引擎输入。
