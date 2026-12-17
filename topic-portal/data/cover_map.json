@@ -1931,6 +1931,7 @@
   "https://opengraph.githubassets.com/170c29307b344805dfd592aa130c3734e86980b58b77d36261dfe3ef03b71d98/DIYgod/RSSHub": "covers/portal/f7c4a47e71cfbdcd.webp",
   "https://opengraph.githubassets.com/5184a1b871b21868104bb522e3d5a8d30ed6dd7f4f7b2b1002a2bb0a9149c921/williamcodes/who-verifies-the-tools": "covers/portal/821152d26a08354d.webp",
   "https://opengraph.githubassets.com/868be110a839fc23a573d630e9921d9505993bf07b6eb7cf7759293d9edc255e/QwenLM/qwen-code/releases/tag/v0.25.1": "covers/portal/1f934cf9c3ca7bcb.webp",
+  "https://paper.design/blog/making-cmyk-shader/hero.jpg": "covers/portal/a79abec785f6d0b5.webp",
   "https://pbs.twimg.com/amplify_video_thumb/2097654527952580608/img/qlNGC1VCJUX5bT1i.jpg": "covers/portal/3bc6c1f4a28c78ac.webp",
   "https://pbs.twimg.com/amplify_video_thumb/2100382124549513216/img/qodGXSo9Uy3ueoQ-?format=webp&name=medium": "covers/portal/57a8b41e5c7158de.webp",
   "https://pbs.twimg.com/amplify_video_thumb/2103272964967804928/img/DTuQzS4NOGKMbTDA.jpg": "covers/portal/cfad25d8cb6b2792.webp",
@@ -2132,6 +2133,7 @@
   "https://threejs.org/examples/screenshots/webgl_loader_ldraw.jpg": "covers/portal/1ad129300874e18b.webp",
   "https://threejs.org/examples/screenshots/webgpu_loader_gltf_iridescence.jpg": "covers/portal/c2c70662e96de659.webp",
   "https://tinytapeout.com/images/tinytapeout6.png": "covers/portal/b669f8e59d1e34b2.webp",
+  "https://tympanus.net/Tutorials/StickyGridScroll/8.webp": "covers/portal/40d696e0ee251a19.webp",
   "https://tympanus.net/codrops/wp-content/uploads/2025/03/image-6.png?x51331=": "covers/portal/6abb6223369759c4.webp",
   "https://tympanus.net/codrops/wp-content/uploads/2026/03/Half-skeleton-Half-Model-1-scaled.webp?x21095=": "covers/portal/531c17ca310f70f7.webp",
   "https://tympanus.net/codrops/wp-content/uploads/2026/05/MapAnimation.webp": "covers/portal/8bdcda3e5fbfd1f7.webp",
@@ -2139,6 +2141,7 @@
   "https://tympanus.net/codrops/wp-content/uploads/2026/09/%E9%96%8B%E3%81%84%E3%81%9F%E7%B4%99-%E3%82%AF%E3%82%B7%E3%83%A3%E6%84%9F-frame6-edited-scaled.png.webp?x21095=": "covers/portal/86fa990e167806ed.webp",
   "https://tympanus.net/codrops/wp-content/uploads/2026/10/chasing-the-moment-featured.jpg": "covers/portal/dce1603f0a0b1e0f.webp",
   "https://tympanus.net/codrops/wp-content/uploads/2026/10/robert_video_frame_featured.jpg": "covers/portal/551b1ab4d03cd815.webp",
+  "https://tympanus.net/codrops/wp-content/uploads/2026/12/toon-bands.webp?x77991=": "covers/portal/9e0b01718f429172.webp",
   "https://valkyrie.cdn.ifixit.com/media/2026/10/24232146/192-oval-pixels-near-cam-boundary-1200x900.jpg": "covers/portal/9d0fa19958b66c48.webp",
   "https://www-cdn.anthropic.com/images/4zrzovbb/website/25459a064b25f10689f20e258fb4f1f0291ea083-2360x860.png": "covers/portal/25459a064b25f106.webp",
   "https://www-cdn.anthropic.com/images/4zrzovbb/website/89e9b0fbfe0181f6ca565d913686ce8e49b5e9c2-1200x630.jpg": "covers/portal/6aaf2f35841b538d.webp",
@@ -2235,5 +2238,5 @@
    "reason": "HTTPError: HTTP Error 404: Not Found"
   }
  },
- "updatedAt": "2026-12-17T03:41:56Z"
+ "updatedAt": "2026-12-17T05:02:15Z"
 }
