@@ -10,7 +10,7 @@
 - `recommend.js`：推荐算法，纯函数。`window.PortalRecs` 提供 TF-IDF 索引（中文字二元组、英文词、标签）、正负画像余弦打分、多样性重排和推荐理由。评价「多推这类」+3、「Slop · 少推」−3，权重高于五星。
 - `styles.css`：唯一样式表。纸色编辑部 tokens 为 `--desk-*`，后写的块覆盖前面的块。
 - `x-bookmarks/index.html`：X 收藏页，自带内联数据、样式和脚本，以沙箱 iframe 嵌入。CSP 用 sha256，改内联样式或脚本后要重算哈希。
-- `AGENTS.md`：写入规范（Muse、Dots、ButWAI、本机）。含节奏、去重、归档、字段、日期、提交。
+- `AGENTS.md`：写入规范（Muse、Dots、ButWAI、本机）。含节奏、去重、归档、字段、日期、提交，以及第 10 节读用户口味。
 - `PROMPTS.md`：给 Muse / Dots 的日更提示词，可直接粘贴；规则以 `AGENTS.md` 为准。
 - `COVERS.md`：图片规范，规定仓库不存图、R2 中转。
 - `DESIGN.md`：设计系统，包括 tokens、版式和密度。
@@ -29,6 +29,7 @@
 6. 赞 / 收藏 / 不感兴趣：本机 `topicPortal.feedback.v1` 即时生效，同时 `PUT /marks` 到 D1。启动时 `GET /marks` 回填本机，较新的一方保留。每台浏览器第一次连上云端时，把本机已有标记传上去。抽屉里的「我的评价」（多推 / Slop、评语）走同一条路，`app.js` 的 `patchMark()` 写入。只有持口令的设备能写云端，别人点的只留在对方自己的浏览器。
 7. 归档：条目带 `archived: true` 时，启动时从主列表拆出，只在「归档」tab（归档室）显示，不进推荐。Fable 5.2 专题整体收在归档室，`fable52_videos.json` 已冻结，门禁拦写入。
 8. 推荐：首次打开「为你推荐」时，`app.js` 取回 `x-bookmarks/index.html` 解析内联数据，与选题、视觉、Fable 合成约 2600 条文档交给 `recommend.js`。信号是五星、赞 / 收藏 / 不感兴趣和多推 / Slop 评价，已有信号的条目不再推荐。
+9. 口味回流：Muse / Dots 每次运行先用只读口令读 Worker `GET /taste`（打分 + 多推 / Slop + 评语），据此取舍新选题。评语不进公开仓库。
 
 ## 依赖
 - 图片和打分服务：Cloudflare Worker `topic-portal-covers`，代码见 `tools/x-feed/worker/`。
