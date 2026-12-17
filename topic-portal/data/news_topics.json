@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-17T05:00:06Z",
+  "updatedAt": "2026-12-17T08:02:08Z",
   "topics": [
     {
       "url": "https://globalgamejam.org/jam-sites/2027/ggj27-china-cigaxianshangzhandianonline-site",
@@ -22996,15 +22996,112 @@
         "表达技巧"
       ],
       "tagSource": "provided"
+    },
+    {
+      "url": "https://sim.cas.cn/xwzx2016/kyjz/202612/t20261216_8325944.html",
+      "title": "为什么把超导探测器做成 112 个像素，才能一秒数到 117 亿次？",
+      "category": "半导体",
+      "source": "中国科学院上海微系统所",
+      "description": "单条超导纳米线触发后要恢复，不能无限加快。团队让不同像素都覆盖光斑明暗区域，减轻中心先饱和的问题，并降低低温互连热负载。拍法：用同一束点雨打两张网格，左边中心格排队，右边各通道并行，最后同时显示计数与效率。",
+      "caveat": "112 像素中 106 个有效，1550 nm 实验中 11.7 Gcps 对应 46.3% 探测效率；83.5% 是另一工作点的峰值，约 60% 时仍超过 10 Gcps。计数率不是通信速率，不是已部署的链路。",
+      "tags": [
+        "单光子探测",
+        "并行读出",
+        "超导纳米线"
+      ],
+      "publishedAt": "2026-12-16",
+      "collectedAt": "2026-12-17T08:02:08Z",
+      "updatedAt": "2026-12-17T08:02:08Z",
+      "imageUrl": "https://sim.cas.cn/xwzx2016/kyjz/202612/W020261216406642959849_ORIGIN.jpg",
+      "relatedLinks": [
+        "https://doi.org/10.1364/OPTICA.608434"
+      ]
+    },
+    {
+      "url": "https://www.ipengtao.com/ai-coding-overseas-bootcamp-recommendation/",
+      "title": "学到一半停了，怎样让人回来接着做？",
+      "category": "社会生活",
+      "source": "彭涛课程运营复盘",
+      "description": "私域运营：彭涛的 AI 编程训练营要求打卡者交学习笔记或实际进度，而不只签到。拍法：用同一份没做完的 HTML，对照「今天记得学习」和「打开这个文件，从这一行继续改」。试学可加一张续做卡：文件在哪、做到哪、下一步是什么。只在学员同意后提醒一次，统计七天内交回同一文件可运行新版本的人数／已开做但暂停的人数。",
+      "caveat": "作者是课程经营者，自述参与者进度更快，未给出分母和可比对照；不把做法当效果证明，也不必照搬押金。",
+      "tags": [
+        "私域运营",
+        "课程留存",
+        "常青选题"
+      ],
+      "publishedAt": "2025-12-25",
+      "collectedAt": "2026-12-17T08:02:08Z",
+      "updatedAt": "2026-12-17T08:02:08Z",
+      "relatedLinks": [
+        "https://www.ipengtao.com/community-website-launch/"
+      ]
+    },
+    {
+      "url": "https://newsroom.lamresearch.com/2026-12-15-Lam-Research-Teams-Up-with-Arizona-State-University-to-Prepare-Future-Semiconductor-Engineers-for-the-AI-Era",
+      "title": "仿真和这张截面一样，就能预测下一片吗？",
+      "category": "半导体",
+      "source": "Lam Research；ViennaFit 文档；清华大学集成电路学院",
+      "description": "Lam 宣布亚利桑那州立大学拟于 2027 年春季推出使用 SEMulator3D 的课程。另一个公开练习 ViennaFit 用沉积前后沟槽轮廓拟合参数。拍法：先让两组参数都贴合训练截面，再冻结参数，用另一张没参与拟合的截面验预测。若没有独立公开测量，就用标明是合成数据的教学图。",
+      "caveat": "ASU 是课程计划，不代表公众可报名或有免费许可；ViennaFit 是另一套工具，快速入门未做独立截面验证；清华实验课是国内对照，不是新公告。",
+      "tags": [
+        "工艺仿真",
+        "半导体教学",
+        "模型校准",
+        "常青选题"
+      ],
+      "publishedAt": "2026-12-15",
+      "collectedAt": "2026-12-17T08:02:08Z",
+      "updatedAt": "2026-12-17T08:02:08Z",
+      "relatedLinks": [
+        "https://viennatools.github.io/ViennaFit/getting-started/quick-start/",
+        "https://www.sic.tsinghua.edu.cn/info/1110/1100.htm"
+      ]
+    },
+    {
+      "url": "https://openai.com/index/meet-skydive/",
+      "title": "AI 看见按钮后点得更快，为什么不等于整件事快 17 倍？",
+      "category": "AI",
+      "source": "OpenAI",
+      "description": "Skydive 在 macOS 上接收实时音画来操作桌面。OpenAI 分开测了看到新信息到点下去的时间，以及跑完整任务的时间。拍法：同一画面画三枚计时点「看到变化、首次动作、结果验收」，快速点击和完成任务用两条不同进度线。",
+      "caveat": "厂商以同一模型的既有 computer use 为对照：默认档动作响应快 17 倍；OSWorld 2.1 整体约 11 分钟降到 2 分钟，准确度相近。不是所有任务都快 17 倍；macOS 逐步开放，地区和方案有限制。",
+      "tags": [
+        "电脑操作",
+        "Agent",
+        "延迟验收"
+      ],
+      "publishedAt": "2026-12-14",
+      "collectedAt": "2026-12-17T08:02:08Z",
+      "updatedAt": "2026-12-17T08:02:08Z",
+      "relatedLinks": [
+        "https://help.openai.com/en/articles/20001745-using-skydive-on-your-mac"
+      ]
+    },
+    {
+      "url": "https://wb.beijing.gov.cn/home/index/wsjx/202611/t20261125_4957931.html",
+      "title": "北京城市题材短片能用 AI 做吗？投稿前要看哪条授权？",
+      "category": "社会生活",
+      "source": "北京市人民政府外事办公室",
+      "description": "第六届「北京·国际范儿」征集至 2027-01-15，允许个人或集体参加，鼓励 AIGC，需说明用途；原创短片最长 5 分钟、至少 1280×720。拍法：只挑一个真实城市细节，如公共标识或交通换乘，用实拍交代它解决什么，再用标注过的 AI 示意补过程。",
+      "caveat": "对象是北京市民、在京工作生活的外籍友人和在京机构等，不默认外地创作者符合条件；作品全球授权至少十年并允许转授权，涉及出镜还须相应同意。",
+      "tags": [
+        "创作征集",
+        "文旅",
+        "AIGC",
+        "截止 2027-01-15"
+      ],
+      "publishedAt": "2026-11-25",
+      "collectedAt": "2026-12-17T08:02:08Z",
+      "updatedAt": "2026-12-17T08:02:08Z",
+      "eventAt": "2027-01-15"
     }
   ],
   "lastRuns": {
     "dots": {
-      "at": "2026-12-17T05:00:06Z",
+      "at": "2026-12-17T08:02:08Z",
       "topics": 5,
       "visuals": 3,
       "archived": 0,
-      "note": "手动补跑：同时核对中英文一手来源；补 IGZO 官方出处；周四巡检未归档缺少明确过期证据的条目。"
+      "note": "16:00 定时；新增中文私域运营常青案例，查中英文一手来源；今日周四巡检已由上午补跑执行，本轮未重复归档。"
     }
   }
 }
