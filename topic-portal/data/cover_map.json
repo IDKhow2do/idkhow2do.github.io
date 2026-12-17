@@ -1928,6 +1928,7 @@
   "https://newsroom.amd.com/images/2026/10/7087f39d-c32f-4a2a-a29d-d35e137e0b90.jpg": "covers/portal/1d9d64f2540ff7a0.webp",
   "https://newsroom.ibm.com/image/IBM-Modular-Cryogenics-1920x1080.jpg": "covers/portal/95b251b510abf6cd.webp",
   "https://newsroom.ibm.com/image/Lightwell_security_social.jpg": "covers/portal/ad42cabf22c642b0.webp",
+  "https://opengraph.githubassets.com/170c29307b344805dfd592aa130c3734e86980b58b77d36261dfe3ef03b71d98/DIYgod/RSSHub": "covers/portal/f7c4a47e71cfbdcd.webp",
   "https://opengraph.githubassets.com/5184a1b871b21868104bb522e3d5a8d30ed6dd7f4f7b2b1002a2bb0a9149c921/williamcodes/who-verifies-the-tools": "covers/portal/821152d26a08354d.webp",
   "https://opengraph.githubassets.com/868be110a839fc23a573d630e9921d9505993bf07b6eb7cf7759293d9edc255e/QwenLM/qwen-code/releases/tag/v0.25.1": "covers/portal/1f934cf9c3ca7bcb.webp",
   "https://pbs.twimg.com/amplify_video_thumb/2097654527952580608/img/qlNGC1VCJUX5bT1i.jpg": "covers/portal/3bc6c1f4a28c78ac.webp",
@@ -2173,71 +2174,66 @@
   "https://www.xinhuanet.com/fortune/20261014/219e4dd801614aac867359235f4ff8e4/20261014219e4dd801614aac867359235f4ff8e4_XxjdzbC000053_20261014_CBMFN0A002.png": "covers/portal/46cd2f8c218c3ee7.webp"
  },
  "failed": {
-  "https://opengraph.githubassets.com/170c29307b344805dfd592aa130c3734e86980b58b77d36261dfe3ef03b71d98/DIYgod/RSSHub": {
-   "at": "2026-12-16T02:21:06Z",
-   "tries": 1,
-   "reason": "HTTPError: HTTP Error 429: Too Many Requests"
-  },
   "https://pbs.twimg.com/card_img/2107253468071337984/lhPti8bj?format=webp&name=medium": {
-   "at": "2026-12-16T02:21:17Z",
-   "tries": 1,
+   "at": "2026-12-17T03:41:56Z",
+   "tries": 2,
    "reason": "HTTPError: HTTP Error 404: Not Found"
   },
   "https://pbs.twimg.com/media/HUQXL8taIAAK_Dg.jpg": {
-   "at": "2026-12-16T02:21:18Z",
-   "tries": 1,
+   "at": "2026-12-17T03:41:56Z",
+   "tries": 2,
    "reason": "HTTPError: HTTP Error 403: Forbidden"
   },
   "https://pbs.twimg.com/news_img/2109541764491309057/BIvhMilo?format=jpg&name=orig": {
-   "at": "2026-12-16T02:21:21Z",
-   "tries": 1,
+   "at": "2026-12-17T03:41:56Z",
+   "tries": 2,
    "reason": "HTTPError: HTTP Error 404: Not Found"
   },
   "https://pbs.twimg.com/news_img/2109938087719845888/QYkyUkke?format=jpg&name=orig": {
-   "at": "2026-12-16T02:21:21Z",
-   "tries": 1,
+   "at": "2026-12-17T03:41:56Z",
+   "tries": 2,
    "reason": "HTTPError: HTTP Error 404: Not Found"
   },
   "https://pbs.twimg.com/news_img/2110780324888141824/KKD91LKx?format=jpg&name=orig": {
-   "at": "2026-12-16T02:21:21Z",
-   "tries": 1,
+   "at": "2026-12-17T03:41:56Z",
+   "tries": 2,
    "reason": "HTTPError: HTTP Error 404: Not Found"
   },
   "https://pbs.twimg.com/profile_images/1981695743892054016/HzKH39oc_400x400.jpg": {
-   "at": "2026-12-16T02:21:21Z",
-   "tries": 1,
+   "at": "2026-12-17T03:41:56Z",
+   "tries": 2,
    "reason": "HTTPError: HTTP Error 404: Not Found"
   },
   "https://pbs.twimg.com/profile_images/1997889886058348544/I3DNAJ91_400x400.jpg": {
-   "at": "2026-12-16T02:21:22Z",
-   "tries": 1,
+   "at": "2026-12-17T03:41:56Z",
+   "tries": 2,
    "reason": "HTTPError: HTTP Error 404: Not Found"
   },
   "https://pbs.twimg.com/profile_images/2054938330887077888/j5I08Ztr_400x400.jpg": {
-   "at": "2026-12-16T02:21:22Z",
-   "tries": 1,
+   "at": "2026-12-17T03:41:56Z",
+   "tries": 2,
    "reason": "HTTPError: HTTP Error 404: Not Found"
   },
   "https://pbs.twimg.com/profile_images/2108686504092663808/TGPGndFy_400x400.jpg": {
-   "at": "2026-12-16T02:21:22Z",
-   "tries": 1,
+   "at": "2026-12-17T03:41:56Z",
+   "tries": 2,
    "reason": "HTTPError: HTTP Error 404: Not Found"
   },
   "https://pr.tsmc.com/system/files/news/e451a66f624a32c8bdbc19d216edbadee8b06e6d/Sep%202026%20%28E%29.jpg": {
-   "at": "2026-12-16T02:21:22Z",
-   "tries": 1,
+   "at": "2026-12-17T03:41:56Z",
+   "tries": 2,
    "reason": "HTTPError: HTTP Error 403: Forbidden"
   },
   "https://www.infineon.com/etc.clientlibs/ifx/components/common/mainnavigation/clientlibs/resources/logo.svg": {
-   "at": "2026-12-16T02:21:45Z",
-   "tries": 1,
-   "reason": "UnidentifiedImageError: cannot identify image file <_io.BytesIO object at 0x1060b26d0>"
+   "at": "2026-12-17T03:41:56Z",
+   "tries": 2,
+   "reason": "UnidentifiedImageError: cannot identify image file <_io.BytesIO object at 0x7e59e762bba0>"
   },
   "https://www.renesas.com/sites/default/files/styles/open_graph/public/low-voltage-gan-pressphoto-en.jpg%3Fitok%3DpNoh_LEc": {
-   "at": "2026-12-16T02:21:52Z",
-   "tries": 1,
+   "at": "2026-12-17T03:41:56Z",
+   "tries": 2,
    "reason": "HTTPError: HTTP Error 404: Not Found"
   }
  },
- "updatedAt": "2026-12-16T08:17:05Z"
+ "updatedAt": "2026-12-17T03:41:56Z"
 }
