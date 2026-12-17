@@ -9,7 +9,7 @@
 - `ratings.js`：云端个人数据。五星打分，加赞 / 收藏 / 不感兴趣 / 私人评价的云端副本（`pushMark`、`pullMarks`）。`window.PortalRatings` 管本机存储、云端同步（Worker `/ratings`）和星星控件；键用 `canonical()`，与收藏页一致。打开 `#ratingKey=<口令>` 一次即存入本机并抹掉地址。
 - `recommend.js`：推荐算法，纯函数。`window.PortalRecs` 提供 TF-IDF 索引（中文字二元组、英文词、标签）、正负画像余弦打分、多样性重排和推荐理由。评价「多推这类」+3、「Slop · 少推」−3，权重高于五星。
 - `styles.css`：唯一样式表。纸色编辑部 tokens 为 `--desk-*`，后写的块覆盖前面的块。
-- `x-bookmarks/index.html`：X 收藏页，自带内联数据、样式和脚本，以沙箱 iframe 嵌入。CSP 用 sha256，改内联样式或脚本后要重算哈希。
+- `x-bookmarks/index.html`：X 收藏页，自带内联数据、样式和脚本，以沙箱 iframe 嵌入。整张卡点开详情，Cmd / Ctrl 点直接开原帖；详情标题下方是「打开 X 原帖」按钮。CSP 用 sha256，改内联样式或脚本后要重算哈希。
 - `AGENTS.md`：写入规范（Muse、Dots、ButWAI、本机）。含节奏、去重、归档、字段、日期、提交，以及第 10 节读用户口味。
 - `PROMPTS.md`：给 Muse / Dots 的日更提示词，可直接粘贴；规则以 `AGENTS.md` 为准。
 - `COVERS.md`：图片规范，规定仓库不存图、R2 中转。

@@ -64,7 +64,7 @@
 
   /* —— Feedback persistence (localStorage, schema v1; forward-compatible with /api/feedback) —— */
   const FB_STORE = "topicPortal.feedback.v1";
-  const X_PAGE = "x-bookmarks/index.html?v=x-texture2-20261216";  // 改收藏页后同步改版本号
+  const X_PAGE = "x-bookmarks/index.html?v=x-cardclick-20261217";  // 改收藏页后同步改版本号
   function loadStoredFeedback() {
     try {
       const raw = JSON.parse(localStorage.getItem(FB_STORE) || "{}");
