@@ -51,6 +51,10 @@ python3 tools/x-feed/sync.py all || fail "sync.py 失败（ego lite 没开或 X 
 after="$(count)"
 added=$(( after - before ))
 
+# 页面没变时，台账里只有「上次同步时间」在变：丢弃它，不为它单独提交
+if git diff --quiet -- "$PAGE"; then
+  git checkout --quiet -- "$LEDGER"
+fi
 if [[ -z "$(git status --porcelain)" ]]; then
   echo "✓ 没有新收藏，什么都没改"
   notify "没有新收藏"
@@ -70,9 +74,10 @@ fi
 git add "$PAGE" "$LEDGER"
 leftover="$(git status --porcelain | grep -v '^M ' || true)"
 [[ -z "$leftover" ]] || fail "出现预期外的改动，已停下：$leftover"
-git commit --quiet -m "X 收藏同步：新增 $added 条（$(date '+%F')）"
+if (( added > 0 )); then what="新增 $added 条"; else what="补全已有收藏（封面等）"; fi
+git commit --quiet -m "X 收藏同步：$what（$(date '+%F')）"
 git pull --rebase --quiet origin master || fail "推送前 rebase 冲突，看日志：$LOG"
 git push --quiet origin master || fail "git push 失败，看日志：$LOG"
 
-echo "✓ 已推送：新增 $added 条，约 1 分钟后线上可见"
-notify "新增 $added 条，已推送上线"
+echo "✓ 已推送：$what，约 1 分钟后线上可见"
+notify "$what，已推送上线"
