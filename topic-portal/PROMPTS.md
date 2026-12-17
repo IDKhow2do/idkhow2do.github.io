@@ -1,6 +1,7 @@
 # 给 Muse / Dots 的日更提示词
 
 两段提示词结构相同，只有身份、运行时间和信息源不同。整段复制进对应平台的定时任务。
+另在平台上配一个环境变量 `PORTAL_TASTE_KEY`（只读口味口令，本机在 `~/.config/x-feed/agent-token`）。平台不支持环境变量时，把口令写在定时任务说明里，不要写进仓库。
 规则以 `AGENTS.md` 为准。改规则时先改 `AGENTS.md`，再同步这里。
 
 ---
@@ -24,6 +25,7 @@ XFeed（https://xfeed.ai/ ，中文整理的 X 上 AI 创作者动态）：每�
 
 【每次运行】
 1. git pull，读 topic-portal/data/news_topics.json、pending.json、visual_items.json，看最近 14 天已经收了什么。
+   再按 AGENTS.md 第 10 节读用户口味（GET /taste，口令在环境变量 PORTAL_TASTE_KEY）。用户标了「少推」/ Slop 的同类不收，标了「多推」的方向优先找。
 2. 找新内容：选题 ≥ 5 条写进 news_topics.json 的 topics[]，视觉 ≥ 3 条写进 visual_items.json 的 items[]。拿不准真假的放 pending.json，并在 caveat 写明。宁缺毋滥。
 3. 去重：同一链接、同一事件只收一次（Dots 可能已经收了）。已有的就补充原条目，不新建。
 4. 写法：
@@ -35,7 +37,7 @@ XFeed（https://xfeed.ai/ ，中文整理的 X 上 AI 创作者动态）：每�
 7. 运行 python3 tools/x-feed/check_portal.py，必须 0 个错误；「标题很像」的警告逐条确认。
 8. 建分支 muse/<日期>，提交说明写「Muse 日更：选题 N 条、视觉 M 条、归档 K 条」，向 master 提 PR，检查通过后合并。冲突时以 master 为准重新加上你的条目，不删 Dots 的条目。
 
-【不要做】不改 index.html、app.js、styles.css、ratings.js、recommend.js、x-bookmarks/；不写 fable52_videos.json（已归档）；不往仓库放图片（inbox/ 除外）；不编造来源、数据和发布日期。
+【不要做】不改 index.html、app.js、styles.css、ratings.js、recommend.js、x-bookmarks/；不写 fable52_videos.json（已归档）；不往仓库放图片（inbox/ 除外）；不编造来源、数据和发布日期；不把用户评语原文和口令写进仓库、PR 或提交说明。
 ```
 
 ---
@@ -58,6 +60,7 @@ X、Hacker News、The Verge、Ars Technica、IEEE Spectrum、SemiAnalysis、Tech
 
 【每次运行】
 1. git pull，读 topic-portal/data/news_topics.json、pending.json、visual_items.json，看最近 14 天已经收了什么，特别是 Muse 今天刚收的。
+   再按 AGENTS.md 第 10 节读用户口味（GET /taste，口令在环境变量 PORTAL_TASTE_KEY）。用户标了「少推」/ Slop 的同类不收，标了「多推」的方向优先找。
 2. 找新内容：选题 ≥ 5 条写进 news_topics.json 的 topics[]，视觉 ≥ 3 条写进 visual_items.json 的 items[]。拿不准真假的放 pending.json，并在 caveat 写明。宁缺毋滥。
 3. 去重：同一链接、同一事件只收一次。Muse 已经用中文报道收了的同一件事，补充原条目（加 relatedLinks、补细节），不新建。
 4. 写法：
@@ -69,5 +72,5 @@ X、Hacker News、The Verge、Ars Technica、IEEE Spectrum、SemiAnalysis、Tech
 7. 运行 python3 tools/x-feed/check_portal.py，必须 0 个错误；「标题很像」的警告逐条确认。
 8. 建分支 dots/<日期>，提交说明写「Dots 日更：选题 N 条、视觉 M 条、归档 K 条」，向 master 提 PR，检查通过后合并。冲突时以 master 为准重新加上你的条目，不删 Muse 的条目。
 
-【不要做】不改 index.html、app.js、styles.css、ratings.js、recommend.js、x-bookmarks/；不写 fable52_videos.json（已归档）；不往仓库放图片（inbox/ 除外）；不编造来源、数据和发布日期。
+【不要做】不改 index.html、app.js、styles.css、ratings.js、recommend.js、x-bookmarks/；不写 fable52_videos.json（已归档）；不往仓库放图片（inbox/ 除外）；不编造来源、数据和发布日期；不把用户评语原文和口令写进仓库、PR 或提交说明。
 ```

@@ -1524,3 +1524,25 @@ body.is-editorial.editorial-dark, body.is-editorial.editorial-dark .editorial-bo
 /* 归档室：收纳类别切换时隐藏 Fable 的分类和导语 */
 .panel-shell .editorial-dates[hidden], #fable52Intro[hidden] { display:none; }
 .archive-views { margin-bottom:6px; }
+
+/* 「选题 / X 收藏」切换已移到顶栏，左栏里的旧切换隐藏（按钮保留，供顶栏触发） */
+.editorial-subtabs { display:none; }
+
+/* 抽屉：我的评价（多推 / Slop + 评语） */
+.drawer-verdict { display:grid; gap:8px; margin:4px 0 10px; }
+.drawer-verdict[hidden] { display:none; }
+.drawer-verdict-row { display:flex; align-items:center; gap:8px; flex-wrap:wrap; }
+.verdict-btn {
+  padding:4px 11px; border-radius:999px; font-size:.78rem; cursor:pointer;
+  border:1px solid var(--desk-line, #e0dcd2); background:transparent; color:var(--desk-copy, #5d5a53);
+  transition:background 160ms, color 160ms, border-color 160ms;
+}
+.verdict-btn:hover { background:var(--desk-tint); color:var(--desk-ink); }
+.verdict-btn[aria-pressed=true] { background:var(--desk-accent, #a2462c); border-color:transparent; color:#fff; }
+.verdict-btn.is-less[aria-pressed=true] { background:var(--desk-ink, #1b1a17); color:var(--desk-paper, #fbfaf6); }
+#drawerNote {
+  width:100%; resize:vertical; min-height:52px; padding:8px 11px; border-radius:10px; font:inherit; font-size:.84rem; line-height:1.5;
+  border:1px solid var(--desk-line, #e0dcd2); background:var(--desk-paper, #fbfaf6); color:var(--desk-ink, #1b1a17);
+}
+#drawerNote:focus { outline:1.5px solid var(--desk-accent, #a2462c); outline-offset:0; }
+.drawer-note-saved { margin:0; min-height:1em; font-size:.72rem; color:var(--desk-quiet, #8b877e); }
