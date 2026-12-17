@@ -24,6 +24,8 @@ INBOX_MAX_BYTES = 400 * 1024
 INBOX_MAX_EDGE = 1600
 DAY = re.compile(r"^\d{4}-\d{2}-\d{2}$")
 # 跟踪参数不影响内容，去重时去掉
+# 聚合站只当线索，条目链接必须写原始出处（AGENTS.md 第 3 节）
+AGGREGATORS = ("xfeed.ai", "xbangdan.com")
 TRACKING = re.compile(r"^(utm_\w+|ref|ref_src|s|t|spm|from|share_\w+|si|fbclid|gclid)$", re.I)
 
 errors: list[str] = []
@@ -184,6 +186,8 @@ def check_duplicates() -> None:
                 fresh.append((k, label, it))
     xb = bookmark_keys()
     for k, label, it in fresh:
+        if k.split("/", 1)[0] in AGGREGATORS:
+            errors.append(f"{label} 链接指向聚合站 {k.split('/', 1)[0]}：改写成 X 原帖或原始出处")
         others = [o for o in index[k] if o != label]
         if others and not str(it.get("sourceReuse", "")).strip():
             errors.append(f"{label} 重复：同一链接已在 {others[0]}。补充原条目；确是同一来源的另一个角度，写 sourceReuse 说明")
