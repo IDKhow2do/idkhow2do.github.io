@@ -1524,3 +1524,6 @@ body.is-editorial.editorial-dark, body.is-editorial.editorial-dark .editorial-bo
 /* 归档室：收纳类别切换时隐藏 Fable 的分类和导语 */
 .panel-shell .editorial-dates[hidden], #fable52Intro[hidden] { display:none; }
 .archive-views { margin-bottom:6px; }
+
+/* 「选题 / X 收藏」切换已移到顶栏，左栏里的旧切换隐藏（按钮保留，供顶栏触发） */
+.editorial-subtabs { display:none; }

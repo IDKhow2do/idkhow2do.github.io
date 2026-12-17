@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>选题 · 视觉 · 3D建模 · AI 生图/视频 · Fable 5.2</title>
-  <link rel="stylesheet" href="styles.css?v=portal-archive-20261216" />
+  <link rel="stylesheet" href="styles.css?v=portal-xtab-20261216" />
 </head>
 <body class="is-editorial">
   <div class="app">
@@ -19,12 +19,16 @@
 
     <nav class="tabs" role="tablist" aria-label="主分类">
       <span class="tab-indicator" id="tabIndicator" aria-hidden="true"></span>
-      <button class="tab is-active" role="tab" aria-selected="true" data-tab="topics" id="tab-topics" aria-controls="panel-topics">
+      <button class="tab is-active" role="tab" aria-selected="true" data-tab="topics" data-zone="editorialPublic" id="tab-topics" aria-controls="panel-topics">
         选题
         <span class="tab-count" id="topicsCount"></span>
       </button>
       <button class="tab" role="tab" aria-selected="false" data-tab="recs" id="tab-recs" aria-controls="panel-recs">
         为你推荐
+      </button>
+      <button class="tab" role="tab" aria-selected="false" data-tab="topics" data-zone="editorialPrivate" id="tab-xbookmarks" aria-controls="panel-topics">
+        X 收藏
+        <span class="tab-count" id="xbookmarksCount"></span>
       </button>
       <button class="tab" role="tab" aria-selected="false" data-tab="visuals" id="tab-visuals" aria-controls="panel-visuals">
         视觉素材
@@ -268,8 +272,8 @@
     </div>
   </aside>
 
-  <script src="ratings.js?v=portal-archive-20261216"></script>
-  <script src="recommend.js?v=portal-archive-20261216"></script>
-  <script src="app.js?v=portal-archive-20261216"></script>
+  <script src="ratings.js?v=portal-xtab-20261216"></script>
+  <script src="recommend.js?v=portal-xtab-20261216"></script>
+  <script src="app.js?v=portal-xtab-20261216"></script>
 </body>
 </html>

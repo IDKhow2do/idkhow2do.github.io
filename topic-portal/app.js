@@ -64,6 +64,7 @@
 
   /* —— Feedback persistence (localStorage, schema v1; forward-compatible with /api/feedback) —— */
   const FB_STORE = "topicPortal.feedback.v1";
+  const X_PAGE = "x-bookmarks/index.html?v=x-texture2-20261216";  // 改收藏页后同步改版本号
   function loadStoredFeedback() {
     try {
       const raw = JSON.parse(localStorage.getItem(FB_STORE) || "{}");
@@ -533,6 +534,8 @@
   function changeTab(button, tabs, panels) {
     const tab = button.dataset.tab;
     state.tab = tab;
+    // 「选题」「X 收藏」共用选题面板：顶栏切换时同步面板里的工作区
+    if (button.dataset.zone) document.querySelector(`[data-topic-zone="${button.dataset.zone}"]`)?.click();
     tabs.forEach((b) => {
       const on = b === button;
       b.classList.toggle("is-active", on);
@@ -812,12 +815,15 @@
     const frame=$("#bookmarkWorkbench");
     const dates=$("#editorialDates"), views=$("#editorialViews");
     const rail=$("#editorialRail"), tabs=$(".editorial-subtabs"), shell=$(".editorial-shell");
+    const masthead=$("#editorialRail .editorial-masthead"), wordmark=$("#editorialRail .editorial-wordmark");
+    const MASTHEADS={editorialPublic:["选题日刊","把值得追的新闻、原理和灵感<br>留在一张桌上。"],editorialPrivate:["X 收藏","收藏过的帖子，<br>整理成能读的卡片。"]};
     function updateBookmarkFrame() {
       if (!shell.classList.contains("is-private") || !frame.contentWindow) return;
       const box=frame.getBoundingClientRect(), railBox=rail.getBoundingClientRect();
       frame.contentWindow.postMessage({
         type:"topic-bookmarks-layout",
-        rail:Math.round(railBox.width), offset:Math.round(tabs.getBoundingClientRect().bottom-box.top+18),
+        // 工作区切换已移到顶栏，左栏里的切换隐藏：收藏页内容从刊头下方开始
+        rail:Math.round(railBox.width), offset:Math.round((tabs.getClientRects().length?tabs:masthead).getBoundingClientRect().bottom-box.top+18),
         compact:matchMedia("(max-width:740px)").matches,
         theme:document.body.classList.contains("editorial-dark")?"dark":"light",
         ratingKey:readRatingKey()
@@ -885,10 +891,15 @@
         document.getElementById(button.dataset.topicZone).hidden=!active;
       }
       dates.inert=privateOn;views.inert=privateOn;
+      // 刊头跟着工作区换名
+      const [name,note]=MASTHEADS[id];
+      wordmark.firstChild.textContent=name;
+      wordmark.setAttribute("aria-label",`${name}首页`);
+      masthead.querySelector("p").innerHTML=note;
       $(".editorial-shell").classList.toggle("is-private",privateOn);
       if (privateOn && !frame.hasAttribute("src")) {
         showFrameSkeleton();
-        frame.src="x-bookmarks/index.html?v=x-texture2-20261216";
+        frame.src=X_PAGE;
       }
       if (canMove && !reduceMotion.matches) {
         document.getElementById(id).animate(
@@ -2359,18 +2370,25 @@
     host.append(makeEl("span", "drawer-rate-label", "我的评分"), stars);
   }
 
-  // 收藏页数据内联在 x-bookmarks/index.html 里：取回文本，只解析那一段 JSON
-  async function loadXItems() {
-    try {
-      const res = await fetch("x-bookmarks/index.html", {cache:"no-cache"});
+  // 收藏页数据内联在 x-bookmarks/index.html 里：取回文本，只解析那一段 JSON。
+  // 与 iframe 用同一个地址，取一次后 iframe 走缓存；顶栏计数和推荐共用这一次
+  let xItemsLoad = null;
+  function loadXItems() {
+    xItemsLoad ||= fetch(X_PAGE, {cache:"no-cache"}).then(async (res) => {
       if (!res.ok) return [];
-      const html = await res.text();
-      const m = html.match(/<script type="application\/json" id="published-collection">([\s\S]*?)<\/script>/);
+      const m = (await res.text()).match(/<script type="application\/json" id="published-collection">([\s\S]*?)<\/script>/);
       return m ? (JSON.parse(m[1]).items || []) : [];
-    } catch (err) {
+    }).catch((err) => {
       console.warn("X 收藏数据读取失败", err);
+      xItemsLoad = null;
       return [];
-    }
+    });
+    return xItemsLoad;
+  }
+  // 顶栏「X 收藏」的条数：页面空闲时再取，不抢首屏
+  function fillXCount() {
+    const run = () => loadXItems().then((items) => { if (items.length) $("#xbookmarksCount").textContent = String(items.length); });
+    "requestIdleCallback" in window ? requestIdleCallback(run, {timeout:4000}) : setTimeout(run, 1500);
   }
   // X 收藏条目借用选题卡片和抽屉：字段对齐到选题的形状
   function xAsTopic(x) {
@@ -2690,7 +2708,9 @@
       renderFable52();
       setupArchive();
       setupRecs();
-      if (location.hash === "#saved") { recs.view = "saved"; $("#tab-recs")?.click(); }
+      fillXCount();
+      if (["#x", "#bookmarks", "#x-bookmarks"].includes(location.hash)) $("#tab-xbookmarks")?.click();
+      else if (location.hash === "#saved") { recs.view = "saved"; $("#tab-recs")?.click(); }
       else if (location.hash === "#recs" || location.hash === "#for-you") $("#tab-recs")?.click();
       else if (location.hash === "#visuals") $("#tab-visuals")?.click();
       else if (location.hash === "#3d" || location.hash === "#models") $("#tab-models")?.click();
