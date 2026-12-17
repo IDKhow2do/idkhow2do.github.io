@@ -1,7 +1,103 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-16T08:38:26.097Z",
+  "updatedAt": "2026-12-17T05:00:06Z",
   "topics": [
+    {
+      "url": "https://globalgamejam.org/jam-sites/2027/ggj27-china-cigaxianshangzhandianonline-site",
+      "title": "创作机会｜48 小时只做一个动作，能做出能试玩的小游戏吗？",
+      "category": "社会生活",
+      "source": "Global Game Jam 中国 CiGA 线上总站（中文原公告）",
+      "publishedAt": null,
+      "eventAt": null,
+      "collectedAt": "2026-12-17T05:00:06Z",
+      "updatedAt": "2026-12-17T05:00:06Z",
+      "description": "中国 CiGA 的线上总站有官方加入入口，标注 Hybrid、限 18 岁以上、无报名费，开放 48 小时。可以把它当成独立小游戏原型的练手场。\n拍法：主题揭晓后从一个动作、一个结果开始，例如拖动一块纸片让桥合拢；记录从最早失败到别人独立试玩成功。",
+      "caveat": "官方总站未标注公告发布日期、具体开赛和交稿时间，登录加入之后的本地流程待核。全球活动周不能写成本站截止；免费报名不等于授权或制作零成本。",
+      "tags": [
+        "创作机会",
+        "小游戏",
+        "CiGA",
+        "Global Game Jam"
+      ],
+      "tagSource": "provided",
+      "relatedLinks": [
+        "https://globalgamejam.org/policies"
+      ]
+    },
+    {
+      "url": "https://www.cas.cn/syky/202612/t20261207_5125768.shtml",
+      "title": "给二维晶体管加空穴，不把掺杂原子塞进去行不行？",
+      "category": "半导体",
+      "source": "中国科学院金属研究所",
+      "publishedAt": "2026-12-11",
+      "eventAt": null,
+      "collectedAt": "2026-12-17T05:00:06Z",
+      "updatedAt": "2026-12-17T05:00:06Z",
+      "description": "金属所团队把两种二维材料叠成异质结，通过层间轨道杂化在 WSe₂ 中诱导带隙态，为提高空穴浓度提供一条不同于传统静电掺杂的路线。\n拍法：同屏对比外加栅场和两张原子薄层贴合，画明位置不变但电子态改变，最后用空穴计数示意。",
+      "caveat": "中科院公告引用发表于 Nature Electronics 的器件研究，非整套 CMOS 工艺验证，也不等同于已用于商业芯片。",
+      "tags": [
+        "二维半导体",
+        "p 型晶体管",
+        "异质结"
+      ],
+      "tagSource": "provided"
+    },
+    {
+      "url": "https://www.imec-int.com/en/press/imec-demonstrates-advanced-high-voltage-devices-3d-nand-flash-periphery-meet-rising-data",
+      "title": "闪存越叠越高，为什么旁边的高压开关也得变小？",
+      "category": "半导体",
+      "source": "imec 官方 IEDM 研究发布",
+      "publishedAt": "2026-12-16",
+      "eventAt": null,
+      "collectedAt": "2026-12-17T05:00:06Z",
+      "updatedAt": "2026-12-17T05:00:06Z",
+      "description": "位于 3D NAND 阵列外围的高压器件也要争面积。imec 的一种高压 FinFET 把沟道做成鳍形，在保持高压能力的同时，提高了与其平面参考器件相比的单位占地驱动电流。\n拍法：先用俯视图定位阵列和外围，再固定平面占地做两张截面，演示鳍形和原平面器件哪里不同；用两条标尺分别讲耐压和驱动电流。",
+      "caveat": "imec 报告关态击穿超过 30 V、相对其平面参考单位占地驱动电流约 2 倍。是独立于同稿 IGZO 研究的论文 33-8，不代表 NAND 工作电压、商用 SSD 加速或量产。",
+      "tags": [
+        "3D NAND",
+        "FinFET",
+        "高压器件",
+        "IEDM"
+      ],
+      "tagSource": "provided",
+      "sourceReuse": "同一官方发布覆盖两个不同器件；本条解读 33-8 高压 FinFET，而现有条目解读竖直 IGZO GAA。"
+    },
+    {
+      "url": "https://huggingface.co/blog/tokenizers-v1-release",
+      "title": "大模型还没开始推理，CPU 为什么就已经忙上了？",
+      "category": "AI",
+      "source": "Hugging Face Tokenizers 团队",
+      "publishedAt": "2026-12-16",
+      "eventAt": null,
+      "collectedAt": "2026-12-17T05:00:06Z",
+      "updatedAt": "2026-12-17T05:00:06Z",
+      "description": "模型要先把文字变成 token ID。Tokenizers v1 优化了预切分、词表查找和 BPE 合并；其中有些预切分用 SIMD 并行处理多个字符。\n拍法：把同一句输入拆成「预切分→查表→合并」三站；选择同一分词配置，对比各站耗时和输出 ID，别比较两套词表。",
+      "caveat": "官方最高约 50 倍属于其特定分词基准与对照版本，并非整个模型推理或所有输入都加速 50 倍。",
+      "tags": [
+        "Tokenizers",
+        "分词",
+        "模型推理"
+      ],
+      "tagSource": "provided"
+    },
+    {
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+      "title": "AI 一边说话，为什么还能听见你改口？",
+      "category": "AI",
+      "source": "Google 官方发布",
+      "publishedAt": "2026-12-16",
+      "eventAt": null,
+      "collectedAt": "2026-12-17T05:00:06Z",
+      "updatedAt": "2026-12-17T05:00:06Z",
+      "description": "Gemini Live Duplex 1 把听和说同时保留在对话里：模型说话期间也接收用户声音，可以对有意义的插话调整回答，而不是见到任何声音就停止。\n拍法：把人声和 AI 声音画成两条音轨。让 AI 刚要解释 A 时插入一句「等等，改成 B」，再用无关背景声做一次对照。",
+      "caveat": "官方的 Duplex 预览主要针对英语优化；不等于 Gemini 手机应用同日上线同一个 Duplex 型号，也不把单次演示当作所有环境的延迟或准确率。",
+      "tags": [
+        "语音交互",
+        "全双工",
+        "Gemini"
+      ],
+      "tagSource": "provided"
+    },
     {
       "url": "https://www.iop.cas.cn/xwzx/kydt/202401/t20240111_6951990.html",
       "title": "明明用的是六方碳化硅做种，怎么长出了立方碳化硅？",
@@ -1136,7 +1232,7 @@
       "publishedAt": "2026-12-09",
       "eventAt": "2026-12-15",
       "collectedAt": "2026-12-10T00:48:08.000Z",
-      "updatedAt": "2026-12-10T00:48:08.000Z",
+      "updatedAt": "2026-12-17T05:00:06Z",
       "description": "事实（IEDM 论文图 + BALD 解读）：①问题：3D NAND 往 1000 层走，存储单元可以竖着堆，但负责「编程/读取」的外围高压晶体管还是平铺在硅上，占面积、拖慢访问。②方案：用 IGZO（铟镓锌氧化物，已大量用在显示屏背板的薄膜晶体管里）做沟道，做成竖直的全环绕栅（GAA）高压晶体管，只替换部分外围高压管，不是替换存储单元本身。③数字：3 层字线、80 nm 栅距时，多晶硅沟道击穿约 7 V，换成 IGZO 后 >27 V（约 4 倍）；缩到 45 nm 栅距、5 层字线、5 nm 厚 IGZO 沟道时，导通电流约 100 μA/μm、击穿约 18 V；沟道孔半径做到 35 nm（直径约 70 nm），并演示了阵列工作。④对比：论文的基准图里，3 层 IGZO 器件的击穿电压比模拟的 24 层选择性外延硅器件还高。⑤原理一句话：IGZO 禁带宽、关态漏电极低，所以更扛电压。\n为什么是好选题：「屏幕材料跑去救闪存」本身就是钩子；和同轮 SK 海力士铁电 NAND 条目可以合成一期「1000 层闪存的电压难题」：一边把读电压降下来，一边让外围管扛住高压。\n拍摄角度：0 秒「你手机屏幕里的这种材料，被拿去给闪存当开关」→ 3D NAND 剖面动画：存储层越叠越高，旁边平铺的高压管占地越来越大 → 把高压管「竖起来」、换 IGZO → 击穿电压条形图 7 V vs 27 V（论文图 9）→ 元素分布剖面图（图 2d）→ 反方：实验室器件，离量产还远。",
       "caveat": "①论文要到 IEDM 会上（12 月 12–16 日）才正式发表，本条数字来自 IEDM 官方媒体图和 BALD Engineering 的解读，论文全文本轮未读到；②「Paper 38.2」取自 IEDM 官网图片文件名，以会议程序为准；③最高击穿（>27 V）和最高导通电流（约 100 μA/μm）对应不同器件配置，不能说成同一个器件同时做到；④这是器件研究，不是量产工艺；⑤封面为 IEDM 2026 官方媒体图（Fig. 2d，imec）：3 层字线竖直 IGZO GAA 晶体管的元素分布剖面，比例尺 200 nm。",
       "imageUrl": "https://blog.maequeen.top/topic-portal/covers/20261210a-imec-igzo-vertical-hv.jpg",
@@ -1175,7 +1271,8 @@
       },
       "relatedLinks": [
         "https://ieee-iedm.org/wp-content/uploads/2026/10/Paper38.2Fig9.jpg",
-        "https://www.imec-int.com/en/events/iedm"
+        "https://www.imec-int.com/en/events/iedm",
+        "https://www.imec-int.com/en/press/imec-demonstrates-advanced-high-voltage-devices-3d-nand-flash-periphery-meet-rising-data"
       ]
     },
     {
@@ -22900,5 +22997,14 @@
       ],
       "tagSource": "provided"
     }
-  ]
+  ],
+  "lastRuns": {
+    "dots": {
+      "at": "2026-12-17T05:00:06Z",
+      "topics": 5,
+      "visuals": 3,
+      "archived": 0,
+      "note": "手动补跑：同时核对中英文一手来源；补 IGZO 官方出处；周四巡检未归档缺少明确过期证据的条目。"
+    }
+  }
 }
