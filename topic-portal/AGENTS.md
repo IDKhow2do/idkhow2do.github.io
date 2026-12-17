@@ -22,6 +22,7 @@
 
 ## 3. 去重：先查再写
 - 写之前先 `git pull`，在 `news_topics.json`、`pending.json`、`visual_items.json` 和 X 收藏页里查同一链接、同一事件。
+- 聚合站（如 XFeed、X 榜单）只当线索。收录时 `url` / `source` 写原始出处（X 原帖、论文、官方公告），不写聚合站页面。这样门禁才能按原帖去重。
 - 同一链接只收一次。已有条目时，改为补充它的 `description`、`relatedLinks`、`caveat`，并刷新 `updatedAt`。
 - 同一来源确实拆出了不同角度（例如同一份会议议程里的两篇论文），在新条目写 `sourceReuse`，一句话说明角度不同。
 - 同一件事的不同报道（链接不同）也算重复。保留信息更全的一条，把另一条的链接并进 `relatedLinks`。
