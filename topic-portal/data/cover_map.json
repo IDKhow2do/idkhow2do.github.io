@@ -1,6 +1,7 @@
 {
  "origin": "https://topic-portal-covers.a1486266477.workers.dev",
  "map": {
+  "https://akella.github.io/codevember-2026/30/notes/hero.jpg": "covers/portal/5bb1354412bb6065.webp",
   "https://amber.isma.uy/cover.jpg": "covers/portal/582bb4110ca8edac.webp",
   "https://arxiv.org/html/2610.10311v1/fig_temp.png": "covers/portal/48143f0b8e1ba4de.webp",
   "https://arxiv.org/html/2610.10846v1/figs/umap.png": "covers/portal/bff913fc49a29dd1.webp",
@@ -2092,6 +2093,7 @@
   "https://raw.githubusercontent.com/Vincentwei1021/mg-styles-15/49052d80bfaf9fa8412cc9710530e5e95a3b8d8c/videos/20-pixel.jpg": "covers/portal/20d897b7c931148a.webp",
   "https://raw.githubusercontent.com/Vincentwei1021/mg-styles-15/49052d80bfaf9fa8412cc9710530e5e95a3b8d8c/videos/22-hud.jpg": "covers/portal/7ad85e55f9192a1a.webp",
   "https://raw.githubusercontent.com/andrewwoan/codrops-fan-museum/main/public/media/og-image.webp": "covers/portal/8b4134660daeb1e1.webp",
+  "https://raw.githubusercontent.com/codrops/DepthScrollEffects/main/og-image.jpg": "covers/portal/6cc250bbe8be93c0.webp",
   "https://raw.githubusercontent.com/franky-adl/watercolor-reveal-effect/main/preview.webp": "covers/portal/0bd4de1ac0eb7cc7.webp",
   "https://raw.githubusercontent.com/jamez-bondos/awesome-gpt4o-images/main/cases/56/example_miniature_starbucks_cup_building.png": "covers/portal/adaad545c17beabf.webp",
   "https://raw.githubusercontent.com/lemomo-ai/lemo-opuscar/b65efe6ea393fdc71212898ea4c57c754cfefa46/docs/frames/art-deco.jpg": "covers/portal/d85e73a2c6abdeec.webp",
@@ -2110,6 +2112,7 @@
   "https://raw.githubusercontent.com/lemomo-ai/lemo-opuscar/b65efe6ea393fdc71212898ea4c57c754cfefa46/docs/frames/ukiyoe.jpg": "covers/portal/bc2de84404104a28.webp",
   "https://raw.githubusercontent.com/lemomo-ai/lemo-opuscar/b65efe6ea393fdc71212898ea4c57c754cfefa46/docs/frames/woodcut.jpg": "covers/portal/b4ce59b52e6ed499.webp",
   "https://raw.githubusercontent.com/nvkudva/m-wardrobe/main/docs/demo.gif": "covers/portal/cdfa0972e0dacc7f.webp",
+  "https://raw.githubusercontent.com/qiao/openpiano/fd63b7a01c65d2092565641944ad454b2d78f7a4/docs/media/treble.jpg": "covers/portal/0428777a0037a4c4.webp",
   "https://raw.githubusercontent.com/uuuulala/Threejs-folding-cardboard-box-tutorial/master/preview/box-preview.gif": "covers/portal/6d04b5367e36bea1.webp",
   "https://raw.githubusercontent.com/zwhy149/bead-grid-studio/main/docs/assets/app-desktop-en.png": "covers/portal/1d06a76790f6053a.webp",
   "https://research-website-prod-cms-uploads.s3.us.cloud-object-storage.appdomain.cloud/3_paths_to_qiskit_363a5c15e7.gif": "covers/portal/7df5bf3333e3b04f.webp",
@@ -2119,6 +2122,7 @@
   "https://research.ibm.com/_next/image?url=https%3A%2F%2Fresearch-website-prod-cms-uploads.s3.us.cloud-object-storage.appdomain.cloud%2Fblog_Art_nanostack_PDK_Release_5731f3eaf2.png&w=1200&q=85": "covers/portal/6152a39e56f076e6.webp",
   "https://rocm.blogs.amd.com/_images/software-tools-optimization-di-kimi-k3-mxfp4-images-kimi-k3-thumbnail.webp": "covers/portal/605b16dd4baaa5c2.webp",
   "https://showheyohtaki.github.io/motion-prompt/assets/og.png": "covers/portal/2b81c1cd8ddb5985.webp",
+  "https://sim.cas.cn/xwzx2016/kyjz/202612/W020261216406642959849_ORIGIN.jpg": "covers/portal/0294f1c2e0763edf.webp",
   "https://spectrum.ieee.org/media-library/image.jpg?id=68515509&width=1200&height=600&coordinates=0%2C251%2C0%2C252": "covers/portal/b514f88b7a50f6f5.webp",
   "https://storage.googleapis.com/gweb-research2023-media/images/HO_previewImage1.width-800.format-jpeg.jpg": "covers/portal/3770ac95f6ea763d.webp",
   "https://storage.googleapis.com/gweb-research2023-media/images/PrivacySecurity_ContextualAngle3-ContextualPo.width-1250.png": "covers/portal/17e3db537261c53b.webp",
@@ -2238,5 +2242,5 @@
    "reason": "HTTPError: HTTP Error 404: Not Found"
   }
  },
- "updatedAt": "2026-12-17T05:02:15Z"
+ "updatedAt": "2026-12-17T08:03:41Z"
 }
