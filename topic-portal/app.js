@@ -1,6 +1,6 @@
 /**
  * [INPUT]: 依赖 data/*.json（选题、视觉、Fable 视频、反馈）、data/cover_map.json（图片 → R2）、x-bookmarks/ 沙箱 iframe 与其内联数据、ratings.js（五星）、recommend.js（推荐算法）
- * [OUTPUT]: 门户页面行为：六个 tab 的统一「左栏 + 纸面」版式、卡片渲染（含五星）、详情抽屉、「为你推荐」面板（含我的收藏、我的打分、云端口令框）、「归档」tab（Fable 5.2 + archived 条目）、反馈本机 + 云端双存、本机反馈导出、打分口令代存
+ * [OUTPUT]: 门户页面行为：七个 tab 的统一「左栏 + 纸面」版式、卡片渲染（含五星）、详情抽屉（五星 + 多推 / Slop + 私人评语）、「为你推荐」面板（含我的收藏、我的评价、云端口令框）、「归档」tab（Fable 5.2 + archived 条目）、反馈本机 + 云端双存、本机反馈导出、打分口令代存
  * [POS]: topic-portal 的唯一脚本；与 x-bookmarks 经 postMessage 协作（topic-bookmarks-layout / -theme / -rating-key）
  * [PROTOCOL]: 变更时更新此头部，然后检查 CLAUDE.md
  */
@@ -69,17 +69,18 @@
     try {
       const raw = JSON.parse(localStorage.getItem(FB_STORE) || "{}");
       for (const [id, r] of Object.entries(raw.signals || {})) {
-        if (r.kind === "news") state.topicOverrides[r.key] = { liked: r.liked, saved: r.favorite, notInterested: r.notInterested, ts: r.ts };
-        else if (r.kind === "visual") state.visualOverrides[r.key] = { liked: r.liked, favorite: r.favorite, notInterested: r.notInterested, ts: r.ts };
+        const extra = { verdict: r.verdict || "", note: r.note || "", ts: r.ts };
+        if (r.kind === "news") state.topicOverrides[r.key] = { liked: r.liked, saved: r.favorite, notInterested: r.notInterested, ...extra };
+        else if (r.kind === "visual") state.visualOverrides[r.key] = { liked: r.liked, favorite: r.favorite, notInterested: r.notInterested, ...extra };
       }
     } catch (e) { console.warn("feedback load failed", e); }
   }
   function collectSignals() {
     const signals = [];
     for (const [key, o] of Object.entries(state.topicOverrides))
-      signals.push({ key, kind: "news", liked: !!o.liked, favorite: !!o.saved, notInterested: !!o.notInterested, ts: o.ts || new Date().toISOString() });
+      signals.push({ key, kind: "news", liked: !!o.liked, favorite: !!o.saved, notInterested: !!o.notInterested, verdict: o.verdict || "", note: o.note || "", ts: o.ts || new Date().toISOString() });
     for (const [key, o] of Object.entries(state.visualOverrides))
-      signals.push({ key, kind: "visual", liked: !!o.liked, favorite: !!o.favorite, notInterested: !!o.notInterested, ts: o.ts || new Date().toISOString() });
+      signals.push({ key, kind: "visual", liked: !!o.liked, favorite: !!o.favorite, notInterested: !!o.notInterested, verdict: o.verdict || "", note: o.note || "", ts: o.ts || new Date().toISOString() });
     return signals;
   }
   function saveStoredFeedback() {
@@ -284,11 +285,13 @@
   }
   function effectiveTopicFb(topic) {
     const o = state.topicOverrides[topic.url];
-    if (!o) return { liked: topic.liked, saved: topic.saved, notInterested: topic.notInterested };
+    if (!o) return { liked: topic.liked, saved: topic.saved, notInterested: topic.notInterested, verdict: "", note: "" };
     return {
       liked: o.liked ?? topic.liked,
       saved: o.saved ?? topic.saved,
       notInterested: o.notInterested ?? topic.notInterested,
+      verdict: o.verdict || "",
+      note: o.note || "",
     };
   }
 
@@ -300,6 +303,8 @@
       liked: o.liked ?? !!base.liked,
       favorite: o.favorite ?? !!base.favorite,
       notInterested: o.notInterested ?? !!base.notInterested,
+      verdict: o.verdict || "",
+      note: o.note || "",
     };
   }
 
@@ -1308,6 +1313,7 @@
       toggleTopic(topic.url, "notInterested");
     }));
     fillDrawerStars(topic.url, {title:topic.title, category:topic.category||"", author:topic.source||""});
+    fillDrawerVerdict("news", topic.url);
 
     showDrawer(trigger);
   }
@@ -1930,6 +1936,7 @@
       toggleVisual(key, "notInterested");
     }));
     fillDrawerStars(item.source, {title:displayVisualTitle(item), category:item.styleFamily||item.category||"", author:item.sourceAuthor||""});
+    fillDrawerVerdict("visual", key);
 
     showDrawer(trigger);
   }
@@ -2353,12 +2360,55 @@
    * ======================================================================== */
   const Ratings = window.PortalRatings;
   const Recs = window.PortalRecs;
-  const REC_VIEWS = [["all","全部"],["topic","选题"],["visual","视觉"],["x","X 收藏"],["saved","我的收藏"],["rated","我的打分"]];
+  const REC_VIEWS = [["all","全部"],["topic","选题"],["visual","视觉"],["x","X 收藏"],["saved","我的收藏"],["rated","我的评价"]];
   const REC_KIND_LABEL = {topic:"选题", visual:"视觉", fable:"Fable", x:"X 收藏"};
   const recs = {view:"all", docs:null, ix:null, list:null, loading:null, stale:false};
 
   function starsFor(url, meta) {
     return Ratings ? Ratings.starControl(url, meta) : null;
+  }
+  // ---- 我的评价：多推这类 / Slop·少推 + 一句评语。存本机，连上云端后同步；只有带口令的设备能写
+  function patchMark(kind, rawKey, patch) {
+    const map = kind === "news" ? state.topicOverrides : state.visualOverrides;
+    let base = map[rawKey];
+    if (!base) {
+      if (kind === "news") {
+        const t = state.topics.find((x) => x.url === rawKey) || xTopicByUrl(rawKey) || state.archivedTopics.find((x) => x.url === rawKey);
+        base = {liked:t?.liked, saved:t?.saved, notInterested:t?.notInterested};
+      } else {
+        const it = findItemByKey(state.visuals?.items, rawKey) || findItemByKey(state.fable52?.items, rawKey) || findItemByKey(state.archivedVisuals, rawKey);
+        base = it ? effectiveVisualFb(it) : {};
+      }
+    }
+    map[rawKey] = {...base, ...patch, ts:new Date().toISOString()};
+    saveStoredFeedback();
+    cloudMark(kind, rawKey);
+    if (state.tab === "recs") { recs.stale = true; $("#recsRefresh")?.classList.add("is-due"); if (recs.view === "rated") renderRecs(); }
+  }
+  function fillDrawerVerdict(kind, rawKey) {
+    const host = $("#drawerVerdict");
+    if (!host) return;
+    host.hidden = !rawKey;
+    if (!rawKey) return;
+    const map = kind === "news" ? state.topicOverrides : state.visualOverrides;
+    const cur = () => map[rawKey] || {};
+    const buttons = [...host.querySelectorAll("[data-verdict]")];
+    const paint = () => buttons.forEach((b) => b.setAttribute("aria-pressed", String(cur().verdict === b.dataset.verdict)));
+    buttons.forEach((b) => { b.onclick = () => { patchMark(kind, rawKey, {verdict:cur().verdict === b.dataset.verdict ? "" : b.dataset.verdict}); paint(); }; });
+    paint();
+    const note = $("#drawerNote"), saved = $("#drawerNoteSaved");
+    note.value = cur().note || "";
+    saved.textContent = "";
+    let timer = 0;
+    const commit = () => {
+      clearTimeout(timer);
+      const v = note.value.trim().slice(0, 500);
+      if (v === (cur().note || "")) return;
+      patchMark(kind, rawKey, {note:v});
+      saved.textContent = Ratings?.hasKey() ? "已存，云端同步" : "已存在这个浏览器";
+    };
+    note.oninput = () => { clearTimeout(timer); timer = setTimeout(commit, 900); };
+    note.onblur = commit;
   }
   function fillDrawerStars(url, meta) {
     const host = $("#drawerRate");
@@ -2443,9 +2493,9 @@
   function recSignals() {
     const sig = new Map(Ratings ? [...Ratings.all()].map(([k, stars]) => [k, {stars}]) : []);
     const merge = (key, fb) => {
-      if (!key || !(fb.liked || fb.saved || fb.favorite || fb.notInterested)) return;
+      if (!key || !(fb.liked || fb.saved || fb.favorite || fb.notInterested || fb.verdict)) return;
       const s = sig.get(key) || {};
-      sig.set(key, {...s, liked:!!fb.liked, saved:!!(fb.saved || fb.favorite), notInterested:!!fb.notInterested});
+      sig.set(key, {...s, liked:!!fb.liked, saved:!!(fb.saved || fb.favorite), notInterested:!!fb.notInterested, verdict:fb.verdict || ""});
     };
     for (const d of recs.docs || []) {
       merge(d.key, docFb(d));
@@ -2469,7 +2519,8 @@
   function reasonText(entry) {
     if (entry.cold) return "编辑精选";
     const seed = entry.reason && recs.ix.docs[recs.ix.byKey.get(entry.reason.key)];
-    if (seed) return `像你${entry.reason.stars ? `打了 ${entry.reason.stars} 星` : "赞过"}的「${clip(seed.title, 18)}${seed.title.length > 18 ? "…" : ""}」`;
+    const why = entry.reason?.verdict === "more" ? "说过多推" : entry.reason?.stars ? `打了 ${entry.reason.stars} 星` : "赞过";
+    if (seed) return `像你${why}的「${clip(seed.title, 18)}${seed.title.length > 18 ? "…" : ""}」`;
     if (entry.tag) return `你常看 #${entry.tag}`;
     return "可能合你口味";
   }
@@ -2477,7 +2528,7 @@
   function renderRecChips() {
     const host = $("#recsChips");
     if (!host) return;
-    const rated = recs.docs ? recs.docs.filter((d) => Ratings?.get(d.key)).length : 0;
+    const rated = recs.docs ? recs.docs.filter(isJudgedDoc).length : 0;
     host.innerHTML = "";
     for (const [id, label] of REC_VIEWS) {
       const b = makeEl("button", "chip" + (recs.view === id ? " is-active" : ""));
@@ -2496,6 +2547,12 @@
   const isTopicLike = (d) => d.kind === "topic" || d.kind === "x";
   const docFb = (d) => isTopicLike(d) ? effectiveTopicFb(d.item) : effectiveVisualFb(d.item);
   const isSavedDoc = (d) => { const f = docFb(d); return !!(f.saved || f.favorite); };
+  const isJudgedDoc = (d) => { const f = docFb(d); return !!(Ratings?.get(d.key) || f.verdict || f.note); };
+  const judgeRank = (d) => (Ratings?.get(d.key) || 0) + ({more:3, less:-3}[docFb(d).verdict] || 0);
+  function judgeText(d) {
+    const f = docFb(d), stars = Ratings?.get(d.key);
+    return [stars ? `${stars} 星` : "", f.verdict === "more" ? "多推" : f.verdict === "less" ? "Slop" : "", f.note ? `「${f.note}」` : ""].filter(Boolean).join(" · ");
+  }
   const markTs = (d) => (isTopicLike(d) ? state.topicOverrides[d.item.url] : state.visualOverrides[itemFeedbackKey(d.item)])?.ts || "";
   function xTopicByUrl(url) {
     return recs.docs?.find((d) => d.kind === "x" && d.item.url === url)?.item;
@@ -2516,6 +2573,7 @@
     Ratings.pushMark({
       key:Ratings.canonical(rawKey), url:rawKey, kind,
       liked:!!o.liked, saved:!!(kind === "news" ? o.saved : o.favorite), notInterested:!!o.notInterested,
+      verdict:o.verdict || "", note:o.note || "",
       title:info.title || "", category:info.category || "", author:info.author || "",
     });
   }
@@ -2540,8 +2598,8 @@
       const map = i.kind === "news" ? state.topicOverrides : state.visualOverrides;
       if ((map[i.url]?.ts || "") > i.updatedAt) continue;
       map[i.url] = i.kind === "news"
-        ? {liked:i.liked, saved:i.saved, notInterested:i.notInterested, ts:i.updatedAt}
-        : {liked:i.liked, favorite:i.saved, notInterested:i.notInterested, ts:i.updatedAt};
+        ? {liked:i.liked, saved:i.saved, notInterested:i.notInterested, verdict:i.verdict || "", note:i.note || "", ts:i.updatedAt}
+        : {liked:i.liked, favorite:i.saved, notInterested:i.notInterested, verdict:i.verdict || "", note:i.note || "", ts:i.updatedAt};
     }
     saveStoredFeedback();
     renderTopics(); renderVisuals(); renderModels(); renderAigen(); renderFable52();
@@ -2590,10 +2648,10 @@
       rows = saved.map((d) => recDocRow(d, "已收藏"));
       hint.textContent = `你收藏的 ${saved.length} 条，最近收藏的在前 · ` + (Ratings.hasKey() ? "已存云端，换设备也在" : "只在这个浏览器，连上云端后换设备也在");
     } else if (recs.view === "rated") {
-      const rated = recs.docs.filter((d) => Ratings.get(d.key) && hit(d))
-        .sort((a, b) => Ratings.get(b.key) - Ratings.get(a.key) || b.date - a.date);
-      rows = rated.map((d) => recDocRow(d, `${Ratings.get(d.key)} 星`));
-      hint.textContent = `你打过分的 ${rated.length} 条，按星级排`;
+      const judged = recs.docs.filter((d) => isJudgedDoc(d) && hit(d))
+        .sort((a, b) => judgeRank(b) - judgeRank(a) || b.date - a.date);
+      rows = judged.map((d) => recDocRow(d, judgeText(d)));
+      hint.textContent = `你评价过的 ${judged.length} 条：打星、多推 / 少推、评语。按喜好从高到低排`;
     } else {
       if (!recs.list || recs.stale) {
         recs.list = Recs.rank(recs.ix, sig, {limit:240, filter:(d) => !d.archived});

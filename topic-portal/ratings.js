@@ -1,7 +1,7 @@
 /**
  * [INPUT]: 依赖 Worker /ratings 与 /marks（Bearer 口令，D1 表 ratings、marks）与浏览器 localStorage
  * [OUTPUT]: window.PortalRatings = { canonical, get, all, set, starControl, paintAll, sync, hasKey, setKey, status, onChange, pushMark, pullMarks }
- * [POS]: 门户的云端个人数据：五星打分，以及赞 / 收藏 / 不感兴趣的云端副本。与 x-bookmarks 共用 D1 和 canonical 键；口令存 topicPortal.ratingKey.v1，app.js 再转交收藏 iframe
+ * [POS]: 门户的云端个人数据：五星打分，以及赞 / 收藏 / 不感兴趣 / 私人评价（verdict、note）的云端副本。与 x-bookmarks 共用 D1 和 canonical 键；口令存 topicPortal.ratingKey.v1，app.js 再转交收藏 iframe
  * [PROTOCOL]: 变更时更新此头部，然后检查 CLAUDE.md
  */
 (() => {

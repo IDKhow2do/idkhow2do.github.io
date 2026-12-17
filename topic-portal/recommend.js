@@ -1,5 +1,5 @@
 /**
- * [INPUT]: 无外部依赖；app.js 传入统一文档 {key,title,body,tags,category,author,date,prior} 与信号 Map(key → {stars,liked,saved,notInterested})
+ * [INPUT]: 无外部依赖；app.js 传入统一文档 {key,title,body,tags,category,author,date,prior} 与信号 Map(key → {stars,liked,saved,notInterested,verdict})
  * [OUTPUT]: window.PortalRecs = { index(docs), rank(ix, signals, opts), weightOf(signal) }
  * [POS]: topic-portal 的浏览器内推荐引擎。纯函数，不碰 DOM；app.js 的「为你推荐」面板调用它
  * [PROTOCOL]: 变更时更新此头部，然后检查 CLAUDE.md
@@ -10,6 +10,8 @@
   // ---------------------------------------------------------------- 权重
   // 五星 → 画像权重：4–5 星拉近，1–2 星推远，3 星只算轻微兴趣
   const STAR_WEIGHT = { 5: 2, 4: 1, 3: 0.3, 2: -0.7, 1: -1.5 };
+  // 「多推这类 / Slop」是最明确的表态，权重高于五星；画像按相似度扩散到同作者、同标签的内容
+  const VERDICT_WEIGHT = { more: 3, less: -3 };
   const STOP = new Set(["the", "and", "for", "with", "that", "this", "from", "you", "your", "are", "was", "https", "http", "com", "www", "html"]);
   const POOL = 300;        // 参与多样性重排的候选数
   const DIVERSITY = 0.35;  // 与已选条目越像，扣分越多
@@ -21,6 +23,7 @@
     if (sig.liked) w += 1;
     if (sig.saved) w += 1.5;
     if (sig.notInterested) w -= 1.5;
+    w += VERDICT_WEIGHT[sig.verdict] || 0;
     return w;
   }
 
@@ -130,7 +133,7 @@
       let reason = null, best = 0.04;
       for (const s of seeds) {
         const sim = dot(v, ix.vecs[s.i]);
-        if (sim * s.w > best) { best = sim * s.w; reason = { key: ix.docs[s.i].key, stars: s.sig.stars || 0, sim }; }
+        if (sim * s.w > best) { best = sim * s.w; reason = { key: ix.docs[s.i].key, stars: s.sig.stars || 0, verdict: s.sig.verdict || "", sim }; }
       }
       return { key: ix.docs[i].key, score, reason, tag: cold ? "" : sharedTag(v, pos), cold };
     });

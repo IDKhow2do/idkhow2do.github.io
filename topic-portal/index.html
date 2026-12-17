@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>选题 · 视觉 · 3D建模 · AI 生图/视频 · Fable 5.2</title>
-  <link rel="stylesheet" href="styles.css?v=portal-xtab-20261216" />
+  <link rel="stylesheet" href="styles.css?v=portal-verdict-20261216" />
 </head>
 <body class="is-editorial">
   <div class="app">
@@ -236,6 +236,16 @@
       <span class="badge" id="drawerCategory"></span>
       <h2 id="drawerTitle" tabindex="-1"></h2>
       <div class="drawer-status" id="drawerStatus"></div>
+      <div class="drawer-rate" id="drawerRate" hidden></div>
+      <div class="drawer-verdict" id="drawerVerdict" hidden>
+        <div class="drawer-verdict-row">
+          <span class="drawer-rate-label">我的评价</span>
+          <button type="button" class="verdict-btn" data-verdict="more" aria-pressed="false">多推这类</button>
+          <button type="button" class="verdict-btn is-less" data-verdict="less" aria-pressed="false">Slop · 少推</button>
+        </div>
+        <textarea id="drawerNote" rows="2" maxlength="500" placeholder="写一句评语，只有你看得到（比如：这类教程太水 / 这个作者都值得看）"></textarea>
+        <p class="drawer-note-saved" id="drawerNoteSaved" aria-live="polite"></p>
+      </div>
       <div class="drawer-section">
         <h3>为什么值得看</h3>
         <p id="drawerDesc"></p>
@@ -261,7 +271,6 @@
         <h3>来源与许可</h3>
         <p id="drawerAttr"></p>
       </div>
-      <div class="drawer-rate" id="drawerRate" hidden></div>
       <div class="drawer-actions">
         <a class="btn-primary" id="drawerLink" href="#" target="_blank" rel="noopener noreferrer">打开原文</a>
         <a class="btn-ghost" id="drawerTutorialLink" target="_blank" rel="noopener noreferrer" hidden>打开教程</a>
@@ -272,8 +281,8 @@
     </div>
   </aside>
 
-  <script src="ratings.js?v=portal-xtab-20261216"></script>
-  <script src="recommend.js?v=portal-xtab-20261216"></script>
-  <script src="app.js?v=portal-xtab-20261216"></script>
+  <script src="ratings.js?v=portal-verdict-20261216"></script>
+  <script src="recommend.js?v=portal-verdict-20261216"></script>
+  <script src="app.js?v=portal-verdict-20261216"></script>
 </body>
 </html>
