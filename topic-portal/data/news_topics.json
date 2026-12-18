@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-18T02:29:28Z",
+  "updatedAt": "2026-12-18T08:02:46Z",
   "topics": [
     {
       "url": "https://globalgamejam.org/jam-sites/2027/ggj27-china-cigaxianshangzhandianonline-site",
@@ -32,7 +32,7 @@
       "publishedAt": "2026-12-11",
       "eventAt": null,
       "collectedAt": "2026-12-17T05:00:06Z",
-      "updatedAt": "2026-12-17T05:00:06Z",
+      "updatedAt": "2026-12-18T08:02:46Z",
       "description": "金属所团队把两种二维材料叠成异质结，通过层间轨道杂化在 WSe₂ 中诱导带隙态，为提高空穴浓度提供一条不同于传统静电掺杂的路线。\n拍法：同屏对比外加栅场和两张原子薄层贴合，画明位置不变但电子态改变，最后用空穴计数示意。",
       "caveat": "中科院公告引用发表于 Nature Electronics 的器件研究，非整套 CMOS 工艺验证，也不等同于已用于商业芯片。",
       "tags": [
@@ -40,7 +40,9 @@
         "p 型晶体管",
         "异质结"
       ],
-      "tagSource": "provided"
+      "tagSource": "provided",
+      "imageUrl": "https://www.cas.cn/syky/202612/W020261208519865086298.png",
+      "imageAlt": "中科院金属所原图：二维异质结能带与物性"
     },
     {
       "url": "https://www.imec-int.com/en/press/imec-demonstrates-advanced-high-voltage-devices-3d-nand-flash-periphery-meet-rising-data",
@@ -50,7 +52,7 @@
       "publishedAt": "2026-12-16",
       "eventAt": null,
       "collectedAt": "2026-12-17T05:00:06Z",
-      "updatedAt": "2026-12-17T05:00:06Z",
+      "updatedAt": "2026-12-18T08:02:46Z",
       "description": "位于 3D NAND 阵列外围的高压器件也要争面积。imec 的一种高压 FinFET 把沟道做成鳍形，在保持高压能力的同时，提高了与其平面参考器件相比的单位占地驱动电流。\n拍法：先用俯视图定位阵列和外围，再固定平面占地做两张截面，演示鳍形和原平面器件哪里不同；用两条标尺分别讲耐压和驱动电流。",
       "caveat": "imec 报告关态击穿超过 30 V、相对其平面参考单位占地驱动电流约 2 倍。是独立于同稿 IGZO 研究的论文 33-8，不代表 NAND 工作电压、商用 SSD 加速或量产。",
       "tags": [
@@ -60,7 +62,9 @@
         "IEDM"
       ],
       "tagSource": "provided",
-      "sourceReuse": "同一官方发布覆盖两个不同器件；本条解读 33-8 高压 FinFET，而现有条目解读竖直 IGZO GAA。"
+      "sourceReuse": "同一官方发布覆盖两个不同器件；本条解读 33-8 高压 FinFET，而现有条目解读竖直 IGZO GAA。",
+      "imageUrl": "https://drupal.imec-int.com/sites/default/files/2026-12/Figure%201%20-%20Schematics%20of%203D%20NAND%20flash%20along%20with%20its%20peri%20circuit.jpg",
+      "imageAlt": "imec 图 1：3D NAND 与外围电路位置示意"
     },
     {
       "url": "https://huggingface.co/blog/tokenizers-v1-release",
@@ -23051,11 +23055,15 @@
       ],
       "publishedAt": "2026-12-15",
       "collectedAt": "2026-12-17T08:02:08Z",
-      "updatedAt": "2026-12-17T08:02:08Z",
+      "updatedAt": "2026-12-18T08:02:46Z",
       "relatedLinks": [
-        "https://viennatools.github.io/ViennaFit/getting-started/quick-start/",
-        "https://www.sic.tsinghua.edu.cn/info/1110/1100.htm"
-      ]
+        {
+          "url": "https://news.engineering.asu.edu/2026/12/new-course-puts-engineering-students-inside-a-virtual-chip-fab/",
+          "title": "ASU 工程学院课程原文及配图"
+        }
+      ],
+      "imageUrl": "https://news.engineering.asu.edu/wp-content/uploads/2026/12/IMG_7470-scaled.jpeg",
+      "imageAlt": "亚利桑那州立大学工程学院原报道配图"
     },
     {
       "url": "https://openai.com/index/meet-skydive/",
@@ -23109,14 +23117,16 @@
         "截止 2027-01-11"
       ],
       "collectedAt": "2026-12-18T02:29:28Z",
-      "updatedAt": "2026-12-18T02:29:28Z",
+      "updatedAt": "2026-12-18T08:02:46Z",
       "eventAt": "2027-01-11",
       "relatedLinks": [
         {
           "label": "官方规则",
           "url": "https://cdn.dribbble.com/uploads/70468/original/d603cc2ad3be5b3c3db1d0815366f446.pdf?1783523887="
         }
-      ]
+      ],
+      "imageUrl": "https://framerusercontent.com/images/dnjjqLGv9Ncmnd63f9PtrmFQE7w.png?height=940&width=2096",
+      "imageAlt": "主办方示例：同一组素材做出的促销版式变体"
     },
     {
       "url": "https://www.cas.cn/syky/202612/t20261210_5126082.shtml",
@@ -23132,7 +23142,9 @@
         "三维重建"
       ],
       "collectedAt": "2026-12-18T02:29:28Z",
-      "updatedAt": "2026-12-18T02:29:28Z"
+      "updatedAt": "2026-12-18T08:02:46Z",
+      "imageUrl": "https://www.cas.cn/syky/202612/W020261210347154552067.gif",
+      "imageAlt": "中科院原图：环阵实验装置和不同采样方式示意"
     },
     {
       "url": "https://sist.shanghaitech.edu.cn/_t335/2026/1211/c2858a1130699/page.htm",
@@ -23184,15 +23196,110 @@
       ],
       "collectedAt": "2026-12-18T02:29:28Z",
       "updatedAt": "2026-12-18T02:29:28Z"
+    },
+    {
+      "url": "https://iet.cas.cn/news/kyjz/202612/t20261217_8326277.html",
+      "title": "给裸芯片散热，为什么要让球和棒搭成一张网？",
+      "category": "半导体",
+      "source": "中科院工程热物理研究所",
+      "description": "团队用球形金刚石和棒状石墨烯连成导热网络，用环氧包住镓铟液滴以抑制泄漏与腐蚀。拍法：两块相同的发热片叠截面，先看填料之间怎样搭桥，再用温度曲线比同一热流条件下的差别。",
+      "caveat": "80 °C、20 psi 的模拟平台；与指定商用导热硅脂相比热源最高约低 13 °C，不是所有芯片都能降 13 °C，也不是长期量产验证。",
+      "publishedAt": "2026-12-17",
+      "tags": [
+        "热界面材料",
+        "封装散热",
+        "裸芯片"
+      ],
+      "collectedAt": "2026-12-18T08:02:46Z",
+      "updatedAt": "2026-12-18T08:02:46Z",
+      "imageUrl": "https://iet.cas.cn/news/kyjz/202612/W020261217264044523921_ORIGIN.png",
+      "imageAlt": "装配截面、材料显微结构与对照热测试图"
+    },
+    {
+      "url": "https://www.cas.cn/syky/202612/t20261210_5126091.shtml",
+      "title": "一捏就碎的硅气凝胶，怎样做成能弯的隔热材料？",
+      "category": "科技产品",
+      "source": "中科院广州能源研究所",
+      "description": "研究者先把不可纺的无机硅基原料转为可纺溶液，以静电纺丝制出柔性纳米纤维，再做成柔性气凝胶。拍法：先拍脆块弯折时裂开，再用截面动画对比同是硅基，块状结构和交织的长纤维怎样承受弯折。",
+      "caveat": "机构报道给出的导热率为 0.024 W/(m·K)。成本表述仅涉及直接能耗，不是整件产品的售价或量产成本。",
+      "publishedAt": "2026-12-15",
+      "tags": [
+        "气凝胶",
+        "静电纺丝",
+        "隔热"
+      ],
+      "collectedAt": "2026-12-18T08:02:46Z",
+      "updatedAt": "2026-12-18T08:02:46Z",
+      "imageUrl": "https://www.cas.cn/syky/202612/W020261214340992375097.png",
+      "imageAlt": "研究机构发布的柔性硅基纤维与气凝胶示意图"
+    },
+    {
+      "url": "https://www.cea.fr/cea-tech/leti/english/Pages/What%27s-On/Press%20release/IEDM-Fames.aspx",
+      "title": "在做好的晶体管上再做一层，为什么要用纳秒激光？",
+      "category": "半导体",
+      "source": "CEA-Leti · IEDM 21-3",
+      "description": "在已有器件上继续制造，上层工艺的热会影响下层。CEA-Leti 用纳秒激光退火改进热预算 400 °C 的绝缘体上硅 CMOS 流程。拍法：画同一个双层截面，一边连续加热，一边只闪一下激光，把工艺热预算和照射点的瞬态加热分开标。",
+      "caveat": "21-3 是实验性器件研究；400 °C 是工艺热预算，不是说激光焦点始终不超过 400 °C。新闻稿中的寿命来自可靠性测量推算，不是实测运行 20 年。",
+      "publishedAt": "2026-12-16",
+      "tags": [
+        "顺序式3D集成",
+        "激光退火",
+        "IEDM"
+      ],
+      "collectedAt": "2026-12-18T08:02:46Z",
+      "updatedAt": "2026-12-18T08:02:46Z",
+      "noImageReason": "公开新闻稿配图是未说明与 21-3 样品直接对应的洁净室照片；公开会议程序未提供可核实的器件插图。",
+      "relatedLinks": [
+        {
+          "url": "https://ieee-iedm.org/wp-content/uploads/2026/11/2026_IEDM_Program_v3.pdf#page=72",
+          "title": "IEDM 2026 会议程序 21-3"
+        }
+      ]
+    },
+    {
+      "url": "https://imnadiaamer.com/blog/it-took-me-748-days-to-launch-my-first-4-week-group-course",
+      "title": "私域运营｜先放一篇能照做的免费教程，再开课有人买单吗？",
+      "category": "社会生活",
+      "source": "Nadia Amer（创作者复盘）",
+      "description": "Nadia 把候补表放在一篇可实做的邮件教程末尾，积累 41 个自愿订阅者。开课前问卷有 17 人回答；下一封里 23 位点销售页，13 位购买。拍法：把教程、报名、问卷、点击到购买依次摆成卡片。可先公开一份 HTML 练习，结尾让想上下一课的人自愿登记，量独立试学者到候补登记的比例。",
+      "caveat": "数字为单次开课作者自述；13/23 的分母是点销售页的人，不是全部读者或候补者。没有对照组；建议的试学转化指标不是原文数据。",
+      "publishedAt": "2025-04-04",
+      "tags": [
+        "私域运营",
+        "知识创作者",
+        "课程验证",
+        "常青选题"
+      ],
+      "collectedAt": "2026-12-18T08:02:46Z",
+      "updatedAt": "2026-12-18T08:02:46Z",
+      "imageUrl": "https://images.squarespace-cdn.com/content/v1/5eef2f37619a3160aa6c2bd5/c7384ed8-130e-417a-858e-7ca0f1e4bdd0/Hit%2BSend%2BForm%2B.png",
+      "imageAlt": "作者文章公开的课程候补表，而非学员名单"
+    },
+    {
+      "url": "https://wlt.xizang.gov.cn/xwzx_69/tzgg/202612/t20261209_572658.html",
+      "title": "创作机会｜手上有原创星空素材，能参加西藏采风征集吗？",
+      "category": "社会生活",
+      "source": "西藏自治区文化和旅游厅",
+      "description": "第二季星空旅游采风公开征集至 2027 年 1 月 9 日。公告要求抖音发布话题作品并@西藏文旅，再向指定邮箱发作品和简介。拍法：有真实素材的话，用同一地点的广角全景、星轨延时和现场环境声，做一段从肉眼到镜头的对照。",
+      "caveat": "原公告未确认生成式画面资格、具体截止时刻或旧作是否可报。采风仅为最终入选者，且有高海拔健康、器材及安全要求；别把合成图当实拍。",
+      "publishedAt": "2026-12-09",
+      "tags": [
+        "国内创作机会",
+        "文旅征集",
+        "星空摄影"
+      ],
+      "collectedAt": "2026-12-18T08:02:46Z",
+      "updatedAt": "2026-12-18T08:02:46Z",
+      "noImageReason": "文旅厅原公告没有活动海报或现场图片；不拿无关星空图冒充主办方素材。"
     }
   ],
   "lastRuns": {
     "dots": {
-      "at": "2026-12-18T02:29:28Z",
+      "at": "2026-12-18T08:02:46Z",
       "topics": 5,
       "visuals": 3,
       "archived": 0,
-      "note": "10:30 定时；中英文一手来源，新增私域运营常青案例和创作征集；口味未读到。"
+      "note": "16:00 定时；中英文一手来源、试学候补案例；旧选题补图 5 条。口味未读到。"
     }
   }
 }
