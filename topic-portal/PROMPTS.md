@@ -33,6 +33,7 @@ XFeed（https://xfeed.ai/ ，中文整理的 X 上 AI 创作者动态）：每�
 4. 写法：
    - 选题 title 写成观众会问的问题；description 先讲清发生了什么、为什么，再写「拍法：」怎么拍；caveat 写证据和边界；publishedAt 写原文发布日，collectedAt 写现在。
    - 视觉 description 以「为什么值得看：」开头，写清楚能学到的做法；有公开提示词就填 prompt。
+   - 每条新选题都要有 imageUrl：优先原文里说明这件事的图，其次 og:image，不用 logo。实在没有写 noImageReason，否则门禁不放行。顺手给最多 5 条没图的旧选题补图。
    - 图片只写原图地址；没有公开原图的，压到长边 ≤ 1600px、≤ 400KB 放进 topic-portal/inbox/。
 5. 每周一额外做归档巡检：把过了截止日的征集、超过 60 天没后续的新闻、做法已过时的教程标成 archived（加 archivedAt、archiveReason），最多 20 条，不删除。
 6. 更新 news_topics.json 顶层 updatedAt，以及 lastRuns.muse = {"at","topics","visuals","archived","note"}。一条都没找到也要更新它。
@@ -68,6 +69,7 @@ X、Hacker News、The Verge、Ars Technica、IEEE Spectrum、SemiAnalysis、Tech
 4. 写法：
    - 选题 title 写成观众会问的问题；description 先讲清发生了什么、为什么，再写「拍法：」怎么拍；caveat 写证据和边界；publishedAt 写原文发布日，collectedAt 写现在。
    - 视觉 description 以「为什么值得看：」开头，写清楚能学到的做法；有公开提示词就填 prompt。
+   - 每条新选题都要有 imageUrl：优先原文里说明这件事的图，其次 og:image，不用 logo。实在没有写 noImageReason，否则门禁不放行。顺手给最多 5 条没图的旧选题补图。
    - 图片只写原图地址；没有公开原图的，压到长边 ≤ 1600px、≤ 400KB 放进 topic-portal/inbox/。
 5. 每周四额外做归档巡检：把过了截止日的征集、超过 60 天没后续的新闻、做法已过时的教程标成 archived（加 archivedAt、archiveReason），最多 20 条，不删除。
 6. 更新 news_topics.json 顶层 updatedAt，以及 lastRuns.dots = {"at","topics","visuals","archived","note"}。一条都没找到也要更新它。

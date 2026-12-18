@@ -41,7 +41,9 @@
 ## 5. 条目字段
 
 ### 5.1 选题（`news_topics.json` 的 `topics[]`，`pending.json` 的 `items[]`）
-- 必填：`url`、`title`、`category`、`collectedAt`。
+- 必填：`url`、`title`、`category`、`collectedAt`。`news_topics.json` 的新条目还必须有 `imageUrl`。
+- 配图按顺序找：原文里能说明这件事的图（实物、示意图、论文插图）→ 原文的 og:image → 官方新闻稿或论文里的图。不用网站 logo 和通用分享图。实在没有，写 `noImageReason` 说明原因，门禁才放行。
+- 旧条目补图：每次运行顺手给最多 5 条没图的旧选题补 `imageUrl`，从最新的补起，直到补完。门禁对旧条目缺图只给警告。
 - `category` 只用：`AI`、`半导体`、`科技产品`、`社会生活`、`其他`。待核区 `pending.json` 不限。
 - 应填：`source`、`description`、`caveat`、`tags`、`publishedAt`、`updatedAt`、`imageUrl`、`relatedLinks`。
 - 写法：`title` 写成观众会问的一个问题。`description` 先讲清楚发生了什么、为什么，再用「拍法：」写怎样拍成一条讲解短视频。`caveat` 写证据来源和边界，哪些没核实。

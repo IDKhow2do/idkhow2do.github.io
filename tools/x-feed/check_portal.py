@@ -100,11 +100,13 @@ def load(rel: str):
 # ============================================================
 # 选题与视觉条目
 # ============================================================
-def check_topics(rel: str, key: str, strict_category: bool) -> None:
+def check_topics(rel: str, key: str, strict_category: bool, need_image: bool = False) -> None:
     data = load(rel)
     if data is None:
         return
     items = data[key]
+    # 基线里已有的链接：用来区分「新条目」和「改了的旧条目」
+    old_urls = {canon(json.loads(x).get("record", json.loads(x)).get("url")) for x in (base_items(rel, key) or ())}
     latest = max((t for x in items if (t := iso(x.get("record", x).get("collectedAt")))), default=None)
     for i, raw in changed(items, rel, key):
         it = raw.get("record", raw)
@@ -121,6 +123,10 @@ def check_topics(rel: str, key: str, strict_category: bool) -> None:
             errors.append(f"{where}: publishedAt 应为 YYYY-MM-DD")
         if not pub:
             warnings.append(f"{where}: 缺 publishedAt（查不到请在 caveat 说明）")
+        # 卡片没图只剩文字，读着累：新条目必须带图，实在没有写 noImageReason；旧条目只提醒
+        if need_image and not it.get("archived") and not (it.get("imageUrl") or it.get("previewUrl") or it.get("noImageReason")):
+            msg = f"{where}: 缺 imageUrl（用原文配图或 og:image；实在没有写 noImageReason）"
+            (warnings if canon(it.get("url")) in old_urls else errors).append(msg)
         check_archive(where, it)
     top = iso(data.get("updatedAt"))
     if latest and (top is None or top < latest):
@@ -276,7 +282,7 @@ def check_bookmarks_page() -> None:
 
 
 def main() -> int:
-    check_topics("data/news_topics.json", "topics", strict_category=True)
+    check_topics("data/news_topics.json", "topics", strict_category=True, need_image=True)
     check_topics("data/pending.json", "items", strict_category=False)  # 待核区也收视觉候选，分类更杂
     check_visuals()
     check_duplicates()
