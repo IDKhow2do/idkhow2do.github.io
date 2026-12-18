@@ -2187,65 +2187,65 @@
  },
  "failed": {
   "https://pbs.twimg.com/card_img/2107253468071337984/lhPti8bj?format=webp&name=medium": {
-   "at": "2026-12-17T03:41:56Z",
-   "tries": 2,
+   "at": "2026-12-18T04:01:27Z",
+   "tries": 3,
    "reason": "HTTPError: HTTP Error 404: Not Found"
   },
   "https://pbs.twimg.com/media/HUQXL8taIAAK_Dg.jpg": {
-   "at": "2026-12-17T03:41:56Z",
-   "tries": 2,
+   "at": "2026-12-18T04:01:27Z",
+   "tries": 3,
    "reason": "HTTPError: HTTP Error 403: Forbidden"
   },
   "https://pbs.twimg.com/news_img/2109541764491309057/BIvhMilo?format=jpg&name=orig": {
-   "at": "2026-12-17T03:41:56Z",
-   "tries": 2,
+   "at": "2026-12-18T04:01:27Z",
+   "tries": 3,
    "reason": "HTTPError: HTTP Error 404: Not Found"
   },
   "https://pbs.twimg.com/news_img/2109938087719845888/QYkyUkke?format=jpg&name=orig": {
-   "at": "2026-12-17T03:41:56Z",
-   "tries": 2,
+   "at": "2026-12-18T04:01:27Z",
+   "tries": 3,
    "reason": "HTTPError: HTTP Error 404: Not Found"
   },
   "https://pbs.twimg.com/news_img/2110780324888141824/KKD91LKx?format=jpg&name=orig": {
-   "at": "2026-12-17T03:41:56Z",
-   "tries": 2,
+   "at": "2026-12-18T04:01:27Z",
+   "tries": 3,
    "reason": "HTTPError: HTTP Error 404: Not Found"
   },
   "https://pbs.twimg.com/profile_images/1981695743892054016/HzKH39oc_400x400.jpg": {
-   "at": "2026-12-17T03:41:56Z",
-   "tries": 2,
+   "at": "2026-12-18T04:01:27Z",
+   "tries": 3,
    "reason": "HTTPError: HTTP Error 404: Not Found"
   },
   "https://pbs.twimg.com/profile_images/1997889886058348544/I3DNAJ91_400x400.jpg": {
-   "at": "2026-12-17T03:41:56Z",
-   "tries": 2,
+   "at": "2026-12-18T04:01:27Z",
+   "tries": 3,
    "reason": "HTTPError: HTTP Error 404: Not Found"
   },
   "https://pbs.twimg.com/profile_images/2054938330887077888/j5I08Ztr_400x400.jpg": {
-   "at": "2026-12-17T03:41:56Z",
-   "tries": 2,
+   "at": "2026-12-18T04:01:27Z",
+   "tries": 3,
    "reason": "HTTPError: HTTP Error 404: Not Found"
   },
   "https://pbs.twimg.com/profile_images/2108686504092663808/TGPGndFy_400x400.jpg": {
-   "at": "2026-12-17T03:41:56Z",
-   "tries": 2,
+   "at": "2026-12-18T04:01:27Z",
+   "tries": 3,
    "reason": "HTTPError: HTTP Error 404: Not Found"
   },
   "https://pr.tsmc.com/system/files/news/e451a66f624a32c8bdbc19d216edbadee8b06e6d/Sep%202026%20%28E%29.jpg": {
-   "at": "2026-12-17T03:41:56Z",
-   "tries": 2,
+   "at": "2026-12-18T04:01:27Z",
+   "tries": 3,
    "reason": "HTTPError: HTTP Error 403: Forbidden"
   },
   "https://www.infineon.com/etc.clientlibs/ifx/components/common/mainnavigation/clientlibs/resources/logo.svg": {
-   "at": "2026-12-17T03:41:56Z",
-   "tries": 2,
-   "reason": "UnidentifiedImageError: cannot identify image file <_io.BytesIO object at 0x7e59e762bba0>"
+   "at": "2026-12-18T04:01:27Z",
+   "tries": 3,
+   "reason": "UnidentifiedImageError: cannot identify image file <_io.BytesIO object at 0x7fb85e5b6980>"
   },
   "https://www.renesas.com/sites/default/files/styles/open_graph/public/low-voltage-gan-pressphoto-en.jpg%3Fitok%3DpNoh_LEc": {
-   "at": "2026-12-17T03:41:56Z",
-   "tries": 2,
+   "at": "2026-12-18T04:01:28Z",
+   "tries": 3,
    "reason": "HTTPError: HTTP Error 404: Not Found"
   }
  },
- "updatedAt": "2026-12-18T02:31:17Z"
+ "updatedAt": "2026-12-18T04:01:28Z"
 }
