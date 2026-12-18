@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-17T08:02:08Z",
+  "updatedAt": "2026-12-18T02:29:28Z",
   "topics": [
     {
       "url": "https://globalgamejam.org/jam-sites/2027/ggj27-china-cigaxianshangzhandianonline-site",
@@ -23093,15 +23093,106 @@
       "collectedAt": "2026-12-17T08:02:08Z",
       "updatedAt": "2026-12-17T08:02:08Z",
       "eventAt": "2027-01-15"
+    },
+    {
+      "url": "https://dribbble.com/playoffs/capcut-x-dribbble",
+      "title": "同一套海报设计，换个产品还能用吗？",
+      "category": "社会生活",
+      "source": "Dribbble × CapCut",
+      "description": "这次征集不只交好看的图：要做一个静态和一个动态 Skill，提交两份 ZIP、两套未经手修的成品及分享链接，同时公开回复官方 Dribbble 作品。拍法：先给方盒子做纸感海报，换成细长瓶子，不改提示词，检查轮廓、视觉焦点和标题是否仍然成立。",
+      "caveat": "官网列 1 月 11 日截止，未找到具体时刻或时区。规则写无需购买即可报名，未核实各地区账户的动画生成和导出成本；保留所有权，但须同意永久、不可撤销的赛事宣传展示许可。素材按最严要求选完全自有作品。",
+      "publishedAt": "2026-12-14",
+      "tags": [
+        "创作征集",
+        "Skill",
+        "设计迁移",
+        "截止 2027-01-11"
+      ],
+      "collectedAt": "2026-12-18T02:29:28Z",
+      "updatedAt": "2026-12-18T02:29:28Z",
+      "eventAt": "2027-01-11",
+      "relatedLinks": [
+        {
+          "label": "官方规则",
+          "url": "https://cdn.dribbble.com/uploads/70468/original/d603cc2ad3be5b3c3db1d0815366f446.pdf?1783523887="
+        }
+      ]
+    },
+    {
+      "url": "https://www.cas.cn/syky/202612/t20261210_5126082.shtml",
+      "title": "512 个探头只用 128 个，为什么还能拍出接近的三维图？",
+      "category": "科技产品",
+      "source": "中国科学院苏州生物医学工程技术研究所",
+      "description": "研究组把环上探测器交错分组，一组 128 个阵元依旧分布在整个环上，不等于只看四分之一圈。系统还从信号估计不同截面的有效声速以重建图像。拍法：同样拿掉四分之三的点，对比只剩一段弧和全环均匀留下少量点，解释为什么探测视角也重要。",
+      "caveat": "接近全阵列是项目报告中的实验结果，不能推成对所有目标都等效，更不是已验证的人体诊断结论。",
+      "publishedAt": "2026-12-17",
+      "tags": [
+        "光声成像",
+        "采样",
+        "三维重建"
+      ],
+      "collectedAt": "2026-12-18T02:29:28Z",
+      "updatedAt": "2026-12-18T02:29:28Z"
+    },
+    {
+      "url": "https://sist.shanghaitech.edu.cn/_t335/2026/1211/c2858a1130699/page.htm",
+      "title": "为什么做太赫兹发射器，要把两种材料拼在一片芯片上？",
+      "category": "半导体",
+      "source": "上海科技大学信息科学与技术学院",
+      "description": "薄膜铌酸锂负责高速调制光，InP 光电二极管负责高速光电转换；两种材料连接的地方，用两级光学模式匹配减小失配。拍法：画出调制、过渡、转换三个区域，放大过渡处展示光场怎么接过去。",
+      "caveat": "240 GHz 是集成光电二极管的 3 dB 带宽，不是数据速率。无线验证分别为 150 GHz 载频下 40 Gbit/s 和 200 GHz 载频下 32 Gbit/s，不代表商用 6G。",
+      "publishedAt": "2026-12-11",
+      "tags": [
+        "异质集成",
+        "薄膜铌酸锂",
+        "太赫兹"
+      ],
+      "collectedAt": "2026-12-18T02:29:28Z",
+      "updatedAt": "2026-12-18T02:29:28Z",
+      "imageUrl": "https://mmbiz.qpic.cn/mmbiz_png/NcRAzdANiaG7gTFKsCBIzbBqfAhAxkibBzib9icRF9DUthoGVsRbibibtvzpbkjEPxzUhRd2hW3Jk0Y0KibIexEexsD5J978G4wbzVvic7kM34z0ymI/640?from=appmsg"
+    },
+    {
+      "url": "https://www.llamaindex.ai/blog/introducing-ocria-1-7",
+      "title": "扫描 PDF 认出了所有数字，为什么表格还是错的？",
+      "category": "AI",
+      "source": "LlamaIndex",
+      "description": "OCRia-1.7 发布 2B 和 4B 两款文档解析模型，并用于 LlamaParse 的不同档位。文本识别和版面还原是两项任务：数字认对了，也可能被放到错误的行或列。拍法：用一张自制的跨栏报价单，先检查数字，再检查每个数字是否仍对应原来的货品、单位和表头。",
+      "caveat": "模型与 ParseBench-2 成绩由厂商披露，本轮未独立测评；不应据此推断中文扫描件、手写件或实际业务准确率。",
+      "publishedAt": "2026-12-17",
+      "tags": [
+        "OCR",
+        "文档解析",
+        "表格验收"
+      ],
+      "collectedAt": "2026-12-18T02:29:28Z",
+      "updatedAt": "2026-12-18T02:29:28Z",
+      "imageUrl": "https://www.llamaindex.ai/blog-assets/introducing-ocria-1-7/cover.jpg"
+    },
+    {
+      "url": "https://maimai.cn/article/detail?efid=CSXznbt_L2m001sIkKfUYw&fid=1766410342",
+      "title": "私域群一定要天天聊得很热闹，才对学员有用吗？",
+      "category": "社会生活",
+      "source": "小马宋（脉脉署名复盘）",
+      "description": "小马宋在读书群每天固定发一条读书或实操笔记，不把聊天量当目标。拍法：把同一个 AI 课程答疑改成三段卡片：一个真实错误、一次可复现修正、一页继续练习的入口。只给自愿参加的试学者发一周，记七天内主动回来交第二份练习的人数／试学者总数。",
+      "caveat": "常青案例；作者自述的是自己的运营做法，没有用对照组证明这种节奏提高留存，也不代表日更适合所有群。练习与指标是延伸建议，不是原作者结果。",
+      "publishedAt": "2022-12-29",
+      "tags": [
+        "私域运营",
+        "知识创作者",
+        "社群复访",
+        "常青选题"
+      ],
+      "collectedAt": "2026-12-18T02:29:28Z",
+      "updatedAt": "2026-12-18T02:29:28Z"
     }
   ],
   "lastRuns": {
     "dots": {
-      "at": "2026-12-17T08:02:08Z",
+      "at": "2026-12-18T02:29:28Z",
       "topics": 5,
       "visuals": 3,
       "archived": 0,
-      "note": "16:00 定时；新增中文私域运营常青案例，查中英文一手来源；今日周四巡检已由上午补跑执行，本轮未重复归档。"
+      "note": "10:30 定时；中英文一手来源，新增私域运营常青案例和创作征集；口味未读到。"
     }
   }
 }
