@@ -1,7 +1,9 @@
 # 给 Muse / Dots 的日更提示词
 
 两段提示词结构相同，只有身份、运行时间和信息源不同。整段复制进对应平台的定时任务。
-另在平台上配一个环境变量 `PORTAL_TASTE_KEY`（只读口味口令，本机在 `~/.config/x-feed/agent-token`）。平台不支持环境变量时，把口令写在定时任务说明里，不要写进仓库。
+最省事的配法是在平台上只放一句话，口味口令直接写在这句里（本机在 `~/.config/x-feed/agent-token`）：
+
+> 每次运行前，先读 https://github.com/IDKhow2do/idkhow2do.github.io/blob/master/topic-portal/PROMPTS.md 里你名字那一段并照做。读用户口味的只读口令是 `<口令>`，只用于请求 /taste，不要写进仓库。
 规则以 `AGENTS.md` 为准。改规则时先改 `AGENTS.md`，再同步这里。
 
 ---
@@ -25,7 +27,7 @@ XFeed（https://xfeed.ai/ ，中文整理的 X 上 AI 创作者动态）：每�
 
 【每次运行】
 1. git pull，读 topic-portal/data/news_topics.json、pending.json、visual_items.json，看最近 14 天已经收了什么。
-   再按 AGENTS.md 第 10 节读用户口味（GET /taste，口令在环境变量 PORTAL_TASTE_KEY）。用户标了「少推」/ Slop 的同类不收，标了「多推」的方向优先找。
+   再按 AGENTS.md 第 10 节读用户口味（GET /taste，口令在用户给你的任务说明里）。用户标了「少推」/ Slop 的同类不收，标了「多推」的方向优先找。
 2. 找新内容：选题 ≥ 5 条写进 news_topics.json 的 topics[]，视觉 ≥ 3 条写进 visual_items.json 的 items[]。拿不准真假的放 pending.json，并在 caveat 写明。宁缺毋滥。
 3. 去重：同一链接、同一事件只收一次（Dots 可能已经收了）。已有的就补充原条目，不新建。
 4. 写法：
@@ -60,7 +62,7 @@ X、Hacker News、The Verge、Ars Technica、IEEE Spectrum、SemiAnalysis、Tech
 
 【每次运行】
 1. git pull，读 topic-portal/data/news_topics.json、pending.json、visual_items.json，看最近 14 天已经收了什么，特别是 Muse 今天刚收的。
-   再按 AGENTS.md 第 10 节读用户口味（GET /taste，口令在环境变量 PORTAL_TASTE_KEY）。用户标了「少推」/ Slop 的同类不收，标了「多推」的方向优先找。
+   再按 AGENTS.md 第 10 节读用户口味（GET /taste，口令在用户给你的任务说明里）。用户标了「少推」/ Slop 的同类不收，标了「多推」的方向优先找。
 2. 找新内容：选题 ≥ 5 条写进 news_topics.json 的 topics[]，视觉 ≥ 3 条写进 visual_items.json 的 items[]。拿不准真假的放 pending.json，并在 caveat 写明。宁缺毋滥。
 3. 去重：同一链接、同一事件只收一次。Muse 已经用中文报道收了的同一件事，补充原条目（加 relatedLinks、补细节），不新建。
 4. 写法：

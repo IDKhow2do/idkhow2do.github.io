@@ -30,7 +30,7 @@
 - 打分键 = 页面 `canonical(url)`：X 帖子为 `x:<id>`，其余为规范化 URL。0 星表示删除。
 - 口令：Worker secret `RATING_TOKEN`；本机副本 `~/.config/x-feed/rating-token`（600）。独立打开存页面 localStorage；门户沙箱 iframe 无 localStorage，由门户 `app.js` 代存（`topicPortal.ratingKey.v1`），经 `topic-bookmarks-layout` 消息下发。
 - 本工具写的卡片 `evidence` 以「收藏原文摘录」开头。publish 只重建这类卡片。人工整理后改掉 evidence，即脱离同步。
-- 只读口味口令：Worker secret `AGENT_TOKEN`；本机副本 `~/.config/x-feed/agent-token`（600）。交给 Muse / Dots 的平台环境变量 `PORTAL_TASTE_KEY`，读不了 `/ratings`、`/marks`，也写不了任何东西。
+- 只读口味口令：Worker secret `AGENT_TOKEN`；本机副本 `~/.config/x-feed/agent-token`（600）。写在给 Muse / Dots 的一句话任务说明里（见 `topic-portal/PROMPTS.md` 开头），读不了 `/ratings`、`/marks`，也写不了任何东西。
 - 打分、标记和评语是私人数据：只在 D1 和本机缓存，不写进公开仓库。agent 读到后也不得写进仓库（见 `topic-portal/AGENTS.md` 第 10 节）。
 
 ## 依赖

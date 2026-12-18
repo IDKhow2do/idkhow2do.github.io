@@ -88,8 +88,8 @@
 
 ## 10. 用户口味：先读评价，再找选题
 用户在门户里给条目打星、点「多推这类」或「Slop · 少推」、写私人评语。这些数据存在 Cloudflare，不在仓库里。每次运行先读一遍。
-- 读法：`curl -s -H "Authorization: Bearer $PORTAL_TASTE_KEY" https://topic-portal-covers.a1486266477.workers.dev/taste`
-- 口令 `PORTAL_TASTE_KEY` 只读，由你所在平台的环境变量或定时任务说明提供，不写进仓库。没有口令或请求失败时照常运行，在 `lastRuns` 的 `note` 写「口味未读到」。
+- 读法：`curl -s -H "Authorization: Bearer <口味口令>" https://topic-portal-covers.a1486266477.workers.dev/taste`
+- 口味口令只读，写在用户给你的那句任务说明里（平台若配了环境变量 `PORTAL_TASTE_KEY`，用它也行）。不写进仓库。没有口令或请求失败时照常运行，在 `lastRuns` 的 `note` 写「口味未读到」。
 - 返回 `items[]`，新的在前。字段：`title`、`url`、`category`、`author`、`kind`（news / visual / x）、`stars`（1–5）、`verdict`（`more` 多推 / `less` 少推）、`note`（评语）、`liked`、`saved`、`notInterested`。
 - 怎么用：
   - `verdict: "less"`、`notInterested`、`stars ≤ 2`：同角度、同作者、同类写法（如营销式教程合集）不再收。确实重要时，在 `caveat` 写清为什么仍然收。
