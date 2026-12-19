@@ -1,7 +1,105 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-18T08:02:46Z",
+  "updatedAt": "2026-12-19T02:37:29Z",
   "topics": [
+    {
+      "url": "https://ic.pku.edu.cn/xwdt/e609337ad4d4476ebf6281d4a9f48c66.htm",
+      "title": "给芯片从背面供电，为什么连画版图的规则都得改？",
+      "category": "半导体",
+      "source": "北京大学集成电路学院",
+      "publishedAt": "2026-12-17",
+      "collectedAt": "2026-12-19T02:37:29Z",
+      "updatedAt": "2026-12-19T02:37:29Z",
+      "description": "北大公开了预研工艺设计套件 PKP2，把背面接触和互连层加入标准单元、版图规则、DRC/LVS 与寄生提取。拍法：复制同一组单元，让第一组电源和信号都走正面，第二组把电源引到背面；再把两套版图送进规则检查，解释为什么移动电源不是简单翻面。",
+      "caveat": "PKP2 是虚拟／预研 PDK，不对应实际晶圆厂节点，不能拿来流片或量产；也不把设计研究换算成实际芯片成绩。",
+      "tags": [
+        "背面供电",
+        "EDA",
+        "工艺设计套件"
+      ],
+      "imageUrl": "https://ic.pku.edu.cn/images/2026-12/8d0c76c71feb4e17955d303ae12afbea.png",
+      "relatedLinks": [
+        "https://pkp.pkueda.org.cn/"
+      ]
+    },
+    {
+      "url": "https://sinano.cas.cn/news/kyjz/202612/t20261216_8326232.html",
+      "title": "薄膜做好后为什么不愿碰空气，还要把十几台设备连起来？",
+      "category": "半导体",
+      "source": "中国科学院苏州纳米所",
+      "publishedAt": "2026-12-16",
+      "collectedAt": "2026-12-19T02:37:29Z",
+      "updatedAt": "2026-12-19T02:37:29Z",
+      "description": "Nano-X 建成柔性智能感知器件研究与制造专线，跨薄膜构筑、图形化、表征和量测，希望在不暴露大气的条件下跟踪同一样品的界面变化。拍法：两片薄膜并排，一片中途开腔暴露，一片进真空互联下一站；追踪哪一步开始出现氧化或吸附的嫌疑，再讲何以用原位、准原位测量排查。",
+      "caveat": "建成的是研发专线，不是柔性器件已规模量产；双路径是可视化实验设计，不是公告给出的对照结果。",
+      "tags": [
+        "真空传输",
+        "薄膜界面",
+        "柔性电子"
+      ],
+      "noImageReason": "原文标有专线架构与设备图，但本轮公开图链未能正常读取。",
+      "relatedLinks": []
+    },
+    {
+      "url": "https://openai.com/index/faster-inference-with-etched/",
+      "title": "AI 给陌生芯片写算子，跑到理论上限的 97% 是什么意思？",
+      "category": "AI",
+      "source": "OpenAI 与 Etched 技术报告",
+      "publishedAt": "2026-12-18",
+      "collectedAt": "2026-12-19T02:37:29Z",
+      "updatedAt": "2026-12-19T02:37:29Z",
+      "description": "OpenAI 报告，在拿到 Etched 的架构和编程文档后，模型用了 28 小时开发并优化 Kimi-K3 的 Gated MLA 内核，达到该负载 roofline 估算上限的 97%；另一次实验用了 30 小时，在已有优化的基线上提高该模型每芯片 prefill 吞吐 14.2%。拍法：画两条屋顶，较低的一条限制速度，再分开演示内核速度、读入提示的 prefill 和逐字输出的 decode。",
+      "caveat": "为双方公布的指定硬件、负载与基线结果。97% 不是整套推理效率、不是比人快 97%；14.2% 也不能直接换成 ChatGPT 端到端速度或用户费用。",
+      "tags": [
+        "Agent",
+        "推理算子",
+        "Roofline",
+        "Etched"
+      ],
+      "noImageReason": "已检查社交封面，只有文章标题；未找到能说明测试口径且可核验的独立原图。",
+      "relatedLinks": []
+    },
+    {
+      "url": "https://newsroom.st.com/media-center/press-item.html/stmicroelectronics-acquires-laser-capabilities-from-almae-and-unveils-st-lumiere-2026-c3430.html",
+      "title": "一颗激光器为什么不够？光引擎里四类芯片各在做什么？",
+      "category": "半导体",
+      "source": "STMicroelectronics 公告与技术说明",
+      "publishedAt": "2026-12-16",
+      "collectedAt": "2026-12-19T02:37:29Z",
+      "updatedAt": "2026-12-19T02:37:29Z",
+      "description": "ST 将 InP 激光器、硅光芯片、高速 BiCMOS 电路与用于监控的微控制器纳入 Lumiere 光互连平台。拍法：沿一个比特从电到光再到电走一圈，标出谁发光、谁给光编码、谁恢复电信号、谁在旁边管控制。最后从面板可插拔模块推近到板边和封装旁。",
+      "caveat": "平台发布不代表四类器件已在同一个成品统一量产。ST 报告 PIC100 已量产；先进封装与 InP 扩产另有进度。",
+      "tags": [
+        "硅光",
+        "光引擎",
+        "InP",
+        "CPO"
+      ],
+      "noImageReason": "官方演示 PDF 有剖面；独立技术图直链未能读取，不用企业通用图。",
+      "relatedLinks": [
+        "https://www.st.com/content/st_com/en/about/innovation-and-technology/st-lumiere.html",
+        "https://investors.st.com/static-files/185aa02d-f1ab-42d2-8a2e-81553e6bcde2#page=13"
+      ]
+    },
+    {
+      "url": "https://www.iflink.tech/activities/2026-08-05/recap",
+      "title": "私域运营｜让学员每次都交一小件，能不能让结课作品自然长出来？",
+      "category": "社会生活",
+      "source": "IF.Link（联合主办方）复盘",
+      "publishedAt": "2026-09-06",
+      "collectedAt": "2026-12-19T02:37:29Z",
+      "updatedAt": "2026-12-19T02:37:29Z",
+      "description": "南京高校公益共学营给每阶段只设一个交付，调研简报后来变成报告、海报、PPT／独立 HTML，再接上作品墙和同伴点评。拍法：拍同一个选题如何从一页调研长成一份可打开可编辑的网页。免费试法：给 10–15 位自愿试学者一张项目卡，第二天不提示步骤，只让换一个新例子；记首次交付人数与七天内独立交出第二份可用作品的人数。",
+      "caveat": "这是 8 月活动的 9 月复盘，非今日新闻。500+ 为有效报名，910 是提交次数，30 是展示作品份数；三者单位不同，不能算完课率、私域留存率或付费转化。",
+      "tags": [
+        "私域运营",
+        "零基础课程",
+        "作品交付",
+        "复访"
+      ],
+      "imageUrl": "https://www.iflink.tech/synced/2026-08-05-recap/cover.webp",
+      "relatedLinks": []
+    },
     {
       "url": "https://globalgamejam.org/jam-sites/2027/ggj27-china-cigaxianshangzhandianonline-site",
       "title": "创作机会｜48 小时只做一个动作，能做出能试玩的小游戏吗？",
@@ -3424,9 +3522,9 @@
       "publishedAt": "2026-11-05",
       "eventAt": "2026-12-15",
       "collectedAt": "2026-12-02T00:48:58.000Z",
-      "updatedAt": "2026-12-02T00:48:58.000Z",
-      "description": "事实（官方摘要与 Press Kit 图注）：互连间距逼近 20 纳米以下时，传统光刻要靠多重曝光，步骤多、周期长、成本高。imec 团队用 0.55 NA（High-NA）EUV 单次曝光，配金属氧化物光刻胶（MOR）和干法显影的暗场流程，做出 18 纳米间距的钌（Ru）直接金属刻蚀（DME）导线：消除了多重曝光带来的「pitch walk」（线距忽大忽小），电测结构在 1.2 毫米长的线上实现零缺陷良率，电阻落在文献预期范围内，并随线宽呈线性变化。DTCO 研究里，用曲线（curvilinear）版图的 M0 层让 M1 可用于单元间布线的资源增加 11%，同时减少 9% 的 M3–M12 层通孔和 13% 的 V2–V12 通孔。\n背景（行业常识）：现在的铜互连用「大马士革」工艺——在介质里刻出沟槽再电镀填铜，因为铜很难被干法刻蚀；线宽越细，铜外面那层阻挡层占比越大、电阻上升。钌可以不用厚阻挡层，又能直接被等离子体刻出图形，所以被看作下一代细线的候选。\n为什么值得拍：①刻蚀＋光刻＋材料三件事串成一个「工序倒过来」的反直觉问题，只有做过工艺的人讲得清；②官方 SEM/TEM 图就是 0 秒画面；③开场：「芯片里的线，为什么从『挖沟灌水泥』改成『先铺一层再雕』？」",
-      "caveat": "①这是研发验证（测试结构的电学良率），不是量产；「零缺陷」指文中测试结构在 1.2 毫米线长上的结果。②「大马士革 vs 直接金属刻蚀」的工艺背景是行业常识性补充，摘要本身没有展开铜/钌对比，拍摄时注意区分「论文说的」与「背景解释」。③程序册 v3 编号为 21-1，Press Kit 图片文件编号为 22.1，指同一篇论文。封面为 IEDM Press Kit 官方图拼接：左为 High-NA 曝光后 18nm 间距曲线版图的晶圆俯视 SEM，右为 18nm 间距钌导线的 TEM 图。",
+      "updatedAt": "2026-12-19T02:37:29Z",
+      "description": "事实（官方摘要与 Press Kit 图注）：互连间距逼近 20 纳米以下时，传统光刻要靠多重曝光，步骤多、周期长、成本高。imec 团队用 0.55 NA（High-NA）EUV 单次曝光，配金属氧化物光刻胶（MOR）和干法显影的暗场流程，做出 18 纳米间距的钌（Ru）直接金属刻蚀（DME）导线：消除了多重曝光带来的「pitch walk」（线距忽大忽小），电测结构在 1.2 毫米长的线上实现零缺陷良率，电阻落在文献预期范围内，并随线宽呈线性变化。DTCO 设计研究中，采用曲线 M0 后，M1 可用的单元间布线资源增加 11%；上层金属用量减少 9%，V2–V12 通孔数减少 13%。这些是设计研究结果，不是量产良率。\n背景（行业常识）：现在的铜互连用「大马士革」工艺——在介质里刻出沟槽再电镀填铜，因为铜很难被干法刻蚀；线宽越细，铜外面那层阻挡层占比越大、电阻上升。钌可以不用厚阻挡层，又能直接被等离子体刻出图形，所以被看作下一代细线的候选。\n为什么值得拍：①刻蚀＋光刻＋材料三件事串成一个「工序倒过来」的反直觉问题，只有做过工艺的人讲得清；②官方 SEM/TEM 图就是 0 秒画面；③开场：「芯片里的线，为什么从『挖沟灌水泥』改成『先铺一层再雕』？」",
+      "caveat": "①这是研发验证（测试结构的电学良率），不是量产；「零缺陷」仅指该研究的 18 纳米间距测试结构在 1.2 毫米线长上的电测结果；18 纳米是线间距（pitch），不是线宽。②「大马士革 vs 直接金属刻蚀」的工艺背景是行业常识性补充，摘要本身没有展开铜/钌对比，拍摄时注意区分「论文说的」与「背景解释」。③程序册 v3 编号为 21-1，Press Kit 图片文件编号为 22.1，指同一篇论文。封面为 IEDM Press Kit 官方图拼接：左为 High-NA 曝光后 18nm 间距曲线版图的晶圆俯视 SEM，右为 18nm 间距钌导线的 TEM 图。",
       "imageUrl": "https://blog.maequeen.top/topic-portal/covers/20261202a-ru-dme.jpg",
       "previewUrl": "https://blog.maequeen.top/topic-portal/covers/20261202a-ru-dme.jpg",
       "imageAlt": "IEDM Press Kit 官方图：左为 18nm 间距曲线版图 SEM 俯视，右为密排钌导线 TEM 截面",
@@ -3461,8 +3559,10 @@
       },
       "relatedLinks": [
         "https://ieee-iedm.org/press/press-kit/",
-        "https://ieee-iedm.org/wp-content/uploads/2026/10/Paper22.1imageswithcaptions.docx"
-      ]
+        "https://ieee-iedm.org/wp-content/uploads/2026/10/Paper22.1imageswithcaptions.docx",
+        "https://www.imec-int.com/en/press/samsung-imec-and-asml-demonstrate-high-na-euv-single-patterning-curvilinear-metal-layouts"
+      ],
+      "sourceReuse": "同一份 IEDM 程序册收录不同论文；本条专讲 21-1 钌互连，区别于锗沟道晶体管。"
     },
     {
       "url": "https://ieee-iedm.org/wp-content/uploads/2026/11/2026_IEDM_Program_v3.pdf#page=31",
@@ -23079,10 +23179,12 @@
       ],
       "publishedAt": "2026-12-14",
       "collectedAt": "2026-12-17T08:02:08Z",
-      "updatedAt": "2026-12-17T08:02:08Z",
+      "updatedAt": "2026-12-19T02:37:29Z",
       "relatedLinks": [
         "https://help.openai.com/en/articles/20001745-using-skydive-on-your-mac"
-      ]
+      ],
+      "imageUrl": "https://images.ctfassets.net/kftzwdyauwt9/35OzUnA9owtrPsmfmbPxpu/d9ef0a7d9b3cd5f7edef946549aba5ec/meet-skydive-filmstrip-desktop-light.png?w=1600",
+      "imageAlt": "OpenAI 原文：逐次截图与持续视频／音频流对照图"
     },
     {
       "url": "https://wb.beijing.gov.cn/home/index/wsjx/202611/t20261125_4957931.html",
@@ -23247,14 +23349,15 @@
         "IEDM"
       ],
       "collectedAt": "2026-12-18T08:02:46Z",
-      "updatedAt": "2026-12-18T08:02:46Z",
-      "noImageReason": "公开新闻稿配图是未说明与 21-3 样品直接对应的洁净室照片；公开会议程序未提供可核实的器件插图。",
+      "updatedAt": "2026-12-19T02:37:29Z",
       "relatedLinks": [
         {
           "url": "https://ieee-iedm.org/wp-content/uploads/2026/11/2026_IEDM_Program_v3.pdf#page=72",
           "title": "IEDM 2026 会议程序 21-3"
         }
-      ]
+      ],
+      "imageUrl": "https://www.cea.fr/cea-tech/leti/PublishingImages/Actualit%c3%a9s/CP/2026/12_Decembre/Vignette-PR-IEDM-VJozrolland-CEA.jpg",
+      "imageAlt": "CEA-Leti 原文照片：洁净室中操作晶圆载具；不是激光照射示意"
     },
     {
       "url": "https://imnadiaamer.com/blog/it-took-me-748-days-to-launch-my-first-4-week-group-course",
@@ -23295,11 +23398,11 @@
   ],
   "lastRuns": {
     "dots": {
-      "at": "2026-12-18T08:02:46Z",
+      "at": "2026-12-19T02:37:29Z",
       "topics": 5,
       "visuals": 3,
       "archived": 0,
-      "note": "16:00 定时；中英文一手来源、试学候补案例；旧选题补图 5 条。口味未读到。"
+      "note": "10:30 定时；中英文一手来源，补图 2 条，更正 IEDM 21-1 指标。口味未读到。"
     }
   }
 }
