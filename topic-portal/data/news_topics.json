@@ -1,7 +1,102 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-19T02:37:29Z",
+  "updatedAt": "2026-12-19T08:00:00Z",
   "topics": [
+    {
+      "url": "https://github.com/os6/nocamera",
+      "title": "不开摄像头，MacBook 怎么给一顶红帽子取色？",
+      "category": "科技产品",
+      "source": "Cody Collier / nocamera",
+      "publishedAt": "2026-12-15",
+      "collectedAt": "2026-12-19T08:00:00Z",
+      "updatedAt": "2026-12-19T08:00:00Z",
+      "description": "作者让屏幕依次亮白、短暂熄黑，再用 True Tone 的环境光传感器读贴在屏幕上的物体。白屏读值包含环境光和反光，减去黑屏读值，才估算物体颜色。拍法：用一张红纸画出「屏幕照亮→物体反射→传感器读数」，用白、黑两帧做减法，再对比斜着拿时为什么会偏色。",
+      "caveat": "作者原理及演示；不是摄像头取样，也不是校色仪精度。不同 Mac、材质、贴合角度和外部照明会影响读数。",
+      "tags": [
+        "颜色测量",
+        "环境光传感器"
+      ],
+      "noImageReason": "作者成品页是内嵌视频，未核得可独立引用且能说明测色动作的静帧。",
+      "relatedLinks": [
+        "https://a90.com/nocamera"
+      ]
+    },
+    {
+      "url": "https://www.rochester.edu/newscenter/qudits-nuclear-spin-control-silicon-quantum-computing-737712/",
+      "title": "不直接拨动原子核，怎么让硅里的小磁针一起转？",
+      "category": "半导体",
+      "source": "University of Rochester / Science",
+      "publishedAt": "2026-12-17",
+      "collectedAt": "2026-12-19T08:00:00Z",
+      "updatedAt": "2026-12-19T08:00:00Z",
+      "description": "研究团队对硅量子点施加定时电脉冲，让电子运动并通过相互作用改变附近原子核自旋的集体行为。拍法：先画一组各转各的箭头，再标出电场先改变电子状态、电子再影响附近的核自旋；箭头只是示意，不是原子的实拍。",
+      "caveat": "大学实验报道，封面是接到 PCB 的实际量子点芯片。并非室温方案，也不等于已经提升通用量子机性能。",
+      "tags": [
+        "硅量子点",
+        "核自旋"
+      ],
+      "imageUrl": "https://www.rochester.edu/newscenter/wp-content/uploads/2026/12/fea-qubits-magnetic-fields-electron-motion-quantum-computers-2026-11-24_John_Nichol_lab_0334-1920x1152.jpg",
+      "relatedLinks": []
+    },
+    {
+      "url": "https://sthjj.baoji.gov.cn/col3674/col3742/202612/t20261218_1324841.html",
+      "title": "创作机会｜只有一段山路素材，怎么讲出秦岭的南北分界？",
+      "category": "社会生活",
+      "source": "宝鸡市生态环境局 / 秦岭生态环境保护",
+      "publishedAt": "2026-12-18",
+      "collectedAt": "2026-12-19T08:00:00Z",
+      "updatedAt": "2026-12-19T08:00:00Z",
+      "description": "「镜像·秦岭」征集原创 1–5 分钟短视频，分辨率至少 1080p，16:9 或 9:16 为建议规格；需向系统交稿，同时在抖音或视频号发布并带指定话题，截稿 2027 年 3 月 7 日。拍法：从一段真实山路或水系影像出发，用自绘剖面解释同一山脉两侧水往哪里流；没有可信的对照素材就不演成实测。",
+      "caveat": "官方公告称不收费，评审公示期间须保持作品可见，入选将展览，获奖作品的所有权、出版权等归主办单位；提交前核合同口径。具体截稿时刻及生成式素材是否接受未写明。",
+      "tags": [
+        "文旅征集",
+        "秦岭",
+        "截止2027-03-07"
+      ],
+      "noImageReason": "公告正文只提供报名二维码，没有可说明主题机制的实景配图。",
+      "relatedLinks": [
+        "https://sanguanwenhua.com/vote/10"
+      ]
+    },
+    {
+      "url": "https://whlyj.yantai.gov.cn/col/col42216/art/2026/art_08be92917f5d489888e61ce958f98b40.html",
+      "title": "创作机会｜怎样把烟台的工业旅游点连成半天能走完的路线？",
+      "category": "社会生活",
+      "source": "烟台市文化和旅游局",
+      "publishedAt": "2026-12-18",
+      "collectedAt": "2026-12-19T08:00:00Z",
+      "updatedAt": "2026-12-19T08:00:00Z",
+      "description": "烟台面向公众征集 2027 年文旅工作建议，包括工业旅游、线路、接驳和短视频传播，问卷窗口 12 月 15–21 日。拍法：画一张只包含两站的草图，把距离、换乘和停留时间单独标出来；现地开放和时刻先核再填。",
+      "caveat": "官方意见征集，不是作品比赛。只有被纳入工作要点或专项规划等的建议才可能获得公告所述消费券；截止小时未公布。",
+      "tags": [
+        "国内文旅",
+        "工业旅游",
+        "截止2026-12-21"
+      ],
+      "noImageReason": "官方展示主要是问卷，未核到与工业线路主题相符的原图。",
+      "relatedLinks": []
+    },
+    {
+      "url": "https://www.xiaoyuzhoufm.com/episode/67d3099b0766616acdc89bc4",
+      "title": "私域运营｜第一笔课费来了，为什么先写答疑文档而不是录大课？",
+      "category": "社会生活",
+      "source": "dontbesilent 聊赚钱 / 小宇宙节目笔记",
+      "publishedAt": "2025-03-13",
+      "collectedAt": "2026-12-19T08:00:00Z",
+      "updatedAt": "2026-12-19T08:00:00Z",
+      "description": "创作者在公开直播的节目笔记里把需求验证排在做大课前，也把私域交付和内容流量分开：用真实问题打磨服务，把反复出现的答案逐步写进文档。节目页同时列出公开了的付费社群入口。拍法：做一张匿名示例卡：来之前卡住哪一步→读一条答疑→独立交出一个可运行文件；10–15 位自愿试学者记同一批人的到场数、首次独立通过数、7 日第二次交付数和逐人答疑分钟数。",
+      "caveat": "只核到创作者节目页及节目笔记，未核销转化、续费、成本或完整录音；笔记的价格和完播阈值不是通用标准，也没有证明应把用户导出平台。",
+      "tags": [
+        "私域运营",
+        "课程验证",
+        "答疑复用",
+        "常青选题"
+      ],
+      "noImageReason": "节目页封面是音频栏目图，未找到展示其社群交付步骤的一手配图。",
+      "relatedLinks": [
+        "https://github.com/dontbesilent2025/dbskill"
+      ]
+    },
     {
       "url": "https://ic.pku.edu.cn/xwdt/e609337ad4d4476ebf6281d4a9f48c66.htm",
       "title": "给芯片从背面供电，为什么连画版图的规则都得改？",
@@ -23398,11 +23493,11 @@
   ],
   "lastRuns": {
     "dots": {
-      "at": "2026-12-19T02:37:29Z",
+      "at": "2026-12-19T08:00:00Z",
       "topics": 5,
       "visuals": 3,
       "archived": 0,
-      "note": "10:30 定时；中英文一手来源，补图 2 条，更正 IEDM 21-1 指标。口味未读到。"
+      "note": "16:00 定时；中英文一手来源，含私域及两条国内文旅线索。口味未读到。"
     }
   }
 }
