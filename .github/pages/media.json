@@ -23,6 +23,10 @@
     "sha256": "db29d6d6da0122193790f2404ac77dbedf20aedd48505d56115cc40629a9fdfa",
     "url": "https://topic-portal-covers.a1486266477.workers.dev/covers/blog-artwork/db29d6d6da0122193790f2404ac77dbe.webp"
   },
+  "artwork/album-1655290779.webp": {
+    "sha256": "d69c15ce8d8da1af2235fe70809db8e311dfea144a52c933762fc638a136e409",
+    "url": "https://topic-portal-covers.a1486266477.workers.dev/covers/blog-artwork/d69c15ce8d8da1af2235fe70809db8e3.webp"
+  },
   "artwork/album-1669353097.webp": {
     "sha256": "06b8637f7c832b70ee81fbc4c7e8edec11554e789511232149d49dc71701d13c",
     "url": "https://topic-portal-covers.a1486266477.workers.dev/covers/blog-artwork/06b8637f7c832b70ee81fbc4c7e8edec.webp"
@@ -255,6 +259,18 @@
     "sha256": "b5accea43be68c341213719110747158f4d72ab7888ad7d846794689bbc910af",
     "url": "https://topic-portal-covers.a1486266477.workers.dev/covers/blog-artwork/b5accea43be68c341213719110747158.webp"
   },
+  "artwork/yuanmingyuan-reading.webp": {
+    "sha256": "7c8fb96f3513200678f31500fcc1fec4d3e3a61d19f39e464423fb1129b45872",
+    "url": "https://topic-portal-covers.a1486266477.workers.dev/covers/blog-site/7c8fb96f3513200678f31500fcc1fec4.webp"
+  },
+  "artwork/yuanmingyuan-transition.webp": {
+    "sha256": "89e5c0d66cf709a96260aa66d84284e95ed75088b45e3cc2b8c5274d024e4e1c",
+    "url": "https://topic-portal-covers.a1486266477.workers.dev/covers/blog-site/89e5c0d66cf709a96260aa66d84284e9.webp"
+  },
+  "artwork/yuanmingyuan-water-clock.webp": {
+    "sha256": "a86dc9d0776f9b1323a8da6cb6314d7789e572a875c7ea20a9915bea1d7c9c10",
+    "url": "https://topic-portal-covers.a1486266477.workers.dev/covers/blog-site/a86dc9d0776f9b1323a8da6cb6314d77.webp"
+  },
   "desk/front-clean-day.webp": {
     "sha256": "c6df1cc68f5ff96c42d6c23cb19fc807358e6186a58928b1ebde1f7340fe9163",
     "url": "https://topic-portal-covers.a1486266477.workers.dev/covers/blog-site/c6df1cc68f5ff96c42d6c23cb19fc807.webp"
@@ -458,6 +474,10 @@
   "music/record-1617910174.m4a": {
     "sha256": "b4bfa517647241f268fd4c22f3b9052d00213d36ae8089a0f6588ee311472f13",
     "url": "https://kui-blog-music.a1486266477.workers.dev/music/record-1617910174-b4bfa517647241f2.m4a"
+  },
+  "music/record-1655290779.m4a": {
+    "sha256": "956313292f37c85e1255c552db9fbfecb980a8a269a3a0461b6ec026bf70cd62",
+    "url": "https://kui-blog-music.a1486266477.workers.dev/music/record-1655290779-956313292f37c85e.m4a"
   },
   "music/record-1690685844.m4a": {
     "sha256": "0fa6441fbd46351078d2ab30384721575cbc6ca7947c2a2983d789836609ef1e",
