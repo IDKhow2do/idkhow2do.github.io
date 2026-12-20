@@ -1,7 +1,104 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-20T02:30:00Z",
+  "updatedAt": "2026-12-20T08:00:00Z",
   "topics": [
+    {
+      "url": "https://news.jnu.edu.cn/wap/content/202612/18/c7397.html",
+      "title": "同一颗光探测器，怎么知道光从左边还是右边照过来？",
+      "category": "半导体",
+      "source": "暨南大学 / 中国科学院上海技术物理研究所",
+      "publishedAt": "2026-12-18",
+      "collectedAt": "2026-12-20T08:00:00Z",
+      "updatedAt": "2026-12-20T08:00:00Z",
+      "description": "团队将硒化铋直接长在铌酸锂上。光斑从器件一侧移到另一侧，输出光电流会反向；叠加不同方向的电流，可在器件端完成部分逻辑判断。拍法：固定一个器件剖面，拿同一束光从左扫到右，指针先正、过零、再负；再把紫外和红外能力放到第二幕。",
+      "caveat": "院校报道日期，不是论文首发日。4 英寸指异质结构制备，256×256 器件阵列做在 2 英寸；避障是原型验证，不是车规量产。",
+      "tags": [
+        "光电探测",
+        "感算融合",
+        "晶圆级集成"
+      ],
+      "imageUrl": "https://news.jnu.edu.cn/wap/pics/202612/18/3feeb785-9456-43ee-8e01-33750a85e0fc_l.jpg",
+      "relatedLinks": [
+        "https://doi.org/10.1038/s41467-026-80842-9"
+      ]
+    },
+    {
+      "url": "https://www.nature.com/articles/s41565-026-02347-2",
+      "title": "本该修掉的纳米小缝，怎么成了存储器的生长模板？",
+      "category": "半导体",
+      "source": "Nature Nanotechnology / KAIST 等团队",
+      "publishedAt": "2026-12-14",
+      "collectedAt": "2026-12-20T08:00:00Z",
+      "updatedAt": "2026-12-20T08:00:00Z",
+      "description": "硫通过氧化铝的微小通道与锡反应，氧化层又把硫化锡生长限制成不到 10 纳米的柱子。实验器件可分出 16 个电导状态，对应 4 位编码。拍法：剖面只追一条缝，把通道和限宽两件事连续展示，再对比两档与十六档。",
+      "caveat": "250 °C、1 英寸样片和 10×10 实验阵列；10 纳米说的是柱径，不是量产节点。论文的长时保持数据针对二态，不能套到 16 态；训练示例是按实测器件特性校准的模拟。",
+      "tags": [
+        "忆阻器",
+        "限域生长",
+        "硫化锡"
+      ],
+      "imageUrl": "https://media.springernature.com/m312/springer-static/image/art%3A10.1038%2Fs41565-026-02347-2/MediaObjects/41565_2026_2347_Fig1_HTML.png",
+      "relatedLinks": [
+        "https://news.kaist.ac.kr/newsen/html/news/?GotoPage=1&mng_no=71450&mode=V&skey=ca"
+      ]
+    },
+    {
+      "url": "https://thinkingmachines.ai/news/tinkerbench/",
+      "title": "AI 能把另一个 AI 训练得更会临摹图标吗？",
+      "category": "AI",
+      "source": "Thinking Machines Lab / Proximal",
+      "publishedAt": "2026-12-18",
+      "collectedAt": "2026-12-20T08:00:00Z",
+      "updatedAt": "2026-12-20T08:00:00Z",
+      "description": "TinkerBench 让训练 Agent 选底模、做数据、建验证集并微调。一个任务从图片生成 SVG：不是看代码长得像不像，而是渲染后拿没见过的图打分。拍法：左边放原图，右边放同一底模的训练前后输出；再亮出保留图和成本两个计分牌。",
+      "caveat": "共 20 项任务，其中 10 项公开；榜单性能依赖任务、训练预算与 Agent 组合。训练费与之后每次推理的成本分开，不代表所有图像任务都适用。",
+      "tags": [
+        "Agent 训练",
+        "可验证评测",
+        "SVG"
+      ],
+      "imageUrl": "https://thinkingmachines.ai/news/tinkerbench/images/replay/gpt63astra-1.webp",
+      "relatedLinks": []
+    },
+    {
+      "url": "https://www.tyut.edu.cn/info/1028/103521.htm",
+      "title": "人工树叶里多夹一层分子，为什么反而更容易把电荷送出去？",
+      "category": "科技产品",
+      "source": "太原理工大学团队",
+      "publishedAt": "2026-12-18",
+      "collectedAt": "2026-12-20T08:00:00Z",
+      "updatedAt": "2026-12-20T08:00:00Z",
+      "description": "光照产生的空穴容易在光阳极界面损失。团队夹入自组装分子层，借分子偶极改变界面电场，让空穴更容易流向催化层，配合硅太阳电池驱动分解水。拍法：用同一个剖面，只开关分子桥；比较空穴走向，再揭开器件并标出实际面积。",
+      "caveat": "是大学报道日。8.75% 是实验样品的太阳能制氢效率，面积约 1.5 cm²，持续运行超过 60 小时；不是商用寿命或大面积组件效率。",
+      "tags": [
+        "人工树叶",
+        "光电化学",
+        "界面工程"
+      ],
+      "imageUrl": "https://www.tyut.edu.cn/__local/C/F9/D4/FDDEA6CAC83888BE6CB966B76FF_FF0D9546_43F99.png",
+      "relatedLinks": [
+        "https://doi.org/10.1038/s41467-026-79023-5"
+      ]
+    },
+    {
+      "url": "https://lincyailab.com/works/20260925.html",
+      "title": "私域运营｜一堂免费 AI 试学，怎么知道学员不只是跟着做？",
+      "category": "社会生活",
+      "source": "钟林芯 Lincy｜中秋 AI 共创第一方回顾",
+      "publishedAt": "",
+      "collectedAt": "2026-12-20T08:00:00Z",
+      "updatedAt": "2026-12-20T08:00:00Z",
+      "description": "上海书城的线下活动用一张祝福卡打通「输入、生成、查看、修改」，再给参与者时间做自己的版本，最后展示收到的 8 份原型。试法：在免费拼豆课里请 A 只交付保存的 HTML 和三行说明，让没听课的 B 离线打开、改指定一格并保存；记录独立做对人数除以实际尝试人数，以及第一个卡点。",
+      "caveat": "9 月 25 日是活动日，回顾发布时间未见独立标注。8 份是公开展示的提交，不是独立完成率、留存率或付费证据；不把线下试学当成已验证的私域转化。",
+      "tags": [
+        "私域运营",
+        "常青选题",
+        "免费试学",
+        "课程设计"
+      ],
+      "imageUrl": "https://lincyailab.com/assets/0925/works/02.jpg",
+      "relatedLinks": []
+    },
     {
       "url": "https://www.cccst.org.cn/zxyw/tzgg/art/2026/art_b84b5fa71b784b44a97b1ed508432dbb.html",
       "title": "创作机会｜想拍真实科技工作者，3–5 分钟怎么讲一次工程取舍？",
@@ -23586,11 +23683,11 @@
   ],
   "lastRuns": {
     "dots": {
-      "at": "2026-12-20T02:30:00Z",
+      "at": "2026-12-20T08:00:00Z",
       "topics": 5,
       "visuals": 3,
       "archived": 0,
-      "note": "10:30 定时；中英文一手来源，含两条征集和私域试学复盘。口味未读到。"
+      "note": "16:00 定时；中英文一手来源，含私域试学个案。口味未读到。"
     }
   }
 }
