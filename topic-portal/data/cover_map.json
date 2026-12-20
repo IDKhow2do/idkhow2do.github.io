@@ -1915,6 +1915,7 @@
   "https://lemomo-ai.github.io/lemo-opuscar/img/swiss-motion_0.jpg": "covers/portal/0d2ab9617dd63472.webp",
   "https://lemomo-ai.github.io/lemo-opuscar/img/watercolor_0.jpg": "covers/portal/e701f89ede4f771a.webp",
   "https://letsencrypt.org/images/LetsEncrypt-SocialShare.png": "covers/portal/c0f71b11acf471cb.webp",
+  "https://lincyailab.com/assets/0925/works/02.jpg": "covers/portal/81f7174fd9f21635.webp",
   "https://linum.ai/field-notes/pyramid-jit/opengraph-image/card?67ee6b6af80a4a6f": "covers/portal/c3fdbf641236548d.webp",
   "https://littleprince.dev/keyart.031aa305131370a0e08c9cb92d1b1aaa.jpg": "covers/portal/9ad1a7d785656112.webp",
   "https://med.stanford.edu/news/all-news/2026/10/deisseroth-nobel-prize/_jcr_content/cq:socialfeaturedimage.coreimg.jpg/1791476683075/20261004_Karl_Deisseroth_Nobel_95A2306.jpg": "covers/portal/d82ebaad437b3b3f.webp",
@@ -1923,6 +1924,7 @@
   "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41378-026-01448-1/MediaObjects/41378_2026_1448_Figa_HTML.png": "covers/portal/10f60e9b16d26c41.webp",
   "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs43588-026-01057-y/MediaObjects/43588_2026_1057_Fig1_HTML.png": "covers/portal/816ee27997dd9b56.webp",
   "https://media.springernature.com/lw685/springer-static/image/art%3A10.1038%2Fs41586-026-11095-1/MediaObjects/41586_2026_11095_Fig1_HTML.png": "covers/portal/bb7a0c4c1a5f2323.webp",
+  "https://media.springernature.com/m312/springer-static/image/art%3A10.1038%2Fs41565-026-02347-2/MediaObjects/41565_2026_2347_Fig1_HTML.png": "covers/portal/5de1cf64cbfb1dc7.webp",
   "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41928-026-01729-7/MediaObjects/41928_2026_1729_Figa_HTML.png": "covers/portal/a73241fe6163df16.webp",
   "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41928-026-01730-0/MediaObjects/41928_2026_1730_Figa_HTML.png": "covers/portal/5a805aece697c858.webp",
   "https://ml.globenewswire.com/media/e7d3dd25-89b5-40c1-ac1b-77004a3ed2b3/medium/nvidia-open-agent-safety-platform.png": "covers/portal/831216f05f2bfe0b.webp",
@@ -1931,6 +1933,7 @@
   "https://mmx.prnewswire.com/media/MS2002116/20261004225908EDT_image_1.jpg?id=OA2986502&p=twitter": "covers/portal/640e2cd4f9ee21e1.webp",
   "https://ncase.me/neurons/social/thumbnail.png": "covers/portal/2baf4037cba07552.webp",
   "https://news.engineering.asu.edu/wp-content/uploads/2026/12/IMG_7470-scaled.jpeg": "covers/portal/f7592d23b5e7eb3e.webp",
+  "https://news.jnu.edu.cn/wap/pics/202612/18/3feeb785-9456-43ee-8e01-33750a85e0fc_l.jpg": "covers/portal/12852167f8a754b6.webp",
   "https://news.mit.edu/sites/default/files/images/202609/mit-mcgovern-self-supervisedlearning.jpg": "covers/portal/1ba8d72a655d7284.webp",
   "https://news.mit.edu/sites/default/files/images/202610/MIT-Safe-Planner-01-press.jpg": "covers/portal/b740182c64928a3f.webp",
   "https://news.mit.edu/sites/default/files/styles/news_article__image_gallery/public/images/202609/525558-032D.jpg?itok=oE4w5Af6": "covers/portal/2767e83a27540f48.webp",
@@ -2152,6 +2155,7 @@
   "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-4-argon_key-art_4_lockup_light_16-9.width-1300.png": "covers/portal/b46ea42d368eaac5.webp",
   "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/magic_state_social.width-1300.png": "covers/portal/59a9abcc71499291.webp",
   "https://substackcdn.com/image/fetch/$s_!65zq!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F10934369-a66e-4755-94d6-5133818b2c60_1129x632.png": "covers/portal/e8ea701405d62b4c.webp",
+  "https://thinkingmachines.ai/news/tinkerbench/images/replay/gpt63astra-1.webp": "covers/portal/44a91e91a0bf2a45.webp",
   "https://threejs.org/examples/screenshots/physics_ammo_cloth.jpg": "covers/portal/568e08ad8d03550a.webp",
   "https://threejs.org/examples/screenshots/webgl_animation_skinning_morph.jpg": "covers/portal/6d8514c34e6129ce.webp",
   "https://threejs.org/examples/screenshots/webgl_clipping_intersection.jpg": "covers/portal/d1f0bf16c0bef4f9.webp",
@@ -2163,9 +2167,12 @@
   "https://tympanus.net/Tutorials/StickyGridScroll/8.webp": "covers/portal/40d696e0ee251a19.webp",
   "https://tympanus.net/codrops/wp-content/uploads/2025/03/image-6.png?x51331=": "covers/portal/6abb6223369759c4.webp",
   "https://tympanus.net/codrops/wp-content/uploads/2026/03/Half-skeleton-Half-Model-1-scaled.webp?x21095=": "covers/portal/531c17ca310f70f7.webp",
+  "https://tympanus.net/codrops/wp-content/uploads/2026/04/4WIDE_featured.webp": "covers/portal/d9458d869826ab4c.webp",
   "https://tympanus.net/codrops/wp-content/uploads/2026/05/MapAnimation.webp": "covers/portal/8bdcda3e5fbfd1f7.webp",
+  "https://tympanus.net/codrops/wp-content/uploads/2026/06/www.chems_.studio_filters_campain-1-1200x900.png": "covers/portal/44c4f672edad13a7.webp",
   "https://tympanus.net/codrops/wp-content/uploads/2026/08/OG-Frame-1-1200x686.png.webp?x21095": "covers/portal/ce2f5192e04d0814.webp",
   "https://tympanus.net/codrops/wp-content/uploads/2026/09/%E9%96%8B%E3%81%84%E3%81%9F%E7%B4%99-%E3%82%AF%E3%82%B7%E3%83%A3%E6%84%9F-frame6-edited-scaled.png.webp?x21095=": "covers/portal/86fa990e167806ed.webp",
+  "https://tympanus.net/codrops/wp-content/uploads/2026/09/codrops-featured.jpg": "covers/portal/29488c38c8576315.webp",
   "https://tympanus.net/codrops/wp-content/uploads/2026/10/chasing-the-moment-featured.jpg": "covers/portal/dce1603f0a0b1e0f.webp",
   "https://tympanus.net/codrops/wp-content/uploads/2026/10/robert_video_frame_featured.jpg": "covers/portal/551b1ab4d03cd815.webp",
   "https://tympanus.net/codrops/wp-content/uploads/2026/11/mittel-grotesk-09-font-in-use.jpg?x61494=": "covers/portal/e313c91cd7c7fc1c.webp",
@@ -2210,6 +2217,7 @@
   "https://www.seeq.com/wp-content/uploads/2026/08/Semiconductors-Image-2.jpg": "covers/portal/83d5b8473b50c8ad.webp",
   "https://www.sparklemou.se/og-image.jpg": "covers/portal/9212461ddb9da050.webp",
   "https://www.tdk.com/system/files/press_2026100201_photo_1.jpg": "covers/portal/bf8d7f144e73bf75.webp",
+  "https://www.tyut.edu.cn/__local/C/F9/D4/FDDEA6CAC83888BE6CB966B76FF_FF0D9546_43F99.png": "covers/portal/585d4bcf152f42cb.webp",
   "https://www.uri.edu/news/wp-content/uploads/news/sites/16/2026/10/marine-snow-1022x1024.jpeg": "covers/portal/114a3e7f7d9178df.webp",
   "https://www.vals.ai/blogs/2026-10-04-room-temperature-magnetic-semiconductors/hero.png": "covers/portal/66638bd08af84645.webp",
   "https://www.xinhuanet.com/20261008/ebd03a5fc71a421e88d46f5cab519763/20261008ebd03a5fc71a421e88d46f5cab519763_61ab92479ae24cea9b5dfe877035dd27.JPG": "covers/portal/a78565484901f1f7.webp",
@@ -2277,5 +2285,5 @@
    "reason": "HTTPError: HTTP Error 404: Not Found"
   }
  },
- "updatedAt": "2026-12-20T02:32:57Z"
+ "updatedAt": "2026-12-20T08:04:56Z"
 }
