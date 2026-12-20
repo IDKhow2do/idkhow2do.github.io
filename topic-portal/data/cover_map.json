@@ -1854,6 +1854,7 @@
   "https://blogs.nvidia.com/wp-content/uploads/2026/10/image1-1280x720.png": "covers/portal/aa250a27389ca755.webp",
   "https://blogs.nvidia.com/wp-content/uploads/2026/10/nv-blog-1280x680-1.jpg": "covers/portal/3ef7f69861a61edd.webp",
   "https://blogs.nvidia.com/wp-content/uploads/2026/10/nvidia-rtx-spark-microsoft-event-3840x2160-1-1280x720.png": "covers/portal/7a8a8a89eb523373.webp",
+  "https://cdn-blog.holymolly.ai/media/production/tripo-h35-highpoly-to-web-compression-pipeline.webp": "covers/portal/8de7165120768ba4.webp",
   "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/Qwen/Qwen-Image-2.1-Turbo.png": "covers/portal/9b24ae3797722816.webp",
   "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2610.16733/gradient.png": "covers/portal/2480df66233d275c.webp",
   "https://cdn-uploads.huggingface.co/production/uploads/638e39b249de7ae552d977b5/AdqLEBgtQnaDXKLdylC3l.png": "covers/portal/585c8eab9b1683e0.webp",
@@ -1865,11 +1866,13 @@
   "https://cdn-uploads.huggingface.co/production/uploads/6905bc786cb49b1f11d32728/N_setu1QFx4V4oVxk5dXn.png": "covers/portal/b6c92e4f9710d39e.webp",
   "https://cdn.decrypt.co/resize/1024/height/512/wp-content/uploads/2025/05/ai-decrypt-style-09-gID_7.png": "covers/portal/4265a8d79cee5d4b.webp",
   "https://cdn.jzbow5o7ltar7jrt.joyco.studio/blog/portalgl-behind-the-scenes.png": "covers/portal/125c4285006c124a.webp",
+  "https://cdn.prod.website-files.com/649ea5d45b52fbb1052ba5d9/669e8b97765e0bd4d6c08688_20240721_newsletter_thumbnail.jpeg": "covers/portal/af587e90a06f525e.webp",
   "https://cdn.prod.website-files.com/663bd486c5e4c81588db7a48/6ada1db473378d6746a497d4_clarifications_mythos.png": "covers/portal/4aaf201f758b8395.webp",
   "https://cdn.prod.website-files.com/6a2bd279c59d9c01b2a20237/6ace4f9e289dda7f3fda6285_social_preview.png": "covers/portal/6e72eae2d41c66be.webp",
   "https://cdn.sanity.io/images/rjtqmwfu/web3-prod/8e4c711d1fc7c3be2acdbda3b85c7160e277c891-3840x2160.jpg?rect=0,72,3840,2016&w=1200&h=630&q=80&fit=crop&auto=format": "covers/portal/99ba6d000a6db155.webp",
   "https://cdn.sanity.io/images/sp40emik/production/771cfe201a3d24d7a340c3372e6a1654ec1a6e42-1800x1013.png": "covers/portal/8a59a19e534f0327.webp",
   "https://cdn.who.int/media/images/default-source/headquarters/initiatives/initiative-against-extreme-heat-and-health-risks-in-workplaces-and-major-events/sultan-bpucecqoe2c-unsplash-1920px.tmb-1200v.jpg?sfvrsn=5d2d0e59_6": "covers/portal/8391c7a67786c87b.webp",
+  "https://collectionapi.metmuseum.org/api/collection/v1/iiif/221486/1344306/main-image": "covers/portal/6b848b5028a01312.webp",
   "https://deno.com/blog/cloudflare/cover-clouds.webp": "covers/portal/77eb5b93220f384f.webp",
   "https://developer-blogs.nvidia.com/wp-content/uploads/2026/10/image1-5.webp": "covers/portal/4fe07331978657ee.webp",
   "https://developers.google.com/static/search/images/home-social-share-lockup.jpg": "covers/portal/d5613305ade26bfd.webp",
@@ -1889,6 +1892,7 @@
   "https://github.com/user-attachments/assets/ccf826ac-9ed0-41f0-9da7-2267e3aefdae": "covers/portal/2c07f7a832ba5631.webp",
   "https://h8dxkfmaphn8o0p3.public.blob.vercel-storage.com/static/blog/next-16-4/twitter-card.png": "covers/portal/bd0215a5e5c64445.webp",
   "https://help.runwayml.com/hc/article_attachments/41304214915603": "covers/portal/59c9b77e6c684e49.webp",
+  "https://heycell.im/og-en.png?v=76df2def88c0": "covers/portal/d166cda23bc25df3.webp",
   "https://i.weather.com.cn/images/mobile/mtqxw/2026/10/09/652FCB8F492B9F4DECFF34BB17ADF87A.jpg": "covers/portal/fa677ada1c3b442b.webp",
   "https://i0.wp.com/iamtechartist.com/wp-content/uploads/2026/10/f1-2026-og.jpg?fit=1200%2C630&ssl=1": "covers/portal/c14ecc95c8cc6d42.webp",
   "https://ic.pku.edu.cn/images/2026-12/8d0c76c71feb4e17955d303ae12afbea.png": "covers/portal/2bb03258d1c8589c.webp",
@@ -1941,6 +1945,7 @@
   "https://newsroom.amd.com/images/2026/10/7087f39d-c32f-4a2a-a29d-d35e137e0b90.jpg": "covers/portal/1d9d64f2540ff7a0.webp",
   "https://newsroom.ibm.com/image/IBM-Modular-Cryogenics-1920x1080.jpg": "covers/portal/95b251b510abf6cd.webp",
   "https://newsroom.ibm.com/image/Lightwell_security_social.jpg": "covers/portal/ad42cabf22c642b0.webp",
+  "https://newsroom.st.com/wp-content/uploads/2026/12/Lumiere-newsroom-image.jpg": "covers/portal/ed9431cb52ded8bf.webp",
   "https://nikolaj-sokolowski.de/_astro/controls-close.CteQRepF_TNjfi.webp": "covers/portal/ffab26aa8357ac72.webp",
   "https://opengraph.githubassets.com/170c29307b344805dfd592aa130c3734e86980b58b77d36261dfe3ef03b71d98/DIYgod/RSSHub": "covers/portal/f7c4a47e71cfbdcd.webp",
   "https://opengraph.githubassets.com/5184a1b871b21868104bb522e3d5a8d30ed6dd7f4f7b2b1002a2bb0a9149c921/williamcodes/who-verifies-the-tools": "covers/portal/821152d26a08354d.webp",
@@ -2138,7 +2143,9 @@
   "https://rocm.blogs.amd.com/_images/software-tools-optimization-di-kimi-k3-mxfp4-images-kimi-k3-thumbnail.webp": "covers/portal/605b16dd4baaa5c2.webp",
   "https://showheyohtaki.github.io/motion-prompt/assets/og.png": "covers/portal/2b81c1cd8ddb5985.webp",
   "https://sim.cas.cn/xwzx2016/kyjz/202612/W020261216406642959849_ORIGIN.jpg": "covers/portal/0294f1c2e0763edf.webp",
+  "https://sinano.cas.cn/news/kyjz/202612/W020261216630326231815_ORIGIN.png": "covers/portal/7a5ea8858b194b6e.webp",
   "https://spectrum.ieee.org/media-library/image.jpg?id=68515509&width=1200&height=600&coordinates=0%2C251%2C0%2C252": "covers/portal/b514f88b7a50f6f5.webp",
+  "https://sthjj.baoji.gov.cn/col3674/col3742/202612/W020261218310680648705.png": "covers/portal/f46c3534c7a73595.webp",
   "https://storage.googleapis.com/gweb-research2023-media/images/HO_previewImage1.width-800.format-jpeg.jpg": "covers/portal/3770ac95f6ea763d.webp",
   "https://storage.googleapis.com/gweb-research2023-media/images/PrivacySecurity_ContextualAngle3-ContextualPo.width-1250.png": "covers/portal/17e3db537261c53b.webp",
   "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/embeddinggemma2-banner_169.width-1300.png": "covers/portal/ce4b812eab29f7de.webp",
@@ -2185,6 +2192,7 @@
   "https://www.gov.uk/assets/frontend/govuk-opengraph-image-4196a4d6333cf92aaf720047f56cfd91b3532d7635fc21ebcf0d5897df6b5f77.png": "covers/portal/3c27460d33f578ad.webp",
   "https://www.iflink.tech/synced/2026-08-05-recap/cover.webp": "covers/portal/7ed5b0922516a210.webp",
   "https://www.imec-int.com/sites/default/files/2026-10/Picture1.png": "covers/portal/252bb052a638fc1b.webp",
+  "https://www.imec-int.com/sites/default/files/2026-11/Silicon%20Interposer.jpg": "covers/portal/c6ada0a08db003eb.webp",
   "https://www.intel.com/content/dam/logos/logo-energyblue-1x1.png": "covers/portal/5bf04ec47a693f66.webp",
   "https://www.lighton.ai/_next/image?q=95&url=%2Fresearch%2Flightonocr-3%2Fgrounded-output-example.png&w=3840": "covers/portal/c26377b634072342.webp",
   "https://www.llamaindex.ai/blog-assets/introducing-ocria-1-7/cover.jpg": "covers/portal/e9849b169aa63e7e.webp",
@@ -2269,5 +2277,5 @@
    "reason": "HTTPError: HTTP Error 404: Not Found"
   }
  },
- "updatedAt": "2026-12-19T08:03:48Z"
+ "updatedAt": "2026-12-20T02:32:57Z"
 }
