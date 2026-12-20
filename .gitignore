@@ -1,0 +1,14 @@
+.DS_Store
+# R2 媒体在 Pages 打包时按清单取回。仅忽略博客本地预览资源。
+/nest.jpg
+/desk/*.jpg
+/desk/*.webp
+/showcase/*.jpg
+/showcase/*.webp
+/artwork/*.webp
+/photos/*.jpg
+/icons/*.webp
+/icons/sheet.png
+/music/*.jpg
+/music/*.m4a
+/music/*.mp3

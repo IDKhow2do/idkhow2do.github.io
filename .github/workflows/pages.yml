@@ -1,0 +1,61 @@
+# [INPUT]: 读取 master 的站点、选题台与 R2 对象清单。
+# [OUTPUT]: 生成 Pages 发布包并部署到现有域名。
+# [POS]: 选题中转完成后取最新 master，包含机器人自动写回的封面映射。
+# [PROTOCOL]: 变更时更新此头部，然后检查 CLAUDE.md
+name: Blog Pages
+on:
+  push:
+    branches: [master]
+    paths-ignore:
+      - 'topic-portal/data/**'
+      - 'topic-portal/inbox/**'
+      - 'topic-portal/covers/**'
+      - 'topic-portal/x-bookmarks/index.html'
+  workflow_run:
+    workflows: ['portal covers']
+    types: [completed]
+    branches: [master]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: blog-pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    if: github.event_name != 'workflow_run' || (github.event.workflow_run.event == 'push' && github.event.workflow_run.conclusion == 'success')
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          ref: master
+          persist-credentials: false
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+      - run: python -m pip install --quiet Pillow==12.2.0
+      - uses: actions/cache@v5
+        with:
+          path: ${{ runner.temp }}/media
+          key: blog-media-${{ hashFiles('.github/pages/media.json') }}
+          restore-keys: blog-media-
+      - run: python .github/pages/assemble.py "$RUNNER_TEMP/site" "$RUNNER_TEMP/media"
+      - uses: actions/upload-pages-artifact@v4
+        with:
+          path: ${{ runner.temp }}/site
+          include-hidden-files: true
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/deploy-pages@v4
+        id: deployment
