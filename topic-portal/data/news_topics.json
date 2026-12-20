@@ -1,7 +1,100 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-19T08:00:00Z",
+  "updatedAt": "2026-12-20T02:30:00Z",
   "topics": [
+    {
+      "url": "https://www.cccst.org.cn/zxyw/tzgg/art/2026/art_b84b5fa71b784b44a97b1ed508432dbb.html",
+      "title": "创作机会｜想拍真实科技工作者，3–5 分钟怎么讲一次工程取舍？",
+      "category": "社会生活",
+      "source": "中国科协科学技术传播中心 / 光明网",
+      "publishedAt": "2026-12-17",
+      "collectedAt": "2026-12-20T02:30:00Z",
+      "updatedAt": "2026-12-20T02:30:00Z",
+      "description": "「科学也偶像」面向个人和团队征集原创纪实短片，2027 年 1 月 30 日截止。拍法：只跟拍一次真实的取舍，记录工程师遇到的问题、为什么放弃第一个办法、最后如何核对结果；需要示意时标明示意，不拿渲染替代现场。",
+      "caveat": "真实人物、场景和工作，须专家科学性审核及出镜同意；支持横竖屏 1080p MP4、3–5 分钟、≤500 MB；生成式 AI 只作辅助并标注。投稿即同意公告所述非商业使用；截止时刻、费用未另行核实。",
+      "tags": [
+        "创作征集",
+        "科学传播",
+        "纪实"
+      ],
+      "noImageReason": "两份承办方公告以正文和附件报名表为主，未见活动专属海报。",
+      "relatedLinks": [
+        "https://tech.gmw.cn/2026-12/17/content_39158489.htm"
+      ]
+    },
+    {
+      "url": "https://www.eucnff.com/ai-cinema/call-for-entries/",
+      "title": "创作机会｜已经发过的 AI 动画，能不能不重做就投电影节？",
+      "category": "社会生活",
+      "source": "中国—欧盟电影节 AI 影像与未来叙事单元",
+      "publishedAt": "2026-12-07",
+      "collectedAt": "2026-12-20T02:30:00Z",
+      "updatedAt": "2026-12-20T02:30:00Z",
+      "description": "官方征集接受 2024 年 1 月 1 日及以后完成的作品，包括已发行或展映作品；个人可免费报，AI 须实质参与创意、叙事或视听制作，不设最低生成比例。拍法：从原片里挑一个完整镜头，用三张分镜说明人做了什么决定、AI 具体参与了哪一步、哪些工作是后期。",
+      "caveat": "北京时间 2027 年 3 月 16 日 06:59 截止；非英语对白应提供内嵌英文字幕版。正式提交即授予三年非独占、免许可费的非商业展映许可，含有起止时间的全片线上展映。具体成片、实际 AI 贡献和第三方素材是否符合须自行核实。",
+      "tags": [
+        "创作征集",
+        "AI 影像",
+        "动画"
+      ],
+      "noImageReason": "正式公告只提供单元标志作为分享图，不用 logo 冒充作品海报。"
+    },
+    {
+      "url": "https://www.lumentum.com/en/blog/where-light-comes-npo-cpo-and-choice-external-laser",
+      "title": "光引擎都搬到芯片边上了，为什么交换机前面还留一个能拔的激光器？",
+      "category": "半导体",
+      "source": "Lumentum / Naren Idnani；OIF ELSFP",
+      "publishedAt": "2026-12-10",
+      "collectedAt": "2026-12-20T02:30:00Z",
+      "updatedAt": "2026-12-20T02:30:00Z",
+      "description": "把光引擎挪到交换 ASIC 附近，是为缩短高速电走线；外置光源方案却把激光器留在前面板，让连续光先经光纤进光引擎，再由调制器把数据写到光上。拍法：用同一机箱剖视图画短电线、往里送的未调制光和往外走的数据光三条线；最后只抽出前面板光源。",
+      "caveat": "外接光源只是 CPO 的一种做法。把激光器和 ASIC 的热环境分开、允许现场更换，代价是额外光纤连接和损耗。前面板可更换不等于光引擎可拔，也不保证换时业务不中断。",
+      "tags": [
+        "共封装光学",
+        "外置激光",
+        "光调制"
+      ],
+      "relatedLinks": [
+        "https://www.oiforum.com/wp-content/uploads/OIF-ELSFP-02.0-1.pdf#page=9",
+        "https://www.broadcom.com/company/news/product-releases/61946"
+      ],
+      "noImageReason": "原作配图目前未能独立验证为可访问图像，不以无关图代替。"
+    },
+    {
+      "url": "https://www.imec-int.com/en/press/imec-advances-europes-silicon-interposer-technology-capabilities-through-nanoic-pilot-line",
+      "title": "为什么把芯片和 HBM 摆在一起前，要先学会画中介层？",
+      "category": "半导体",
+      "source": "imec / NanoIC",
+      "publishedAt": "2026-11-10",
+      "collectedAt": "2026-12-20T02:30:00Z",
+      "updatedAt": "2026-12-20T02:30:00Z",
+      "description": "imec 公开 NanoIC 硅中介层的基准工艺流程：硅通孔穿过片体，多层金属线横向连接芯粒，微凸点把芯粒接到中介层，平台称支持低至 20 微米的微凸点间距。拍法：把一颗逻辑芯粒、一堆 HBM 和转接底板分开，再用同一根信号线标出哪个在横着走、哪个在竖着穿。",
+      "caveat": "这次公布的是准备 PDK 的技术基线，PDK 是公告计划 2027 年初发布，不是已经开放投片或交付量产产品。20 微米是微凸点间距，不是金属走线线宽。",
+      "tags": [
+        "先进封装",
+        "硅中介层",
+        "PDK"
+      ],
+      "imageUrl": "https://www.imec-int.com/sites/default/files/2026-11/Silicon%20Interposer.jpg"
+    },
+    {
+      "url": "https://www.theportfoliopath.com/newsletter/remote-side-hustle-launchpad-lessons-learned",
+      "title": "私域运营｜开课前只发一封招募信，怎么分清想了解和真愿意来？",
+      "category": "社会生活",
+      "source": "Dexter Zhuang / The Portfolio Path",
+      "publishedAt": "2024-07-21",
+      "collectedAt": "2026-12-20T02:30:00Z",
+      "updatedAt": "2026-12-20T02:30:00Z",
+      "description": "Dexter 在邮件通讯里链接报名表，筛选后发邀请，再和部分学员做 15 分钟访谈。作者记了 68 份报名、名额由 25 增至 40、40 人付订金。拍法：画「收到邀请→报名→参加→完成」四格。自己的低成本试验可以不收订金：给自愿报名的人一份可离线练习，记录答应试学的人中有多少独立做完，再看第二个练习的自发完成数。",
+      "caveat": "40 位付订金不是邮件转化率，作者没给该次邮件曝光分母；订金有较大部分返还，不等于营业收入。数据为一手自述，不能推出收钱本身提高完课率。",
+      "tags": [
+        "私域运营",
+        "课程试学",
+        "常青选题",
+        "报名口径"
+      ],
+      "imageUrl": "https://cdn.prod.website-files.com/649ea5d45b52fbb1052ba5d9/669e8b97765e0bd4d6c08688_20240721_newsletter_thumbnail.jpeg"
+    },
     {
       "url": "https://github.com/os6/nocamera",
       "title": "不开摄像头，MacBook 怎么给一顶红帽子取色？",
@@ -45,7 +138,7 @@
       "source": "宝鸡市生态环境局 / 秦岭生态环境保护",
       "publishedAt": "2026-12-18",
       "collectedAt": "2026-12-19T08:00:00Z",
-      "updatedAt": "2026-12-19T08:00:00Z",
+      "updatedAt": "2026-12-20T02:30:00Z",
       "description": "「镜像·秦岭」征集原创 1–5 分钟短视频，分辨率至少 1080p，16:9 或 9:16 为建议规格；需向系统交稿，同时在抖音或视频号发布并带指定话题，截稿 2027 年 3 月 7 日。拍法：从一段真实山路或水系影像出发，用自绘剖面解释同一山脉两侧水往哪里流；没有可信的对照素材就不演成实测。",
       "caveat": "官方公告称不收费，评审公示期间须保持作品可见，入选将展览，获奖作品的所有权、出版权等归主办单位；提交前核合同口径。具体截稿时刻及生成式素材是否接受未写明。",
       "tags": [
@@ -53,10 +146,10 @@
         "秦岭",
         "截止2027-03-07"
       ],
-      "noImageReason": "公告正文只提供报名二维码，没有可说明主题机制的实景配图。",
       "relatedLinks": [
         "https://sanguanwenhua.com/vote/10"
-      ]
+      ],
+      "imageUrl": "https://sthjj.baoji.gov.cn/col3674/col3742/202612/W020261218310680648705.png"
     },
     {
       "url": "https://whlyj.yantai.gov.cn/col/col42216/art/2026/art_08be92917f5d489888e61ce958f98b40.html",
@@ -124,7 +217,7 @@
       "source": "中国科学院苏州纳米所",
       "publishedAt": "2026-12-16",
       "collectedAt": "2026-12-19T02:37:29Z",
-      "updatedAt": "2026-12-19T02:37:29Z",
+      "updatedAt": "2026-12-20T02:30:00Z",
       "description": "Nano-X 建成柔性智能感知器件研究与制造专线，跨薄膜构筑、图形化、表征和量测，希望在不暴露大气的条件下跟踪同一样品的界面变化。拍法：两片薄膜并排，一片中途开腔暴露，一片进真空互联下一站；追踪哪一步开始出现氧化或吸附的嫌疑，再讲何以用原位、准原位测量排查。",
       "caveat": "建成的是研发专线，不是柔性器件已规模量产；双路径是可视化实验设计，不是公告给出的对照结果。",
       "tags": [
@@ -132,8 +225,8 @@
         "薄膜界面",
         "柔性电子"
       ],
-      "noImageReason": "原文标有专线架构与设备图，但本轮公开图链未能正常读取。",
-      "relatedLinks": []
+      "relatedLinks": [],
+      "imageUrl": "https://sinano.cas.cn/news/kyjz/202612/W020261216630326231815_ORIGIN.png"
     },
     {
       "url": "https://openai.com/index/faster-inference-with-etched/",
@@ -161,7 +254,7 @@
       "source": "STMicroelectronics 公告与技术说明",
       "publishedAt": "2026-12-16",
       "collectedAt": "2026-12-19T02:37:29Z",
-      "updatedAt": "2026-12-19T02:37:29Z",
+      "updatedAt": "2026-12-20T02:30:00Z",
       "description": "ST 将 InP 激光器、硅光芯片、高速 BiCMOS 电路与用于监控的微控制器纳入 Lumiere 光互连平台。拍法：沿一个比特从电到光再到电走一圈，标出谁发光、谁给光编码、谁恢复电信号、谁在旁边管控制。最后从面板可插拔模块推近到板边和封装旁。",
       "caveat": "平台发布不代表四类器件已在同一个成品统一量产。ST 报告 PIC100 已量产；先进封装与 InP 扩产另有进度。",
       "tags": [
@@ -170,11 +263,11 @@
         "InP",
         "CPO"
       ],
-      "noImageReason": "官方演示 PDF 有剖面；独立技术图直链未能读取，不用企业通用图。",
       "relatedLinks": [
         "https://www.st.com/content/st_com/en/about/innovation-and-technology/st-lumiere.html",
         "https://investors.st.com/static-files/185aa02d-f1ab-42d2-8a2e-81553e6bcde2#page=13"
-      ]
+      ],
+      "imageUrl": "https://newsroom.st.com/wp-content/uploads/2026/12/Lumiere-newsroom-image.jpg"
     },
     {
       "url": "https://www.iflink.tech/activities/2026-08-05/recap",
@@ -23493,11 +23586,11 @@
   ],
   "lastRuns": {
     "dots": {
-      "at": "2026-12-19T08:00:00Z",
+      "at": "2026-12-20T02:30:00Z",
       "topics": 5,
       "visuals": 3,
       "archived": 0,
-      "note": "16:00 定时；中英文一手来源，含私域及两条国内文旅线索。口味未读到。"
+      "note": "10:30 定时；中英文一手来源，含两条征集和私域试学复盘。口味未读到。"
     }
   }
 }
