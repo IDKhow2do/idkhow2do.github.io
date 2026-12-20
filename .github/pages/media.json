@@ -292,12 +292,12 @@
     "url": "https://topic-portal-covers.a1486266477.workers.dev/covers/blog-site/f7d730ece155316012f3df822488142e.webp"
   },
   "desk/room-day.jpg": {
-    "sha256": "cd62e405db5124f970b27a11d28c8aeaec8afbb65187606eec05c9038ecf7dff",
-    "url": "https://topic-portal-covers.a1486266477.workers.dev/covers/blog-site/cd62e405db5124f970b27a11d28c8aea.webp"
+    "sha256": "02414501d1352a19f5d297bf0420881abee9ee6aab8cce0f7e8b9212c686054f",
+    "url": "https://topic-portal-covers.a1486266477.workers.dev/covers/blog-site/02414501d1352a19f5d297bf0420881a.webp"
   },
   "desk/room-night.jpg": {
-    "sha256": "a25325952d090ec855937e6e09738d5ae54813d38a957eba0f285ce993b60e0a",
-    "url": "https://topic-portal-covers.a1486266477.workers.dev/covers/blog-site/a25325952d090ec855937e6e09738d5a.webp"
+    "sha256": "687ecf558d249fc86e3f1c01bab49c672bc3263ddc644cb11e7384bdd89b0cbe",
+    "url": "https://topic-portal-covers.a1486266477.workers.dev/covers/blog-site/687ecf558d249fc86e3f1c01bab49c67.webp"
   },
   "desk/sides-day.webp": {
     "sha256": "801b47a12807ecbaea7eba42bd0361aa298f1bc59cff4d20762713d9ca89a640",
@@ -410,10 +410,6 @@
   "music/fuji.jpg": {
     "sha256": "425d7e2175ee5989a8b0d844f9837c1eaa34fa9f5d423243feeb41ff248a66df",
     "url": "https://topic-portal-covers.a1486266477.workers.dev/covers/blog-site/425d7e2175ee5989a8b0d844f9837c1e.webp"
-  },
-  "music/george-street-shuffle.mp3": {
-    "sha256": "15ee9995e01ffe91678db6ba072ec13cf0bf258f17c01677c5367009932b9c07",
-    "url": "https://kui-blog-music.a1486266477.workers.dev/music/george-street-shuffle-15ee9995e01ffe91.mp3"
   },
   "music/gymnopedie-1.m4a": {
     "sha256": "ad26aee1819a66c39cb9cd12f903762995baed66e5ff9c850bac637b7afce8eb",
