@@ -19,6 +19,7 @@
   "https://arxiv.org/html/2610.32874v1/simulation-overview-illustrated.png": "covers/portal/11b82f8a239a4c06.webp",
   "https://arxiv.org/html/2610.33469v1/fig1_concept.png": "covers/portal/ce9837c4cc6ffac8.webp",
   "https://arxiv.org/html/2610.35835v1/GI-HITL.png": "covers/portal/41ae09d175c3a68e.webp",
+  "https://assets.claude.com/4810b9a903b56efb0b5bcd692a1d8e8439649e66.png?fit=max&fm=webp&q=70&w=2560": "covers/portal/207d9ef3479df7b2.webp",
   "https://assets.gf.com/asset/328833518282/image_67ck9gq2992hf4eml5fp0ftk7j?content-disposition=inline": "covers/portal/3f48d43451cbd3cd.webp",
   "https://assets.infineon.com/is/image/infineon/two-wheeler-instrument-cluster-1.jpg%3Aasset-680-16x9?op_usm=1.75%2C0.3%2C2%2C0&qlt=55%2C0&resMode=sharp2": "covers/portal/07d2a2788304b5af.webp",
   "https://assets.new.siemens.com/dam-asset/4393d5d3-7fca-4f12-8e07-0c8a04974ab0/IC-Chips-on-silicon-wafer-Adobe-335303132.jpg?auto=format%2Ccompress&w=1200&h=630&fit=crop": "covers/portal/781db9e3f81fd42a.webp",
@@ -2158,6 +2159,7 @@
   "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/embeddinggemma2-banner_169.width-1300.png": "covers/portal/ce4b812eab29f7de.webp",
   "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-4-argon_key-art_4_lockup_light_16-9.width-1300.png": "covers/portal/b46ea42d368eaac5.webp",
   "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/magic_state_social.width-1300.png": "covers/portal/59a9abcc71499291.webp",
+  "https://storage.googleapis.com/joshwcomeau/machine-in-context.png": "covers/portal/bdfe313ab1b51336.webp",
   "https://substackcdn.com/image/fetch/$s_!65zq!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F10934369-a66e-4755-94d6-5133818b2c60_1129x632.png": "covers/portal/e8ea701405d62b4c.webp",
   "https://thinkingmachines.ai/news/tinkerbench/images/replay/gpt63astra-1.webp": "covers/portal/44a91e91a0bf2a45.webp",
   "https://threejs.org/examples/screenshots/physics_ammo_cloth.jpg": "covers/portal/568e08ad8d03550a.webp",
@@ -2174,12 +2176,15 @@
   "https://tympanus.net/codrops/wp-content/uploads/2026/04/4WIDE_featured.webp": "covers/portal/d9458d869826ab4c.webp",
   "https://tympanus.net/codrops/wp-content/uploads/2026/05/MapAnimation.webp": "covers/portal/8bdcda3e5fbfd1f7.webp",
   "https://tympanus.net/codrops/wp-content/uploads/2026/06/www.chems_.studio_filters_campain-1-1200x900.png": "covers/portal/44c4f672edad13a7.webp",
+  "https://tympanus.net/codrops/wp-content/uploads/2026/08/Codrops-x-Alex-Main-Banner-Desktop.png": "covers/portal/7a163ed83a61f156.webp",
   "https://tympanus.net/codrops/wp-content/uploads/2026/08/OG-Frame-1-1200x686.png.webp?x21095": "covers/portal/ce2f5192e04d0814.webp",
   "https://tympanus.net/codrops/wp-content/uploads/2026/09/%E9%96%8B%E3%81%84%E3%81%9F%E7%B4%99-%E3%82%AF%E3%82%B7%E3%83%A3%E6%84%9F-frame6-edited-scaled.png.webp?x21095=": "covers/portal/86fa990e167806ed.webp",
   "https://tympanus.net/codrops/wp-content/uploads/2026/09/codrops-featured.jpg": "covers/portal/29488c38c8576315.webp",
   "https://tympanus.net/codrops/wp-content/uploads/2026/10/chasing-the-moment-featured.jpg": "covers/portal/dce1603f0a0b1e0f.webp",
   "https://tympanus.net/codrops/wp-content/uploads/2026/10/robert_video_frame_featured.jpg": "covers/portal/551b1ab4d03cd815.webp",
   "https://tympanus.net/codrops/wp-content/uploads/2026/11/mittel-grotesk-09-font-in-use.jpg?x61494=": "covers/portal/e313c91cd7c7fc1c.webp",
+  "https://tympanus.net/codrops/wp-content/uploads/2026/11/orchestrated_codrops_image.jpg": "covers/portal/7fb7b5b51f6ff22f.webp",
+  "https://tympanus.net/codrops/wp-content/uploads/2026/12/01-daiki-fujita-portfolio-hero.jpg": "covers/portal/c404fd2ac466639e.webp",
   "https://tympanus.net/codrops/wp-content/uploads/2026/12/button-sounds-playground-scaled.jpg?x61494=": "covers/portal/d3b4deb093d86753.webp",
   "https://tympanus.net/codrops/wp-content/uploads/2026/12/emotion-agency-entry-points-scaled.jpg?x61494": "covers/portal/71c0f808947e4f1c.webp",
   "https://tympanus.net/codrops/wp-content/uploads/2026/12/scrollcapture-frames.jpg?x48977=": "covers/portal/db16b06f9a7dd422.webp",
@@ -2208,6 +2213,7 @@
   "https://www.intel.com/content/dam/logos/logo-energyblue-1x1.png": "covers/portal/5bf04ec47a693f66.webp",
   "https://www.lighton.ai/_next/image?q=95&url=%2Fresearch%2Flightonocr-3%2Fgrounded-output-example.png&w=3840": "covers/portal/c26377b634072342.webp",
   "https://www.llamaindex.ai/blog-assets/introducing-ocria-1-7/cover.jpg": "covers/portal/e9849b169aa63e7e.webp",
+  "https://www.lumentum.com/sites/default/files/inline-images/NPO-CPO-diagram-1_1.png": "covers/portal/c10fd190bfe323fd.webp",
   "https://www.microsoft.com/en-us/research/wp-content/uploads/2026/09/AgentLightning-blog_EXT_FA_figure.1.jpg": "covers/portal/18ffd2df7048423a.webp",
   "https://www.nikon.com/content/dam/materials/product-workarea/processed/company/local/global/en/news/2026/img/1013_01_01_en.jpg": "covers/portal/c48d84b2a8c53b6b.webp",
   "https://www.nist.gov/sites/default/files/styles/960_x_960_limit/public/images/2024/07/03/DSC_5319_web.jpg.webp?itok=7tRzXyzF": "covers/portal/dbdab7edfa5eb31e.webp",
@@ -2223,6 +2229,7 @@
   "https://www.sparklemou.se/og-image.jpg": "covers/portal/9212461ddb9da050.webp",
   "https://www.tdk.com/system/files/press_2026100201_photo_1.jpg": "covers/portal/bf8d7f144e73bf75.webp",
   "https://www.tyut.edu.cn/__local/C/F9/D4/FDDEA6CAC83888BE6CB966B76FF_FF0D9546_43F99.png": "covers/portal/585d4bcf152f42cb.webp",
+  "https://www.uh.edu/news-events/stories/2026/december/_images/tian-chen-popped-newsroom.jpg": "covers/portal/3222d53c9d7d1065.webp",
   "https://www.uri.edu/news/wp-content/uploads/news/sites/16/2026/10/marine-snow-1022x1024.jpeg": "covers/portal/114a3e7f7d9178df.webp",
   "https://www.vals.ai/blogs/2026-10-04-room-temperature-magnetic-semiconductors/hero.png": "covers/portal/66638bd08af84645.webp",
   "https://www.xinhuanet.com/20261008/ebd03a5fc71a421e88d46f5cab519763/20261008ebd03a5fc71a421e88d46f5cab519763_61ab92479ae24cea9b5dfe877035dd27.JPG": "covers/portal/a78565484901f1f7.webp",
@@ -2290,5 +2297,5 @@
    "reason": "HTTPError: HTTP Error 404: Not Found"
   }
  },
- "updatedAt": "2026-12-21T02:37:55Z"
+ "updatedAt": "2026-12-21T08:00:36Z"
 }
