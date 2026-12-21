@@ -1,7 +1,95 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-21T02:30:00Z",
+  "updatedAt": "2026-12-21T08:00:00Z",
   "topics": [
+    {
+      "url": "https://ic.pku.edu.cn/xwdt/84080d1c784e4ab2a6439a5a7b6d0d5b.htm",
+      "title": "芯片一旦冷到液氦温区，室温的晶体管模型为什么就不准了？",
+      "category": "半导体",
+      "source": "北京大学集成电路学院",
+      "publishedAt": "2026-12-17",
+      "collectedAt": "2026-12-21T08:00:00Z",
+      "updatedAt": "2026-12-21T08:00:00Z",
+      "description": "载流子输运、杂质电离和缺陷俘获都会随低温改变，室温模型不能直接往下延伸。北大团队把低温散射等机理写进器件仿真，并建立覆盖液氦到室温的 FinFET 紧凑模型。拍法：先叠同一器件的两条示意曲线，再从器件模型接到电路仿真。",
+      "caveat": "校方是多年成果的综述，不是一天完成的新芯片；模拟范围也不代表所有工艺都有量产设计套件。",
+      "tags": [
+        "低温 CMOS",
+        "FinFET",
+        "EDA"
+      ],
+      "noImageReason": "学院页面未找到本成果的器件图或测量曲线；校徽和公众号二维码不是配图。"
+    },
+    {
+      "url": "https://www.uh.edu/news-events/stories/2026/december/12082026-tian-chen-pop-up-semiconductors.php",
+      "title": "先在晶圆上做平面薄膜，怎么让它弹起来变成曲面反射镜？",
+      "category": "半导体",
+      "source": "休斯敦大学",
+      "publishedAt": "2026-12-08",
+      "collectedAt": "2026-12-21T08:00:00Z",
+      "updatedAt": "2026-12-21T08:00:00Z",
+      "description": "薄膜上做出可在两个稳定位置间转动的小方单元。薄膜释放后，经机械触发，单元锁在新位置，平面结构形成预设曲面。拍法：拍纸片从平到立的动作，切到原文的薄膜实物，再说明怎么把光汇聚。",
+      "caveat": "弹起来的是从晶圆释放的结构，不是整片硅晶圆弯曲。研究展示了微型曲面反射器，其他应用不是同等验证的产品。",
+      "tags": [
+        "微制造",
+        "曲面光学",
+        "双稳态"
+      ],
+      "imageUrl": "https://www.uh.edu/news-events/stories/2026/december/_images/tian-chen-popped-newsroom.jpg"
+    },
+    {
+      "url": "https://www.fz-juelich.de/en/news/archive/press-release/2026/silicon-related-semiconductor-shows-unusual-quantum-effects",
+      "title": "锗锡里每约 800 个原子掺一个碳，为什么磁场下的电阻反而降了？",
+      "category": "半导体",
+      "source": "于利希研究中心 / NTT 基础研究实验室",
+      "publishedAt": "2026-12-10",
+      "collectedAt": "2026-12-21T08:00:00Z",
+      "updatedAt": "2026-12-21T08:00:00Z",
+      "description": "团队在硅晶圆上生长掺少量碳的锗锡合金。低温且强磁场与电流同向时，掺碳样品的纵向电阻下降，未掺碳对照则上升。拍法：并列两条示意曲线，再让磁场箭头转向，交代测量条件。",
+      "caveat": "组分和测量条件来自研究机构。输运信号提示可能的机制，不等于已确证拓扑起源，也不是室温或量产表现。",
+      "tags": [
+        "材料",
+        "磁输运",
+        "锗锡"
+      ],
+      "noImageReason": "研究机构的下载页有实物图，但这轮未验证其图片直链可用。"
+    },
+    {
+      "url": "https://www.anthropic.com/research/economic-index-data-release-december-2026",
+      "title": "Claude Code 叫 Code，为什么用户开始拿它写更多报告？",
+      "category": "AI",
+      "source": "Anthropic Economic Index",
+      "publishedAt": "2026-12-15",
+      "collectedAt": "2026-12-21T08:00:00Z",
+      "updatedAt": "2026-12-21T08:00:00Z",
+      "description": "Anthropic 按会话的主要产物分类：2026 年 5 月到 10 月，Claude Code 中与修复、构建或配置软件有关的会话占比从 56% 降到 45%；文档、报告和分析从 19% 升到 23%。拍法：展示同一工具做代码修改与资料对照表，用两组柱子讲清占比变化。",
+      "caveat": "这是 Anthropic 抽样并分类后的会话份额，不是独立用户数、使用绝对量或生产率。新口径宜在本系列内做同比较，不和旧报告直接拼接。",
+      "tags": [
+        "Agent",
+        "工作流",
+        "会话统计"
+      ],
+      "imageUrl": "https://assets.claude.com/4810b9a903b56efb0b5bcd692a1d8e8439649e66.png?fit=max&fm=webp&q=70&w=2560"
+    },
+    {
+      "url": "https://www.joshwcomeau.com/email/jor-updates-006-launch-date/",
+      "title": "私域运营｜课程还没写完，怎么让愿意帮忙的人先学到东西？",
+      "category": "社会生活",
+      "source": "Josh W. Comeau（作者邮件）",
+      "publishedAt": "2022-12-28",
+      "collectedAt": "2026-12-21T08:00:00Z",
+      "updatedAt": "2026-12-21T08:00:00Z",
+      "description": "作者在发给主动订阅课程消息的邮件中说明，约 80 名开发者协助测试，正式开放早期体验时已有约三分之二可学。后续 FAQ 说已根据反馈决定加入练习题。拍法：用一节能单独完成的免费样课代替整套预售，邀请读者自愿试做，记录独自完成的人数除以实际开始的人数。",
+      "caveat": "约 80 是作者自述的测试人数，不是转化率或完成率。原案例为早期付费发布，免费试课是可低成本借鉴的做法，不是原案例结果。",
+      "tags": [
+        "私域运营",
+        "课程试学",
+        "常青选题"
+      ],
+      "imageUrl": "https://storage.googleapis.com/joshwcomeau/machine-in-context.png",
+      "relatedLinks": [
+        "https://www.joshwcomeau.com/email/jor-launch-004-faq-primary/"
+      ]
+    },
     {
       "url": "https://modelscope.cn/active/AIHT2027",
       "title": "本地 AI 一次只能忙几件事，怎么知道哪条消息值得打断你？",
@@ -243,7 +331,7 @@
       "source": "Lumentum / Naren Idnani；OIF ELSFP",
       "publishedAt": "2026-12-10",
       "collectedAt": "2026-12-20T02:30:00Z",
-      "updatedAt": "2026-12-20T02:30:00Z",
+      "updatedAt": "2026-12-21T08:00:00Z",
       "description": "把光引擎挪到交换 ASIC 附近，是为缩短高速电走线；外置光源方案却把激光器留在前面板，让连续光先经光纤进光引擎，再由调制器把数据写到光上。拍法：用同一机箱剖视图画短电线、往里送的未调制光和往外走的数据光三条线；最后只抽出前面板光源。",
       "caveat": "外接光源只是 CPO 的一种做法。把激光器和 ASIC 的热环境分开、允许现场更换，代价是额外光纤连接和损耗。前面板可更换不等于光引擎可拔，也不保证换时业务不中断。",
       "tags": [
@@ -255,7 +343,7 @@
         "https://www.oiforum.com/wp-content/uploads/OIF-ELSFP-02.0-1.pdf#page=9",
         "https://www.broadcom.com/company/news/product-releases/61946"
       ],
-      "noImageReason": "原作配图目前未能独立验证为可访问图像，不以无关图代替。"
+      "imageUrl": "https://www.lumentum.com/sites/default/files/inline-images/NPO-CPO-diagram-1_1.png"
     },
     {
       "url": "https://www.imec-int.com/en/press/imec-advances-europes-silicon-interposer-technology-capabilities-through-nanoic-pilot-line",
@@ -23783,11 +23871,11 @@
   ],
   "lastRuns": {
     "dots": {
-      "at": "2026-12-21T02:30:00Z",
+      "at": "2026-12-21T08:00:00Z",
       "topics": 5,
       "visuals": 3,
       "archived": 0,
-      "note": "10:30 定时；中英文一手来源，含私域试学个案。口味未读到。"
+      "note": "口味未读到；中英文一手来源；旧选题补图 1 张"
     }
   }
 }

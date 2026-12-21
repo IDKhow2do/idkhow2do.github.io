@@ -4,6 +4,75 @@
   "exportedCount": 822,
   "items": [
     {
+      "title": "A/B 动效不靠猜：拖动时间条，把节奏存回网页",
+      "source": "https://tympanus.net/codrops/2026/12/15/orchestrated/",
+      "previewUrl": "https://tympanus.net/codrops/wp-content/uploads/2026/11/orchestrated_codrops_image.jpg",
+      "previewType": "image",
+      "description": "为什么值得看：作者为自己做了 GSAP 时间轴编辑器，把标题、图片等过渡各显示成一根可拖的条，微调时序和曲线后导出 JSON。可借给选题卡原型：只暴露封面起飞和标题就位两条，不造通用编辑器。",
+      "tool": "GSAP / Web Audio API",
+      "sourceAuthor": "Joris van Raaij",
+      "attribution": "Joris van Raaij",
+      "category": "网页设计",
+      "styleFamily": "uiux",
+      "publishedAt": "2026-12-15",
+      "collectedAt": "2026-12-21T08:00:00Z",
+      "updatedAt": "2026-12-21T08:00:00Z",
+      "hasTutorial": true,
+      "tutorialUrl": "https://tympanus.net/codrops/2026/12/15/orchestrated/",
+      "caveat": "作者公开案例与原图参考；未独立复现或验证手机端。",
+      "tags": [
+        "连续动效",
+        "时间轴",
+        "可调参数"
+      ]
+    },
+    {
+      "title": "纸页通向梦境：用同一个物件联起安静页面和小游戏",
+      "source": "https://tympanus.net/codrops/2026/12/09/daiki-fujita-portfolio-2026/",
+      "previewUrl": "https://tympanus.net/codrops/wp-content/uploads/2026/12/01-daiki-fujita-portfolio-hero.jpg",
+      "previewType": "image",
+      "description": "为什么值得看：两种场景共用同一块碎片和同三件作品，安静的纸墨排版进入高互动梦境时仍有认得出的参照。给课程网页的做法：正文先讲原理，只让这一件道具从纸上进入练习，返回后保留阅读位置。",
+      "tool": "Framer / Three.js / Web Audio API",
+      "sourceAuthor": "Daiki Fujita",
+      "attribution": "Daiki Fujita",
+      "category": "网页设计",
+      "styleFamily": "uiux",
+      "publishedAt": "2026-12-09",
+      "collectedAt": "2026-12-21T08:00:00Z",
+      "updatedAt": "2026-12-21T08:00:00Z",
+      "hasTutorial": true,
+      "tutorialUrl": "https://tympanus.net/codrops/2026/12/09/daiki-fujita-portfolio-2026/",
+      "caveat": "作者公开案例与原图参考；未独立复现或验证手机端。",
+      "tags": [
+        "纸感",
+        "视觉锚点",
+        "交互叙事"
+      ]
+    },
+    {
+      "title": "作品集不做满：用少量图与留白给内容让路",
+      "source": "https://tympanus.net/codrops/2026/10/02/alex-tkachev-designing-less/",
+      "previewUrl": "https://tympanus.net/codrops/wp-content/uploads/2026/08/Codrops-x-Alex-Main-Banner-Desktop.png",
+      "previewType": "image",
+      "description": "为什么值得看：作者做减法，把注意力留给排版、技能和少量代表项目，而不是每处都用装饰抢镜。可借给中文工作台：第一屏只让一张封面负责讲故事，分类和原链视觉降级但不藏起来，比较扫一眼能不能找到入口。",
+      "tool": "设计案例；不依赖复刻原站工具",
+      "sourceAuthor": "Alex Tkachev / Codrops",
+      "attribution": "Alex Tkachev / Codrops",
+      "category": "网页设计",
+      "styleFamily": "uiux",
+      "publishedAt": "2026-10-02",
+      "collectedAt": "2026-12-21T08:00:00Z",
+      "updatedAt": "2026-12-21T08:00:00Z",
+      "hasTutorial": true,
+      "tutorialUrl": "https://tympanus.net/codrops/2026/10/02/alex-tkachev-designing-less/",
+      "caveat": "作者公开案例与原图参考；未独立复现或验证手机端。",
+      "tags": [
+        "编辑式排版",
+        "留白",
+        "内容层级"
+      ]
+    },
+    {
       "title": "Édifis｜按回车打开一道真的厂房卷闸门",
       "source": "https://edifis.ca/",
       "previewUrl": "https://folio.tux.work/wp-content/uploads/2023/09/edifis-06-small-droite-01.jpg",
