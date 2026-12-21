@@ -1,7 +1,107 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-20T08:00:00Z",
+  "updatedAt": "2026-12-21T02:30:00Z",
   "topics": [
+    {
+      "url": "https://modelscope.cn/active/AIHT2027",
+      "title": "本地 AI 一次只能忙几件事，怎么知道哪条消息值得打断你？",
+      "category": "AI",
+      "source": "魔搭社区 / Simplex AI",
+      "publishedAt": "2026-12-12",
+      "collectedAt": "2026-12-21T02:30:00Z",
+      "updatedAt": "2026-12-21T02:30:00Z",
+      "description": "魔搭 AI 公开赛的课题 5.1 要求在低并发本地模型上接入多源异步事件，回放同一批事件，分别评估提醒质量、响应延迟和 Token 开销。拍法：用六条虚构事件演示先合并重复提醒，再看新版本是否覆盖旧任务；对照每条都通知的做法。",
+      "caveat": "12 月 12 日为主办方公布的启动日。报名截至 2027 年 1 月 10 日 18:00 北京时间，1–3 人组队、按规则筛选；作品须可复现并同步开放在魔搭与 GitHub。赛题不是完成结果，也不等于人人有算力。",
+      "tags": [
+        "Agent 调度",
+        "开源比赛",
+        "事件回放"
+      ],
+      "noImageReason": "官网首屏为动态渲染，公开照片是往届获奖团队，不用来冒充本届 5.1 赛题或结果。",
+      "relatedLinks": [
+        "https://modelscope.cn/events/455",
+        "https://github.com/simplexai-labs/linger/blob/main/docs/model-scheduling.md"
+      ]
+    },
+    {
+      "url": "https://quantum.uchicago.edu/news-events/news/large-scale-simulations-reveal-hidden-order-disordered-semiconductor",
+      "title": "没有整齐晶格的氧化铟里，为什么还能找到贯穿样品的原子链？",
+      "category": "半导体",
+      "source": "芝加哥大学 / 加州大学戴维斯分校",
+      "publishedAt": "2026-12-18",
+      "collectedAt": "2026-12-21T02:30:00Z",
+      "updatedAt": "2026-12-21T02:30:00Z",
+      "description": "团队用量子模拟数据训练材料模型，把非晶氧化铟的模拟扩至 5120 个原子，并与真实薄膜的 X 射线散射比较。大盒子里能看见小盒子看不全的铟氧团簇连链。拍法：拉远小方框，让观众看到被裁断的一串连接，随后解释为什么这不等于已经拍到电子的路线。",
+      "caveat": "日期为大学报道。团簇连链和约 2% 的过氧键来自模拟；拉曼峰是建议验证的指纹。散射对照不等于逐条观测连链，更不是新器件性能或量产。",
+      "tags": [
+        "非晶氧化物",
+        "材料模拟",
+        "薄膜"
+      ],
+      "imageUrl": "https://quantum.uchicago.edu/sites/default/files/styles/wide/public/2026-12/Large-scale%20first-principle%20simulations%20of%20amorphous%20indium%20oxide.png.webp?itok=cmVaW_cP",
+      "relatedLinks": [
+        "https://doi.org/10.1103/b7tn-5zxw"
+      ]
+    },
+    {
+      "url": "https://www.nanjing.gov.cn/njxx/202612/t20261218_6068778.html",
+      "title": "机器人一小时取放 846 次，什么动作才算一次？",
+      "category": "科技产品",
+      "source": "中国科学院自动化研究所 / 南京市政府",
+      "publishedAt": "2026-12-18",
+      "collectedAt": "2026-12-21T02:30:00Z",
+      "updatedAt": "2026-12-21T02:30:00Z",
+      "description": "12 月 16 日的挑战不只数手指夹了一下。包装物抓起、搬运、稳定放下才记一次。自动化所公布一小时有效闭环 846 次、成功率 97.35%。拍法：同一件货物，演示夹住却滑掉不计分，再对照完整放下计一分。",
+      "caveat": "成绩来自公开挑战与机构披露，不外推到不同工位、全年稼动率或投资回报；一小时测试不代表长周期可靠性。",
+      "tags": [
+        "灵巧手",
+        "具身智能",
+        "产线节拍"
+      ],
+      "noImageReason": "机构正文及南京市政府原文未核到可直接引用的贴题照片。",
+      "relatedLinks": [
+        "https://www.ia.cas.cn/xwzx/cgzh/202612/t20261218_8327049.html"
+      ]
+    },
+    {
+      "url": "https://www.newsletteroperator.com/p/course-launch",
+      "title": "第一次做课，怎么知道是有人想学，还是只是顺手报个名？",
+      "category": "社会生活",
+      "source": "Newsletter Operator（开课者复盘）",
+      "publishedAt": "2024-03-23",
+      "collectedAt": "2026-12-21T02:30:00Z",
+      "updatedAt": "2026-12-21T02:30:00Z",
+      "description": "私域运营案例：作者开课前做了五场直播，用邮件列表的一部分、通讯入口和社媒招募，在直播尾部介绍课程，逐场修正表达；自报共 2015 次报名、卖出 32 席。拍法：把报名、到场、完成试做、付费四格分开；试一场 20 分钟 AI 小课，先观察到场者里有几个能交出改过的一页。",
+      "caveat": "常青案例。实际到场只有估计，可能有重复报名，没有各渠道净转化或对照组；其机构有教练和既有邮件受众，不能把 32/2015 当通用转化率。",
+      "tags": [
+        "私域运营",
+        "试学",
+        "课程转化",
+        "常青选题"
+      ],
+      "imageUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/29b0ed22-1450-4b7e-b0af-0ad0f970da0c/Screen_Shot_2024-03-22_at_3.56.18_PM.png?t=1711137453",
+      "relatedLinks": []
+    },
+    {
+      "url": "https://www.asd-ste100.org/about_STE.html",
+      "title": "飞机维修手册的写法，能让 AI 把技术问题讲得更清楚吗？",
+      "category": "AI",
+      "source": "ASD-STE100 官方 / Andrej Karpathy",
+      "publishedAt": "",
+      "collectedAt": "2026-12-21T02:30:00Z",
+      "updatedAt": "2026-12-21T02:30:00Z",
+      "description": "ASD-STE100 是为维修文档发展出来的受控英语。Karpathy 分享过用它约束模型写作。拍法：拿同一段报错，左边照原样解释，右边先给结论、一句一件事、同一部件不换名字；对照哪版让人更快指出该检查什么。",
+      "caveat": "官方介绍页未见明确发布日期。Karpathy 是个人使用心得，不是阅读实验；中文可借短句和术语一致性，不是直接通过英文标准验收。",
+      "tags": [
+        "技术写作",
+        "可读性",
+        "常青选题"
+      ],
+      "noImageReason": "官方使用通用航空图，不是规范文字或 AI 输出对照，不拿来当证据。",
+      "relatedLinks": [
+        "https://x.com/karpathy/status/2105819303471976479"
+      ]
+    },
     {
       "url": "https://news.jnu.edu.cn/wap/content/202612/18/c7397.html",
       "title": "同一颗光探测器，怎么知道光从左边还是右边照过来？",
@@ -23683,11 +23783,11 @@
   ],
   "lastRuns": {
     "dots": {
-      "at": "2026-12-20T08:00:00Z",
+      "at": "2026-12-21T02:30:00Z",
       "topics": 5,
       "visuals": 3,
       "archived": 0,
-      "note": "16:00 定时；中英文一手来源，含私域试学个案。口味未读到。"
+      "note": "10:30 定时；中英文一手来源，含私域试学个案。口味未读到。"
     }
   }
 }

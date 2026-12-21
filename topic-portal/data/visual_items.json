@@ -4,6 +4,75 @@
   "exportedCount": 822,
   "items": [
     {
+      "title": "Édifis｜按回车打开一道真的厂房卷闸门",
+      "source": "https://edifis.ca/",
+      "previewUrl": "https://folio.tux.work/wp-content/uploads/2023/09/edifis-06-small-droite-01.jpg",
+      "previewType": "image",
+      "description": "为什么值得看：按开发者说明，首页把 Enter 变成卷闸门打开、卡车驶入的动作，和厂房导览用的是同一套视觉坐标。借给工业讲解：用厂门把外景接到原有室内机位，提供清楚的跳过入口。",
+      "tool": "Nuxt / GSAP / Three.js",
+      "sourceAuthor": "Tux Creative House / Adrien Vanderpotte",
+      "attribution": "Tux Creative House / Adrien Vanderpotte",
+      "category": "3D 建模",
+      "styleFamily": "model_3d",
+      "publishedAt": "",
+      "collectedAt": "2026-12-21T02:30:00Z",
+      "updatedAt": "2026-12-21T02:30:00Z",
+      "hasTutorial": true,
+      "tutorialUrl": "https://tympanus.net/codrops/2026/05/27/whooshes-snaps-and-shaders-adrien-vanderpotte-and-the-feeling-of-the-interface/",
+      "caveat": "作者将项目标为 2024 年，原站精确首发日未明；预览由工作室发布，未实测手机动效。",
+      "tags": [
+        "工业",
+        "场景导览",
+        "连续动效"
+      ]
+    },
+    {
+      "title": "《芥子园画传·竹谱》｜线断了，形没断",
+      "source": "https://www.metmuseum.org/art/collection/search/744431",
+      "previewUrl": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/744431/1681458/main-image",
+      "previewType": "image",
+      "description": "为什么值得看：竹竿在节处留缝，但上下方向接得住。画枯墨小物时，可在走向明确的边上抬笔，别把唯一能认出物件的连接切掉。",
+      "tool": "木版印刷、纸本水墨设色",
+      "sourceAuthor": "王槩辑 / Metropolitan Museum of Art",
+      "attribution": "王槩辑 / Metropolitan Museum of Art",
+      "category": "绘画",
+      "styleFamily": "other",
+      "publishedAt": "",
+      "collectedAt": "2026-12-21T02:30:00Z",
+      "updatedAt": "2026-12-21T02:30:00Z",
+      "hasTutorial": true,
+      "tutorialUrl": "https://www.shidianguji.com/book/NGJ89241199902347541512/chapter/1lozsjr1ri6fn",
+      "caveat": "馆藏 1817 年版，未标具体日期。图片为公开授权标为 Public Domain 的「发竿式」实物页，不是「画节法」文字页；只借轮廓结构。",
+      "tags": [
+        "枯墨",
+        "轮廓",
+        "断笔"
+      ]
+    },
+    {
+      "title": "ScrollCapture｜把浏览路径变成可以重拍的分镜",
+      "source": "https://scrollcapture.app/",
+      "previewUrl": "https://tympanus.net/codrops/wp-content/uploads/2026/12/scrollcapture-frames.jpg?x48977=",
+      "previewType": "image",
+      "description": "为什么值得看：作者把滚动、停顿和点击保留成可再编辑的动作，而不是一次性录下屏幕。做交互演示可以保留同一路径，改版后再导出；重型 WebGL 的逐帧输出和实时屏幕录制是两种模式。",
+      "tool": "ScrollCapture / macOS",
+      "sourceAuthor": "14islands / ScrollCapture",
+      "attribution": "14islands / ScrollCapture",
+      "category": "视频制作",
+      "styleFamily": "code_video",
+      "publishedAt": "",
+      "collectedAt": "2026-12-21T02:30:00Z",
+      "updatedAt": "2026-12-21T02:30:00Z",
+      "hasTutorial": true,
+      "tutorialUrl": "https://tympanus.net/codrops/discover/scrollcapture/",
+      "caveat": "官网精确首发日期未核到；预览是产品方对比图，不是独立跑分。逐帧导出无音轨，免费导出带水印；未安装或实测。",
+      "tags": [
+        "录屏",
+        "分镜",
+        "网页动效"
+      ]
+    },
+    {
       "title": "Chems.Studio｜精选、档案和详情，为什么还能像同一个地方？",
       "source": "https://www.chems.studio/",
       "previewUrl": "https://tympanus.net/codrops/wp-content/uploads/2026/06/www.chems_.studio_filters_campain-1-1200x900.png",
