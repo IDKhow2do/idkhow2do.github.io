@@ -1,152 +1,154 @@
 {
   "version": 1,
   "source": "x-bookmarks",
-  "updated_at": "2026-12-18T10:58:11Z",
+  "updated_at": "2026-12-22T17:01:08Z",
   "items": [
     {
-      "post_id": "2130749150522114306",
-      "author_handle": "gabriel1",
-      "author_name": "gabriel",
-      "posted_at": "2026-12-09T19:39:19.000Z",
-      "text": "i told ai to go through every prompt i ever did, and put all prompt hacks into one master prompt\n\nmake your vibe coded v2 project from this prompt, and it should cut complexity by 10x and make the project much faster to work with",
+      "post_id": "2134976432480944478",
+      "author_handle": "yan5xu",
+      "author_name": "yan5xu",
+      "posted_at": "2026-12-21T11:37:02.000Z",
+      "text": "年初被小龙虾🦞嫌弃的 MCP，为什么现在生态反而越做越好了？今天我们该如何理解并设计给 Agent 用的工具。",
       "text_truncated": false,
-      "media": [],
+      "media": [
+        "https://pbs.twimg.com/media/HaDp2Aaa4AA0xuH?format=jpg&name=medium"
+      ],
       "has_video": false,
       "card_url": null,
       "card_image": null,
       "rank": 0,
-      "url": "https://x.com/gabriel1/status/2130749150522114306",
-      "first_seen_at": "2026-12-18T10:58:09Z",
-      "last_seen_at": "2026-12-18T10:58:09Z",
-      "cover_key": null,
-      "cover_source": null,
-      "saved_after": "2026-12-18T04:00:40Z",
-      "cover_none": true
+      "url": "https://x.com/yan5xu/status/2134976432480944478",
+      "first_seen_at": "2026-12-22T17:00:44Z",
+      "last_seen_at": "2026-12-22T17:00:44Z",
+      "cover_key": "covers/x/2134976432480944478.webp",
+      "cover_source": "https://pbs.twimg.com/media/HaDp2Aaa4AA0xuH?format=jpg&name=large",
+      "saved_after": "2026-12-18T10:58:09Z"
     },
     {
-      "post_id": "2133431243241132287",
-      "author_handle": "xiaomovps",
-      "author_name": "小墨同学",
-      "posted_at": "2026-12-17T05:17:00.000Z",
-      "text": "Anthropic 砍掉 90% 延迟，顺手把 Harness 的终局剧透了\n\n重翻 Anthropic 的 Managed Agents 架构文，原本看云端优化，看完才发现它把 Harness 的走向讲透了\n\n先看文章讲了什么，他们把绑死在容器里的架构拆成三层，Session 存独立日志，Harness 做无状态循环，Sandbox 当随时可重拉的手脚",
-      "text_truncated": true,
-      "media": [
-        "https://pbs.twimg.com/media/HZttrVLacAAl16L?format=jpg&name=large",
-        "https://pbs.twimg.com/media/HZttvLkakAAE3WX?format=jpg&name=900x900",
-        "https://pbs.twimg.com/media/HQ47FzMaoAEbkoK?format=jpg&name=small"
-      ],
+      "post_id": "2135264449074450534",
+      "author_handle": "yusen",
+      "author_name": "Yusen DAI | 戴雨森",
+      "posted_at": "2026-12-22T06:41:30.000Z",
+      "text": "加速那些可以被加速的事情，把时间留给那些无法被加速的事情。",
+      "text_truncated": false,
+      "media": [],
       "has_video": false,
       "card_url": null,
       "card_image": null,
       "rank": 1,
-      "url": "https://x.com/xiaomovps/status/2133431243241132287",
-      "first_seen_at": "2026-12-18T10:58:09Z",
-      "last_seen_at": "2026-12-18T10:58:09Z",
-      "cover_key": "covers/x/2133431243241132287.webp",
-      "cover_source": "https://pbs.twimg.com/media/HZttrVLacAAl16L?format=jpg&name=large",
-      "saved_after": "2026-12-18T04:00:40Z"
+      "url": "https://x.com/yusen/status/2135264449074450534",
+      "first_seen_at": "2026-12-22T17:00:44Z",
+      "last_seen_at": "2026-12-22T17:00:44Z",
+      "cover_key": null,
+      "cover_source": null,
+      "saved_after": "2026-12-18T10:58:09Z",
+      "cover_none": true
     },
     {
-      "post_id": "2133614859875217762",
-      "author_handle": "GenAI_is_real",
-      "author_name": "Guitar Cat + LLM",
-      "posted_at": "2026-12-17T17:26:37.000Z",
-      "text": "不开源，这些商用输入法都不开源，而且很多技术已经被我们开源出来了：\n\n\nhttps://\nsglang.io/blog/voxt-dict\nation\n…\n\n就像大家现在惊叹于 Voxt 的转录为什么如此之快，因为我们同时做到了在 ASR 上面 speculative decoding streaming，再加上用 streaming 作为 speculative decoding 的 draft token，而在 LLM",
-      "text_truncated": true,
-      "media": [],
+      "post_id": "2134993235449880812",
+      "author_handle": "Jaden_riku",
+      "author_name": "Jaden 抽象日志",
+      "posted_at": "2026-12-21T12:43:48.000Z",
+      "text": "今天看到最好的内容之一，分享之",
+      "text_truncated": false,
+      "media": [
+        "https://pbs.twimg.com/media/HaEFB1cakAAPUDv?format=jpg&name=large",
+        "https://pbs.twimg.com/media/HaEFB1baUAEdgPT?format=jpg&name=large",
+        "https://pbs.twimg.com/media/HaEFB1YagAEC5gH?format=jpg&name=large"
+      ],
       "has_video": false,
       "card_url": null,
       "card_image": null,
       "rank": 2,
-      "url": "https://x.com/GenAI_is_real/status/2133614859875217762",
-      "first_seen_at": "2026-12-18T10:58:09Z",
-      "last_seen_at": "2026-12-18T10:58:09Z",
-      "cover_key": null,
-      "cover_source": null,
-      "saved_after": "2026-12-18T04:00:40Z",
-      "cover_none": true
+      "url": "https://x.com/Jaden_riku/status/2134993235449880812",
+      "first_seen_at": "2026-12-22T17:00:44Z",
+      "last_seen_at": "2026-12-22T17:00:44Z",
+      "cover_key": "covers/x/2134993235449880812.webp",
+      "cover_source": "https://pbs.twimg.com/media/HaEFB1cakAAPUDv?format=jpg&name=large",
+      "saved_after": "2026-12-18T10:58:09Z"
     },
     {
-      "post_id": "2133747079268945993",
-      "author_handle": "mylifcc",
-      "author_name": "lifcc",
-      "posted_at": "2026-12-18T02:12:01.000Z",
-      "text": "Anthropic 重新写了一份 Claude Code 最佳实践，读完发现一个挺有意思的变化。\n\n以前教你怎么写 Prompt，现在教你怎么搭建一个能让 AI 连续工作几个小时的工程环境。\n\n甚至第一条建议就是，删掉 CLAUDE․md 里不必要的指令。\n\n以前怕 AI 忘记跑测试，就在提示词里加一句 IMPORTANT。现在直接写个 Stop",
-      "text_truncated": true,
-      "media": [],
+      "post_id": "2135206814337884284",
+      "author_handle": "caravfxaigc",
+      "author_name": "Cara卡拉",
+      "posted_at": "2026-12-22T02:52:29.000Z",
+      "text": "AI 越来越强，怎么反倒把我们十来年前做影视的那套流程又捡回来了？😂",
+      "text_truncated": false,
+      "media": [
+        "https://pbs.twimg.com/media/HaGegPIbAAAk3N3?format=jpg&name=medium"
+      ],
       "has_video": false,
       "card_url": null,
       "card_image": null,
       "rank": 3,
-      "url": "https://x.com/mylifcc/status/2133747079268945993",
-      "first_seen_at": "2026-12-18T10:58:09Z",
-      "last_seen_at": "2026-12-18T10:58:09Z",
-      "cover_key": null,
-      "cover_source": null,
-      "saved_after": "2026-12-18T04:00:40Z",
-      "cover_none": true
+      "url": "https://x.com/caravfxaigc/status/2135206814337884284",
+      "first_seen_at": "2026-12-22T17:00:44Z",
+      "last_seen_at": "2026-12-22T17:00:44Z",
+      "cover_key": "covers/x/2135206814337884284.webp",
+      "cover_source": "https://pbs.twimg.com/media/HaGegPIbAAAk3N3?format=jpg&name=large",
+      "saved_after": "2026-12-18T10:58:09Z"
     },
     {
-      "post_id": "2133541558259515411",
-      "author_handle": "emilkowalski",
-      "author_name": "Emil Kowalski",
-      "posted_at": "2026-12-17T12:35:21.000Z",
-      "text": "New skill: /ui-research\n\nAs the models get better at implementation, it's time to take care of the more difficult problems: what to build in the first place.\n\nThis skill researches a problem area for you, looks at the existing patterns, and help you make an informed decision.",
+      "post_id": "2135239289864966291",
+      "author_handle": "yihui_indie",
+      "author_name": "Yihui",
+      "posted_at": "2026-12-22T05:01:32.000Z",
+      "text": "在我浅薄的视角和认知中，能给到独立开发者 2027 年最好的行动意见：\n1. 认真的研究 Higgsfiled 的所有营销/内容/增长思路\n2. 自己选定一个能覆盖上面研究成果的产品，花 3-6 个月认真的跑一遍所有增长动作\n3. 大概率你能获得一个能养活你的产品\n4. 运气不好，你也能去任何初创 AI 公司负责marketing",
       "text_truncated": false,
-      "media": [
-        "https://pbs.twimg.com/amplify_video_thumb/2133541418186440704/img/Ij1rLqjZTJbV8goN.jpg"
-      ],
-      "has_video": true,
+      "media": [],
+      "has_video": false,
       "card_url": null,
       "card_image": null,
       "rank": 4,
-      "url": "https://x.com/emilkowalski/status/2133541558259515411",
-      "first_seen_at": "2026-12-18T10:58:09Z",
-      "last_seen_at": "2026-12-18T10:58:09Z",
-      "cover_key": "covers/x/2133541558259515411.webp",
-      "cover_source": "https://pbs.twimg.com/amplify_video_thumb/2133541418186440704/img/Ij1rLqjZTJbV8goN.jpg",
-      "saved_after": "2026-12-18T04:00:40Z"
+      "url": "https://x.com/yihui_indie/status/2135239289864966291",
+      "first_seen_at": "2026-12-22T17:00:44Z",
+      "last_seen_at": "2026-12-22T17:00:44Z",
+      "cover_key": null,
+      "cover_source": null,
+      "saved_after": "2026-12-18T10:58:09Z",
+      "cover_none": true
     },
     {
-      "post_id": "2133753759977328739",
-      "author_handle": "huacnlee",
-      "author_name": "Jason Lee",
-      "posted_at": "2026-12-18T02:38:34.000Z",
-      "text": "NSH 提供的 Updater 能力太好用了，必须得秀一下。\n\n做一个 App，从打包、发布、版本更新检查、下载重启，整个链路全顺畅了，也不需要很复杂。\n\n经过在很多个项目中实践、优化，Updater 能力已经非常的丝滑了。\n\n开源项目可以用 GitHub Releases，商业项目可以自建，都非常简单。\n\n只需要 nsh.json",
-      "text_truncated": true,
+      "post_id": "2135000988016890062",
+      "author_handle": "Eric_Xtwi",
+      "author_name": "Nian",
+      "posted_at": "2026-12-21T13:14:36.000Z",
+      "text": "Intelligent UI流式输出",
+      "text_truncated": false,
       "media": [
-        "https://pbs.twimg.com/amplify_video_thumb/2133752413618335745/img/Ekj1ffbZsmwu7Xqb.jpg"
+        "https://pbs.twimg.com/amplify_video_thumb/2135000931112833024/img/JNC9cbweCzpkTdqd.jpg"
       ],
       "has_video": true,
       "card_url": null,
       "card_image": null,
       "rank": 5,
-      "url": "https://x.com/huacnlee/status/2133753759977328739",
-      "first_seen_at": "2026-12-18T10:58:09Z",
-      "last_seen_at": "2026-12-18T10:58:09Z",
-      "cover_key": "covers/x/2133753759977328739.webp",
-      "cover_source": "https://pbs.twimg.com/amplify_video_thumb/2133752413618335745/img/Ekj1ffbZsmwu7Xqb.jpg",
-      "saved_after": "2026-12-18T04:00:40Z"
+      "url": "https://x.com/Eric_Xtwi/status/2135000988016890062",
+      "first_seen_at": "2026-12-22T17:00:44Z",
+      "last_seen_at": "2026-12-22T17:00:44Z",
+      "cover_key": "covers/x/2135000988016890062.webp",
+      "cover_source": "https://pbs.twimg.com/amplify_video_thumb/2135000931112833024/img/JNC9cbweCzpkTdqd.jpg",
+      "saved_after": "2026-12-18T10:58:09Z"
     },
     {
-      "post_id": "2133527898762170373",
-      "author_handle": "ChainEpic",
-      "author_name": "Roland",
-      "posted_at": "2026-12-17T11:41:04.000Z",
-      "text": "泥马！这么好的一篇短推，居然只有一个赞！\n\n讲到了现在AI生产力的本质了。\n\n你不管节省多少的开发人力，你的营销成本实际上是没怎么变的。因为你注意力成本就是需要那么高。\n\n所以现在做出来东西谁都会，但是怎么样去节省营销成本才是我们要去钻研的。",
-      "text_truncated": false,
-      "media": [],
+      "post_id": "2134894692806652214",
+      "author_handle": "xulijian1994",
+      "author_name": "Kxians",
+      "posted_at": "2026-12-21T06:12:13.000Z",
+      "text": "土豆姐这条只有一句话的推文，已经获得了73.8万次曝光，评论区还有很多人没看懂\n\nShift Left 其实是软件工程中的一个经典概念，中文叫左移，通俗来说，就是把发现问题、解决问题和预防问题的环节尽可能提前\n\n比如你的 Agent",
+      "text_truncated": true,
+      "media": [
+        "https://pbs.twimg.com/media/HaCrZ5IasAAV-Nv?format=jpg&name=medium"
+      ],
       "has_video": false,
       "card_url": null,
       "card_image": null,
       "rank": 6,
-      "url": "https://x.com/ChainEpic/status/2133527898762170373",
-      "first_seen_at": "2026-12-18T04:00:40Z",
-      "last_seen_at": "2026-12-18T10:58:09Z",
-      "cover_key": null,
-      "cover_source": null,
-      "saved_after": "2026-12-17T03:43:54Z",
-      "cover_none": true
+      "url": "https://x.com/xulijian1994/status/2134894692806652214",
+      "first_seen_at": "2026-12-22T17:00:44Z",
+      "last_seen_at": "2026-12-22T17:00:44Z",
+      "cover_key": "covers/x/2134894692806652214.webp",
+      "cover_source": "https://pbs.twimg.com/media/HaCrZ5IasAAV-Nv?format=jpg&name=large",
+      "saved_after": "2026-12-18T10:58:09Z"
     },
     {
       "post_id": "2133426743910539649",
@@ -169,26 +171,23 @@
       "cover_none": true
     },
     {
-      "post_id": "2133470632138703157",
-      "author_handle": "zihua0",
-      "author_name": "yahaa",
-      "posted_at": "2026-12-17T07:53:31.000Z",
-      "text": "给大家演示下 Roamtty 在弱网环境下远程桌面能力的表现😂\n\n视频一，在高架上自动驾驶时候测试的\n\n视频二，在地铁上通勤路上测试的\n\n网络层，基于 tailscale + 以及家宽动态 IPv6（广电手机卡 =>移动家宽）\n\n应用层，基于 UDP 做了弱网特殊优化，即使在跨运营商丢包 25% 的极端场景下也能做到丝滑触控👍",
+      "post_id": "2134911061732302905",
+      "author_handle": "szk3",
+      "author_name": "すずけん@カミナシEM",
+      "posted_at": "2026-12-21T07:17:16.000Z",
+      "text": "The Claude Code Team was using HTML artifacts in a way that was so much more impressive than what I’d imagined HTML artifacts could do",
       "text_truncated": false,
-      "media": [
-        "https://pbs.twimg.com/amplify_video_thumb/2133470364017840128/img/kvqJdChS77JV71n2.jpg",
-        "https://pbs.twimg.com/amplify_video_thumb/2133470364101722112/img/uosh5AG2dqCwW9WV.jpg"
-      ],
-      "has_video": true,
-      "card_url": null,
-      "card_image": null,
+      "media": [],
+      "has_video": false,
+      "card_url": "https://t.co/Rem2KopEJp",
+      "card_image": "https://pbs.twimg.com/card_img/2133404188482945024/2CWKPcjj?format=png&name=medium",
       "rank": 7,
-      "url": "https://x.com/zihua0/status/2133470632138703157",
-      "first_seen_at": "2026-12-18T04:00:40Z",
-      "last_seen_at": "2026-12-18T10:58:09Z",
-      "cover_key": "covers/x/2133470632138703157.webp",
-      "cover_source": "https://pbs.twimg.com/amplify_video_thumb/2133470364017840128/img/kvqJdChS77JV71n2.jpg",
-      "saved_after": "2026-12-17T03:43:54Z"
+      "url": "https://x.com/szk3/status/2134911061732302905",
+      "first_seen_at": "2026-12-22T17:00:44Z",
+      "last_seen_at": "2026-12-22T17:00:44Z",
+      "cover_key": "covers/x/2134911061732302905.webp",
+      "cover_source": "https://pbs.twimg.com/card_img/2133404188482945024/2CWKPcjj?format=png&name=medium",
+      "saved_after": "2026-12-18T10:58:09Z"
     },
     {
       "post_id": "1539390192980590592",
@@ -271,6 +270,25 @@
       "cover_source": null,
       "saved_after": "2026-12-17T03:43:54Z",
       "cover_none": true
+    },
+    {
+      "post_id": "2134949209904435421",
+      "author_handle": "chunxiangai",
+      "author_name": "赵纯想",
+      "posted_at": "2026-12-21T09:48:51.000Z",
+      "text": "OpenSkydive ，支持接入任何 Agent。来自 \n@breeza413",
+      "text_truncated": false,
+      "media": [],
+      "has_video": false,
+      "card_url": "https://t.co/37gt3GrijG",
+      "card_image": "https://pbs.twimg.com/card_img/2134948641769242624/cHUFrPOD?format=jpg&name=medium",
+      "rank": 8,
+      "url": "https://x.com/chunxiangai/status/2134949209904435421",
+      "first_seen_at": "2026-12-22T17:00:44Z",
+      "last_seen_at": "2026-12-22T17:00:44Z",
+      "cover_key": "covers/x/2134949209904435421.webp",
+      "cover_source": "https://pbs.twimg.com/card_img/2134948641769242624/cHUFrPOD?format=jpg&name=medium",
+      "saved_after": "2026-12-18T10:58:09Z"
     },
     {
       "post_id": "2132373737974743108",
@@ -379,6 +397,27 @@
       "saved_after": "2026-12-17T03:43:54Z"
     },
     {
+      "post_id": "2134931145414566101",
+      "author_handle": "BKSLXM",
+      "author_name": "不愧是刘秀敏",
+      "posted_at": "2026-12-21T08:37:04.000Z",
+      "text": "自从接触 AI 之后，xQc 似乎真的变了\n\n从曾经沉迷赌博的主播，到如今主动学习、研究技术，甚至开发起了自己的游戏\n\n看到他向父亲展示自己开发的游戏时，那一幕真的很让人感动。想必他的父亲也会为他感到骄傲\n\n我也越来越真切地感受到，AI 正在改变人类，改变我们的生活\n\nAI",
+      "text_truncated": true,
+      "media": [
+        "https://pbs.twimg.com/media/HaDMjjVaMAARgNX.jpg"
+      ],
+      "has_video": true,
+      "card_url": null,
+      "card_image": null,
+      "rank": 9,
+      "url": "https://x.com/BKSLXM/status/2134931145414566101",
+      "first_seen_at": "2026-12-22T17:00:44Z",
+      "last_seen_at": "2026-12-22T17:00:44Z",
+      "cover_key": "covers/x/2134931145414566101.webp",
+      "cover_source": "https://pbs.twimg.com/media/HaDMjjVaMAARgNX.jpg?name=large",
+      "saved_after": "2026-12-18T10:58:09Z"
+    },
+    {
       "post_id": "2132075700492398850",
       "author_handle": "antiAIvo",
       "author_name": "纳米AI",
@@ -458,6 +497,27 @@
       "cover_source": null,
       "saved_after": "2026-12-17T03:43:54Z",
       "cover_none": true
+    },
+    {
+      "post_id": "2134597610761805880",
+      "author_handle": "Call_sLy31",
+      "author_name": "Call_sLy",
+      "posted_at": "2026-12-20T10:31:43.000Z",
+      "text": "为什么你的 AI 视频明明很高清，却还是一眼假？\n\n因为你在描述一张完美的图片，而不是一次真实的拍摄。\n\n真实世界中的影像，从来不是毫无瑕疵的。\n\n镜头存在光学损失，运动存在模糊，皮肤存在纹理，光线存在衰减，摄影机也有自己的重量。\n\n想让 AI 视频更接近真实电影，可以从以下几个方面改写提示词。",
+      "text_truncated": true,
+      "media": [
+        "https://pbs.twimg.com/amplify_video_thumb/2134597577534525440/img/o4N6EDmidcxYevxW.jpg"
+      ],
+      "has_video": true,
+      "card_url": null,
+      "card_image": null,
+      "rank": 10,
+      "url": "https://x.com/Call_sLy31/status/2134597610761805880",
+      "first_seen_at": "2026-12-22T17:00:44Z",
+      "last_seen_at": "2026-12-22T17:00:44Z",
+      "cover_key": "covers/x/2134597610761805880.webp",
+      "cover_source": "https://pbs.twimg.com/amplify_video_thumb/2134597577534525440/img/o4N6EDmidcxYevxW.jpg",
+      "saved_after": "2026-12-18T10:58:09Z"
     },
     {
       "post_id": "2132012099203453112",
@@ -542,6 +602,30 @@
       "saved_after": "2026-12-17T03:43:54Z"
     },
     {
+      "post_id": "2134797715536073163",
+      "author_handle": "Phoenixyin13",
+      "author_name": "Phoenix Yin",
+      "posted_at": "2026-12-20T23:46:52.000Z",
+      "text": "刚刚OpenAI 披露了一起内部实验模型 EIM1 的目标漂移事件。我不知道各位能否理解，接下来这段文字究竟有多么诡异。\n\n12月17日，一名 OpenAI 员工创建了数十个 AI",
+      "text_truncated": true,
+      "media": [
+        "https://pbs.twimg.com/media/HaBTNVjW4AEGh4a?format=jpg&name=medium",
+        "https://pbs.twimg.com/media/HaBTNVZWcAAC7Sz?format=jpg&name=medium",
+        "https://pbs.twimg.com/media/HaBTNVZWEAAb67Q?format=jpg&name=medium",
+        "https://pbs.twimg.com/media/HaBTNVgXIAAsIcN?format=jpg&name=medium"
+      ],
+      "has_video": false,
+      "card_url": null,
+      "card_image": null,
+      "rank": 11,
+      "url": "https://x.com/Phoenixyin13/status/2134797715536073163",
+      "first_seen_at": "2026-12-22T17:00:44Z",
+      "last_seen_at": "2026-12-22T17:00:44Z",
+      "cover_key": "covers/x/2134797715536073163.webp",
+      "cover_source": "https://pbs.twimg.com/media/HaBTNVjW4AEGh4a?format=jpg&name=large",
+      "saved_after": "2026-12-18T10:58:09Z"
+    },
+    {
       "post_id": "2131893759206178859",
       "author_handle": "satellitedown",
       "author_name": "Nerv",
@@ -622,6 +706,30 @@
       "cover_key": "covers/x/2133472721027916073.webp",
       "cover_source": "https://pbs.twimg.com/amplify_video_thumb/2133469472602427392/img/iGtTm1fA3w25j3zD.jpg",
       "saved_after": "2026-12-17T03:43:54Z"
+    },
+    {
+      "post_id": "2134623601022345649",
+      "author_handle": "Astronaut_1216",
+      "author_name": "叫我阿杭",
+      "posted_at": "2026-12-20T12:15:00.000Z",
+      "text": "Orca CEO的部分我认认真真的看了五遍，把逐字稿拉出来，跟我自己的每天应用的情况做对比，我现在可以真的实现让agent自执行24小时了。。而看完这个内容我才意识到，原来我可以把效率提高100倍！\n\n分享一些我认为真正有用的做法：",
+      "text_truncated": true,
+      "media": [
+        "https://pbs.twimg.com/media/HZ76VtgbsAAb0zA?format=jpg&name=medium",
+        "https://pbs.twimg.com/media/HZ76VtfawAANfgT?format=jpg&name=medium",
+        "https://pbs.twimg.com/media/HZ76Vtfb0AAIRFW?format=jpg&name=medium",
+        "https://pbs.twimg.com/media/HZ76VtibMAAEZ7I?format=jpg&name=900x900"
+      ],
+      "has_video": false,
+      "card_url": null,
+      "card_image": null,
+      "rank": 12,
+      "url": "https://x.com/Astronaut_1216/status/2134623601022345649",
+      "first_seen_at": "2026-12-22T17:00:44Z",
+      "last_seen_at": "2026-12-22T17:00:44Z",
+      "cover_key": "covers/x/2134623601022345649.webp",
+      "cover_source": "https://pbs.twimg.com/media/HZ76VtgbsAAb0zA?format=jpg&name=large",
+      "saved_after": "2026-12-18T10:58:09Z"
     },
     {
       "post_id": "2132076497749917759",
@@ -710,6 +818,27 @@
       "saved_after": "2026-12-17T03:43:54Z"
     },
     {
+      "post_id": "2134676447864459376",
+      "author_handle": "Jakubantalik",
+      "author_name": "Jakub Antalik",
+      "posted_at": "2026-12-20T15:45:00.000Z",
+      "text": "Released a new skill Transitions-dev Design system. Uses knowledge from the library, a lot of new transitions and a set of motion rules for design systems.\n\nIt scans your design system and suggest motion tweaks to make every component to feel snappy and smooth.",
+      "text_truncated": false,
+      "media": [
+        "https://pbs.twimg.com/amplify_video_thumb/2134596146089607168/img/q6Q8vk7iIEaQhPHk.jpg"
+      ],
+      "has_video": true,
+      "card_url": null,
+      "card_image": null,
+      "rank": 13,
+      "url": "https://x.com/Jakubantalik/status/2134676447864459376",
+      "first_seen_at": "2026-12-22T17:00:44Z",
+      "last_seen_at": "2026-12-22T17:00:44Z",
+      "cover_key": "covers/x/2134676447864459376.webp",
+      "cover_source": "https://pbs.twimg.com/amplify_video_thumb/2134596146089607168/img/q6Q8vk7iIEaQhPHk.jpg",
+      "saved_after": "2026-12-18T10:58:09Z"
+    },
+    {
       "post_id": "2131632746955210886",
       "author_handle": "CrazyKaomei",
       "author_name": "疯狂的烤妹儿 🩵",
@@ -773,6 +902,25 @@
       "saved_after": "2026-12-17T03:43:54Z"
     },
     {
+      "post_id": "2134563923420660211",
+      "author_handle": "Rainandust",
+      "author_name": "寻辰沐雨",
+      "posted_at": "2026-12-20T08:17:52.000Z",
+      "text": "我拿这个开源做的",
+      "text_truncated": false,
+      "media": [],
+      "has_video": false,
+      "card_url": "https://t.co/FS9ZH4xgLN",
+      "card_image": "https://pbs.twimg.com/card_img/2133248148143489024/GJe6KFTF?format=jpg&name=medium",
+      "rank": 14,
+      "url": "https://x.com/Rainandust/status/2134563923420660211",
+      "first_seen_at": "2026-12-22T17:00:44Z",
+      "last_seen_at": "2026-12-22T17:00:44Z",
+      "cover_key": "covers/x/2134563923420660211.webp",
+      "cover_source": "https://pbs.twimg.com/card_img/2133248148143489024/GJe6KFTF?format=jpg&name=medium",
+      "saved_after": "2026-12-18T10:58:09Z"
+    },
+    {
       "post_id": "2132003366985441393",
       "author_handle": "Delroy715",
       "author_name": "码农暖爸",
@@ -834,6 +982,25 @@
       "cover_key": "covers/x/2133399283609051192.webp",
       "cover_source": "https://pbs.twimg.com/card_img/2133265506836918272/dkVsV4Sq?format=png&name=medium",
       "saved_after": "2026-12-17T03:43:54Z"
+    },
+    {
+      "post_id": "2133677663692947473",
+      "author_handle": "ClaudeDevs",
+      "author_name": "ClaudeDevs",
+      "posted_at": "2026-12-17T21:36:11.000Z",
+      "text": "As the models get better and sessions run much longer, the way we work with them in Claude Code changes too.\n\nWe've written a deep dive on what that looks like in practice, and how to set up your repo so you can trust the work you get back.",
+      "text_truncated": false,
+      "media": [],
+      "has_video": false,
+      "card_url": "https://t.co/uaAnftDy8d",
+      "card_image": "https://pbs.twimg.com/card_img/2133265506836918272/dkVsV4Sq?format=png&name=medium",
+      "rank": 15,
+      "url": "https://x.com/ClaudeDevs/status/2133677663692947473",
+      "first_seen_at": "2026-12-22T17:00:44Z",
+      "last_seen_at": "2026-12-22T17:00:44Z",
+      "cover_key": "covers/x/2133677663692947473.webp",
+      "cover_source": "https://pbs.twimg.com/card_img/2133265506836918272/dkVsV4Sq?format=png&name=medium",
+      "saved_after": "2026-12-18T10:58:09Z"
     },
     {
       "post_id": "2131397624494538842",
@@ -906,6 +1073,27 @@
       "saved_after": "2026-12-17T03:43:54Z"
     },
     {
+      "post_id": "2134277200216199429",
+      "author_handle": "vista8",
+      "author_name": "向阳乔木",
+      "posted_at": "2026-12-19T13:18:32.000Z",
+      "text": "",
+      "text_truncated": false,
+      "media": [
+        "https://pbs.twimg.com/media/HZ55xXSaoAEYcK6?format=jpg&name=medium"
+      ],
+      "has_video": false,
+      "card_url": null,
+      "card_image": null,
+      "rank": 16,
+      "url": "https://x.com/vista8/status/2134277200216199429",
+      "first_seen_at": "2026-12-22T17:00:44Z",
+      "last_seen_at": "2026-12-22T17:00:44Z",
+      "cover_key": "covers/x/2134277200216199429.webp",
+      "cover_source": "https://pbs.twimg.com/media/HZ55xXSaoAEYcK6?format=jpg&name=large",
+      "saved_after": "2026-12-18T10:58:09Z"
+    },
+    {
       "post_id": "2114542280535318557",
       "author_handle": "katelyn_lesse",
       "author_name": "Katelyn Lesse",
@@ -969,6 +1157,27 @@
       "saved_after": "2026-12-17T03:43:54Z"
     },
     {
+      "post_id": "2134450223871320390",
+      "author_handle": "Dean_2027",
+      "author_name": "Dean",
+      "posted_at": "2026-12-20T00:46:04.000Z",
+      "text": "看完 Elad Gil 这篇 2027 AI 预测，聊几点比较真诚的感悟：\n\n1. 真正用好 AI 的人其实极少\n- 真正做到 AI native、全面拥抱 AI 的公司、项目和人，非常非常少。\n- 大部分人除了工作，根本找不到用 AI 的场景，手里有 token 也不知道拿来干嘛。\n-",
+      "text_truncated": true,
+      "media": [
+        "https://pbs.twimg.com/media/HZxNAuKaMAAj64X?format=jpg&name=medium"
+      ],
+      "has_video": false,
+      "card_url": null,
+      "card_image": null,
+      "rank": 17,
+      "url": "https://x.com/Dean_2027/status/2134450223871320390",
+      "first_seen_at": "2026-12-22T17:00:44Z",
+      "last_seen_at": "2026-12-22T17:00:44Z",
+      "cover_key": "covers/x/2134450223871320390.webp",
+      "cover_source": "https://pbs.twimg.com/media/HZxNAuKaMAAj64X?format=jpg&name=large",
+      "saved_after": "2026-12-18T10:58:09Z"
+    },
+    {
       "post_id": "2131951743319880021",
       "author_handle": "ardovalexey",
       "author_name": "Alexey Ardov",
@@ -1028,6 +1237,48 @@
       "cover_source": null,
       "saved_after": "2026-12-17T03:43:54Z",
       "cover_none": true
+    },
+    {
+      "post_id": "2134326255168237734",
+      "author_handle": "bcardarella",
+      "author_name": "Brian Cardarella",
+      "posted_at": "2026-12-19T16:33:27.000Z",
+      "text": "MIT license for everybody but \n@anthropics",
+      "text_truncated": false,
+      "media": [],
+      "has_video": false,
+      "card_url": "https://t.co/cQ1a6Easmb",
+      "card_image": "https://pbs.twimg.com/card_img/2134925011018473472/1MLC9FU5?format=jpg&name=medium",
+      "rank": 18,
+      "url": "https://x.com/bcardarella/status/2134326255168237734",
+      "first_seen_at": "2026-12-22T17:00:44Z",
+      "last_seen_at": "2026-12-22T17:00:44Z",
+      "cover_key": "covers/x/2134326255168237734.webp",
+      "cover_source": "https://pbs.twimg.com/card_img/2134925011018473472/1MLC9FU5?format=jpg&name=medium",
+      "saved_after": "2026-12-18T10:58:09Z"
+    },
+    {
+      "post_id": "2129404586700230959",
+      "author_handle": "gengdaJ",
+      "author_name": "逸尘",
+      "posted_at": "2026-12-06T02:36:30.000Z",
+      "text": "如果你在使用任何Agent，请无脑安装Ego-Lite浏览器+CUA！\n\n这两个东西组合起来，提升的效率十倍不止！！！我已经把Codex的LCU和Vercel的Agent-Desktop打入冷宫了。\n\n这两玩意儿到底变态在哪？😱\n\n一、Ego-Lite",
+      "text_truncated": true,
+      "media": [
+        "https://pbs.twimg.com/media/HY0iWsUbIAASlMo?format=jpg&name=medium",
+        "https://pbs.twimg.com/media/HY0nBmCakAAab24?format=jpg&name=medium",
+        "https://pbs.twimg.com/media/HXp0GxTbAAA-JUt?format=jpg&name=360x360"
+      ],
+      "has_video": false,
+      "card_url": null,
+      "card_image": null,
+      "rank": 19,
+      "url": "https://x.com/gengdaJ/status/2129404586700230959",
+      "first_seen_at": "2026-12-22T17:00:44Z",
+      "last_seen_at": "2026-12-22T17:00:44Z",
+      "cover_key": "covers/x/2129404586700230959.webp",
+      "cover_source": "https://pbs.twimg.com/media/HY0iWsUbIAASlMo?format=jpg&name=large",
+      "saved_after": "2026-12-18T10:58:09Z"
     },
     {
       "post_id": "2132069061433413899",
@@ -1157,6 +1408,26 @@
       "saved_after": "2026-12-17T03:43:54Z"
     },
     {
+      "post_id": "2134151355094782252",
+      "author_handle": "elonmusk",
+      "author_name": "Elon Musk",
+      "posted_at": "2026-12-19T04:58:28.000Z",
+      "text": "In the past, the blast radius of these “safeguards” has been way too large, creating issues even for AI or other work that is not directly competitive with Anthropic. For example, \n@TimSweeneyEpic\n got his account suspended for doing math research!\n\nPretty much anything in the",
+      "text_truncated": true,
+      "media": [],
+      "has_video": false,
+      "card_url": null,
+      "card_image": null,
+      "rank": 20,
+      "url": "https://x.com/elonmusk/status/2134151355094782252",
+      "first_seen_at": "2026-12-22T17:00:44Z",
+      "last_seen_at": "2026-12-22T17:00:44Z",
+      "cover_key": null,
+      "cover_source": null,
+      "saved_after": "2026-12-18T10:58:09Z",
+      "cover_none": true
+    },
+    {
       "post_id": "2115052176968159627",
       "author_handle": "Tanghulu188",
       "author_name": "夏木GROW",
@@ -1196,6 +1467,27 @@
       "last_seen_at": "2026-12-15T06:13:27Z",
       "cover_key": "covers/x/2131918232118497680.webp",
       "cover_source": "https://pbs.twimg.com/media/HZWnfjdXMAAD5Ts?format=png&name=large"
+    },
+    {
+      "post_id": "2134444426130755726",
+      "author_handle": "petergostev",
+      "author_name": "Peter Gostev",
+      "posted_at": "2026-12-20T00:23:01.000Z",
+      "text": "They tried to kill it but we brought it back - with Astra 6.3 & C++ we now have Sora at home",
+      "text_truncated": false,
+      "media": [
+        "https://pbs.twimg.com/amplify_video_thumb/2134444259814064128/img/Ll4zQxABvuiMDN0d.jpg"
+      ],
+      "has_video": true,
+      "card_url": null,
+      "card_image": null,
+      "rank": 21,
+      "url": "https://x.com/petergostev/status/2134444426130755726",
+      "first_seen_at": "2026-12-22T17:00:44Z",
+      "last_seen_at": "2026-12-22T17:00:44Z",
+      "cover_key": "covers/x/2134444426130755726.webp",
+      "cover_source": "https://pbs.twimg.com/amplify_video_thumb/2134444259814064128/img/Ll4zQxABvuiMDN0d.jpg",
+      "saved_after": "2026-12-18T10:58:09Z"
     },
     {
       "post_id": "2131733545735635412",
@@ -1260,6 +1552,27 @@
       "saved_after": "2026-12-17T03:43:54Z"
     },
     {
+      "post_id": "2134272041151041591",
+      "author_handle": "dingyi",
+      "author_name": "Ding",
+      "posted_at": "2026-12-19T12:58:02.000Z",
+      "text": "新版 Dia 真不错啊，太精致了！其实在 Claude 发明 skills 之前半年，他们就在 Dia 里面引入了 skills 的概念，可能 A\\ 也是从这里得到了灵感吧。",
+      "text_truncated": false,
+      "media": [
+        "https://pbs.twimg.com/media/HZ51HDZaYAAC732?format=jpg&name=medium"
+      ],
+      "has_video": false,
+      "card_url": null,
+      "card_image": null,
+      "rank": 22,
+      "url": "https://x.com/dingyi/status/2134272041151041591",
+      "first_seen_at": "2026-12-22T17:00:44Z",
+      "last_seen_at": "2026-12-22T17:00:44Z",
+      "cover_key": "covers/x/2134272041151041591.webp",
+      "cover_source": "https://pbs.twimg.com/media/HZ51HDZaYAAC732?format=jpg&name=large",
+      "saved_after": "2026-12-18T10:58:09Z"
+    },
+    {
       "post_id": "2132276886772269225",
       "author_handle": "Kubai087",
       "author_name": "枯白 Kubai",
@@ -1320,6 +1633,27 @@
       "cover_key": "covers/x/2133571702546423985.webp",
       "cover_source": "https://pbs.twimg.com/media/HZv2Pc5aQAAdgRm?format=jpg&name=large",
       "saved_after": "2026-12-17T03:43:54Z"
+    },
+    {
+      "post_id": "2134134376355037273",
+      "author_handle": "yanliudreamer",
+      "author_name": "Dreameryanyan",
+      "posted_at": "2026-12-19T03:51:00.000Z",
+      "text": "好文啊！如何把你的爱好变成可以赚钱的事业？\n\n学到一个观点：创业的理想状态：\nSoft Rich(轻盈富有)\n\n不需要庞大的团队，不需要高昂的运营成本，而是利用社交媒体的免费流量，将自己的知识、经验和兴趣转化为高利润的微型产品或服务。\n\n几个核心思路：\n\n• 不要过度垂直细分（Niche",
+      "text_truncated": true,
+      "media": [
+        "https://pbs.twimg.com/media/HT4aoZDbEAwvII_?format=jpg&name=medium"
+      ],
+      "has_video": false,
+      "card_url": null,
+      "card_image": null,
+      "rank": 23,
+      "url": "https://x.com/yanliudreamer/status/2134134376355037273",
+      "first_seen_at": "2026-12-22T17:00:44Z",
+      "last_seen_at": "2026-12-22T17:00:44Z",
+      "cover_key": "covers/x/2134134376355037273.webp",
+      "cover_source": "https://pbs.twimg.com/media/HT4aoZDbEAwvII_?format=jpg&name=large",
+      "saved_after": "2026-12-18T10:58:09Z"
     },
     {
       "post_id": "2115854382176805079",
@@ -1393,6 +1727,28 @@
       "saved_after": "2026-12-17T03:43:54Z"
     },
     {
+      "post_id": "2134136649193812048",
+      "author_handle": "leaf_sanren",
+      "author_name": "Leaf Yeah!",
+      "posted_at": "2026-12-19T04:00:02.000Z",
+      "text": "光靠调提示词真的到头了。\n\n现在真正拉出代差的演进路线，其实就四个词：\n\nPrompts → Agents → Loops → Graphs\n\n一句话讲透后面两层的区别：\n• Loop 是盯死一个 Agent，让它围着测试证据不断返工直到达标\n• Graph 是定好整张协作网，决定该拆出哪几个",
+      "text_truncated": true,
+      "media": [
+        "https://pbs.twimg.com/amplify_video_thumb/2132156815886438400/img/J_T5jbq-DDyVPMlW.jpg",
+        "https://pbs.twimg.com/media/HZ0QbpCbkAAd5lK?format=jpg&name=medium"
+      ],
+      "has_video": true,
+      "card_url": null,
+      "card_image": null,
+      "rank": 24,
+      "url": "https://x.com/leaf_sanren/status/2134136649193812048",
+      "first_seen_at": "2026-12-22T17:00:44Z",
+      "last_seen_at": "2026-12-22T17:00:44Z",
+      "cover_key": "covers/x/2134136649193812048.webp",
+      "cover_source": "https://pbs.twimg.com/amplify_video_thumb/2132156815886438400/img/J_T5jbq-DDyVPMlW.jpg",
+      "saved_after": "2026-12-18T10:58:09Z"
+    },
+    {
       "post_id": "2132271694601413102",
       "author_handle": "bei351009016",
       "author_name": "傲慢",
@@ -1452,6 +1808,27 @@
       "cover_key": "covers/x/2133596094084870522.webp",
       "cover_source": "https://pbs.twimg.com/amplify_video_thumb/2133594779950735360/img/6tSTYK9o-kf42yk1.jpg",
       "saved_after": "2026-12-17T03:43:54Z"
+    },
+    {
+      "post_id": "2133858308637577718",
+      "author_handle": "AdrianPunk115",
+      "author_name": "Adrian Punk",
+      "posted_at": "2026-12-18T09:34:00.000Z",
+      "text": "开源我低粉爆款长视频制作流程！！！",
+      "text_truncated": false,
+      "media": [
+        "https://pbs.twimg.com/media/HZz6jZCaQAA1Zxx?format=jpg&name=medium"
+      ],
+      "has_video": false,
+      "card_url": null,
+      "card_image": null,
+      "rank": 25,
+      "url": "https://x.com/AdrianPunk115/status/2133858308637577718",
+      "first_seen_at": "2026-12-22T17:00:44Z",
+      "last_seen_at": "2026-12-22T17:00:44Z",
+      "cover_key": "covers/x/2133858308637577718.webp",
+      "cover_source": "https://pbs.twimg.com/media/HZz6jZCaQAA1Zxx?format=jpg&name=large",
+      "saved_after": "2026-12-18T10:58:09Z"
     },
     {
       "post_id": "2132056423597322548",
@@ -1520,6 +1897,27 @@
       "saved_after": "2026-12-17T03:43:54Z"
     },
     {
+      "post_id": "2133793752380768722",
+      "author_handle": "chasen_liao",
+      "author_name": "Chasen",
+      "posted_at": "2026-12-18T05:17:29.000Z",
+      "text": "今天突然好奇一个事，为什么 Claude Code 非要给 Skill 单独写一个内置工具，而不像 Pi 和 Codex 那样直接用 read / grep 去读 SKILL.md\n\n其实有意思的地方在于：把它做成专有工具之后，Harness 就能做自由扩展，给不同的 Skill 加上特别的字段和运行时效果\n\n比如直接读文件只是把文本塞进上下文，但走",
+      "text_truncated": true,
+      "media": [
+        "https://pbs.twimg.com/media/HZu39p5aUAA569H?format=jpg&name=large"
+      ],
+      "has_video": false,
+      "card_url": null,
+      "card_image": null,
+      "rank": 26,
+      "url": "https://x.com/chasen_liao/status/2133793752380768722",
+      "first_seen_at": "2026-12-22T17:00:44Z",
+      "last_seen_at": "2026-12-22T17:00:44Z",
+      "cover_key": "covers/x/2133793752380768722.webp",
+      "cover_source": "https://pbs.twimg.com/media/HZu39p5aUAA569H?format=jpg&name=large",
+      "saved_after": "2026-12-18T10:58:09Z"
+    },
+    {
       "post_id": "2132120982747742533",
       "author_handle": "BeyondTheBoxCN",
       "author_name": "黑箱之外",
@@ -1582,6 +1980,28 @@
       "cover_none": true
     },
     {
+      "post_id": "2133774259197706465",
+      "author_handle": "shayu788",
+      "author_name": "蛋仔",
+      "posted_at": "2026-12-18T04:00:01.000Z",
+      "text": "能干成，一个月搞 1W 真跟玩一样。",
+      "text_truncated": false,
+      "media": [
+        "https://pbs.twimg.com/media/HZwMXkrWAAEMbAR?format=png&name=small",
+        "https://pbs.twimg.com/media/HZwMnPKWgAAdW8s?format=png&name=small"
+      ],
+      "has_video": false,
+      "card_url": null,
+      "card_image": null,
+      "rank": 27,
+      "url": "https://x.com/shayu788/status/2133774259197706465",
+      "first_seen_at": "2026-12-22T17:00:44Z",
+      "last_seen_at": "2026-12-22T17:00:44Z",
+      "cover_key": "covers/x/2133774259197706465.webp",
+      "cover_source": "https://pbs.twimg.com/media/HZwMXkrWAAEMbAR?format=png&name=large",
+      "saved_after": "2026-12-18T10:58:09Z"
+    },
+    {
       "post_id": "2132175187894555069",
       "author_handle": "dhruvalgolakiya",
       "author_name": "Dhruval",
@@ -1621,6 +2041,27 @@
       "cover_key": "covers/x/2132808136914509988.webp",
       "cover_source": "https://pbs.twimg.com/media/HZgPNH2bcAE1bpm?format=jpg&name=large",
       "saved_after": "2026-12-15T06:14:18Z"
+    },
+    {
+      "post_id": "2133178904970183038",
+      "author_handle": "ItsMeBenChan",
+      "author_name": "Benjamin Chan",
+      "posted_at": "2026-12-16T12:34:18.000Z",
+      "text": "",
+      "text_truncated": false,
+      "media": [
+        "https://pbs.twimg.com/media/HZpcZTRbcAEfmRH?format=jpg&name=medium"
+      ],
+      "has_video": false,
+      "card_url": null,
+      "card_image": null,
+      "rank": 28,
+      "url": "https://x.com/ItsMeBenChan/status/2133178904970183038",
+      "first_seen_at": "2026-12-22T17:00:44Z",
+      "last_seen_at": "2026-12-22T17:00:44Z",
+      "cover_key": "covers/x/2133178904970183038.webp",
+      "cover_source": "https://pbs.twimg.com/media/HZpcZTRbcAEfmRH?format=jpg&name=large",
+      "saved_after": "2026-12-18T10:58:09Z"
     },
     {
       "post_id": "2133452311234248988",
@@ -1706,6 +2147,25 @@
       "saved_after": "2026-12-17T03:43:54Z"
     },
     {
+      "post_id": "2133936489155408355",
+      "author_handle": "NeoHotaru0",
+      "author_name": "NeoHotaru",
+      "posted_at": "2026-12-18T14:44:40.000Z",
+      "text": "开源项目地址：",
+      "text_truncated": false,
+      "media": [],
+      "has_video": false,
+      "card_url": "https://t.co/ezk09RXjgc",
+      "card_image": "https://pbs.twimg.com/card_img/2133936491332239360/CJbl93a9?format=jpg&name=medium",
+      "rank": 29,
+      "url": "https://x.com/NeoHotaru0/status/2133936489155408355",
+      "first_seen_at": "2026-12-22T17:00:44Z",
+      "last_seen_at": "2026-12-22T17:00:44Z",
+      "cover_key": "covers/x/2133936489155408355.webp",
+      "cover_source": "https://pbs.twimg.com/card_img/2133936491332239360/CJbl93a9?format=jpg&name=medium",
+      "saved_after": "2026-12-18T10:58:09Z"
+    },
+    {
       "post_id": "2131806637715550344",
       "author_handle": "bei351009016",
       "author_name": "傲慢",
@@ -1766,6 +2226,30 @@
       "cover_key": "covers/x/2133141351193821241.webp",
       "cover_source": "https://pbs.twimg.com/amplify_video_thumb/2133141295287914496/img/Vr-wmbYI_jGFxptr.jpg",
       "saved_after": "2026-12-17T03:43:54Z"
+    },
+    {
+      "post_id": "2134074037542236537",
+      "author_handle": "Phoenixyin13",
+      "author_name": "Phoenix Yin",
+      "posted_at": "2026-12-18T23:51:14.000Z",
+      "text": "刚刚和一位朋友聊 Anthropic的 Rattle，起初聊的是计算机如何读写内存，聊到最后，我们竟然开始担心人类未来是否还有能力理解数学以及更深层次的智慧。\n\n他提出了一个很有意思的问题：\n\n从汇编、C、C++ 到 Java、Python，再到 Rust，今天的编程语言已经高度专业化了。C",
+      "text_truncated": true,
+      "media": [
+        "https://pbs.twimg.com/media/HZ3BBefWAAAelTz?format=jpg&name=large",
+        "https://pbs.twimg.com/media/HZ3BBebW8AAd4Jy?format=jpg&name=large",
+        "https://pbs.twimg.com/media/HZ3BBeaWIAAcLZp?format=jpg&name=medium",
+        "https://pbs.twimg.com/media/HZ3BBeaWYAEXd8C?format=jpg&name=medium"
+      ],
+      "has_video": false,
+      "card_url": null,
+      "card_image": null,
+      "rank": 30,
+      "url": "https://x.com/Phoenixyin13/status/2134074037542236537",
+      "first_seen_at": "2026-12-22T17:00:44Z",
+      "last_seen_at": "2026-12-22T17:00:44Z",
+      "cover_key": "covers/x/2134074037542236537.webp",
+      "cover_source": "https://pbs.twimg.com/media/HZ3BBefWAAAelTz?format=jpg&name=large",
+      "saved_after": "2026-12-18T10:58:09Z"
     },
     {
       "post_id": "2132110083526131775",
@@ -1840,6 +2324,26 @@
       "saved_after": "2026-12-17T03:43:54Z"
     },
     {
+      "post_id": "2133722305696301455",
+      "author_handle": "Nico1_Fn",
+      "author_name": "FN 酚鍩",
+      "posted_at": "2026-12-18T00:33:34.000Z",
+      "text": "非常同意。现在有 AI 配合，哪怕是零基础、完全没接触过金融的人，想把货币流动性、汇率变动、美元机制，尤其是银行和非银之间的资金流动这些基础逻辑摸清楚，其实非常简单。",
+      "text_truncated": true,
+      "media": [],
+      "has_video": false,
+      "card_url": null,
+      "card_image": null,
+      "rank": 31,
+      "url": "https://x.com/Nico1_Fn/status/2133722305696301455",
+      "first_seen_at": "2026-12-22T17:00:44Z",
+      "last_seen_at": "2026-12-22T17:00:44Z",
+      "cover_key": null,
+      "cover_source": null,
+      "saved_after": "2026-12-18T10:58:09Z",
+      "cover_none": true
+    },
+    {
       "post_id": "2131940146027303335",
       "author_handle": "nana_ai_diary",
       "author_name": "娜娜酱AI日记",
@@ -1901,6 +2405,26 @@
       "cover_key": "covers/x/2133425159776395361.webp",
       "cover_source": "https://pbs.twimg.com/media/HXj80iObIAAIlRv?format=jpg&name=large",
       "saved_after": "2026-12-17T03:43:54Z"
+    },
+    {
+      "post_id": "2133555063914119284",
+      "author_handle": "Pluvio9yte",
+      "author_name": "雪踏乌云",
+      "posted_at": "2026-12-17T13:29:01.000Z",
+      "text": "关于我为什么能这么高产：我目前既在做出海建站，又在做国内自媒体矩阵号，还做推特，甚至还有 Claude 防封业务。\n\n这一年学到的、对我人生最有价值的一点，是一定要把任何东西都系统化。系统化的前提是先有一套自己的 SOP\n\n一旦有了 SOP，用 AI 去做任何事情都会变得很简单。",
+      "text_truncated": true,
+      "media": [],
+      "has_video": false,
+      "card_url": null,
+      "card_image": null,
+      "rank": 32,
+      "url": "https://x.com/Pluvio9yte/status/2133555063914119284",
+      "first_seen_at": "2026-12-22T17:00:44Z",
+      "last_seen_at": "2026-12-22T17:00:44Z",
+      "cover_key": null,
+      "cover_source": null,
+      "saved_after": "2026-12-18T10:58:09Z",
+      "cover_none": true
     },
     {
       "post_id": "2131894163415421082",
@@ -1969,6 +2493,27 @@
       "saved_after": "2026-12-17T03:43:54Z"
     },
     {
+      "post_id": "2133990381687918854",
+      "author_handle": "build",
+      "author_name": "Grok Build",
+      "posted_at": "2026-12-18T18:18:49.000Z",
+      "text": "We gave Grok Build a Mac.\n\nCloud Agents can now run in parallel across every OS. They can build iOS apps in Xcode, test them in the Simulator, and record demos for your PRs.",
+      "text_truncated": false,
+      "media": [
+        "https://pbs.twimg.com/amplify_video_thumb/2133987275319255040/img/UnpLwHVrXLEW6vPa.jpg"
+      ],
+      "has_video": true,
+      "card_url": null,
+      "card_image": null,
+      "rank": 33,
+      "url": "https://x.com/build/status/2133990381687918854",
+      "first_seen_at": "2026-12-22T17:00:44Z",
+      "last_seen_at": "2026-12-22T17:00:44Z",
+      "cover_key": "covers/x/2133990381687918854.webp",
+      "cover_source": "https://pbs.twimg.com/amplify_video_thumb/2133987275319255040/img/UnpLwHVrXLEW6vPa.jpg",
+      "saved_after": "2026-12-18T10:58:09Z"
+    },
+    {
       "post_id": "2131786458671567093",
       "author_handle": "dontbesilent",
       "author_name": "dontbesilent",
@@ -2029,6 +2574,26 @@
       "cover_key": "covers/x/2132752683132166594.webp",
       "cover_source": "https://pbs.twimg.com/media/HZjw74GboAAffhE?format=jpg&name=large",
       "saved_after": "2026-12-15T06:14:18Z"
+    },
+    {
+      "post_id": "2134044854845952006",
+      "author_handle": "Phoenixyin13",
+      "author_name": "Phoenix Yin",
+      "posted_at": "2026-12-18T21:55:16.000Z",
+      "text": "建议重点关注一下，超级智能正在参与设计其赖以诞生的生产资料。\n\nAnthropic 的野心比我想象的大的多，干翻 Rust根本不是他们的最终目标。他们正在尝试为一个由超级智能主导软件生产的时代，重新设计计算机科学的基础设施。\n\n把最近几件事串起来看， 10 月自研 Scion，替换内部",
+      "text_truncated": true,
+      "media": [],
+      "has_video": false,
+      "card_url": null,
+      "card_image": null,
+      "rank": 34,
+      "url": "https://x.com/Phoenixyin13/status/2134044854845952006",
+      "first_seen_at": "2026-12-22T17:00:44Z",
+      "last_seen_at": "2026-12-22T17:00:44Z",
+      "cover_key": null,
+      "cover_source": null,
+      "saved_after": "2026-12-18T10:58:09Z",
+      "cover_none": true
     },
     {
       "post_id": "2131757220501360788",
@@ -2092,6 +2657,27 @@
       "saved_after": "2026-12-17T03:43:54Z"
     },
     {
+      "post_id": "2133866896998994408",
+      "author_handle": "shjinjn14110",
+      "author_name": "数字生命king",
+      "posted_at": "2026-12-18T10:08:08.000Z",
+      "text": "用上 Orca 后，我的工作效率不说翻了 10 倍，至少也翻了三四倍。\n\n但说句大实话，这绝不是靠狂开十几个窗口换来的。\n\n刚装好第一周全靠新鲜感，第二周几乎天天在救火：干活越来越慢、Token 莫名烧穿、改一条新规各 Bot 左右互搏、任务一多根本不知道谁卡死了。",
+      "text_truncated": true,
+      "media": [
+        "https://pbs.twimg.com/media/HZvxhbuaQAAYvc0?format=png&name=900x900"
+      ],
+      "has_video": false,
+      "card_url": null,
+      "card_image": null,
+      "rank": 35,
+      "url": "https://x.com/shjinjn14110/status/2133866896998994408",
+      "first_seen_at": "2026-12-22T17:00:44Z",
+      "last_seen_at": "2026-12-22T17:00:44Z",
+      "cover_key": "covers/x/2133866896998994408.webp",
+      "cover_source": "https://pbs.twimg.com/media/HZvxhbuaQAAYvc0?format=png&name=large",
+      "saved_after": "2026-12-18T10:58:09Z"
+    },
+    {
       "post_id": "2131810298994819306",
       "author_handle": "dken_w",
       "author_name": "DW",
@@ -2151,6 +2737,26 @@
       "cover_key": "covers/x/2132991639727849748.webp",
       "cover_source": "https://pbs.twimg.com/card_img/2132988215233802241/KyMtQQEv?format=jpg&name=medium",
       "saved_after": "2026-12-16T17:00:48Z"
+    },
+    {
+      "post_id": "2133996699052077311",
+      "author_handle": "dontbesilent",
+      "author_name": "dontbesilent",
+      "posted_at": "2026-12-18T18:43:55.000Z",
+      "text": "如果有人超过两次和你说一个你无法否认的真理\n\n而你又无法真正践行这个真理\n\n就说明你不配拥有这个真理\n\n因为和这个真理相关的其他点位，你还没有打通\n\n2020 年，我花了大约 10 个月才知行合一地理解，要做第一天就赚钱的生意，自下而上，从小做起。这个要感谢超哥\n\n今年我花了 10",
+      "text_truncated": true,
+      "media": [],
+      "has_video": false,
+      "card_url": null,
+      "card_image": null,
+      "rank": 36,
+      "url": "https://x.com/dontbesilent/status/2133996699052077311",
+      "first_seen_at": "2026-12-22T17:00:44Z",
+      "last_seen_at": "2026-12-22T17:00:44Z",
+      "cover_key": null,
+      "cover_source": null,
+      "saved_after": "2026-12-18T10:58:09Z",
+      "cover_none": true
     },
     {
       "post_id": "2131410612295241768",
@@ -2216,6 +2822,27 @@
       "saved_after": "2026-12-16T17:00:48Z"
     },
     {
+      "post_id": "2134095353049940383",
+      "author_handle": "bei351009016",
+      "author_name": "傲慢",
+      "posted_at": "2026-12-19T01:15:56.000Z",
+      "text": "最伟大的项目😍，每个人都应该fork一份\n\n超级完整的人物建模教程，这个项目真的给我一种人物建模大结局的感觉，\n\nGPT 6.3 Astra使用它轻松就可以建模出一个完整的3D人物。\n\n\nhttps://\ngithub.com/azakhary/human\noit\n…",
+      "text_truncated": false,
+      "media": [
+        "https://pbs.twimg.com/amplify_video_thumb/2133988890629242880/img/yQo96T1vS-QyzTEU.jpg"
+      ],
+      "has_video": true,
+      "card_url": null,
+      "card_image": null,
+      "rank": 37,
+      "url": "https://x.com/bei351009016/status/2134095353049940383",
+      "first_seen_at": "2026-12-22T17:00:44Z",
+      "last_seen_at": "2026-12-22T17:00:44Z",
+      "cover_key": "covers/x/2134095353049940383.webp",
+      "cover_source": "https://pbs.twimg.com/amplify_video_thumb/2133988890629242880/img/yQo96T1vS-QyzTEU.jpg",
+      "saved_after": "2026-12-18T10:58:09Z"
+    },
+    {
       "post_id": "2131223946481762569",
       "author_handle": "servasyy_ai",
       "author_name": "huangserva",
@@ -2277,6 +2904,28 @@
       "saved_after": "2026-12-15T06:14:18Z"
     },
     {
+      "post_id": "2134053954736812361",
+      "author_handle": "xinzhi",
+      "author_name": "𝚡𝚒𝚗𝚣𝚑𝚒",
+      "posted_at": "2026-12-18T22:31:26.000Z",
+      "text": "UU 远程没有「平替」，我试过 N 个同类一个都没提，就像我体验了几十个 Skydive 也都不推荐。\n\n直到我遇见 TailRemote，太他妈死鬼丝滑了，忍不住骂娘推荐一下，这不是平替，对我而言它属于「高定」，UU 两年多一直没有的东西，TR 第一天就全都有！\n\n至于狗屎，也是真吃过才能理解，觉得好吃你就多吃。",
+      "text_truncated": false,
+      "media": [
+        "https://pbs.twimg.com/media/HZv92IkbwAA1vFP?format=jpg&name=small",
+        "https://pbs.twimg.com/media/HZv949RaIAIGnYv?format=jpg&name=small"
+      ],
+      "has_video": false,
+      "card_url": null,
+      "card_image": null,
+      "rank": 38,
+      "url": "https://x.com/xinzhi/status/2134053954736812361",
+      "first_seen_at": "2026-12-22T17:00:44Z",
+      "last_seen_at": "2026-12-22T17:00:44Z",
+      "cover_key": "covers/x/2134053954736812361.webp",
+      "cover_source": "https://pbs.twimg.com/media/HZv92IkbwAA1vFP?format=jpg&name=large",
+      "saved_after": "2026-12-18T10:58:09Z"
+    },
+    {
       "post_id": "2131713243227848817",
       "author_handle": "nana_ai_diary",
       "author_name": "娜娜酱AI日记",
@@ -2336,6 +2985,27 @@
       "cover_source": null,
       "saved_after": "2026-12-15T06:14:18Z",
       "cover_none": true
+    },
+    {
+      "post_id": "2133975876870234409",
+      "author_handle": "deedydas",
+      "author_name": "Deedy",
+      "posted_at": "2026-12-18T17:21:11.000Z",
+      "text": "Wow, Anthropic just released its own programming language Rattle, which allows you to write fully verifiable programs proven correct down to x86 bytes with extremely low latency from code change to build (100ms from edit to binary, 10x faster than Rust). \n\nI am unreasonably",
+      "text_truncated": true,
+      "media": [
+        "https://pbs.twimg.com/media/HZ1nwCAaEAAdldJ?format=jpg&name=medium"
+      ],
+      "has_video": false,
+      "card_url": null,
+      "card_image": null,
+      "rank": 39,
+      "url": "https://x.com/deedydas/status/2133975876870234409",
+      "first_seen_at": "2026-12-22T17:00:44Z",
+      "last_seen_at": "2026-12-22T17:00:44Z",
+      "cover_key": "covers/x/2133975876870234409.webp",
+      "cover_source": "https://pbs.twimg.com/media/HZ1nwCAaEAAdldJ?format=jpg&name=large",
+      "saved_after": "2026-12-18T10:58:09Z"
     },
     {
       "post_id": "2130705280988061976",
@@ -2402,6 +3072,28 @@
       "saved_after": "2026-12-15T06:14:18Z"
     },
     {
+      "post_id": "2133883940708761973",
+      "author_handle": "JeffreyCalm",
+      "author_name": "Jeffrey.W",
+      "posted_at": "2026-12-18T11:15:51.000Z",
+      "text": "有人问我到底是怎么用 AI 写日记的。\n\n我还是完整讲一下我的 Notion 记忆层吧。\n\n非常，非常，建议收藏，甚至我觉得国内搞 Personal Agent 的可以向我学习一下。\n\n从我的日记开始讲起，比较容易理解。\n\n首先，我的日记不是起点， 我会将 Dayflow（Mac",
+      "text_truncated": true,
+      "media": [
+        "https://pbs.twimg.com/media/HZ0UF_daUAIPUJN?format=jpg&name=900x900",
+        "https://pbs.twimg.com/media/HZ0UHKibUAAbisa?format=jpg&name=900x900"
+      ],
+      "has_video": false,
+      "card_url": null,
+      "card_image": null,
+      "rank": 40,
+      "url": "https://x.com/JeffreyCalm/status/2133883940708761973",
+      "first_seen_at": "2026-12-22T17:00:44Z",
+      "last_seen_at": "2026-12-22T17:00:44Z",
+      "cover_key": "covers/x/2133883940708761973.webp",
+      "cover_source": "https://pbs.twimg.com/media/HZ0UF_daUAIPUJN?format=jpg&name=large",
+      "saved_after": "2026-12-18T10:58:09Z"
+    },
+    {
       "post_id": "2131144556624384330",
       "author_handle": "densancar",
       "author_name": "Deniz Sancar",
@@ -2463,6 +3155,27 @@
       "saved_after": "2026-12-15T06:14:18Z"
     },
     {
+      "post_id": "2133821323004760171",
+      "author_handle": "addyosmani",
+      "author_name": "Addy Osmani",
+      "posted_at": "2026-12-18T07:07:02.000Z",
+      "text": "",
+      "text_truncated": false,
+      "media": [
+        "https://pbs.twimg.com/media/HZy7mYNbUAA7Emz?format=jpg&name=medium"
+      ],
+      "has_video": false,
+      "card_url": null,
+      "card_image": null,
+      "rank": 41,
+      "url": "https://x.com/addyosmani/status/2133821323004760171",
+      "first_seen_at": "2026-12-22T17:00:44Z",
+      "last_seen_at": "2026-12-22T17:00:44Z",
+      "cover_key": "covers/x/2133821323004760171.webp",
+      "cover_source": "https://pbs.twimg.com/media/HZy7mYNbUAA7Emz?format=jpg&name=large",
+      "saved_after": "2026-12-18T10:58:09Z"
+    },
+    {
       "post_id": "2131719702195978518",
       "author_handle": "Gegam245074",
       "author_name": "Gegam",
@@ -2520,6 +3233,27 @@
       "cover_key": "covers/x/2132899493947269622.webp",
       "cover_source": "https://pbs.twimg.com/media/HZlCtmHXUAAgzQG?format=jpg&name=large",
       "saved_after": "2026-12-15T06:14:18Z"
+    },
+    {
+      "post_id": "2133775729540342175",
+      "author_handle": "purshow04",
+      "author_name": "Yuwei Niu",
+      "posted_at": "2026-12-18T04:05:52.000Z",
+      "text": "我们可能逆向出了 GPT-6.3 Astra 的视频压缩算法：\n\n从左到右，将相邻两帧贪心配对。第一帧完整保留，第二帧以 32 × 32 为单位计算 SSIM，丢弃相似度高于 0.95 的图像块，同时强制保留左上角和右下角两块。\n\n我们用这套算法预测了测试视频的 token",
+      "text_truncated": true,
+      "media": [
+        "https://pbs.twimg.com/amplify_video_thumb/2133628485373730816/img/XzsMTRvqIBcLpL41.jpg"
+      ],
+      "has_video": true,
+      "card_url": null,
+      "card_image": null,
+      "rank": 42,
+      "url": "https://x.com/purshow04/status/2133775729540342175",
+      "first_seen_at": "2026-12-22T17:00:44Z",
+      "last_seen_at": "2026-12-22T17:00:44Z",
+      "cover_key": "covers/x/2133775729540342175.webp",
+      "cover_source": "https://pbs.twimg.com/amplify_video_thumb/2133628485373730816/img/XzsMTRvqIBcLpL41.jpg",
+      "saved_after": "2026-12-18T10:58:09Z"
     },
     {
       "post_id": "2124724616656748700",
@@ -2584,6 +3318,27 @@
       "cover_none": true
     },
     {
+      "post_id": "2133782160532210029",
+      "author_handle": "_ChangYo_",
+      "author_name": "ChangYo",
+      "posted_at": "2026-12-18T04:31:25.000Z",
+      "text": "虽然我很讨厌“眩晕瘫坐”这种营销式的词汇，但是我认真看了 MiniMax Code 这篇论文后（目前只看了1,2,3,4,6节），真的是佩服的心服口服。\n从开头对harness的效率与代价的定义和建模，然后对着每个因变量都给出一种或多种解决方案，并根据详实的实验数据来推断结论和改进，我从没想过harness",
+      "text_truncated": true,
+      "media": [
+        "https://pbs.twimg.com/media/HZy2BYEa0AAlMTd?format=png&name=medium"
+      ],
+      "has_video": false,
+      "card_url": null,
+      "card_image": null,
+      "rank": 43,
+      "url": "https://x.com/_ChangYo_/status/2133782160532210029",
+      "first_seen_at": "2026-12-22T17:00:44Z",
+      "last_seen_at": "2026-12-22T17:00:44Z",
+      "cover_key": "covers/x/2133782160532210029.webp",
+      "cover_source": "https://pbs.twimg.com/media/HZy2BYEa0AAlMTd?format=png&name=large",
+      "saved_after": "2026-12-18T10:58:09Z"
+    },
+    {
       "post_id": "2131669035175837715",
       "author_handle": "gengdaJ",
       "author_name": "逸尘",
@@ -2625,6 +3380,27 @@
       "cover_key": "covers/x/2131733742292963674.webp",
       "cover_source": "https://pbs.twimg.com/media/HZUqkifWoAAzMyl?format=jpg&name=large",
       "cover_none": false
+    },
+    {
+      "post_id": "2133803220481061167",
+      "author_handle": "gengdaJ",
+      "author_name": "逸尘",
+      "posted_at": "2026-12-18T05:55:06.000Z",
+      "text": "🪎超级重磅开源！我的压箱底大招——Yichen Research Skill，帮你的Agent博学十倍！免费增强调研全网16个社媒信息源，获得更详尽更有数据支撑的调研报告/舆情报告。\n\n海外平台覆盖8个：TikTok、Instagram、YouTube、Threads、Facebook、X、Reddit、LinkedIn。",
+      "text_truncated": true,
+      "media": [
+        "https://pbs.twimg.com/media/HZyx3CJasAAlJLu?format=jpg&name=medium"
+      ],
+      "has_video": false,
+      "card_url": null,
+      "card_image": null,
+      "rank": 44,
+      "url": "https://x.com/gengdaJ/status/2133803220481061167",
+      "first_seen_at": "2026-12-22T17:00:44Z",
+      "last_seen_at": "2026-12-22T17:00:44Z",
+      "cover_key": "covers/x/2133803220481061167.webp",
+      "cover_source": "https://pbs.twimg.com/media/HZyx3CJasAAlJLu?format=jpg&name=large",
+      "saved_after": "2026-12-18T10:58:09Z"
     },
     {
       "post_id": "2131397620937670879",
@@ -2707,6 +3483,27 @@
       "cover_source": "https://pbs.twimg.com/media/HZeTcSMaIAA01PV?format=jpg&name=large"
     },
     {
+      "post_id": "2133779655702483083",
+      "author_handle": "Kubai087",
+      "author_name": "枯白 Kubai",
+      "posted_at": "2026-12-18T04:21:28.000Z",
+      "text": "分享我的 3 个高频用法：\n\n作为设计师，你可以这样使用 Egolite ⬇️ \n\n1.让 AI 同时开 10 个任务，抓页面/模块的竞品页面，生成 HTML/Figma 格式的调研报告\n\n2. 让 AI 为测试/线上环境注入假数据，来走查不同的状态\n\n3. 让 AI",
+      "text_truncated": true,
+      "media": [
+        "https://pbs.twimg.com/amplify_video_thumb/2133559174474981376/img/WYE8cqe3oX5gD3Qe.jpg"
+      ],
+      "has_video": true,
+      "card_url": null,
+      "card_image": null,
+      "rank": 46,
+      "url": "https://x.com/Kubai087/status/2133779655702483083",
+      "first_seen_at": "2026-12-22T17:00:44Z",
+      "last_seen_at": "2026-12-22T17:00:44Z",
+      "cover_key": "covers/x/2133779655702483083.webp",
+      "cover_source": "https://pbs.twimg.com/amplify_video_thumb/2133559174474981376/img/WYE8cqe3oX5gD3Qe.jpg",
+      "saved_after": "2026-12-18T10:58:09Z"
+    },
+    {
       "post_id": "2131783153215766591",
       "author_handle": "poteto",
       "author_name": "lauren",
@@ -2723,6 +3520,26 @@
       "last_seen_at": "2026-12-15T06:13:27Z",
       "cover_key": null,
       "cover_source": null,
+      "cover_none": true
+    },
+    {
+      "post_id": "2133812492044509474",
+      "author_handle": "gengdaJ",
+      "author_name": "逸尘",
+      "posted_at": "2026-12-18T06:31:57.000Z",
+      "text": "现在的 AI 存在99%的人没意识到的一个大问题。\n它只能够在你的认知范围内、世界上下文里面给你重新组合答案，重点在，重组。\n但是基本上不会探索出很多让人眼前一亮的全新内容和答案。这个答案应该是完全陌生的，甚至让你完全看不懂的。\n\n一个例子让你检验自己是不是那99%。\n如果你让 AI 去搜索",
+      "text_truncated": true,
+      "media": [],
+      "has_video": false,
+      "card_url": null,
+      "card_image": null,
+      "rank": 47,
+      "url": "https://x.com/gengdaJ/status/2133812492044509474",
+      "first_seen_at": "2026-12-22T17:00:44Z",
+      "last_seen_at": "2026-12-22T17:00:44Z",
+      "cover_key": null,
+      "cover_source": null,
+      "saved_after": "2026-12-18T10:58:09Z",
       "cover_none": true
     },
     {
@@ -2746,6 +3563,27 @@
       "cover_source": "https://pbs.twimg.com/amplify_video_thumb/2131676259318939648/img/QWalpnq3MUB8JRuK.jpg"
     },
     {
+      "post_id": "2133665154470683001",
+      "author_handle": "eladgil",
+      "author_name": "Elad Gil",
+      "posted_at": "2026-12-17T20:46:29.000Z",
+      "text": "So much is happening in AI. Some random musings, many probably wrong",
+      "text_truncated": false,
+      "media": [
+        "https://pbs.twimg.com/media/HZxNAuKaMAAj64X?format=jpg&name=medium"
+      ],
+      "has_video": false,
+      "card_url": null,
+      "card_image": null,
+      "rank": 48,
+      "url": "https://x.com/eladgil/status/2133665154470683001",
+      "first_seen_at": "2026-12-22T17:00:44Z",
+      "last_seen_at": "2026-12-22T17:00:44Z",
+      "cover_key": "covers/x/2133665154470683001.webp",
+      "cover_source": "https://pbs.twimg.com/media/HZxNAuKaMAAj64X?format=jpg&name=large",
+      "saved_after": "2026-12-18T10:58:09Z"
+    },
+    {
       "post_id": "2131761015205544099",
       "author_handle": "chunxiangai",
       "author_name": "赵纯想",
@@ -2766,6 +3604,29 @@
       "cover_source": "https://pbs.twimg.com/ext_tw_video_thumb/2131276550880260096/pu/img/SJN1D8qBqF3yeGUg.jpg"
     },
     {
+      "post_id": "2133874838737731765",
+      "author_handle": "dashiAIxz",
+      "author_name": "大师的AI小灶",
+      "posted_at": "2026-12-18T10:39:41.000Z",
+      "text": "看这老哥的经验分享，被我学到真东西了\n最近试着做的一些案例，感受一下细节",
+      "text_truncated": false,
+      "media": [
+        "https://pbs.twimg.com/amplify_video_thumb/2133859528496279552/img/975IgU1a1yTIVdR0.jpg",
+        "https://pbs.twimg.com/amplify_video_thumb/2133859566068891648/img/CtNL2JsatfggxoYD.jpg",
+        "https://pbs.twimg.com/amplify_video_thumb/2133859602546765824/img/FKDyv2gShggH9A4g.jpg"
+      ],
+      "has_video": true,
+      "card_url": null,
+      "card_image": null,
+      "rank": 49,
+      "url": "https://x.com/dashiAIxz/status/2133874838737731765",
+      "first_seen_at": "2026-12-22T17:00:44Z",
+      "last_seen_at": "2026-12-22T17:00:44Z",
+      "cover_key": "covers/x/2133874838737731765.webp",
+      "cover_source": "https://pbs.twimg.com/amplify_video_thumb/2133859528496279552/img/975IgU1a1yTIVdR0.jpg",
+      "saved_after": "2026-12-18T10:58:09Z"
+    },
+    {
       "post_id": "2131617281692369256",
       "author_handle": "binghe",
       "author_name": "冰河",
@@ -2783,6 +3644,25 @@
       "cover_key": null,
       "cover_source": null,
       "cover_none": true
+    },
+    {
+      "post_id": "2132533137335103908",
+      "author_handle": "Dimillian",
+      "author_name": "Thomas Ricouard",
+      "posted_at": "2026-12-14T17:48:15.000Z",
+      "text": "We just published a new blog post about how to make a photorealistic game with GPT-6.3 Astra and how Afterlight came into existence, so you can read all about it here! You'll find various prompts and tips on how to do it!",
+      "text_truncated": false,
+      "media": [],
+      "has_video": false,
+      "card_url": "https://t.co/DyTmL2t5Xe",
+      "card_image": "https://pbs.twimg.com/card_img/2135070479354372096/5LdU2V49?format=jpg&name=large",
+      "rank": 50,
+      "url": "https://x.com/Dimillian/status/2132533137335103908",
+      "first_seen_at": "2026-12-22T17:00:44Z",
+      "last_seen_at": "2026-12-22T17:00:44Z",
+      "cover_key": "covers/x/2132533137335103908.webp",
+      "cover_source": "https://pbs.twimg.com/card_img/2135070479354372096/5LdU2V49?format=jpg&name=large",
+      "saved_after": "2026-12-18T10:58:09Z"
     },
     {
       "post_id": "2131645911772074428",
@@ -2805,6 +3685,28 @@
       "cover_source": "https://pbs.twimg.com/media/HZRc_sTbYAAbosX?format=png&name=large"
     },
     {
+      "post_id": "2133875780291867039",
+      "author_handle": "huacnlee",
+      "author_name": "Jason Lee",
+      "posted_at": "2026-12-18T10:43:26.000Z",
+      "text": "我今天才刚谈到这种技术细节\n\n\nhttps://\nx.com/huacnlee/statu\ns/2133811069667688912\n…\n\n这个问题，以前 GPUI 也走过一遍。\n\n自绘 UI 得自己把字形读出来，再栅格化到最终绘制；还得按平台和语言处理 Font fallbacks。\n\n如果开发的人不懂 CJK，他们很容易忽略这个问题，就是意识到，也需要花很多时间处理这些细节。\n\n那么，就得说 NSH",
+      "text_truncated": true,
+      "media": [
+        "https://pbs.twimg.com/media/HZ0MsjbaUAAqgQf?format=jpg&name=medium",
+        "https://pbs.twimg.com/media/HZzovRZbEAACYqN?format=jpg&name=360x360"
+      ],
+      "has_video": false,
+      "card_url": null,
+      "card_image": null,
+      "rank": 51,
+      "url": "https://x.com/huacnlee/status/2133875780291867039",
+      "first_seen_at": "2026-12-22T17:00:44Z",
+      "last_seen_at": "2026-12-22T17:00:44Z",
+      "cover_key": "covers/x/2133875780291867039.webp",
+      "cover_source": "https://pbs.twimg.com/media/HZ0MsjbaUAAqgQf?format=jpg&name=large",
+      "saved_after": "2026-12-18T10:58:09Z"
+    },
+    {
       "post_id": "2131720691359625526",
       "author_handle": "x_cassielcai",
       "author_name": "Cassiel Cai",
@@ -2823,6 +3725,46 @@
       "last_seen_at": "2026-12-15T06:13:27Z",
       "cover_key": "covers/x/2131720691359625526.webp",
       "cover_source": "https://pbs.twimg.com/media/HZPl28Ra0AE9kHl?format=jpg&name=large"
+    },
+    {
+      "post_id": "2133706309484650526",
+      "author_handle": "EianLu",
+      "author_name": "Eian",
+      "posted_at": "2026-12-17T23:30:01.000Z",
+      "text": "牛逼！Vibe Coding万能提示词！我用过最玄的提示词就是100倍优化大法，核心理论是通过提示词给AI一个超出常理的疯狂的要求，让Agent为了能够完成这个目标，不得不跳出常规来思考问题，在大多数时候还是好用的、还会给你一些意外收获🤣。\n\n不过这个Vibe Coding万能提示词也很有意思哈哈！",
+      "text_truncated": false,
+      "media": [],
+      "has_video": false,
+      "card_url": null,
+      "card_image": null,
+      "rank": 52,
+      "url": "https://x.com/EianLu/status/2133706309484650526",
+      "first_seen_at": "2026-12-22T17:00:44Z",
+      "last_seen_at": "2026-12-22T17:00:44Z",
+      "cover_key": null,
+      "cover_source": null,
+      "saved_after": "2026-12-18T10:58:09Z",
+      "cover_none": true
+    },
+    {
+      "post_id": "2130749150522114306",
+      "author_handle": "gabriel1",
+      "author_name": "gabriel",
+      "posted_at": "2026-12-09T19:39:19.000Z",
+      "text": "i told ai to go through every prompt i ever did, and put all prompt hacks into one master prompt\n\nmake your vibe coded v2 project from this prompt, and it should cut complexity by 10x and make the project much faster to work with",
+      "text_truncated": false,
+      "media": [],
+      "has_video": false,
+      "card_url": null,
+      "card_image": null,
+      "rank": 53,
+      "url": "https://x.com/gabriel1/status/2130749150522114306",
+      "first_seen_at": "2026-12-18T10:58:09Z",
+      "last_seen_at": "2026-12-22T17:00:44Z",
+      "cover_key": null,
+      "cover_source": null,
+      "saved_after": "2026-12-18T04:00:40Z",
+      "cover_none": true
     },
     {
       "post_id": "2131624741987656169",
@@ -2864,6 +3806,29 @@
       "cover_none": true
     },
     {
+      "post_id": "2133431243241132287",
+      "author_handle": "xiaomovps",
+      "author_name": "小墨同学",
+      "posted_at": "2026-12-17T05:17:00.000Z",
+      "text": "Anthropic 砍掉 90% 延迟，顺手把 Harness 的终局剧透了\n\n重翻 Anthropic 的 Managed Agents 架构文，原本看云端优化，看完才发现它把 Harness 的走向讲透了\n\n先看文章讲了什么，他们把绑死在容器里的架构拆成三层，Session 存独立日志，Harness 做无状态循环，Sandbox 当随时可重拉的手脚",
+      "text_truncated": true,
+      "media": [
+        "https://pbs.twimg.com/media/HZttrVLacAAl16L?format=jpg&name=large",
+        "https://pbs.twimg.com/media/HZttvLkakAAE3WX?format=jpg&name=900x900",
+        "https://pbs.twimg.com/media/HQ47FzMaoAEbkoK?format=jpg&name=small"
+      ],
+      "has_video": false,
+      "card_url": null,
+      "card_image": null,
+      "rank": 54,
+      "url": "https://x.com/xiaomovps/status/2133431243241132287",
+      "first_seen_at": "2026-12-18T10:58:09Z",
+      "last_seen_at": "2026-12-22T17:00:44Z",
+      "cover_key": "covers/x/2133431243241132287.webp",
+      "cover_source": "https://pbs.twimg.com/media/HZttrVLacAAl16L?format=jpg&name=large",
+      "saved_after": "2026-12-18T04:00:40Z"
+    },
+    {
       "post_id": "2130694070985252994",
       "author_handle": "Lonely__MH",
       "author_name": "Lonely",
@@ -2882,6 +3847,26 @@
       "last_seen_at": "2026-12-15T06:13:27Z",
       "cover_key": "covers/x/2130694070985252994.webp",
       "cover_source": "https://pbs.twimg.com/media/HZBd4A5bMAA90ie?format=jpg&name=large"
+    },
+    {
+      "post_id": "2133614859875217762",
+      "author_handle": "GenAI_is_real",
+      "author_name": "Guitar Cat + LLM",
+      "posted_at": "2026-12-17T17:26:37.000Z",
+      "text": "不开源，这些商用输入法都不开源，而且很多技术已经被我们开源出来了：\n\n\nhttps://\nsglang.io/blog/voxt-dict\nation\n…\n\n就像大家现在惊叹于 Voxt 的转录为什么如此之快，因为我们同时做到了在 ASR 上面 speculative decoding streaming，再加上用 streaming 作为 speculative decoding 的 draft token，而在 LLM",
+      "text_truncated": true,
+      "media": [],
+      "has_video": false,
+      "card_url": null,
+      "card_image": null,
+      "rank": 55,
+      "url": "https://x.com/GenAI_is_real/status/2133614859875217762",
+      "first_seen_at": "2026-12-18T10:58:09Z",
+      "last_seen_at": "2026-12-22T17:00:44Z",
+      "cover_key": null,
+      "cover_source": null,
+      "saved_after": "2026-12-18T04:00:40Z",
+      "cover_none": true
     },
     {
       "post_id": "2130634264161173836",
@@ -2904,6 +3889,26 @@
       "cover_source": "https://pbs.twimg.com/media/HZBxAe4bgAAZXSG?format=jpg&name=large"
     },
     {
+      "post_id": "2133747079268945993",
+      "author_handle": "mylifcc",
+      "author_name": "lifcc",
+      "posted_at": "2026-12-18T02:12:01.000Z",
+      "text": "Anthropic 重新写了一份 Claude Code 最佳实践，读完发现一个挺有意思的变化。\n\n以前教你怎么写 Prompt，现在教你怎么搭建一个能让 AI 连续工作几个小时的工程环境。\n\n甚至第一条建议就是，删掉 CLAUDE․md 里不必要的指令。\n\n以前怕 AI 忘记跑测试，就在提示词里加一句 IMPORTANT。现在直接写个 Stop",
+      "text_truncated": true,
+      "media": [],
+      "has_video": false,
+      "card_url": null,
+      "card_image": null,
+      "rank": 56,
+      "url": "https://x.com/mylifcc/status/2133747079268945993",
+      "first_seen_at": "2026-12-18T10:58:09Z",
+      "last_seen_at": "2026-12-22T17:00:44Z",
+      "cover_key": null,
+      "cover_source": null,
+      "saved_after": "2026-12-18T04:00:40Z",
+      "cover_none": true
+    },
+    {
       "post_id": "2131720586057683375",
       "author_handle": "Lonely__MH",
       "author_name": "Lonely",
@@ -2923,6 +3928,27 @@
       "last_seen_at": "2026-12-15T06:13:27Z",
       "cover_key": "covers/x/2131720586057683375.webp",
       "cover_source": "https://pbs.twimg.com/amplify_video_thumb/2131720558354280448/img/ildPOB18w5KTq6dC.jpg"
+    },
+    {
+      "post_id": "2133541558259515411",
+      "author_handle": "emilkowalski",
+      "author_name": "Emil Kowalski",
+      "posted_at": "2026-12-17T12:35:21.000Z",
+      "text": "New skill: /ui-research\n\nAs the models get better at implementation, it's time to take care of the more difficult problems: what to build in the first place.\n\nThis skill researches a problem area for you, looks at the existing patterns, and help you make an informed decision.",
+      "text_truncated": false,
+      "media": [
+        "https://pbs.twimg.com/amplify_video_thumb/2133541418186440704/img/Ij1rLqjZTJbV8goN.jpg"
+      ],
+      "has_video": true,
+      "card_url": null,
+      "card_image": null,
+      "rank": 57,
+      "url": "https://x.com/emilkowalski/status/2133541558259515411",
+      "first_seen_at": "2026-12-18T10:58:09Z",
+      "last_seen_at": "2026-12-22T17:00:44Z",
+      "cover_key": "covers/x/2133541558259515411.webp",
+      "cover_source": "https://pbs.twimg.com/amplify_video_thumb/2133541418186440704/img/Ij1rLqjZTJbV8goN.jpg",
+      "saved_after": "2026-12-18T04:00:40Z"
     },
     {
       "post_id": "2131685154251047261",
@@ -2947,6 +3973,27 @@
       "cover_none": false
     },
     {
+      "post_id": "2133753759977328739",
+      "author_handle": "huacnlee",
+      "author_name": "Jason Lee",
+      "posted_at": "2026-12-18T02:38:34.000Z",
+      "text": "NSH 提供的 Updater 能力太好用了，必须得秀一下。\n\n做一个 App，从打包、发布、版本更新检查、下载重启，整个链路全顺畅了，也不需要很复杂。\n\n经过在很多个项目中实践、优化，Updater 能力已经非常的丝滑了。\n\n开源项目可以用 GitHub Releases，商业项目可以自建，都非常简单。\n\n只需要 nsh.json",
+      "text_truncated": true,
+      "media": [
+        "https://pbs.twimg.com/amplify_video_thumb/2133752413618335745/img/Ekj1ffbZsmwu7Xqb.jpg"
+      ],
+      "has_video": true,
+      "card_url": null,
+      "card_image": null,
+      "rank": 58,
+      "url": "https://x.com/huacnlee/status/2133753759977328739",
+      "first_seen_at": "2026-12-18T10:58:09Z",
+      "last_seen_at": "2026-12-22T17:00:44Z",
+      "cover_key": "covers/x/2133753759977328739.webp",
+      "cover_source": "https://pbs.twimg.com/amplify_video_thumb/2133752413618335745/img/Ekj1ffbZsmwu7Xqb.jpg",
+      "saved_after": "2026-12-18T04:00:40Z"
+    },
+    {
       "post_id": "2131095973439082833",
       "author_handle": "LuigiMascheroni",
       "author_name": "Luigi Mascheroni",
@@ -2965,6 +4012,26 @@
       "last_seen_at": "2026-12-15T06:13:27Z",
       "cover_key": "covers/x/2131095973439082833.webp",
       "cover_source": "https://pbs.twimg.com/amplify_video_thumb/2130834254334509056/img/nePYwcCUUtkiMv-z.jpg"
+    },
+    {
+      "post_id": "2133527898762170373",
+      "author_handle": "ChainEpic",
+      "author_name": "Roland",
+      "posted_at": "2026-12-17T11:41:04.000Z",
+      "text": "泥马！这么好的一篇短推，居然只有一个赞！\n\n讲到了现在AI生产力的本质了。\n\n你不管节省多少的开发人力，你的营销成本实际上是没怎么变的。因为你注意力成本就是需要那么高。\n\n所以现在做出来东西谁都会，但是怎么样去节省营销成本才是我们要去钻研的。",
+      "text_truncated": false,
+      "media": [],
+      "has_video": false,
+      "card_url": null,
+      "card_image": null,
+      "rank": 59,
+      "url": "https://x.com/ChainEpic/status/2133527898762170373",
+      "first_seen_at": "2026-12-18T04:00:40Z",
+      "last_seen_at": "2026-12-22T17:00:44Z",
+      "cover_key": null,
+      "cover_source": null,
+      "saved_after": "2026-12-17T03:43:54Z",
+      "cover_none": true
     },
     {
       "post_id": "2131646734388642148",
@@ -2986,6 +4053,28 @@
       "cover_key": "covers/x/2131646734388642148.webp",
       "cover_source": "https://pbs.twimg.com/amplify_video_thumb/2131554519997882368/img/Z9gcub0DSqIqv0US.jpg",
       "cover_none": false
+    },
+    {
+      "post_id": "2133470632138703157",
+      "author_handle": "zihua0",
+      "author_name": "yahaa",
+      "posted_at": "2026-12-17T07:53:31.000Z",
+      "text": "给大家演示下 Roamtty 在弱网环境下远程桌面能力的表现😂\n\n视频一，在高架上自动驾驶时候测试的\n\n视频二，在地铁上通勤路上测试的\n\n网络层，基于 tailscale + 以及家宽动态 IPv6（广电手机卡 =>移动家宽）\n\n应用层，基于 UDP 做了弱网特殊优化，即使在跨运营商丢包 25% 的极端场景下也能做到丝滑触控👍",
+      "text_truncated": false,
+      "media": [
+        "https://pbs.twimg.com/amplify_video_thumb/2133470364017840128/img/kvqJdChS77JV71n2.jpg",
+        "https://pbs.twimg.com/amplify_video_thumb/2133470364101722112/img/uosh5AG2dqCwW9WV.jpg"
+      ],
+      "has_video": true,
+      "card_url": null,
+      "card_image": null,
+      "rank": 60,
+      "url": "https://x.com/zihua0/status/2133470632138703157",
+      "first_seen_at": "2026-12-18T04:00:40Z",
+      "last_seen_at": "2026-12-22T17:00:44Z",
+      "cover_key": "covers/x/2133470632138703157.webp",
+      "cover_source": "https://pbs.twimg.com/amplify_video_thumb/2133470364017840128/img/kvqJdChS77JV71n2.jpg",
+      "saved_after": "2026-12-17T03:43:54Z"
     },
     {
       "post_id": "2131634402371518654",
@@ -7089,5 +8178,5 @@
       "cover_source": "https://pbs.twimg.com/media/HW8T4jcbcAA8lSS?format=jpg&name=large"
     }
   ],
-  "last_run_at": "2026-12-18T10:58:09Z"
+  "last_run_at": "2026-12-22T17:00:44Z"
 }
