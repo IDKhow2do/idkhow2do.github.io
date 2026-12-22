@@ -3,6 +3,7 @@
  "map": {
   "https://akella.github.io/codevember-2026/30/notes/hero.jpg": "covers/portal/5bb1354412bb6065.webp",
   "https://amber.isma.uy/cover.jpg": "covers/portal/582bb4110ca8edac.webp",
+  "https://amkormarcomexternal.blob.core.windows.net/amkordotcom/wp-content/uploads/2026/12/K5T-Grand-Opening-3-scaled.jpg": "covers/portal/03b587ff39e0bcca.webp",
   "https://arxiv.org/html/2610.10311v1/fig_temp.png": "covers/portal/48143f0b8e1ba4de.webp",
   "https://arxiv.org/html/2610.10846v1/figs/umap.png": "covers/portal/bff913fc49a29dd1.webp",
   "https://arxiv.org/html/2610.15240v1/sar_layout_money.png": "covers/portal/ae7d3c8af3b4d457.webp",
@@ -19,8 +20,10 @@
   "https://arxiv.org/html/2610.32874v1/simulation-overview-illustrated.png": "covers/portal/11b82f8a239a4c06.webp",
   "https://arxiv.org/html/2610.33469v1/fig1_concept.png": "covers/portal/ce9837c4cc6ffac8.webp",
   "https://arxiv.org/html/2610.35835v1/GI-HITL.png": "covers/portal/41ae09d175c3a68e.webp",
+  "https://assets.changzhouai.club/event-assets/events/2026-12-26-ai-basics/1797824423665-poster-czip.webp": "covers/portal/d8596f4424f3eeec.webp",
   "https://assets.claude.com/4810b9a903b56efb0b5bcd692a1d8e8439649e66.png?fit=max&fm=webp&q=70&w=2560": "covers/portal/207d9ef3479df7b2.webp",
   "https://assets.gf.com/asset/328833518282/image_67ck9gq2992hf4eml5fp0ftk7j?content-disposition=inline": "covers/portal/3f48d43451cbd3cd.webp",
+  "https://assets.infineon.com/is/image/infineon/infineon-200mm-sic-wafer-1.jpg:asset-680-16x9?op_usm=1.75%2C0.3%2C2%2C0&qlt=55%2C0&resMode=sharp2": "covers/portal/77f2c296c107ed14.webp",
   "https://assets.infineon.com/is/image/infineon/two-wheeler-instrument-cluster-1.jpg%3Aasset-680-16x9?op_usm=1.75%2C0.3%2C2%2C0&qlt=55%2C0&resMode=sharp2": "covers/portal/07d2a2788304b5af.webp",
   "https://assets.new.siemens.com/dam-asset/4393d5d3-7fca-4f12-8e07-0c8a04974ab0/IC-Chips-on-silicon-wafer-Adobe-335303132.jpg?auto=format%2Ccompress&w=1200&h=630&fit=crop": "covers/portal/781db9e3f81fd42a.webp",
   "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/europa-clipper/spacecraft-illustrations/Europa-Clipper-Earth-Flyby-Complete-16x9.jpg?w=1470&h=827&fit=clip": "covers/portal/fc0748dcb95fa756.webp",
@@ -1874,6 +1877,7 @@
   "https://cdn.sanity.io/images/sp40emik/production/771cfe201a3d24d7a340c3372e6a1654ec1a6e42-1800x1013.png": "covers/portal/8a59a19e534f0327.webp",
   "https://cdn.who.int/media/images/default-source/headquarters/initiatives/initiative-against-extreme-heat-and-health-risks-in-workplaces-and-major-events/sultan-bpucecqoe2c-unsplash-1920px.tmb-1200v.jpg?sfvrsn=5d2d0e59_6": "covers/portal/8391c7a67786c87b.webp",
   "https://collectionapi.metmuseum.org/api/collection/v1/iiif/221486/1344306/main-image": "covers/portal/6b848b5028a01312.webp",
+  "https://collectionapi.metmuseum.org/api/collection/v1/iiif/266439/635258/main-image": "covers/portal/d45fc1214ec8a375.webp",
   "https://collectionapi.metmuseum.org/api/collection/v1/iiif/744431/1681458/main-image": "covers/portal/9d7d508989db6d92.webp",
   "https://deno.com/blog/cloudflare/cover-clouds.webp": "covers/portal/77eb5b93220f384f.webp",
   "https://developer-blogs.nvidia.com/wp-content/uploads/2026/10/image1-5.webp": "covers/portal/4fe07331978657ee.webp",
@@ -1901,6 +1905,7 @@
   "https://ic.pku.edu.cn/images/2026-12/8d0c76c71feb4e17955d303ae12afbea.png": "covers/portal/2bb03258d1c8589c.webp",
   "https://iet.cas.cn/news/kyjz/202612/W020261217264044523921_ORIGIN.png": "covers/portal/d32702542e422832.webp",
   "https://images.ctfassets.net/kftzwdyauwt9/35OzUnA9owtrPsmfmbPxpu/d9ef0a7d9b3cd5f7edef946549aba5ec/meet-skydive-filmstrip-desktop-light.png?w=1600": "covers/portal/a67ced08393d8300.webp",
+  "https://images.ctfassets.net/kftzwdyauwt9/5jtohKcaFNWxpsq470aURO/d856ae8bb74fd01f93ba88be23a21e8a/bc76e4e432a6c1812b1fac0bd5d44e5f.jpg?fm=webp&q=50&w=3840": "covers/portal/71b7ef8378417b8d.webp",
   "https://images.ctfassets.net/y1cdw1ablpvd/3hNc5e1RfLOP6Ev2OcBlJq/f14059f550f9154ea1ab97f448d78a3a/image1.png": "covers/portal/12aec779924473a9.webp",
   "https://images.fonearena.com/blog/wp-content/uploads/2026/10/Global-Smartphone-Shipments-IDC-Q3-2026.jpg": "covers/portal/eb1e3573ceba8bf8.webp",
   "https://images.squarespace-cdn.com/content/v1/5eef2f37619a3160aa6c2bd5/c7384ed8-130e-417a-858e-7ca0f1e4bdd0/Hit%2BSend%2BForm%2B.png": "covers/portal/f100afdbacea0d49.webp",
@@ -2093,6 +2098,7 @@
   "https://pbs.twimg.com/profile_images/2106403106812731392/s9iU0RxU_400x400.jpg": "covers/portal/edec07f5dabc8175.webp",
   "https://pbs.twimg.com/tweet_video_thumb/HUXCcRRaoAA97Cy.jpg": "covers/portal/8a84cfd6f0dd3b25.webp",
   "https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/Roadster_94.jpg?quality=90&strip=all&crop=0%2C5.1234106207928%2C100%2C89.753178758414&w=1200": "covers/portal/3de6ea545703e790.webp",
+  "https://play.date/media/games/com.nicmagnier.pickpackpup/pickpackpup-gameplay-03.png": "covers/portal/edbb55772bdf3535.webp",
   "https://precisit.com/en/blog/apple-matrix-formats/share.jpg": "covers/portal/a0646aed90c50108.webp",
   "https://prompt-motion.com/opengraph-image.png?opengraph-image.2gf6gr-qminy7.png": "covers/portal/2e9791818d93d582.webp",
   "https://pytorch.org/wp-content/uploads/2026/10/Dynamo-Concurrency-Regime-Chart.png": "covers/portal/71f6e82aa2c3cd91.webp",
@@ -2187,6 +2193,7 @@
   "https://tympanus.net/codrops/wp-content/uploads/2026/12/01-daiki-fujita-portfolio-hero.jpg": "covers/portal/c404fd2ac466639e.webp",
   "https://tympanus.net/codrops/wp-content/uploads/2026/12/button-sounds-playground-scaled.jpg?x61494=": "covers/portal/d3b4deb093d86753.webp",
   "https://tympanus.net/codrops/wp-content/uploads/2026/12/emotion-agency-entry-points-scaled.jpg?x61494": "covers/portal/71c0f808947e4f1c.webp",
+  "https://tympanus.net/codrops/wp-content/uploads/2026/12/low-sun-iron-docks.jpg?x48977=": "covers/portal/2009cc27ecc9033a.webp",
   "https://tympanus.net/codrops/wp-content/uploads/2026/12/scrollcapture-frames.jpg?x48977=": "covers/portal/db16b06f9a7dd422.webp",
   "https://tympanus.net/codrops/wp-content/uploads/2026/12/toon-bands.webp?x77991=": "covers/portal/9e0b01718f429172.webp",
   "https://ultra-text.makio.io/og.png": "covers/portal/8b9a0ea5bb7a6d54.webp",
@@ -2297,5 +2304,5 @@
    "reason": "HTTPError: HTTP Error 404: Not Found"
   }
  },
- "updatedAt": "2026-12-21T08:00:36Z"
+ "updatedAt": "2026-12-22T02:35:06Z"
 }
