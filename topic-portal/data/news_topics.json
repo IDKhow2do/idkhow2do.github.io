@@ -1,7 +1,102 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-21T08:00:00Z",
+  "updatedAt": "2026-12-22T02:33:30Z",
   "topics": [
+    {
+      "url": "https://openai.com/index/voyager/",
+      "title": "AI 做出来的 3D 游戏，为什么还要检查碰撞体？",
+      "category": "AI",
+      "source": "OpenAI Voyager 公告与游戏开发案例",
+      "publishedAt": "2026-12-21",
+      "description": "OpenAI 的 Voyager 先向部分公司和科研机构开放，首个模型是 GPT‑Ada。团队在 Unreal Engine 做了影视改编和原创游戏原型，演示了模型组织碎片、碰撞形状和动画的能力。拍法：同一把椅子先只看渲染，再打开碰撞线框，演示玩家能不能从空隙穿过。",
+      "caveat": "官方合作案例，不是普通账号已可调用，也不能据此推出任意项目的成本、可用性或生产质量。可编辑与是否可玩要分别验证。",
+      "imageUrl": "https://images.ctfassets.net/kftzwdyauwt9/5jtohKcaFNWxpsq470aURO/d856ae8bb74fd01f93ba88be23a21e8a/bc76e4e432a6c1812b1fac0bd5d44e5f.jpg?fm=webp&q=50&w=3840",
+      "tags": [
+        "3D建模",
+        "碰撞体",
+        "游戏原型"
+      ],
+      "relatedLinks": [
+        "https://openai.com/index/next-generation-game-development/"
+      ],
+      "collectedAt": "2026-12-22T02:33:30Z",
+      "updatedAt": "2026-12-22T02:33:30Z"
+    },
+    {
+      "url": "https://www.infineon.com/press-release/2026/infpr202612-043",
+      "title": "碳化硅从 6 英寸换到 8 英寸，为什么先要锁定外延片？",
+      "category": "半导体",
+      "source": "Infineon Technologies",
+      "publishedAt": "2026-12-21",
+      "description": "英飞凌与力森诺科签署新的多年采购协议，为 200 毫米碳化硅生产提供外延材料。按 150 和 200 毫米名义直径算，圆片面积约增 78%，但可卖芯片要扣边缘损失，还取决于缺陷和良率。拍法：两张按比例的圆叠放，先数排版能多装几颗，再打开缺陷图看为何不能直接乘 1.78。",
+      "caveat": "公告不披露采购量、扩产节奏或良率。配图来自英飞凌 2025 年 Villach 的 200 毫米晶圆新闻图，并非本次协议交付的外延片。",
+      "imageUrl": "https://assets.infineon.com/is/image/infineon/infineon-200mm-sic-wafer-1.jpg:asset-680-16x9?op_usm=1.75%2C0.3%2C2%2C0&qlt=55%2C0&resMode=sharp2",
+      "tags": [
+        "SiC",
+        "外延",
+        "200毫米晶圆"
+      ],
+      "relatedLinks": [
+        "https://www.infineon.com/press-release/2025/infxx202502-055"
+      ],
+      "collectedAt": "2026-12-22T02:33:30Z",
+      "updatedAt": "2026-12-22T02:33:30Z"
+    },
+    {
+      "url": "https://amkor.com/blog/amkor-k5-test-facility-grand-opening/",
+      "title": "先进封装要测两遍？晶圆探针和成品测试分别在拦什么？",
+      "category": "半导体",
+      "source": "Amkor Technology",
+      "publishedAt": "2026-12-18",
+      "description": "Amkor 在韩国仁川松岛启用 K5 新测试设施，一期公布约 4.62 万平方米总楼面面积，扩充晶圆探测与封装后成品测试。拍法：追踪一颗裸晶从探针落点到封装后上测试座，对比两个工序能发现什么，为什么不能互相替代。",
+      "caveat": "开幕和设施面积是公司公告，不是洁净室面积、测试产能或客户订单。镜头示意通用流程，不暗示该厂的具体设备。",
+      "imageUrl": "https://amkormarcomexternal.blob.core.windows.net/amkordotcom/wp-content/uploads/2026/12/K5T-Grand-Opening-3-scaled.jpg",
+      "tags": [
+        "晶圆探针",
+        "成品测试",
+        "先进封装"
+      ],
+      "relatedLinks": [],
+      "collectedAt": "2026-12-22T02:33:30Z",
+      "updatedAt": "2026-12-22T02:33:30Z"
+    },
+    {
+      "url": "https://hegang.gov.cn/hegang/hgxw/202612/97342.shtml",
+      "title": "冬天的鹤岗，能不能用 30 秒拍出冰雪之外的城市？",
+      "category": "社会生活",
+      "source": "鹤岗市人民政府 / 鹤岗融媒",
+      "publishedAt": "2026-12-12",
+      "description": "「宝藏小城 冬韵鹤岗」面向全社会征集 30–180 秒原创短视频，截止 2027 年 2 月 22 日。评选结合线上热度与专家评审。拍法：从一个冬天照常发生的工作动作开场，用同一人的通勤和工作台把冰雪、产业、烟火串起来。",
+      "caveat": "政府启动简讯确认截止日与题材，未给精确截止时刻、完整投稿入口或 AI 许可。不把重建或合成镜头当纪实原素材；提交前先核细则。",
+      "noImageReason": "市政府公开简讯正文未列出可核验原图；不使用转载图或通用标志。",
+      "tags": [
+        "文旅征集",
+        "鹤岗",
+        "2027-02-22"
+      ],
+      "relatedLinks": [],
+      "deadline": "2027-02-22",
+      "collectedAt": "2026-12-22T02:33:30Z",
+      "updatedAt": "2026-12-22T02:33:30Z"
+    },
+    {
+      "url": "https://changzhouai.club/events/2026-12-26-ai-basics",
+      "title": "私域运营：免费 AI 体验课，怎么分清报名和真正来做的人？",
+      "category": "社会生活",
+      "source": "常州 AI Club 活动页",
+      "publishedAt": "",
+      "description": "常州 AI Club 的免费新手体验课安排在 12 月 26 日，用户提交报名后由组织方审核；活动页查阅时分别显示 16 人报名、14 人确认。拍法：用三格把报名、实际开做、独立完成分开。你可试一项五分钟任务：让学员改一个 HTML 元素、保存、退出对话再打开；分母用实际开做人数。",
+      "caveat": "主办方页面显示未来活动和动态报名状态，未显示发布日期。确认不是签到、购买或转化；独立完成是建议的后续观察项，不是主办方公布结果。",
+      "imageUrl": "https://assets.changzhouai.club/event-assets/events/2026-12-26-ai-basics/1797824423665-poster-czip.webp",
+      "tags": [
+        "私域运营",
+        "试学",
+        "入门课程"
+      ],
+      "relatedLinks": [],
+      "collectedAt": "2026-12-22T02:33:30Z",
+      "updatedAt": "2026-12-22T02:33:30Z"
+    },
     {
       "url": "https://ic.pku.edu.cn/xwdt/84080d1c784e4ab2a6439a5a7b6d0d5b.htm",
       "title": "芯片一旦冷到液氦温区，室温的晶体管模型为什么就不准了？",
@@ -23871,11 +23966,11 @@
   ],
   "lastRuns": {
     "dots": {
-      "at": "2026-12-21T08:00:00Z",
+      "at": "2026-12-22T02:33:30Z",
       "topics": 5,
       "visuals": 3,
       "archived": 0,
-      "note": "口味未读到；中英文一手来源；旧选题补图 1 张"
+      "note": "口味未读到；中英一手源与私域案例已核，未动 X 收藏。"
     }
   }
 }
