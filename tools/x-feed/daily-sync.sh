@@ -31,7 +31,7 @@ cd "$REPO"
 # ---------------------------------------------------------------- 1. 工作区必须干净
 # 不替你处理别的改动：有未提交的东西就停下，避免把半成品推上线
 branch="$(git rev-parse --abbrev-ref HEAD)"
-[[ "$branch" == "master" ]] || fail "当前在分支 $branch，请先切回 master"
+[[ "$branch" == "master" ]] || fail "当前在分支 ${branch}，请先切回 master"
 [[ -z "$(git status --porcelain)" ]] || fail "仓库有未提交的改动，先处理再同步"
 
 # ---------------------------------------------------------------- 2. 拉最新（Muse / Dots 可能刚推过）
@@ -75,9 +75,9 @@ git add "$PAGE" "$LEDGER"
 leftover="$(git status --porcelain | grep -v '^M ' || true)"
 [[ -z "$leftover" ]] || fail "出现预期外的改动，已停下：$leftover"
 if (( added > 0 )); then what="新增 $added 条"; else what="补全已有收藏（封面等）"; fi
-git commit --quiet -m "X 收藏同步：$what（$(date '+%F')）"
+git commit --quiet -m "X 收藏同步：${what}（$(date '+%F')）"
 git pull --rebase --quiet origin master || fail "推送前 rebase 冲突，看日志：$LOG"
 git push --quiet origin master || fail "git push 失败，看日志：$LOG"
 
-echo "✓ 已推送：$what，约 1 分钟后线上可见"
-notify "$what，已推送上线"
+echo "✓ 已推送：${what}，约 1 分钟后线上可见"
+notify "${what}，已推送上线"

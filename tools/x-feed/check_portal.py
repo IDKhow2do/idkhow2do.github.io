@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """
 [INPUT]: 依赖 topic-portal/data/*.json、x-bookmarks/index.html、inbox/ 的当前内容；Pillow（可选，量 inbox 图尺寸）
-[OUTPUT]: CLI `check_portal.py`：违反 AGENTS.md / COVERS.md 的硬规则时退出码 1，软问题只警告。硬规则含跨文件去重、归档字段、Fable 5.2 冻结
+[OUTPUT]: CLI `check_portal.py`：违反 AGENTS.md / COVERS.md 的硬规则时退出码 1，软问题只警告。硬规则含跨文件去重、归档字段、Fable 5.2 冻结、shell 变量花括号
 [POS]: 在 tools/x-feed 中负责门户写入门禁：所有写入方推送前跑一遍，GitHub Action 也跑同一个
 [PROTOCOL]: 变更时更新此头部，然后检查 CLAUDE.md
 """
@@ -281,6 +281,16 @@ def check_bookmarks_page() -> None:
             errors.append("x-bookmarks: <script> 改过但 CSP script-src 哈希没重算，页面会不运行")
 
 
+# ============================================================
+# shell 脚本：macOS bash 3.2 在 UTF-8 下会把紧跟的全角字符吞进变量名
+# ============================================================
+def check_shell() -> None:
+    for f in sorted((ROOT / "tools").rglob("*.sh")):
+        for no, line in enumerate(f.read_text().splitlines(), 1):
+            if re.search(r"\$[A-Za-z_]\w*(?=[^\x00-\x7f])", line, re.A):
+                errors.append(f"{f.relative_to(ROOT)}:{no}: 变量后紧跟中文或全角符号，改写成 ${{name}}")
+
+
 def main() -> int:
     check_topics("data/news_topics.json", "topics", strict_category=True, need_image=True)
     check_topics("data/pending.json", "items", strict_category=False)  # 待核区也收视觉候选，分类更杂
@@ -289,6 +299,7 @@ def main() -> int:
     check_frozen()
     check_images()
     check_bookmarks_page()
+    check_shell()
     for w in warnings[:20]:
         print(f"警告 {w}")
     if len(warnings) > 20:
