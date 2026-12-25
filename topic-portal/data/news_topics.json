@@ -1,7 +1,41 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-22T02:33:30Z",
+  "updatedAt": "2026-12-25T07:13:41Z",
   "topics": [
+    {
+      "url": "https://science.nasa.gov/directorates/smd/nasas-dragonfly-gears-up-to-probe-titan-element-by-element/",
+      "title": "飞到土卫六，为什么要把探测器装在起落架上？",
+      "category": "科技产品",
+      "source": "NASA｜Dragonfly 仪器集成进展",
+      "publishedAt": "2026-12-18",
+      "imageUrl": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/dragonfly/DraGNS_Install.jpg?w=1024&h=682&fit=clip",
+      "description": "蜻蜓号的伽马射线谱仪装在着陆滑橇上，落地后测量下方地面的信号。机舱里的中子谱仪测量地表反射回来的中子。两组数据帮助团队判断地表元素组成，挑选值得深入分析的地点。拍法：在安装照片上圈出滑橇，再切到剖面示意图，用两种颜色标出信号和探头的位置。",
+      "caveat": "NASA 公布的是地面装配进展。滑橇上的传感器需要耐受约零下 179 摄氏度的环境，现场数据仍待任务抵达后获取。",
+      "tags": [
+        "土卫六",
+        "传感器",
+        "航天硬件"
+      ],
+      "collectedAt": "2026-12-25T07:13:41Z",
+      "updatedAt": "2026-12-25T07:13:41Z"
+    },
+    {
+      "url": "https://science.nasa.gov/missions/webb/nasa-webb-uncovers-unusual-galaxy-shaped-by-cosmic-collision/",
+      "title": "同一条尘埃带，为什么哈勃看着是黑的，韦布却能看见里面的星星？",
+      "category": "其他",
+      "source": "NASA｜韦布观测半人马座 A",
+      "publishedAt": "2026-07-06",
+      "imageUrl": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/webb/science/2026/07/STScI-01KVT4GQMQ5MXV6XDPFPZMXG65.png?w=1024&h=424&fit=clip",
+      "description": "半人马座 A 的尘埃挡住了许多可见光。较长波长的红外光更容易穿过尘埃，韦布因此能分辨出原先被遮住的恒星。拍法：对齐两张图里的星系中心，左右拖动分界线，让观众跟着同一段尘埃带看星点出现。",
+      "caveat": "NASA 发布了不同波段的观测图。画面颜色经过映射，不能据此还原肉眼所见。",
+      "tags": [
+        "常青选题",
+        "红外成像",
+        "天文摄影"
+      ],
+      "collectedAt": "2026-12-25T07:13:41Z",
+      "updatedAt": "2026-12-25T07:13:41Z"
+    },
     {
       "url": "https://openai.com/index/voyager/",
       "title": "AI 做出来的 3D 游戏，为什么还要检查碰撞体？",
@@ -23965,6 +23999,13 @@
     }
   ],
   "lastRuns": {
+    "codex": {
+      "at": "2026-12-25T07:13:41Z",
+      "topics": 2,
+      "visuals": 1,
+      "archived": 0,
+      "note": "口味接口返回 0 条，补充硬件、成像和排版案例。"
+    },
     "dots": {
       "at": "2026-12-22T02:33:30Z",
       "topics": 5,
