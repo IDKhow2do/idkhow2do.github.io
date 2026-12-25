@@ -4,7 +4,7 @@
 
 ## 成员
 - `sync.py`：唯一入口 CLI（collect / covers / publish / all / ratings），增量写台账和页面内联数据，拉打分到本机。
-- `daily-sync.sh`：本机日更入口。检查工作区干净 → pull → `sync.py all` → 门禁 → 只提交 `x_feed.json` 和收藏页 → 推送 master。`--no-push` 只试跑。日志在 `~/Library/Logs/x-feed-sync.log`，结束时弹系统通知。桌面「同步 X 收藏.command」和本机 launchd 任务 `com.idkhow2do.x-feed-sync`（每天 20:00 本机时间，睡眠错过则唤醒后补跑）都只调用它。页面没变时丢弃台账的同步时间改动，不产生空提交。`git pull` 和 `git push` 最多试 3 次。
+- `daily-sync.sh`：本机日更入口。检查工作区干净 → pull → `sync.py all` → 门禁 → 只提交 `x_feed.json` 和收藏页 → 推送 master。`--no-push` 只试跑。日志在 `~/Library/Logs/x-feed-sync.log`，结束时弹系统通知。桌面「同步 X 收藏.command」和本机 launchd 任务 `com.idkhow2do.x-feed-sync`（每天 20:00 本机时间，睡眠错过则唤醒后补跑）都只调用它。页面没变时丢弃台账的同步时间改动，不产生空提交。`git pull` 和 `git push` 最多试 3 次。开始时补推遗留的同步提交（仅限标题为「X 收藏同步：」且只改这两个文件的提交，混有其他未推送提交则停下）。任何非正常退出都写 `~/Looper/todos/x-feed-sync-failed.md`，下次成功后标记完成。
 - `relay.py`：门户图片中转 CLI（`--dry-run` / `--prune`）。扫描数据 JSON 的 `imageUrl`/`previewUrl`、仓库图片和 x-bookmarks 的 base64 封面，压成 webp 后用 `wrangler r2 bulk put` 上传，写 `topic-portal/data/cover_map.json`。复用 `sync.py` 的 `compress`。
 - `check_portal.py`：写入门禁 CLI。对照 `origin/master` 只检查新增或改过的条目，另外整体检查仓库图片、base64 图和 x-bookmarks 的 CSP 哈希，并拦截 `tools/` 下 shell 脚本里紧跟中文或全角符号的裸 `$var`。去重：新条目与四个数据文件同链接即报错（`canon()` 去跟踪参数、X 帖子归一为 x:id），写了 `sourceReuse` 的放行；标题字二元组相似度 ≥ 0.45 只警告。新条目链接指向聚合站（xfeed.ai、xbangdan.com）报错，要求写原始出处。还校验归档字段，并冻结 `fable52_videos.json`。`news_topics.json` 新条目缺 `imageUrl` 且没写 `noImageReason` 报错，旧条目缺图只警告。有错误时退出码 1。
 - `worker/src/index.js`：Cloudflare Worker。`GET/HEAD /covers/<source>/<id>.webp` 读封面；`PUT` 同路径用 `UPLOAD_TOKEN` 上传 webp（只给中转用）；`GET/PUT /ratings` 读写打分，`GET/PUT /marks` 读写赞 / 收藏 / 不感兴趣和私人评价（verdict more/less、评语 ≤500 字），两者都用 `RATING_TOKEN` 校验；`GET /taste` 合并打分和标记，只列有信号的条目，给 Muse / Dots 读用户口味，`AGENT_TOKEN`（只读）或 `RATING_TOKEN` 均可。
