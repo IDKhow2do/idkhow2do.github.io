@@ -26,6 +26,9 @@ echo "=== $(date '+%F %T') X 收藏同步开始 ==="
 notify() { osascript -e "display notification \"$1\" with title \"X 收藏同步\"" >/dev/null 2>&1 || true; }
 fail() { echo "✗ $1"; notify "$1"; exit 1; }
 
+# 连 GitHub 偶发 TLS 断开：最多试 3 次
+retry() { local try; for try in 1 2 3; do "$@" && return 0; (( try == 3 )) || sleep $(( try * 5 )); done; return 1; }
+
 cd "$REPO"
 
 # ---------------------------------------------------------------- 1. 工作区必须干净
@@ -35,7 +38,7 @@ branch="$(git rev-parse --abbrev-ref HEAD)"
 [[ -z "$(git status --porcelain)" ]] || fail "仓库有未提交的改动，先处理再同步"
 
 # ---------------------------------------------------------------- 2. 拉最新（Muse / Dots 可能刚推过）
-git pull --rebase --quiet origin master || fail "git pull 失败，看日志：$LOG"
+retry git pull --rebase --quiet origin master || fail "git pull 失败，看日志：$LOG"
 
 count() { python3 - "$PAGE" <<'PY'
 import json, re, sys
@@ -76,8 +79,8 @@ leftover="$(git status --porcelain | grep -v '^M ' || true)"
 [[ -z "$leftover" ]] || fail "出现预期外的改动，已停下：$leftover"
 if (( added > 0 )); then what="新增 $added 条"; else what="补全已有收藏（封面等）"; fi
 git commit --quiet -m "X 收藏同步：${what}（$(date '+%F')）"
-git pull --rebase --quiet origin master || fail "推送前 rebase 冲突，看日志：$LOG"
-git push --quiet origin master || fail "git push 失败，看日志：$LOG"
+retry git pull --rebase --quiet origin master || fail "推送前 rebase 冲突，看日志：$LOG"
+retry git push --quiet origin master || fail "git push 失败，看日志：$LOG"
 
 echo "✓ 已推送：${what}，约 1 分钟后线上可见"
 notify "${what}，已推送上线"

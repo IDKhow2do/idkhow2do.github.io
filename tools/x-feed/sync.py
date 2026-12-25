@@ -105,8 +105,9 @@ const task = !entry ? await createTaskSpace(CFG.space)
   : entry.ownership === "agentDelegatedToUser" ? await takeOverTaskSpace(CFG.space)
   : await useTaskSpace(CFG.space);
 const page = task.page("p1");
-await page.goto(CFG.url);
-await page.waitForSelector("article", { timeout: 20000 });
+// X 的子资源加载慢时 goto 会超时，但 DOM 已可读；是否可采集以帖子出现为准
+await page.goto(CFG.url).catch((e) => { if (!String(e).includes("PageNavigationTimeoutError")) throw e; });
+await page.waitForSelector("article", { timeout: 30000 });
 // 首屏媒体是懒加载的，等首批图片出现再取，避免封面丢失
 await page.waitForFunction(() => document.querySelector('article img[src*="pbs.twimg.com/media"], article video, article [data-testid="videoPlayer"]'), undefined, { timeout: 6000 }).catch(() => {});
 
