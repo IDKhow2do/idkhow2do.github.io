@@ -5,7 +5,7 @@
 
 ## 成员
 - `index.html`：页面骨架，七个 tab（选题、为你推荐、X 收藏、视觉素材、3D建模、AI 生图/视频、归档）。「选题」「X 收藏」共用选题面板，按钮上的 `data-zone` 决定显示哪个工作区；`styles.css`、`ratings.js`、`recommend.js`、`app.js` 带 `?v=` 版本号，改动后要同步改版本号。
-- `app.js`：主脚本。负责统一版式、卡片渲染、详情抽屉、本机反馈和「为你推荐」面板；图片经 `coverSrc()` 查 `data/cover_map.json`。
+- `app.js`：主脚本。负责统一版式、卡片渲染、详情抽屉、本机反馈和「为你推荐」面板。视觉角标和分类按未归档条目计数。图片经 `coverSrc()` 查 `data/cover_map.json`。
 - `ratings.js`：云端个人数据。五星打分，加赞 / 收藏 / 不感兴趣 / 私人评价的云端副本（`pushMark`、`pullMarks`）。`window.PortalRatings` 管本机存储、云端同步（Worker `/ratings`）和星星控件；键用 `canonical()`，与收藏页一致。打开 `#ratingKey=<口令>` 一次即存入本机并抹掉地址。
 - `recommend.js`：推荐算法，纯函数。`window.PortalRecs` 提供 TF-IDF 索引（中文字二元组、英文词、标签）、正负画像余弦打分、多样性重排和推荐理由。评价「多推这类」+3、「Slop · 少推」−3，权重高于五星。
 - `styles.css`：唯一样式表。纸色编辑部 tokens 为 `--desk-*`，后写的块覆盖前面的块。

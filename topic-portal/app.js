@@ -1,7 +1,7 @@
 /**
  * [INPUT]: 依赖 data/*.json（选题、视觉、Fable 视频、反馈）、data/cover_map.json（图片 → R2）、x-bookmarks/ 沙箱 iframe 与其内联数据、ratings.js（五星）、recommend.js（推荐算法）
  * [OUTPUT]: 门户页面行为：七个 tab 的统一「左栏 + 纸面」版式、卡片渲染（含五星）、详情抽屉（五星 + 多推 / Slop + 私人评语）、「为你推荐」面板（含我的收藏、我的评价、云端口令框）、「归档」tab（Fable 5.2 + archived 条目）、反馈本机 + 云端双存、本机反馈导出、打分口令代存
- * [POS]: topic-portal 的唯一脚本；与 x-bookmarks 经 postMessage 协作（topic-bookmarks-layout / -theme / -rating-key）
+ * [POS]: topic-portal 主脚本。视觉页按未归档条目统计角标和筛选结果；与 x-bookmarks 经 postMessage 协作（topic-bookmarks-layout / -theme / -rating-key）
  * [PROTOCOL]: 变更时更新此头部，然后检查 CLAUDE.md
  */
 (() => {
@@ -1561,17 +1561,12 @@
       return;
     }
 
-    const siteTotal = data.siteTotalVerified ?? 113;
-    const exported = data.exportedCount ?? (data.items || []).length;
-    $("#visualSiteTotal").textContent = String(siteTotal);
-    $("#visualExported").textContent = String(exported);
-    $("#visualsCount").textContent = `${exported}/${siteTotal}`;
-
-    const incomplete = data.exportStatus === "partial" || exported < siteTotal;
+    const allItems = data.items || [];
+    $("#visualsCount").textContent = String(allItems.length);
+    const incomplete = data.exportStatus === "partial";
     banner.hidden = !incomplete;
     banner.style.display = incomplete ? "" : "none";
 
-    const allItems = data.items || [];
     const items = filteredVisuals();
 
     if (hint) {
@@ -1583,7 +1578,7 @@
 
     empty.classList.toggle("hidden", !!items.length);
 
-    // Always show structure: real cards + ghost placeholders for gap (only when unfiltered)
+    // 仅在未筛选时提示导出缺口，占位卡不计入素材总数。
     const rows = items.map((item) => visualRow(item));
 
     const showGhost =
@@ -1596,7 +1591,7 @@
       ghost.className = "card is-ghost";
       const gPrev = document.createElement("div");
       gPrev.className = "card-preview";
-      gPrev.appendChild(makeCategoryPlaceholder("其他", { mutedLabel: `其余 ${siteTotal - exported} 条未导出` }));
+      gPrev.appendChild(makeCategoryPlaceholder("其他", { mutedLabel: "还有素材待导出" }));
       const gBody = document.createElement("div");
       gBody.className = "card-body";
       gBody.innerHTML = `
