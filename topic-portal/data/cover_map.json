@@ -26,7 +26,9 @@
   "https://assets.infineon.com/is/image/infineon/infineon-200mm-sic-wafer-1.jpg:asset-680-16x9?op_usm=1.75%2C0.3%2C2%2C0&qlt=55%2C0&resMode=sharp2": "covers/portal/77f2c296c107ed14.webp",
   "https://assets.infineon.com/is/image/infineon/two-wheeler-instrument-cluster-1.jpg%3Aasset-680-16x9?op_usm=1.75%2C0.3%2C2%2C0&qlt=55%2C0&resMode=sharp2": "covers/portal/07d2a2788304b5af.webp",
   "https://assets.new.siemens.com/dam-asset/4393d5d3-7fca-4f12-8e07-0c8a04974ab0/IC-Chips-on-silicon-wafer-Adobe-335303132.jpg?auto=format%2Ccompress&w=1200&h=630&fit=crop": "covers/portal/781db9e3f81fd42a.webp",
+  "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/dragonfly/DraGNS_Install.jpg?w=1024&h=682&fit=clip": "covers/portal/aa2ddd06908682db.webp",
   "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/europa-clipper/spacecraft-illustrations/Europa-Clipper-Earth-Flyby-Complete-16x9.jpg?w=1470&h=827&fit=clip": "covers/portal/fc0748dcb95fa756.webp",
+  "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/webb/science/2026/07/STScI-01KVT4GQMQ5MXV6XDPFPZMXG65.png?w=1024&h=424&fit=clip": "covers/portal/551c8953c62cce1d.webp",
   "https://bevy.org/news/bevy-0-20/zorah.jpg": "covers/portal/d1fc070edbd0e0e7.webp",
   "https://blog.google/static/blogv2/images/google-1000x1000.png?version=pr20261009-1701": "covers/portal/79aa5da290b0acc1.webp",
   "https://blog.maequeen.top/topic-portal/covers/20260926-lemomo-opuscar-article.jpg": "covers/portal/76d908284ebeac1f.webp",
@@ -1881,6 +1883,7 @@
   "https://collectionapi.metmuseum.org/api/collection/v1/iiif/744431/1681458/main-image": "covers/portal/9d7d508989db6d92.webp",
   "https://deno.com/blog/cloudflare/cover-clouds.webp": "covers/portal/77eb5b93220f384f.webp",
   "https://developer-blogs.nvidia.com/wp-content/uploads/2026/10/image1-5.webp": "covers/portal/4fe07331978657ee.webp",
+  "https://developer.chrome.com/static/docs/css-ui/css-text-wrap-balance/image/headline-is-highlighted-0861292a42f0d.png": "covers/portal/a3a9060eae02d4c8.webp",
   "https://developers.google.com/static/search/images/home-social-share-lockup.jpg": "covers/portal/d5613305ade26bfd.webp",
   "https://developers.openai.com/images/blog/building-afterlight-with-astra/bounce-on.webp": "covers/portal/4b8966b148b12b0e.webp",
   "https://dialkit.dev/og.png": "covers/portal/e70617ce12d131f1.webp",
@@ -2304,5 +2307,5 @@
    "reason": "HTTPError: HTTP Error 404: Not Found"
   }
  },
- "updatedAt": "2026-12-22T02:35:06Z"
+ "updatedAt": "2026-12-25T07:19:39Z"
 }
