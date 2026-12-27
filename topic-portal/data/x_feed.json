@@ -1,28 +1,28 @@
 {
   "version": 1,
   "source": "x-bookmarks",
-  "updated_at": "2026-12-26T04:00:32Z",
+  "updated_at": "2026-12-27T04:00:19Z",
   "items": [
     {
-      "post_id": "2136341171571974243",
-      "author_handle": "BeyondTheBoxCN",
-      "author_name": "黑箱之外",
-      "posted_at": "2026-12-25T06:00:01.000Z",
-      "text": "Rust 开源游戏引擎 Bevy 的开发者在网上读到一篇关于「神经着色器渲染体积云」的思路后，让 Opus",
-      "text_truncated": true,
+      "post_id": "2136058094501380329",
+      "author_handle": "Yooeec3",
+      "author_name": "Yooee",
+      "posted_at": "2026-12-24T11:15:10.000Z",
+      "text": "",
+      "text_truncated": false,
       "media": [
-        "https://pbs.twimg.com/amplify_video_thumb/2136083198933139456/img/3ns6uo9XaXivHHCq.jpg"
+        "https://pbs.twimg.com/media/HaTNRY6bMAAWfvz?format=jpg&name=medium"
       ],
-      "has_video": true,
+      "has_video": false,
       "card_url": null,
       "card_image": null,
       "rank": 0,
-      "url": "https://x.com/BeyondTheBoxCN/status/2136341171571974243",
-      "first_seen_at": "2026-12-26T04:00:24Z",
-      "last_seen_at": "2026-12-26T04:00:24Z",
-      "cover_key": "covers/x/2136341171571974243.webp",
-      "cover_source": "https://pbs.twimg.com/amplify_video_thumb/2136083198933139456/img/3ns6uo9XaXivHHCq.jpg",
-      "saved_after": "2026-12-25T03:15:52Z"
+      "url": "https://x.com/Yooeec3/status/2136058094501380329",
+      "first_seen_at": "2026-12-27T04:00:14Z",
+      "last_seen_at": "2026-12-27T04:00:14Z",
+      "cover_key": "covers/x/2136058094501380329.webp",
+      "cover_source": "https://pbs.twimg.com/media/HaTNRY6bMAAWfvz?format=jpg&name=large",
+      "saved_after": "2026-12-26T04:00:24Z"
     },
     {
       "post_id": "2136065281281999073",
@@ -44,134 +44,129 @@
       "saved_after": "2026-12-22T17:00:44Z"
     },
     {
-      "post_id": "2136409835843600427",
-      "author_handle": "oopserian",
-      "author_name": "Erian",
-      "posted_at": "2026-12-25T10:32:52.000Z",
-      "text": "真这么丝滑吗？❤️‍🔥\n\n给爱看电子书的用户打磨了一下 UI/UX\n\n鼠标放上去会翻开，看到哪还夹着书签",
+      "post_id": "2136654728155296006",
+      "author_handle": "andrew_dizenzo",
+      "author_name": "andy",
+      "posted_at": "2026-12-26T02:45:58.000Z",
+      "text": "When I say \"Opus 5.6 makes my AAA models in code\"\n\npeople literally don't believe me...\n\nthey still think I'm using Meshy/Tripo/Blender\n\nhere's the proof:",
       "text_truncated": false,
-      "media": [
-        "https://pbs.twimg.com/media/HaYKlYab0AAO9SZ?format=jpg&name=small",
-        "https://pbs.twimg.com/amplify_video_thumb/2136409404346175488/img/XeEoqZz7DqFYSwSX.jpg"
-      ],
+      "media": [],
       "has_video": true,
       "card_url": null,
       "card_image": null,
       "rank": 1,
-      "url": "https://x.com/oopserian/status/2136409835843600427",
-      "first_seen_at": "2026-12-26T04:00:24Z",
-      "last_seen_at": "2026-12-26T04:00:24Z",
-      "cover_key": "covers/x/2136409835843600427.webp",
-      "cover_source": "https://pbs.twimg.com/media/HaYKlYab0AAO9SZ?format=jpg&name=large",
-      "saved_after": "2026-12-25T03:15:52Z"
+      "url": "https://x.com/andrew_dizenzo/status/2136654728155296006",
+      "first_seen_at": "2026-12-27T04:00:14Z",
+      "last_seen_at": "2026-12-27T04:00:14Z",
+      "cover_key": null,
+      "cover_source": null,
+      "saved_after": "2026-12-26T04:00:24Z",
+      "cover_none": true
     },
     {
-      "post_id": "2136145719719571545",
-      "author_handle": "Juntaohello",
-      "author_name": "conrad",
-      "posted_at": "2026-12-24T17:03:21.000Z",
-      "text": "讣告\n沉痛宣告：\n     我们的朋友，年仅 22 岁、刚从港中文毕业、入职深圳 hw仅三个多月的许艺馨，因工作压力抑郁症，跳楼身亡，医治无效，不幸离世，年仅22岁，在 hw 宿舍 24 楼纵身一跃，永远离开了这个世界。前程大好的优秀女孩，入职后持续遭受带教 yhyy",
+      "post_id": "2136782103052497179",
+      "author_handle": "Fangwenky",
+      "author_name": "Wenky Fang",
+      "posted_at": "2026-12-26T11:12:07.000Z",
+      "text": "一个优秀的项目可能并不脱胎于庞大的团队与资金，而是来自一群优秀的开发者不断的发掘问题并推进开发的精神。\n很久之前就关注到了 LayerFS 这个项目，后来看到 yifan 老师的推文才知道竟然是一直在 6",
       "text_truncated": true,
-      "media": [
-        "https://pbs.twimg.com/media/HaUb33OaIAALK5v?format=jpg&name=large",
-        "https://pbs.twimg.com/media/HaUb7O8bYAAz3vO?format=jpg&name=large",
-        "https://pbs.twimg.com/media/HaUb9_qaoAARX9K?format=jpg&name=large",
-        "https://pbs.twimg.com/media/HaUcJVXaoAAOm2F?format=jpg&name=large"
-      ],
+      "media": [],
       "has_video": false,
       "card_url": null,
       "card_image": null,
       "rank": 2,
-      "url": "https://x.com/Juntaohello/status/2136145719719571545",
-      "first_seen_at": "2026-12-26T04:00:24Z",
-      "last_seen_at": "2026-12-26T04:00:24Z",
-      "cover_key": "covers/x/2136145719719571545.webp",
-      "cover_source": "https://pbs.twimg.com/media/HaUb33OaIAALK5v?format=jpg&name=large",
-      "saved_after": "2026-12-25T03:15:52Z"
+      "url": "https://x.com/Fangwenky/status/2136782103052497179",
+      "first_seen_at": "2026-12-27T04:00:14Z",
+      "last_seen_at": "2026-12-27T04:00:14Z",
+      "cover_key": null,
+      "cover_source": null,
+      "saved_after": "2026-12-26T04:00:24Z",
+      "cover_none": true
     },
     {
-      "post_id": "2136215149849842146",
-      "author_handle": "ZacharyZhang",
-      "author_name": "雷电芽衣",
-      "posted_at": "2026-12-24T21:39:15.000Z",
-      "text": "很多人说，Ely NSH 组件库太过风格化，不适用于大多数项目，所以今天，我发布一个基于 ShadcnUI 风格的 NativeShell 组件库。\n一样可以多多转发，多多 Star！！！！\n\nhttps://\nelynsh-shadcn.elydora.com\n来感受网站的光污染吧。\n开源地址:\n\nhttps://\ngithub.com/ELY-Open-Sourc\ne/ELY-NSH-Shadcn-Components\n…\n\n感谢 \n@huacnlee\n 的 \n@native_shell\n \n真的很棒！",
+      "post_id": "2136766146883752244",
+      "author_handle": "maxxu33",
+      "author_name": "Max Xu",
+      "posted_at": "2026-12-26T10:08:43.000Z",
+      "text": "最近越来越觉得，File System 应该是 Agent State 的一部分。顺着这个思路，又生出了一些关于 Agent Sandbox 的想法。\n\n不知道是否正确，希望能和大家多多交流。",
       "text_truncated": false,
       "media": [
-        "https://pbs.twimg.com/media/HaVcW0mXwAE1qCo.jpg"
+        "https://pbs.twimg.com/media/HadOSeBakAA-Iwt?format=jpg&name=medium"
       ],
-      "has_video": true,
+      "has_video": false,
       "card_url": null,
       "card_image": null,
       "rank": 3,
-      "url": "https://x.com/ZacharyZhang/status/2136215149849842146",
-      "first_seen_at": "2026-12-26T04:00:24Z",
-      "last_seen_at": "2026-12-26T04:00:24Z",
-      "cover_key": "covers/x/2136215149849842146.webp",
-      "cover_source": "https://pbs.twimg.com/media/HaVcW0mXwAE1qCo.jpg?name=large",
-      "saved_after": "2026-12-25T03:15:52Z"
+      "url": "https://x.com/maxxu33/status/2136766146883752244",
+      "first_seen_at": "2026-12-27T04:00:14Z",
+      "last_seen_at": "2026-12-27T04:00:14Z",
+      "cover_key": "covers/x/2136766146883752244.webp",
+      "cover_source": "https://pbs.twimg.com/media/HadOSeBakAA-Iwt?format=jpg&name=large",
+      "saved_after": "2026-12-26T04:00:24Z"
     },
     {
-      "post_id": "2136129384352555117",
-      "author_handle": "NFT_Chen",
-      "author_name": "SuSu_酥酥👅",
-      "posted_at": "2026-12-24T15:58:27.000Z",
-      "text": "😰震惊内幕！Hermes联创Teknium首次揭露Dario和Anthropic如何逼迫和改变员工个人意志让他们必须认同极端邪教规则！\n\n他回忆他的好朋友Andrej在加入Anthropic前后简直是判若两人：",
+      "post_id": "2136838080665645203",
+      "author_handle": "xiaoxiaodong",
+      "author_name": "小小东",
+      "posted_at": "2026-12-26T14:54:33.000Z",
+      "text": "Claude 健在建议\n\n听话，无脑冲个软路由\n这是我闭关多天后——良心建议\n\n我这些天极限测试了很多情况\n其实，有一个软路由就能让你：\n快乐、平安、健康、耐造\n是有超多证据和理由的，dddd\n\n我之前10.21 日就说，我方案中我有用软路由\n当时成本考虑，没有推荐这个玩意\n\n但是新升级的风控环境下",
       "text_truncated": true,
       "media": [
-        "https://pbs.twimg.com/media/HaUOWHZbwAAPhI4?format=jpg&name=900x900",
-        "https://pbs.twimg.com/media/HaUOWHfa0AAUGJ4?format=jpg&name=900x900"
+        "https://pbs.twimg.com/media/HaeQ65JbYAAISr3?format=jpg&name=medium",
+        "https://pbs.twimg.com/media/HUQ4fAdawAAwYHx?format=jpg&name=medium"
       ],
       "has_video": false,
       "card_url": null,
       "card_image": null,
       "rank": 4,
-      "url": "https://x.com/NFT_Chen/status/2136129384352555117",
-      "first_seen_at": "2026-12-26T04:00:24Z",
-      "last_seen_at": "2026-12-26T04:00:24Z",
-      "cover_key": "covers/x/2136129384352555117.webp",
-      "cover_source": "https://pbs.twimg.com/media/HaUOWHZbwAAPhI4?format=jpg&name=large",
-      "saved_after": "2026-12-25T03:15:52Z"
+      "url": "https://x.com/xiaoxiaodong/status/2136838080665645203",
+      "first_seen_at": "2026-12-27T04:00:14Z",
+      "last_seen_at": "2026-12-27T04:00:14Z",
+      "cover_key": "covers/x/2136838080665645203.webp",
+      "cover_source": "https://pbs.twimg.com/media/HaeQ65JbYAAISr3?format=jpg&name=large",
+      "saved_after": "2026-12-26T04:00:24Z"
     },
     {
-      "post_id": "2136337642577093021",
-      "author_handle": "thinkingjimmy",
-      "author_name": "JimmyWong",
-      "posted_at": "2026-12-25T05:45:59.000Z",
-      "text": "最近 Theo 发了一串能帮助大家快速消耗 Opus token 的 prompt。\n逐条 prompt 看完，并且测试了下，的确很好用。总结整理了几个关键方法论，希望对大家有帮助。",
+      "post_id": "2136474020480794878",
+      "author_handle": "AJamesMcCarthy",
+      "author_name": "Andrew McCarthy",
+      "posted_at": "2026-12-25T14:47:54.000Z",
+      "text": "Launch. Catch. Catch. Repeat. \n\nI set up a gopro about a mile from the launch pad to create this composite video showing the dynamics of this fully reusable rocket. \n\nCheck the replies for the high resolution still of this scene 🤓",
       "text_truncated": false,
-      "media": [],
-      "has_video": false,
+      "media": [
+        "https://pbs.twimg.com/amplify_video_thumb/2136471739798528000/img/pTS1ipWD-5hzPVMb.jpg"
+      ],
+      "has_video": true,
       "card_url": null,
       "card_image": null,
       "rank": 5,
-      "url": "https://x.com/thinkingjimmy/status/2136337642577093021",
-      "first_seen_at": "2026-12-26T04:00:24Z",
-      "last_seen_at": "2026-12-26T04:00:24Z",
-      "cover_key": null,
-      "cover_source": null,
-      "saved_after": "2026-12-25T03:15:52Z",
-      "cover_none": true
+      "url": "https://x.com/AJamesMcCarthy/status/2136474020480794878",
+      "first_seen_at": "2026-12-27T04:00:14Z",
+      "last_seen_at": "2026-12-27T04:00:14Z",
+      "cover_key": "covers/x/2136474020480794878.webp",
+      "cover_source": "https://pbs.twimg.com/amplify_video_thumb/2136471739798528000/img/pTS1ipWD-5hzPVMb.jpg",
+      "saved_after": "2026-12-26T04:00:24Z"
     },
     {
-      "post_id": "2136407390379782603",
-      "author_handle": "xing_zhu7",
-      "author_name": "XingZhu-星筑",
-      "posted_at": "2026-12-25T10:23:09.000Z",
-      "text": "我们已经开源 Bunny ，欢迎大家直接到\n@MiniMax_Code\n 体验！\n\n\nhttps://\ngithub.com/MiniMax-AI/min\nimax-code\n…",
+      "post_id": "2136622937528823947",
+      "author_handle": "DLKFZWilliam2",
+      "author_name": "独立开发者William",
+      "posted_at": "2026-12-26T00:39:39.000Z",
+      "text": "高性能的布料模拟几乎已经解决了。\n全部实时计算。\nOne Shot， Astra 6.3（未路由Luna版）",
       "text_truncated": false,
       "media": [
-        "https://pbs.twimg.com/media/HaRrMT2bMAACl6v?format=jpg&name=medium"
+        "https://pbs.twimg.com/amplify_video_thumb/2136622389031256064/img/E_n8yqoDPhBaYdNZ.jpg"
       ],
-      "has_video": false,
+      "has_video": true,
       "card_url": null,
       "card_image": null,
       "rank": 6,
-      "url": "https://x.com/xing_zhu7/status/2136407390379782603",
-      "first_seen_at": "2026-12-26T04:00:24Z",
-      "last_seen_at": "2026-12-26T04:00:24Z",
-      "cover_key": "covers/x/2136407390379782603.webp",
-      "cover_source": "https://pbs.twimg.com/media/HaRrMT2bMAACl6v?format=jpg&name=large",
-      "saved_after": "2026-12-25T03:15:52Z"
+      "url": "https://x.com/DLKFZWilliam2/status/2136622937528823947",
+      "first_seen_at": "2026-12-27T04:00:14Z",
+      "last_seen_at": "2026-12-27T04:00:14Z",
+      "cover_key": "covers/x/2136622937528823947.webp",
+      "cover_source": "https://pbs.twimg.com/amplify_video_thumb/2136622389031256064/img/E_n8yqoDPhBaYdNZ.jpg",
+      "saved_after": "2026-12-26T04:00:24Z"
     },
     {
       "post_id": "2133426743910539649",
@@ -194,35 +189,24 @@
       "cover_none": true
     },
     {
-      "post_id": "2136347385492046171",
-      "author_handle": "ZacharyZhang",
-      "author_name": "雷电芽衣",
-      "posted_at": "2026-12-25T06:24:42.000Z",
-      "text": "有人会喜欢这样的游戏吗！！！！嘿嘿\n尽情期待吧！！！！！\n具体是怎么玩的，我只能说，非常非常庞大，有趣，好玩！！！！！",
+      "post_id": "2136648193702342891",
+      "author_handle": "EianLu",
+      "author_name": "Eian",
+      "posted_at": "2026-12-26T02:20:01.000Z",
+      "text": "如果你觉得自己做的视频画面平淡、缺乏张力，试试在提示词最后加上这句：\n\n具备多机位、多角度的动态镜头控制与专业导演调度，结合景别切换、流畅运镜和电影感构图，增强画面叙事张力。",
       "text_truncated": false,
-      "media": [
-        "https://pbs.twimg.com/media/HaXUmBkXoAAudbG?format=jpg&name=large",
-        "https://pbs.twimg.com/media/HaXUmQnXgAAU1X2?format=jpg&name=large",
-        "https://pbs.twimg.com/media/HaXUmczWoAAduBm?format=jpg&name=large",
-        "https://pbs.twimg.com/media/HaXUmocXsAAAGpo?format=jpg&name=large",
-        "https://pbs.twimg.com/media/HaXUm02W0AEmYR-?format=jpg&name=large",
-        "https://pbs.twimg.com/media/HaXUnCrWUAAd5_9?format=jpg&name=large",
-        "https://pbs.twimg.com/media/HaXUnOeXQAA4jQC?format=jpg&name=large",
-        "https://pbs.twimg.com/media/HaXUnbaWYAAKhtO?format=jpg&name=large",
-        "https://pbs.twimg.com/media/HaXUnoSXkAAwqFu?format=jpg&name=large",
-        "https://pbs.twimg.com/media/HaXUn0DWsAA-ZwU?format=jpg&name=large",
-        "https://pbs.twimg.com/media/HaXUoB_XIAAhYV3?format=jpg&name=large"
-      ],
+      "media": [],
       "has_video": false,
       "card_url": null,
       "card_image": null,
       "rank": 7,
-      "url": "https://x.com/ZacharyZhang/status/2136347385492046171",
-      "first_seen_at": "2026-12-26T04:00:24Z",
-      "last_seen_at": "2026-12-26T04:00:24Z",
-      "cover_key": "covers/x/2136347385492046171.webp",
-      "cover_source": "https://pbs.twimg.com/media/HaXUmBkXoAAudbG?format=jpg&name=large",
-      "saved_after": "2026-12-25T03:15:52Z"
+      "url": "https://x.com/EianLu/status/2136648193702342891",
+      "first_seen_at": "2026-12-27T04:00:14Z",
+      "last_seen_at": "2026-12-27T04:00:14Z",
+      "cover_key": null,
+      "cover_source": null,
+      "saved_after": "2026-12-26T04:00:24Z",
+      "cover_none": true
     },
     {
       "post_id": "1539390192980590592",
@@ -345,6 +329,25 @@
       "cover_key": "covers/x/2136280056049856848.webp",
       "cover_source": "https://pbs.twimg.com/amplify_video_thumb/2136280034281508864/img/eLimMze65dPDumS1.jpg",
       "saved_after": "2026-12-25T03:15:52Z"
+    },
+    {
+      "post_id": "2136450391244169533",
+      "author_handle": "bangbuilds",
+      "author_name": "邦法",
+      "posted_at": "2026-12-25T13:14:01.000Z",
+      "text": "OpenAI 开源 openai-live-esp32，等于亲手给套壳 AI 桌宠判了死刑。\n\nC 协议库、WebRTC/Opus 和带舵机摄像头的例程全白送，软件门槛归零；而 Live API 语音 $0.05/分钟，硬件毛利几个月话费就烧穿。\n\n2027 是极客 DIY 狂欢，也是套壳硬件坟场。",
+      "text_truncated": false,
+      "media": [],
+      "has_video": false,
+      "card_url": "https://t.co/3iI0ER6VbM",
+      "card_image": "https://pbs.twimg.com/card_img/2136029712027615232/ydcixtNd?format=jpg&name=medium",
+      "rank": 8,
+      "url": "https://x.com/bangbuilds/status/2136450391244169533",
+      "first_seen_at": "2026-12-27T04:00:14Z",
+      "last_seen_at": "2026-12-27T04:00:14Z",
+      "cover_key": "covers/x/2136450391244169533.webp",
+      "cover_source": "https://pbs.twimg.com/card_img/2136029712027615232/ydcixtNd?format=jpg&name=medium",
+      "saved_after": "2026-12-26T04:00:24Z"
     },
     {
       "post_id": "2132373737974743108",
@@ -516,6 +519,25 @@
       "saved_after": "2026-12-25T03:15:52Z"
     },
     {
+      "post_id": "2136635608369963252",
+      "author_handle": "xqliu",
+      "author_name": "Larry说 🍀",
+      "posted_at": "2026-12-26T01:30:00.000Z",
+      "text": "README 开头有演示视频和功能清单，往下是桌面端安装、wx 命令行的用法和 OpenClaw 插件的接法",
+      "text_truncated": false,
+      "media": [],
+      "has_video": false,
+      "card_url": "https://t.co/Gw0GhfmAnC",
+      "card_image": "https://pbs.twimg.com/card_img/2136838200610242561/a6YPPM8-?format=jpg&name=medium",
+      "rank": 9,
+      "url": "https://x.com/xqliu/status/2136635608369963252",
+      "first_seen_at": "2026-12-27T04:00:14Z",
+      "last_seen_at": "2026-12-27T04:00:14Z",
+      "cover_key": "covers/x/2136635608369963252.webp",
+      "cover_source": "https://pbs.twimg.com/card_img/2136838200610242561/a6YPPM8-?format=jpg&name=medium",
+      "saved_after": "2026-12-26T04:00:24Z"
+    },
+    {
       "post_id": "2132075700492398850",
       "author_handle": "antiAIvo",
       "author_name": "纳米AI",
@@ -657,6 +679,27 @@
       "cover_source": null,
       "saved_after": "2026-12-25T03:15:52Z",
       "cover_none": true
+    },
+    {
+      "post_id": "2136341171571974243",
+      "author_handle": "BeyondTheBoxCN",
+      "author_name": "黑箱之外",
+      "posted_at": "2026-12-25T06:00:01.000Z",
+      "text": "Rust 开源游戏引擎 Bevy 的开发者在网上读到一篇关于「神经着色器渲染体积云」的思路后，让 Opus",
+      "text_truncated": true,
+      "media": [
+        "https://pbs.twimg.com/amplify_video_thumb/2136083198933139456/img/3ns6uo9XaXivHHCq.jpg"
+      ],
+      "has_video": true,
+      "card_url": null,
+      "card_image": null,
+      "rank": 10,
+      "url": "https://x.com/BeyondTheBoxCN/status/2136341171571974243",
+      "first_seen_at": "2026-12-26T04:00:24Z",
+      "last_seen_at": "2026-12-27T04:00:14Z",
+      "cover_key": "covers/x/2136341171571974243.webp",
+      "cover_source": "https://pbs.twimg.com/amplify_video_thumb/2136083198933139456/img/3ns6uo9XaXivHHCq.jpg",
+      "saved_after": "2026-12-25T03:15:52Z"
     },
     {
       "post_id": "2132012099203453112",
@@ -804,6 +847,28 @@
       "last_seen_at": "2026-12-26T04:00:24Z",
       "cover_key": "covers/x/2136110731800293398.webp",
       "cover_source": "https://pbs.twimg.com/media/HaTYuDOaoAAwHZV?format=png&name=large",
+      "saved_after": "2026-12-25T03:15:52Z"
+    },
+    {
+      "post_id": "2136409835843600427",
+      "author_handle": "oopserian",
+      "author_name": "Erian",
+      "posted_at": "2026-12-25T10:32:52.000Z",
+      "text": "真这么丝滑吗？❤️‍🔥\n\n给爱看电子书的用户打磨了一下 UI/UX\n\n鼠标放上去会翻开，看到哪还夹着书签",
+      "text_truncated": false,
+      "media": [
+        "https://pbs.twimg.com/media/HaYKlYab0AAO9SZ?format=jpg&name=small",
+        "https://pbs.twimg.com/amplify_video_thumb/2136409404346175488/img/XeEoqZz7DqFYSwSX.jpg"
+      ],
+      "has_video": true,
+      "card_url": null,
+      "card_image": null,
+      "rank": 11,
+      "url": "https://x.com/oopserian/status/2136409835843600427",
+      "first_seen_at": "2026-12-26T04:00:24Z",
+      "last_seen_at": "2026-12-27T04:00:14Z",
+      "cover_key": "covers/x/2136409835843600427.webp",
+      "cover_source": "https://pbs.twimg.com/media/HaYKlYab0AAO9SZ?format=jpg&name=large",
       "saved_after": "2026-12-25T03:15:52Z"
     },
     {
@@ -955,6 +1020,30 @@
       "cover_none": true
     },
     {
+      "post_id": "2136145719719571545",
+      "author_handle": "Juntaohello",
+      "author_name": "conrad",
+      "posted_at": "2026-12-24T17:03:21.000Z",
+      "text": "讣告\n沉痛宣告：\n     我们的朋友，年仅 22 岁、刚从港中文毕业、入职深圳 hw仅三个多月的许艺馨，因工作压力抑郁症，跳楼身亡，医治无效，不幸离世，年仅22岁，在 hw 宿舍 24 楼纵身一跃，永远离开了这个世界。前程大好的优秀女孩，入职后持续遭受带教 yhyy",
+      "text_truncated": true,
+      "media": [
+        "https://pbs.twimg.com/media/HaUb33OaIAALK5v?format=jpg&name=large",
+        "https://pbs.twimg.com/media/HaUb7O8bYAAz3vO?format=jpg&name=large",
+        "https://pbs.twimg.com/media/HaUb9_qaoAARX9K?format=jpg&name=large",
+        "https://pbs.twimg.com/media/HaUcJVXaoAAOm2F?format=jpg&name=large"
+      ],
+      "has_video": false,
+      "card_url": null,
+      "card_image": null,
+      "rank": 12,
+      "url": "https://x.com/Juntaohello/status/2136145719719571545",
+      "first_seen_at": "2026-12-26T04:00:24Z",
+      "last_seen_at": "2026-12-27T04:00:14Z",
+      "cover_key": "covers/x/2136145719719571545.webp",
+      "cover_source": "https://pbs.twimg.com/media/HaUb33OaIAALK5v?format=jpg&name=large",
+      "saved_after": "2026-12-25T03:15:52Z"
+    },
+    {
       "post_id": "2132076497749917759",
       "author_handle": "BeyondTheBoxCN",
       "author_name": "黑箱之外",
@@ -1081,6 +1170,27 @@
       "saved_after": "2026-12-22T17:00:44Z"
     },
     {
+      "post_id": "2136215149849842146",
+      "author_handle": "ZacharyZhang",
+      "author_name": "雷电芽衣",
+      "posted_at": "2026-12-24T21:39:15.000Z",
+      "text": "很多人说，Ely NSH 组件库太过风格化，不适用于大多数项目，所以今天，我发布一个基于 ShadcnUI 风格的 NativeShell 组件库。\n一样可以多多转发，多多 Star！！！！\n\nhttps://\nelynsh-shadcn.elydora.com\n来感受网站的光污染吧。\n开源地址:\n\nhttps://\ngithub.com/ELY-Open-Sourc\ne/ELY-NSH-Shadcn-Components\n…\n\n感谢 \n@huacnlee\n 的 \n@native_shell\n \n真的很棒！",
+      "text_truncated": false,
+      "media": [
+        "https://pbs.twimg.com/media/HaVcW0mXwAE1qCo.jpg"
+      ],
+      "has_video": true,
+      "card_url": null,
+      "card_image": null,
+      "rank": 13,
+      "url": "https://x.com/ZacharyZhang/status/2136215149849842146",
+      "first_seen_at": "2026-12-26T04:00:24Z",
+      "last_seen_at": "2026-12-27T04:00:14Z",
+      "cover_key": "covers/x/2136215149849842146.webp",
+      "cover_source": "https://pbs.twimg.com/media/HaVcW0mXwAE1qCo.jpg?name=large",
+      "saved_after": "2026-12-25T03:15:52Z"
+    },
+    {
       "post_id": "2136360788453437528",
       "author_handle": "xiaoyushui2022",
       "author_name": "奥师傅 Orlando",
@@ -1201,6 +1311,28 @@
       "cover_source": null,
       "saved_after": "2026-12-22T17:00:44Z",
       "cover_none": true
+    },
+    {
+      "post_id": "2136129384352555117",
+      "author_handle": "NFT_Chen",
+      "author_name": "SuSu_酥酥👅",
+      "posted_at": "2026-12-24T15:58:27.000Z",
+      "text": "😰震惊内幕！Hermes联创Teknium首次揭露Dario和Anthropic如何逼迫和改变员工个人意志让他们必须认同极端邪教规则！\n\n他回忆他的好朋友Andrej在加入Anthropic前后简直是判若两人：",
+      "text_truncated": true,
+      "media": [
+        "https://pbs.twimg.com/media/HaUOWHZbwAAPhI4?format=jpg&name=900x900",
+        "https://pbs.twimg.com/media/HaUOWHfa0AAUGJ4?format=jpg&name=900x900"
+      ],
+      "has_video": false,
+      "card_url": null,
+      "card_image": null,
+      "rank": 14,
+      "url": "https://x.com/NFT_Chen/status/2136129384352555117",
+      "first_seen_at": "2026-12-26T04:00:24Z",
+      "last_seen_at": "2026-12-27T04:00:14Z",
+      "cover_key": "covers/x/2136129384352555117.webp",
+      "cover_source": "https://pbs.twimg.com/media/HaUOWHZbwAAPhI4?format=jpg&name=large",
+      "saved_after": "2026-12-25T03:15:52Z"
     },
     {
       "post_id": "2136335006922686876",
@@ -1347,6 +1479,26 @@
       "saved_after": "2026-12-22T17:00:44Z"
     },
     {
+      "post_id": "2136337642577093021",
+      "author_handle": "thinkingjimmy",
+      "author_name": "JimmyWong",
+      "posted_at": "2026-12-25T05:45:59.000Z",
+      "text": "最近 Theo 发了一串能帮助大家快速消耗 Opus token 的 prompt。\n逐条 prompt 看完，并且测试了下，的确很好用。总结整理了几个关键方法论，希望对大家有帮助。",
+      "text_truncated": false,
+      "media": [],
+      "has_video": false,
+      "card_url": null,
+      "card_image": null,
+      "rank": 15,
+      "url": "https://x.com/thinkingjimmy/status/2136337642577093021",
+      "first_seen_at": "2026-12-26T04:00:24Z",
+      "last_seen_at": "2026-12-27T04:00:14Z",
+      "cover_key": null,
+      "cover_source": null,
+      "saved_after": "2026-12-25T03:15:52Z",
+      "cover_none": true
+    },
+    {
       "post_id": "2131397624494538842",
       "author_handle": "huxlab",
       "author_name": "Hux",
@@ -1478,6 +1630,27 @@
       "saved_after": "2026-12-22T17:00:44Z"
     },
     {
+      "post_id": "2136407390379782603",
+      "author_handle": "xing_zhu7",
+      "author_name": "XingZhu-星筑",
+      "posted_at": "2026-12-25T10:23:09.000Z",
+      "text": "我们已经开源 Bunny ，欢迎大家直接到\n@MiniMax_Code\n 体验！\n\n\nhttps://\ngithub.com/MiniMax-AI/min\nimax-code\n…",
+      "text_truncated": false,
+      "media": [
+        "https://pbs.twimg.com/media/HaRrMT2bMAACl6v?format=jpg&name=medium"
+      ],
+      "has_video": false,
+      "card_url": null,
+      "card_image": null,
+      "rank": 16,
+      "url": "https://x.com/xing_zhu7/status/2136407390379782603",
+      "first_seen_at": "2026-12-26T04:00:24Z",
+      "last_seen_at": "2026-12-27T04:00:14Z",
+      "cover_key": "covers/x/2136407390379782603.webp",
+      "cover_source": "https://pbs.twimg.com/media/HaRrMT2bMAACl6v?format=jpg&name=large",
+      "saved_after": "2026-12-25T03:15:52Z"
+    },
+    {
       "post_id": "2114542280535318557",
       "author_handle": "katelyn_lesse",
       "author_name": "Katelyn Lesse",
@@ -1600,6 +1773,37 @@
       "cover_key": "covers/x/2135950917933666605.webp",
       "cover_source": "https://pbs.twimg.com/media/HSkU8w3aoAAqMS5?format=jpg&name=large",
       "saved_after": "2026-12-22T17:00:44Z"
+    },
+    {
+      "post_id": "2136347385492046171",
+      "author_handle": "ZacharyZhang",
+      "author_name": "雷电芽衣",
+      "posted_at": "2026-12-25T06:24:42.000Z",
+      "text": "有人会喜欢这样的游戏吗！！！！嘿嘿\n尽情期待吧！！！！！\n具体是怎么玩的，我只能说，非常非常庞大，有趣，好玩！！！！！",
+      "text_truncated": false,
+      "media": [
+        "https://pbs.twimg.com/media/HaXUmBkXoAAudbG?format=jpg&name=large",
+        "https://pbs.twimg.com/media/HaXUmQnXgAAU1X2?format=jpg&name=large",
+        "https://pbs.twimg.com/media/HaXUmczWoAAduBm?format=jpg&name=large",
+        "https://pbs.twimg.com/media/HaXUmocXsAAAGpo?format=jpg&name=large",
+        "https://pbs.twimg.com/media/HaXUm02W0AEmYR-?format=jpg&name=large",
+        "https://pbs.twimg.com/media/HaXUnCrWUAAd5_9?format=jpg&name=large",
+        "https://pbs.twimg.com/media/HaXUnOeXQAA4jQC?format=jpg&name=large",
+        "https://pbs.twimg.com/media/HaXUnbaWYAAKhtO?format=jpg&name=large",
+        "https://pbs.twimg.com/media/HaXUnoSXkAAwqFu?format=jpg&name=large",
+        "https://pbs.twimg.com/media/HaXUn0DWsAA-ZwU?format=jpg&name=large",
+        "https://pbs.twimg.com/media/HaXUoB_XIAAhYV3?format=jpg&name=large"
+      ],
+      "has_video": false,
+      "card_url": null,
+      "card_image": null,
+      "rank": 17,
+      "url": "https://x.com/ZacharyZhang/status/2136347385492046171",
+      "first_seen_at": "2026-12-26T04:00:24Z",
+      "last_seen_at": "2026-12-27T04:00:14Z",
+      "cover_key": "covers/x/2136347385492046171.webp",
+      "cover_source": "https://pbs.twimg.com/media/HaXUmBkXoAAudbG?format=jpg&name=large",
+      "saved_after": "2026-12-25T03:15:52Z"
     },
     {
       "post_id": "2131951743319880021",
@@ -9458,5 +9662,5 @@
       "cover_source": "https://pbs.twimg.com/media/HW8T4jcbcAA8lSS?format=jpg&name=large"
     }
   ],
-  "last_run_at": "2026-12-26T04:00:24Z"
+  "last_run_at": "2026-12-27T04:00:14Z"
 }
