@@ -1,7 +1,969 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-25T07:13:41Z",
+  "updatedAt": "2026-12-28T14:58:18Z",
   "topics": [
+    {
+      "title": "为什么只跟 Agent 说一个字，输入却能花掉五万 Token？",
+      "url": "https://github.com/slopus/happy-agent/releases/tag/v2026.12.6-preview.3",
+      "category": "AI",
+      "source": "Happy Agent 官方预览版发布说明",
+      "publishedAt": "2026-12-27",
+      "description": "Happy Agent 在兼容 OpenAI 的接口中曾把全部工具定义随每轮请求发送。预览版改成初始仅给小集合，按需查找和加载其他工具；作者在 River AI 的空会话测试中报告输入约从 50,000 降至 9,500 tokens，约减少 81%。拍法：同一个一字请求分两屏，上方预先携带所有工具 schema，下方只加载小集合，模拟一次按需搜索再调用。用同一任务的成功、工具发现遗漏、调用成本和上下文压缩次数验收，而不只看一轮 token。",
+      "caveat": "预发布版本，单一空会话结果是作者自述，非独立复现；不代表总调用成本、所有模型或真实业务都降低 81%。同版还移除 workflows 工具且旧运行不能查看/恢复，所以不能把全部下降归因于懒加载。已有子任务和协作者能力。发布页没有该测试实测图，未装软件。",
+      "noImageReason": "发布说明只有文字数据，无对应真实 benchmark 图；不用项目通用 logo。",
+      "relatedLinks": [
+        "https://github.com/slopus/happy-agent",
+        "https://github.com/slopus/happy-agent/releases"
+      ],
+      "tags": [
+        "Agent Harness",
+        "工具发现",
+        "上下文工程",
+        "Token",
+        "常青选题"
+      ],
+      "collectedAt": "2026-12-28T08:06:02Z",
+      "updatedAt": "2026-12-28T08:06:02Z"
+    },
+    {
+      "title": "私域运营｜一条近十万阅读的笔记，怎么先验证需求再做付费教程？",
+      "url": "https://help.xiaobot.net/xhs.html",
+      "category": "社会生活",
+      "source": "小报童官方创作者访谈 / carriespresso",
+      "publishedAt": "",
+      "description": "作者先公开分享自己接远程订单的经历，2024 年 5 月一篇笔记据称近 10 万阅读、100 多条评论，有读者主动提出付费教程需求，于是制作专栏并通过当时的小红书店铺完成销售。她报告截至 2024-07-25，79% 专栏销售来自小红书，店铺订单 150+，4 篇带货笔记赞藏评各合计逾千。拍法：把公开实践、主动求教程、列明适用人群和交付内容、合规下单拆成四格；用一节可独立完成的 AI 试学课收集主动需求和实际完成率，而非仅追逐播放量。",
+      "caveat": "历史访谈页面没有明确发布日期，数据截至 2024-07-25 而非当前。79% 是销售渠道构成，不是观看转化率；未披露唯一访客、全量订单/退款口径、收入和成本，未独立审计。平台规则与虚拟商品资质、退款和兑现方式须上线前重查，不能照搬旧兑换码或引流做法。",
+      "noImageReason": "原文数据截图请求 503，其他图为商品页面或推广二维码，不能用通用 logo 冒充转化图。",
+      "tags": [
+        "私域运营",
+        "小红书",
+        "需求验证",
+        "知识付费",
+        "常青选题"
+      ],
+      "collectedAt": "2026-12-28T08:06:02Z",
+      "updatedAt": "2026-12-28T08:06:02Z"
+    },
+    {
+      "title": "私域运营｜课程明明卖得好，为什么新会员计划只有一个人报名？",
+      "url": "https://www.creatorwizard.com/podcast/brand-partnership-playbook",
+      "category": "社会生活",
+      "source": "Creator Wizard / Justin Moore 本人复盘",
+      "publishedAt": "",
+      "description": "Justin Moore 在创作者课程中原本教授品牌赞助业务，作者自述曾有每月 1.5–2 万美元课程收入。将核心内容写进售价 25 美元的书后，课程收入快速下滑。他尝试推出覆盖多种变现方式的会员计划，预设至少 5 人才办，实际只有 1 人报名。回访后发现受众更想要持续的赞助专项支持，转向专门辅导。拍法：把原课程、书、宽泛会员、具体支持四个方案放在一张图，访谈真实读者的最后一次卡点，预先写下开课条件，再按实际付费与完成意愿决定是否建设。",
+      "caveat": "原作者页面未显示可核实发布日期，历史经营自述而非审计，课程下降金额、报名曝光/退出率以及新方案转换成效未给出。不能从一个人的经历断言图书必然蚕食课程，也不能将 1/5 启动门槛当转化率。不是替用户售卖或联系受众。",
+      "noImageReason": "作者公开页面是播客人像和文字，没有此轮会员计划报名的可核查原始图表。",
+      "relatedLinks": [
+        "https://www.youtube.com/watch?v=GwiXlwajrrg",
+        "https://www.creatorwizard.com/about"
+      ],
+      "tags": [
+        "私域运营",
+        "产品定位",
+        "课程需求验证",
+        "小批试卖",
+        "常青选题"
+      ],
+      "collectedAt": "2026-12-28T08:06:02Z",
+      "updatedAt": "2026-12-28T08:06:02Z"
+    },
+    {
+      "title": "同一块光电探测器，怎么区分光照在哪里、是什么颜色？",
+      "url": "https://sitp.cas.cn/xwzx/kydt/202612/t20261206_8321840.html",
+      "category": "半导体",
+      "source": "中国科学院上海技术物理研究所研究公告 / Optica",
+      "publishedAt": "2026-12-06",
+      "description": "常规光电探测器一次测出的电流会混合光照位置、波长和强度的信息，单个幅值难以解耦。上海技物所研究把 WSe₂/MoTe₂ 二维异质结与两侧金属肖特基接触集成到同一沟道，利用栅压改变三个结区对光生载流子分离、收集的相对贡献，使不同照射条件具有不同电流响应曲线。三个位置、405/520/830 nm 三个波长组成九类，作者报告三次栅压采样配合全连接网络达到 87.91% 分类准确率。拍法：固定放大器件示意，移动光点或改变颜色，先展示一个电流读数可能混淆，再依次切换三个栅压，显示三格电流指纹，最后与九类测试图对照。",
+      "caveat": "12 月 6 日研究所公告，次日中科院转载；Optica DOI 已确认，未独立复现实验或阅读全文。87.91% 是九个离散组合的分类准确率，不是连续光谱分辨率、任意位置定位精度或成像产品指标。公告未称已量产；不应把模拟的电流指纹当器件实测。研究示意图供原文查证，商用视频应按原理原创绘制。",
+      "imageUrl": "https://www.cas.cn/syky/202612/W020261207354967441874.jpg",
+      "relatedLinks": [
+        "https://doi.org/10.1364/OPTICA.612063",
+        "https://www.cas.cn/syky/202612/t20261207_5125767.shtml",
+        "https://english.sitp.cas.cn/Research/rp/202612/t20261208_1235041.html"
+      ],
+      "tags": [
+        "光电探测",
+        "肖特基结",
+        "二维材料",
+        "器件物理",
+        "多维感知",
+        "常青选题"
+      ],
+      "collectedAt": "2026-12-28T02:38:17Z",
+      "updatedAt": "2026-12-28T02:38:17Z"
+    },
+    {
+      "title": "远程 Agent 断网后到底该重发，还是查上次执行结果？",
+      "url": "https://github.com/nano-muse/nanoMuse/releases/tag/v1.0.12",
+      "category": "AI",
+      "source": "nanoMuse 1.0.12 Anchor 发行说明 / 同版本 hub 协议文档",
+      "publishedAt": "2026-12-23",
+      "description": "nanoMuse 的 1.0.12 针对手机与桌面断线、草稿、远程任务恢复作了改进。它的同版本 hub 文档把设备 ID、会话 UUID、turn ID 分开：执行端在开始之前持久化接收记录，断线重连查询原 turn 的状态而不是自动重新发需求；同 ID 重放返回已存状态，文本改变则冲突；目标重启导致中断时保留结果不确定性。桌面发旧稿成功后只清掉实际发出的版本，不能删掉用户此时又打的新稿。Android 定时任务也会检查会话是否已有新消息，避免用旧任务结果覆盖。拍法：双屏一条 A 指令已被电脑接收，手机断网后输入 B，再重连；画出同一个 A 的回执流，不能拿 B 的草稿去重发 A。可借鉴 Looper 的任务收据、状态查询和断线恢复，而不是把手机当长连接终端。",
+      "caveat": "版本公告及固定 tag 协议文档的设计描述，未安装、未运行真机、未测端到端时延。接受回执仅表示持久化接收，不是任务完成；interrupted/unknown 可能已有外部副作用，不能承诺 exactly-once 或自动回滚。项目 GPL-3.0-or-later；闭源产品借鉴机制不直接复制代码。发行版未提供与此断网案例直接对应的公开截图，官网社交图只有品牌图，故不冒充封面。",
+      "noImageReason": "版本说明只有文字和协议，官网 OG 只有品牌标识，未找到该断网案例的真实公开图。",
+      "relatedLinks": [
+        "https://github.com/nano-muse/nanoMuse/blob/v1.0.12/docs/hub.md",
+        "https://github.com/nano-muse/nanoMuse"
+      ],
+      "tags": [
+        "Agent",
+        "远程协作",
+        "断线恢复",
+        "幂等",
+        "任务回执",
+        "上下文"
+      ],
+      "collectedAt": "2026-12-28T02:38:17Z",
+      "updatedAt": "2026-12-28T02:38:17Z"
+    },
+    {
+      "title": "私域运营｜首发的 127 位付费用户，应该除以 3500 粉丝还是 1100 次阅读？",
+      "url": "https://help.xiaobot.net/growth.html#首发数据参考",
+      "category": "社会生活",
+      "source": "小报童官方营销指南引用 BuildForever 作者东炜黄首发复盘",
+      "publishedAt": "",
+      "description": "BuildForever 开付费专栏时，作者报告公众号与 Revue 邮件合计约 3500 关注，发布两篇公众号文章与一封旧邮件平台停更通知；合计阅读约 1100，累计 127 位付费用户，自述约七成订阅来自首发文章。作者回顾应先打磨首发，而非仓促宣布。对 AI 教程的启发：在一篇公开免费示范里把真实成品、适用人群、课程交付边界和价格讲清楚；将自愿订阅、实际独立完成试学、后续付款分开记录。拍法：同样写 127，分别对照 3500 与 1100，然后指出两组分母含义不同且可能重叠，不要把所有粉丝当进入付款漏斗的人。",
+      "caveat": "平台官方指南摘引创作者本人数据，原始付费专栏内容未能公开读取，首发日、统计窗口、跨平台重复阅读、退款与独立审计均不详；旧 Revue 平台语境显示这是历史案例，不是 2026 年最新比例。127/1100 约 11.5%、127/3500 约 3.6% 都不是去重实测转化率；不承诺同样结果，也不建议在未授权渠道自动引流。原指南其他作者截图与此个案无关，未当作封面。",
+      "noImageReason": "本个案只有原作者数字摘录，未找到能对应 127 名付费用户的公开原图；避免用其他作者聊天截图。",
+      "relatedLinks": [
+        "https://xiaobot.net/p/buildforever",
+        "https://help.xiaobot.net/growth.html"
+      ],
+      "tags": [
+        "私域运营",
+        "知识付费",
+        "首发",
+        "漏斗口径",
+        "转化率",
+        "常青选题"
+      ],
+      "collectedAt": "2026-12-28T02:38:17Z",
+      "updatedAt": "2026-12-28T02:38:17Z"
+    },
+    {
+      "title": "AI 看见鸭子的脚就认成鸭子，换一个视角为什么会失灵？",
+      "url": "https://is.cas.cn/xwdt/kyjz/202612/t20261225_8330050.html",
+      "category": "AI",
+      "source": "中国科学院软件研究所 12 月 25 日研究公告 / arXiv 预印本",
+      "publishedAt": "2026-12-25",
+      "description": "中科院软件所提出用因果充分性与必要性同时约束多模态表征的方法 C³。训练图上鸭脚可以是模型预测鸭子的线索，但游泳时脚不可见；翅膀也并非只有鸭子拥有。研究使用共享参数的孪生网络，一边检查保留的特征是否足以完成预测，一边用梯度干预构造反事实表征、检查删减特征是否影响预测。作者报告在 RGB-D 场景识别、图文分类、含噪音视频语音识别等基准有改善。拍法：用原创简笔鸭子和其他鸟类构造四张小图，逐一隐藏脚、翅膀、背景，展示只靠单一线索分类怎样出错，再讲充分性和必要性。",
+      "caveat": "软件所公告称论文获 IEEE TPAMI 录用，预印本 12 月 17 日提交。所述因果识别仍有论文模型和约束条件，不等于模型可以普遍识别人类意义的因果关系；本次未复现实验，也没有推断任意商用多模态大模型都会提升。图为作者研究示意，原创视频应重新绘制教学场景。",
+      "imageUrl": "https://is.cas.cn/xwdt/kyjz/202612/W020261225343515439520_ORIGIN.png",
+      "relatedLinks": [
+        "https://arxiv.org/abs/2612.27757",
+        "https://www.cas.cn/syky/202612/t20261225_5127397.shtml"
+      ],
+      "tags": [
+        "多模态",
+        "因果学习",
+        "反事实",
+        "鲁棒性",
+        "AI 原理"
+      ],
+      "collectedAt": "2026-12-27T08:02:52Z",
+      "updatedAt": "2026-12-27T08:02:52Z"
+    },
+    {
+      "title": "私域运营｜用户付费之后，怎样做到只提醒还没完成的人？",
+      "url": "https://mariepoulin.com/blog/notion-office-hours-aesthetic-usable-spaces-%F0%9F%8C%BF/",
+      "category": "社会生活",
+      "source": "Marie Poulin 作者博客 / Kit 2026 年 8 月 10 日更新的采访案例",
+      "publishedAt": "",
+      "description": "Notion 课程创作者 Marie Poulin 把自己实际使用的运营页面沉淀成课程模板，并在改进工作台时同步更新课内模板。她在 Kit 的采访中描述，购买后按个人或团队版本标记学员，依次提供社群入口、答疑、录像和反馈选项；已经加入社群的人会被排除出相应提醒。拍法：展示两个独立学习状态，一个已完成首课、一个还未开始；只向后一个提供下一步提示。试运行课程时记录同一批次的首次开课、独立完成、七日复访、自愿反馈，并验证完成者确实不会收到重复催促。",
+      "caveat": "作者旧博客页面未核到明确首发日，截图标记 2020 年，不冒充近期案例。Kit 采访页面更新于 2026-08-10，自述及服务商营销报道并非独立审计，未提供这些提醒对续费、退费或完成率的因果影响。案例中的收入包含课程和模板，不推算为利润或单课转化率；不要把行为标签当作默认同意营销。",
+      "imageUrl": "https://embed.filekitcdn.com/e/WspTUQAXBKcBC8PMpL6uC/2Sd1WoJy8x5jhm9f1irW3m/email",
+      "relatedLinks": [
+        "https://kit.com/resources/blog/marie-poulin-case-study",
+        "https://notionmastery.mariepoulin.com/"
+      ],
+      "tags": [
+        "私域运营",
+        "课程交付",
+        "用户分层",
+        "学习留存",
+        "常青选题"
+      ],
+      "collectedAt": "2026-12-27T08:02:52Z",
+      "updatedAt": "2026-12-27T08:02:52Z"
+    },
+    {
+      "title": "为什么给 AI 机柜供电的电缆里面，还要塞一根光纤？",
+      "url": "https://www.ztt.cn/news/show-54107.html",
+      "category": "科技产品",
+      "source": "中天科技集团 12 月 18 日官方公告 / 9 月 9 日 CIOE 展示",
+      "sourceReuse": "同一企业公告已作为空芯光纤传播时延条目的相关链接；此条专讲直流供电电缆内部的温度感知，不是空芯数据传输。",
+      "publishedAt": "2026-12-18",
+      "description": "中天科技 12 月 18 日公告披露五项算力基础设施成果，其中 800 V 直流供电电缆把传感光纤布置在电缆内部，配套温度监测系统用来发现局部过热。9 月 CIOE 时已展示这款供电线缆。光纤在这里不是给 GPU 传输数据，也不是给芯片散热，而是给供电系统提供温度信息。拍法：先显示一段原创简化的机柜电缆剖面，铜导体承担供电、独立的传感通道送出温度数据；在绝缘结构示意中沿线标出一处热异常，再用温度曲线标出告警。原理用示意，不进行高压实物操作。",
+      "caveat": "厂家新闻及展会展示，不是独立实验、第三方部署统计或实际测温精度报告。企业未公开传感解调机制、温度分辨率与实际机柜覆盖规模，不能断言使用何种分布式传感或现场防火效果。其空芯光纤通信试点是另一产品，不可套用。原文配图标注 AI 生成，仅作供电与散热场景示意，不是电缆结构实拍。",
+      "imageUrl": "https://www.ztt.cn/upload/202612/18/202612180819040966.png",
+      "imageAlt": "中天官网 AI 生成的算力机柜与管线场景示意，不是 800 V 电缆实物。",
+      "relatedLinks": [
+        "https://m.ztt.cn/news/show-54043.html"
+      ],
+      "tags": [
+        "AI 基础设施",
+        "800V 直流供电",
+        "光纤传感",
+        "温度监测",
+        "数据中心",
+        "制造"
+      ],
+      "collectedAt": "2026-12-27T02:33:15Z",
+      "updatedAt": "2026-12-27T02:33:15Z"
+    },
+    {
+      "title": "私域运营｜免费讲座报名再多，为什么还是要分清真正参加和独立学习的人？",
+      "url": "https://benerez.substack.com/p/my-2025-lookback-and-2026-lookahead",
+      "category": "社会生活",
+      "source": "Ben Erez 2025 年度复盘 / Maven 原始公开课页面",
+      "publishedAt": "2025-12-31",
+      "description": "产品经理课程作者 Ben Erez 自述，2025 年八场免费的 Lightning Lessons 为课程候补名单带来流量，全年邮件名单增至 13,000 多地址，八场直播共 2,800 名现场参与者（作者口径），最大一场约 7,800 报名。收费课另有八期近 200 名学员；他发现有面试急需的学员等不到下一场，于 10 月后改为自主学习模式，12 月首批参与人数反而更少，但不再依赖教师固定开课。拍法：把报名、到场、实际通关、主动候补、购买拆成五个计数，可在自己的免费 HTML 入门课试一次：每人独立完成一个小工具后再自愿报名后续课，单独问没完成者卡在哪里；按相同来源和时间窗口追踪数据。",
+      "caveat": "历史作者自述，不是 2026 年新增数据，也没有可连接的个人级报名、到场和付费转化分母，不能拿近 200 除以 13,000 当转化率。Maven 原课程页截至本次查阅显示 8,086 students，属于平台显示的累积口径，不等于当时到课或成交；未公开获客成本、净利润和完成率。配图是 2025 年 6 月公开课海报，非本次课程现场实拍。",
+      "imageUrl": "https://d2426xcxuh3ht5.cloudfront.net/h0INesgrTuT4nCYiXy4j_Panel%20%284%20People%29%20%282%29.png",
+      "relatedLinks": [
+        "https://maven.com/p/ba762d/how-top-companies-evaluate-pm-candidates-in-2025"
+      ],
+      "tags": [
+        "私域运营",
+        "免费试学",
+        "候补名单",
+        "课程转化",
+        "自愿订阅",
+        "常青选题"
+      ],
+      "collectedAt": "2026-12-27T02:33:15Z",
+      "updatedAt": "2026-12-27T02:33:15Z"
+    },
+    {
+      "url": "https://www.iscas.ac.cn/xwdt/kyjz/202612/t20261225_8330390.html",
+      "title": "为什么把求解器和 Agent 一起迭代，能解出以前没人解出的约束题？",
+      "category": "AI",
+      "source": "中科院软件所 / 晞德求索 Yuan-Solver",
+      "publishedAt": "2026-12-25",
+      "description": "传统求解器收到题目就开始搜索，Agent 同时分析结构和日志，选择其他求解器，或编写并编译专用剪枝算法，按原始约束核验答案。每批完成后才提炼可复用算法并优化策略，新版本经过独立评测才启用。团队报告在去重后的 SAT/PBS 比赛实例 2273 个及 MIPLIB 2017 实例 240 个中全部求解。拍法：用一个普通排班玩具问题同步展示原搜索树与新剪枝规则；保留原规则检查独立验证，故意给一个错误排班，不能因新算法更快而通过。",
+      "caveat": "机构报告和项目 README 的回顾性测试，不等于夺得现场比赛冠军，也不代表未知问题全能。SAT/PBS 每实例限时 5000/3600 秒、单线程；MIP 7200 秒、12 线程。两处资料的 CPU 型号写法不一致，不采用具体型号或跨机器提速。仓库公开了结果、框架图和部分数据/核验说明，未见完整求解器发布，未复现成绩；评测成本与独立泛化仍需核实。公开框架图仅作出处参考。",
+      "tags": [
+        "Agent Harness",
+        "约束求解",
+        "RSI",
+        "独立验收",
+        "SAT",
+        "MIP"
+      ],
+      "imageUrl": "https://www.iscas.ac.cn/xwdt/kyjz/202612/W020261225644025072768_ORIGIN.png",
+      "relatedLinks": [
+        "https://github.com/shaowei-cai-group/Yuan-Solver"
+      ],
+      "collectedAt": "2026-12-26T08:07:27Z",
+      "updatedAt": "2026-12-26T08:07:27Z"
+    },
+    {
+      "url": "https://home.moretothat.com/p/a-new-chapter-for-more-to-that",
+      "title": "私域运营｜为什么课程开售时，不应该给所有订阅者发销售邮件？",
+      "category": "其他",
+      "source": "Lawrence Yeo 自述 / Kit 平台采访",
+      "publishedAt": "2026-01-23",
+      "description": "插画与写作创作者 Lawrence Yeo 在 2026 年初宣布开始使用 Substack 并开放文章评论，同时保留邮箱回复。作者自己的四周课程页和十天免费 Story Study 入口可见；Kit 后续更新的历史访谈披露，他曾把课程兴趣点击、免费课和讲座导入候补名单，询问学习者最想解决的难题，开售邮件只发给尚未报名的候补者。拍法：公开一节可独立完成的 HTML 小练习，自愿订阅时问一个具体问题；分别量试学开始、实际完成、主动等候、购买和退订，已报名者排除促销。",
+      "caveat": "作者 2026-01-23 自述已有来自22国的数百名学员，不是独立审计。Kit 营销案例 2026-08-10 更新，所述从1.5万至2.4万邮件订阅者发生在2022年起约一年，历史数据；不认为作者当前仍用相同平台配置，不把名单增长归因于单一功能。候补转化分母、收入、成本均未披露；无需复制国外平台或购买服务。图为 Kit 访谈中的历史候补页面。",
+      "tags": [
+        "私域运营",
+        "课程转化",
+        "自愿订阅",
+        "分群",
+        "试学",
+        "常青选题"
+      ],
+      "imageUrl": "https://media.kit.com/post/lawrence-yeo-case-study-05.jpg?auto=format&fit=max&fm=webp&q=50&w=1500",
+      "relatedLinks": [
+        "https://kit.com/resources/blog/lawrence-yeo-case-study",
+        "https://moretothat.com/confirmed-story-study/",
+        "https://moretothat.com/stories-course/"
+      ],
+      "collectedAt": "2026-12-26T08:07:27Z",
+      "updatedAt": "2026-12-26T08:07:27Z"
+    },
+    {
+      "url": "https://ioa.cas.cn/kychg/kyjz/202612/t20261222_8327901.html",
+      "title": "声码器把计算最重的网络部分压到 1 bit，为什么理论算量变小，实际仍不一定更快？",
+      "category": "AI",
+      "source": "中国科学院声学研究所 / BiVoC 论文",
+      "publishedAt": "2026-12-22",
+      "description": "声码器由压缩声学特征恢复波形。BiVoC 把已有信息用解析式恢复、缺失信息交给神经网络估计，并将计算密集部分二值化、敏感部分保留全精度。论文 LibriTTS 基准中 BiVoC 理论计量 1.01 Gops/5秒，PESQ 3.447；直接二值化 HiFiGAN 的 PESQ 1.246，Vocos 全精度则为3.615。拍法：同一段原创新录的人声，显示 mel 频谱到波形的恢复过程，分别标出解析恢复、估计残差、量化模块；最后并排展示理论算量与实测速度两张表，解释为何位运算支持决定收益。",
+      "caveat": "研究所12月22日报道，论文11月17日预印本，IEEE在线发表。理论参数与算量使用作者折算规则，不能当作手机实测能耗/内存。通用 i7-14700F CPU 实测 BiVoC 为实时14.24倍、全精度 Vocos 142.76倍，论文明确未用专门 XNOR/popcount 加速核。未运行模型或听对照音频；引用指标而非复制受保护音频。",
+      "tags": [
+        "语音",
+        "声码器",
+        "混合精度",
+        "二值网络",
+        "边缘计算"
+      ],
+      "imageUrl": "https://ioa.cas.cn/kychg/kyjz/202612/W020261222399343438998_ORIGIN.gif",
+      "relatedLinks": [
+        "https://arxiv.org/html/2611.22593v1",
+        "https://github.com/Andong-Li-speech/BiVoC",
+        "https://doi.org/10.1109/TASLPRO.2026.3751937"
+      ],
+      "collectedAt": "2026-12-26T02:31:21Z",
+      "updatedAt": "2026-12-26T02:31:21Z"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.35410",
+      "title": "版图 DRC、LVS 都过了，为什么 AI 画的模拟电路还可能不可靠？",
+      "category": "半导体",
+      "source": "Xintian Li 等 / BeyondDRC 开放基准",
+      "publishedAt": "2026-12-21",
+      "description": "研究把30种 SKY130A 模拟电路分为基础验证（DRC、LVS、寄生提取与仿真等）与五种留出物理压力检查，例如过孔冗余、迁移、衬底耦合、工艺梯度与阱邻近效应。270次运行中通过基础验证的146张 Agent 版图，94.5%至少一项压力检查落后人工参考。拍法：自绘两个相同的上下金属层示意，一版用一个过孔连接、一版用两个并联过孔。先验证两版导通，再移除同一个连接孔；仅双孔版继续导通。把不跨两层的假孔作为反例，强调几何上有一个孔不等于电连通。",
+      "caveat": "2026年12月21日预印本，压力为研究者定义的确定性物理测试，不是所有产品实测或失效率。此前库内11月模拟版图基准侧重生成与基础验证，本研究是不同设计和五类留出压力评价；不把两者百分比直接对比。 教学图只演示过孔开路，不是论文版图、真实 DRC、SPICE 或芯片实测。图1的公开访问不等于商业复用许可，暂不转存。",
+      "tags": [
+        "EDA",
+        "模拟版图",
+        "DRC",
+        "LVS",
+        "可靠性",
+        "约束"
+      ],
+      "collectedAt": "2026-12-25T08:10:00Z",
+      "updatedAt": "2026-12-26T02:31:21Z",
+      "relatedLinks": [
+        "https://github.com/LiixTT/BeyondDRC",
+        "https://arxiv.org/html/2612.35410v1"
+      ],
+      "noImageReason": "论文图再分发授权未核清；原创教学示意尚未制作和验证。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2610.32813",
+      "title": "AI 已经知道该跑什么命令，为什么还要每执行一次就重新思考？",
+      "category": "AI",
+      "source": "清华大学 / 微软亚洲研究院 HarnessMinusMinus",
+      "publishedAt": "2026-10-23",
+      "description": "用可执行决策图把已决定的命令、参数、依赖和条件保存下来。例如编译命令返回成功即可运行事先确定的测试；失败则交回模型重新判断。报告在98个 HumanEval 任务中 Codex 成功率同为90.82%，平均执行 token 66.72k降至47.02k。拍法：用三条真实测试命令显示普通循环每次调用模型，与有条件的复用图对照；记录所省模型调用和测试回执。",
+      "caveat": "v1 10月23日、v3 11月28日，微软技术报告为11月，12月被再次检索到，不是12月新模型。特定任务集/配置结果不能外推到账户额度，不跳过工具权限、错误校验和语义判断。",
+      "tags": [
+        "Agent Harness",
+        "决策图",
+        "确定性执行",
+        "Token",
+        "工程验收"
+      ],
+      "collectedAt": "2026-12-25T08:10:00Z",
+      "updatedAt": "2026-12-25T08:10:10Z",
+      "imageUrl": "https://raw.githubusercontent.com/microsoft/HarnessMinusMinus/main/docs/assets/readme/guarded-reuse.png",
+      "relatedLinks": [
+        "https://www.microsoft.com/en-us/research/publication/harnessminusminus-a-technical-report-on-efficient-agent-harnesses/",
+        "https://github.com/microsoft/HarnessMinusMinus"
+      ]
+    },
+    {
+      "url": "https://std.xmu.edu.cn/info/2501/89172.htm",
+      "title": "两层原子滑动一点，为什么就能把信息写进发光的半导体？",
+      "category": "半导体",
+      "source": "厦门大学林楷强团队 / Nature Communications",
+      "publishedAt": "2026-12-21",
+      "description": "双层3R-WSe₂中的电子与空穴分别位于两层，形成层间激子。电场驱动微小层间滑移，翻转层间极化和激子偶极方向；发光谱响应随电场出现迟滞。多个独立底栅能写入空间分布，以光谱差异读取0与1。拍法：从两层晶格和上下电极开始，一次电压切换后展示电子空穴与光谱的变化，再演示断开写入电压后读取状态。",
+      "caveat": "校方12月21日报道，论文 DOI 已列；实验是材料及原型器件，不是量产存储芯片。具体保持时间、温度、读写速度与规模需核论文，不把上万次循环自述推断为寿命规格。",
+      "tags": [
+        "二维半导体",
+        "铁电",
+        "层间激子",
+        "非易失存储"
+      ],
+      "collectedAt": "2026-12-25T08:10:00Z",
+      "updatedAt": "2026-12-25T08:10:10Z",
+      "imageUrl": "https://news.xmu.edu.cn/virtual_attach_file.vsb?afc=BLmGGbn77sU4NYLfzr2nzf2MRWknzUksL7UsL8QVUlCbMN70gihFp2hmCIa0MYh2U1y4USyPoRMfo7U4M4MfMmV2nmrRUzCZUzUDUz-aL8VFLlUZMNUaL8QFL4r7M4GJv2bjo4OeoDbT6sLPgDTJQty0LzG8MSyiMRLbMR-JqdRnx&e=.png&nid=543942&tid=1045",
+      "relatedLinks": [
+        "https://doi.org/10.1038/s41467-026-80147-x"
+      ]
+    },
+    {
+      "url": "https://www.cas.cn/syky/202612/t20261224_5127264.shtml",
+      "title": "电容器为什么不能只追求更高电压？一层绝缘原子怎样改变这个取舍？",
+      "category": "半导体",
+      "source": "中科院合肥物质科学研究院 / Nature Energy",
+      "publishedAt": "2026-12-25",
+      "description": "电介质极化越强、可储能潜力越高，但击穿和损耗也约束性能。团队让铋层状薄膜中的高绝缘层抑制载流子输运，用堆垛层错与掺杂增强面外极化。报告薄膜可恢复能量密度181.3 J/cm³、效率91.2%。拍法：先画充放电P-E曲线和对应面积，再放大层状结构，让绝缘层与局域畸变分别影响击穿和极化。",
+      "caveat": "中科院网页正文日期12月25日（URL为24日），原论文12月2日，基金委12月11日已有报道。数值为研究薄膜、指定测试条件，不是完整电容或电池的系统能量密度，也不证明可批产。",
+      "tags": [
+        "电介质",
+        "薄膜",
+        "电容储能",
+        "晶体结构"
+      ],
+      "collectedAt": "2026-12-25T08:10:00Z",
+      "updatedAt": "2026-12-25T08:10:10Z",
+      "imageUrl": "https://www.cas.cn/syky/202612/W020261225314736493011.png",
+      "relatedLinks": [
+        "https://www.nsfc.gov.cn/p1/3381/2825/147407.html",
+        "https://doi.org/10.1038/s41560-026-02165-9"
+      ]
+    },
+    {
+      "url": "https://www.aidanhelfant.com/3-lessons-from-my-failed-course-launch/",
+      "title": "私域运营｜76人主动候补，为什么课程卖到第四天只有两笔订单？",
+      "category": "其他",
+      "source": "Aidan Helfant / 课程发售失败复盘",
+      "publishedAt": "2023-12-17",
+      "description": "作者先让订阅者从三种主题中点击选择，招募4名内测者，再按周制作并访谈。上线时76人候补，第四天前仅2笔订单；最后一天附近降价100美元，整周20人报名，作者报告营收1847.10美元，低于预期。拍法：画出候补与实际购买两个独立计数，在报名页先问哪类学习者、预算以及是否完成免费实操，再分组观察购买和7日交付。",
+      "caveat": "历史自述，候补中的学生比例属作者推测，20人未必全部来自76人；价格调整与截止日重叠，无法判断何者导致增加。截图为作者公开销售数字，不证明净利润；不建议照搬营销群发或虚构稀缺。",
+      "tags": [
+        "私域运营",
+        "候补名单",
+        "课程定价",
+        "失败复盘",
+        "教学"
+      ],
+      "collectedAt": "2026-12-25T08:10:00Z",
+      "updatedAt": "2026-12-25T08:10:10Z",
+      "imageUrl": "https://i.imgur.com/AOsg127.png"
+    },
+    {
+      "title": "同样的光纤传播时间，为什么空芯能把数据中心拉开到 180 公里？",
+      "url": "https://techcommunity.microsoft.com/blog/AzureNetworkingBlog/hollow-core-fiber-in-azure%E2%80%99s-network-delivering-in-2026-and-scaling-what%E2%80%99s-next/4582365",
+      "category": "科技产品",
+      "source": "Microsoft Azure Networking Blog / 中天科技集团原始公告",
+      "publishedAt": "2026-12-15",
+      "description": "Azure 报告已部署约 1.5 万公里空芯光纤，部分线路承载客户流量。让光主要在空腔空气而非玻璃中传播，可将光纤传播耗时降低约三分之一；同等传播限制下，传统光纤约120公里、空芯约180公里。中天科技 12 月18日另报反谐振空芯光纤现网试点最低衰减0.033 dB/km。拍法：玻璃芯与周围薄壁玻璃结构围出空芯的两条路线，同时显示光脉冲和约0.6ms单向传播示意，另画衰减与时延两种不同测量结果。",
+      "caveat": "基于常规玻璃光纤约5微秒/km、空气约3.33微秒/km的近似计算，不是端到端 RTT，不含光电转换、路由与排队；1.5 万公里是部署的光纤长度，不能等同独立路由长度。32芯生产部署、144芯设计研发，后者并非已经量产；中天试点是独立报道，无证据是 Azure 供应商。封面为微软英国研究设施。",
+      "imageUrl": "https://techcommunity.microsoft.com/t5/s/gxcuf89792/images/bS00NTgyMzY1LURZWVhHZw?image-dimensions=999x265&revision=4",
+      "relatedLinks": [
+        "https://www.ztt.cn/news/show-54107.html",
+        "https://www.nature.com/articles/s41467-020-19910-7"
+      ],
+      "tags": [
+        "光通信",
+        "空芯光纤",
+        "数据中心",
+        "光纤传播",
+        "制造"
+      ],
+      "collectedAt": "2026-12-25T02:30:42.318Z",
+      "updatedAt": "2026-12-25T08:10:10Z"
+    },
+    {
+      "title": "为什么给高频变压器磁芯保留一些应力，反而能让它不怕挤压？",
+      "url": "https://dimst.cas.cn/kyjz/202612/t20261224_8329916.html",
+      "category": "科技产品",
+      "source": "中科院东莞材料科学与技术研究所 / Science China Physics, Mechanics & Astronomy",
+      "publishedAt": "2026-12-24",
+      "description": "研究团队用两步热处理控制铁基纳米晶带材内应力分布；提出均匀弱钉扎可避免外部载荷导致局部强钉扎，使磁畴响应更稳定。磁芯外径压缩10%后，50 kHz至1 MHz的有效磁导率只降约5%，100 kHz铁芯损耗增加约5%。拍法：两个同样尺寸环形磁芯逐渐压扁，放大展示均匀分布与局部集中应力，再切到实测磁导率/损耗曲线。",
+      "caveat": "研究机构12月24日报道，论文发表时间以论文为准。数据是特定材料、热处理与压缩工况；并非已验证固态变压器整机寿命或工业量产良率。团队用磁光克尔和中子暗场提供表面与内部磁畴证据。",
+      "imageUrl": "https://dimst.cas.cn/kyjz/202612/W020261224640964423441.jpg",
+      "relatedLinks": [
+        "https://www.sciengine.com/SCPMA/doi/10.1360/s11433-026-3149-1"
+      ],
+      "tags": [
+        "磁芯",
+        "固态变压器",
+        "磁畴",
+        "高频",
+        "应力工程"
+      ],
+      "collectedAt": "2026-12-25T02:30:42.318Z",
+      "updatedAt": "2026-12-25T08:10:10Z"
+    },
+    {
+      "title": "私域运营｜刚订阅就问两个问题，为什么比立即推销更有用？",
+      "url": "https://inboxcollective.com/how-i-built-a-welcome-series-for-my-newsletter/",
+      "category": "社会生活",
+      "source": "Dan Oshinsky / Not a Newsletter 创作者自述",
+      "publishedAt": "2022-07-09",
+      "description": "Dan 在新订阅者收到的第一封邮件里请读者说明自身工作场景和当前最大难题；三天后给可填写的练习表，再陆续补充长期有用的资料。他报告首封打开率76%、约五分之一回复，并用回复研究未来内容。拍法：一张欢迎卡只问两件事，给明确自愿参与的学习者一个短练习；统计答复人数/收到欢迎信息人数、练习完成率和7天后主动回访，而不是只看进群数。",
+      "caveat": "2022年作者历史自述，未披露样本量或控制组，打开率受技术测量影响，不可推断为销售转化或邮件送达的因果证据。适合低成本先试问答与回访，不是购买营销工具或自动群发建议；入口遵循各内容平台规则。",
+      "imageUrl": "https://cdn.sanity.io/images/mhio8dgm/production/f9db6324ca476d6f434d2da6c6bb513d3d18f682-502x502.png?auto=format&fit=max&q=90&w=502",
+      "relatedLinks": [],
+      "tags": [
+        "私域运营",
+        "欢迎流程",
+        "用户研究",
+        "自愿订阅",
+        "常青选题"
+      ],
+      "collectedAt": "2026-12-25T02:30:42.318Z",
+      "updatedAt": "2026-12-25T08:10:10Z"
+    },
+    {
+      "title": "为什么一座巨大的环形光源，能拿 X 射线给材料拍电影？",
+      "url": "https://ihep.cas.cn/dkxzz/HEPS/xwdt/2026/202612/t20261223_8328471.html",
+      "category": "科技产品",
+      "source": "中科院高能物理研究所 HEPS 国家验收公告",
+      "publishedAt": "2026-12-23",
+      "description": "高能同步辐射光源 HEPS 12 月 23 日通过国家验收，开始正式运行。加速电子并偏转轨道产生高亮度 X 射线，经光束线照射样品；低发射度提高光束相干性。建设方报告试运行中记录了镍基高温合金增材制造的匙孔、气孔形成过程。拍法：从储存环切换至明确标注的独立实验原理示意（SSRL，2019，钛合金）：加工激光转弯减速、凹陷加深、随后塌陷封住气体；侧向 X 射线成像记录变化。解释为什么仅看凝固后的孔无法确定何时生成。",
+      "caveat": "建设方报告 2024 年第一束光、2025 年试运行、2026 年验收三个阶段。截至12月12日提供2.5万余用户机时、900余项实验；纳米空间、皮秒时间等指标适用于不同线站条件，不能理解为任何样品同时达到全部精度。 HEPS 公告没有说明该镍合金实验的精确增材工艺及帧率。SSRL 钛合金实验是独立例证，不是 HEPS 实测画面；功率调制在论文对照轨迹中未检测到气孔，不代表普遍消除。",
+      "imageUrl": "https://ihep.cas.cn/dkxzz/HEPS/xwdt/2026/202612/W020261223563100342889_ORIGIN.jpg",
+      "tags": [
+        "同步辐射",
+        "材料表征",
+        "科研基建"
+      ],
+      "collectedAt": "2026-12-24T08:05:33Z",
+      "updatedAt": "2026-12-25T08:10:10Z",
+      "relatedLinks": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6491446/"
+      ]
+    },
+    {
+      "title": "一台只有旋钮的调音台，怎么让 AI 把它变成建模控制器？",
+      "url": "https://news.mit.edu/2026/tangimap-agentic-system-personalizes-physical-controls-help-users-dj-their-art-1124",
+      "category": "AI",
+      "source": "MIT CSAIL / Yunyi Zhu、Chang Xiao 的 TangiMap",
+      "publishedAt": "2026-11-24",
+      "description": "TangiMap 根据应用 API、MCP 或截图等获取软件和输入设备信息，把语义与控件能力放入文件，再分配数字功能给物理旋钮和按键。作者演示在 Blender 中操作模型材质，也让调音台控制 Lightroom 参数。拍法：用三只虚拟旋钮演示原本的音量功能如何被重新映射为模型材质参数；高亮真实参数值与输入映射，不把自然语言本身当成执行。",
+      "caveat": "UIST 2026 研究原型，作者针对应用定制界面，计划更多用户研究；不证明任意软件、任意设备自动接入或更快。MIT 图为 Alex Shipps / MIT CSAIL 示意，非实机照片。",
+      "imageUrl": "https://news.mit.edu/sites/default/files/styles/news_article__image_gallery/public/images/202611/MIT-TangiMap.png?itok=jmCSubeQ",
+      "relatedLinks": [
+        "https://yunyi-zhu.github.io/tangimap/"
+      ],
+      "tags": [
+        "Agent",
+        "MCP",
+        "人机交互",
+        "可重映射控制"
+      ],
+      "collectedAt": "2026-12-24T08:05:33Z",
+      "updatedAt": "2026-12-25T08:10:10Z"
+    },
+    {
+      "title": "AI 写的仿真程序三种算法都通过，为什么结果仍能差 12%？",
+      "url": "https://www.anthropic.com/research/will-claude-discover-dark-matter",
+      "category": "AI",
+      "source": "UC Berkeley 物理学者 Ben Safdi / Anthropic 署名客座文章",
+      "publishedAt": "2026-12-22",
+      "description": "研究团队用 Claude 开发可通过 CLI、Python、MCP 等调用的暗物质探测器仿真代码。在一次验证中三种计算方法同样通过，但共用错误使某个数值偏了12%。团队把验证条件先冻结，再写实现，并故意植入错误测试能否发现。拍法：一个有已知解析答案的物理小算例，三种方法共享同一有误输入，再用独立答案揭示共同偏差。",
+      "caveat": "作者第一手复盘，仿真替代与预计降成本不等于实验已完成或发现暗物质；半米级 CAL-Pathfinder 在建，计划2027年初运行，大型 CAL 尚未获资助。配图是正在组装的原型，不是已完成的整套 CAL。",
+      "imageUrl": "https://assets.claude.com/d06ebf0a97efc4fc0375a7fd89e7bd0125d3d892.jpg?fit=max&fm=webp&q=70&w=2560",
+      "relatedLinks": [
+        "https://github.com/bsafdi/axionMultiPhysics"
+      ],
+      "tags": [
+        "仿真",
+        "测试预言机",
+        "验证",
+        "Agent"
+      ],
+      "collectedAt": "2026-12-24T08:05:33Z",
+      "updatedAt": "2026-12-25T08:10:10Z"
+    },
+    {
+      "title": "为什么把晶体带到空间站生长，反而更容易长得完整？",
+      "url": "https://ipc.cas.cn/xwzx/kyjz/202612/t20261204_8321590.html",
+      "category": "半导体",
+      "source": "中科院理化技术研究所人工晶体研究发展中心",
+      "publishedAt": "2026-12-04",
+      "description": "团队在空间站完成深紫外非线性光学晶体 KBBF 在轨生长实验，报告晶体平面达到 7×7 mm、整体尺寸为地面对照的2.5倍，并观察到缺陷减少。微重力抑制浮力驱动的液体对流，使固液边界更稳定。拍法：从两颗真实对照样品开始，分别示意有重力与微重力时的流动，再回到可测量的晶体尺寸和质量。",
+      "caveat": "12月4日为机构报道，11月24日发布会已介绍，论文 Journal of Crystal Growth 681, 128529。毫米级样品研究，不代表可在地面批产、可制造光刻机或实现任意尺度；不将材料研究与整机制造画等号。 封面改用中科院官网12月10日转载的同一组在轨与地面对照照片，原研究所图链本轮503。",
+      "imageUrl": "https://www.cas.cn/syky/202612/W020261207532644357167.jpg",
+      "relatedLinks": [
+        "https://www.sciencedirect.com/science/article/pii/S0022024826000461",
+        "https://www.cas.cn/syky/202612/t20261207_5125764.shtml"
+      ],
+      "tags": [
+        "光学晶体",
+        "微重力",
+        "材料生长"
+      ],
+      "collectedAt": "2026-12-24T08:05:33Z",
+      "updatedAt": "2026-12-25T08:10:10Z"
+    },
+    {
+      "title": "私域运营｜订阅者只想看日常干货，不想收课程销售邮件怎么办？",
+      "url": "https://juliasaxena.com/full-recap-how-we-launched-minimum-viable-video-for-the-first-time/",
+      "category": "社会生活",
+      "source": "Julia Saxena / Cam Houser 首次 Minimum Viable Video 课程复盘",
+      "publishedAt": "2020-11-26",
+      "description": "二人先用90分钟免费实操课验证内容，再提供六天自愿订阅教程。发布期日常通讯照常，销售邮件额外提供单独退出入口；读者可不收促销却继续看原通讯。作者称首班20人，某次活动40人、另一次3人其中2人成学员。拍法：用三个状态表示普通关注、主动试学、报名意愿；小规模课程实验只给明确愿意的人发招生信息，衡量试学完成率、退订率、实际付款数。",
+      "caveat": "2020 年作者历史自述，不是平台独立验证。没有完整渠道归因或销售邮件退订率，不能把20人成果归给任一单独做法；不照搬高频群发、自动邮件追踪和私信。",
+      "imageUrl": "https://juliasaxena.com/wp-content/uploads/2020/11/MVV-Total-Student-Enrollment.png",
+      "tags": [
+        "私域运营",
+        "自愿订阅",
+        "试学",
+        "常青选题"
+      ],
+      "collectedAt": "2026-12-24T08:05:33Z",
+      "updatedAt": "2026-12-25T08:10:10Z",
+      "relatedLinks": []
+    },
+    {
+      "title": "AI 帮研究员做完任务，为什么越模糊的目标越难交给它？",
+      "url": "https://www.anthropic.com/research/ai-changing-ai-research",
+      "source": "Anthropic 研发内部观察报告",
+      "category": "AI",
+      "publishedAt": "2026-12-21",
+      "description": "Anthropic 对 542 类研发工作按自动化程度分级。到 11 月下旬，约半数工作进入 AI 主导执行、人负责监督与批准的 AL4；10 月目标最明确的任务中 78% 达 AL4 或更高，目标最模糊的一组仅 14%。拍法：同一个界面修改，一次只说高级一点，一次给明确目标、样例和验收条件，再展示人在哪一步批准。",
+      "caveat": "机构内部观察与分级估计，任务构成可能变化，不证明因果或其他机构效果。没有达到完全自动化 AL5 的研发领域；代码产出量不等于质量或生产率。",
+      "imageUrl": "https://assets.claude.com/f9d9b81ce7db26d9351be520d019b4b483a79f2f.png?fit=max&fm=webp&q=70&w=2560",
+      "tags": [
+        "Agent",
+        "任务约束",
+        "研发自动化"
+      ],
+      "collectedAt": "2026-12-24T02:35:55Z",
+      "updatedAt": "2026-12-25T08:10:10Z",
+      "relatedLinks": []
+    },
+    {
+      "title": "为什么同一块压电材料，加电后能从收缩变成伸长？",
+      "url": "https://www.iop.cas.cn/xwzx/kydt/202612/t20261222_8327772.html",
+      "source": "中科院物理所与浙江大学团队",
+      "category": "半导体",
+      "publishedAt": "2026-12-22",
+      "description": "研究者在少层 γ-InSe 中用原位加电 STEM 观察层间滑移与层内原子倾斜。高正偏压下的局部结构使离子弛豫的正贡献超过电子贡献的负项，横向压电响应系数因此由负转正。拍法：三种堆垛并排，慢慢扫电压，先让层滑动再显示晶格畸变和响应曲线斜率反转。",
+      "caveat": "机构发布的是原子尺度局部响应及计算解释，不是微驱动器量产；论文 DOI 指向 2026 年 10 月研究，12 月 22 日为研究所报道日期。图为机构发表的 STEM 与示意组合。 原图本轮在网页检索中已显示，云端图片请求503；中转是否成功须在实际发布后验证。",
+      "imageUrl": "https://iop.cas.cn/xwzx/kydt/202612/W020261222326856191562_ORIGIN.jpg",
+      "relatedLinks": [
+        "https://doi.org/10.1016/j.scib.2026.10.025"
+      ],
+      "tags": [
+        "二维半导体",
+        "压电",
+        "原位 STEM"
+      ],
+      "collectedAt": "2026-12-24T02:35:55Z",
+      "updatedAt": "2026-12-25T08:10:10Z"
+    },
+    {
+      "title": "把太赫兹光谱仪塞上芯片，怎样认出混合物里的分子？",
+      "url": "https://news.nankai.edu.cn/zhxw/system/2026/12/23/030076029.shtml",
+      "source": "南开大学团队｜年度光学研究进展",
+      "category": "半导体",
+      "publishedAt": "2026-12-23",
+      "description": "在不足 1 平方厘米的铌酸锂芯片上集成太赫兹产生、传输、传感和探测；飞秒激光激发与读出，表面超结构把场集中到待测分子附近，增强分子与电磁场作用。团队在四种组分的混合样品上报告定量相对误差低于 3.6%。拍法：从分立光路缩成芯片内部波导，再放大分子区展示四组吸收指纹。",
+      "caveat": "12 月 23 日是校方报道入选年度光学进展，成果论文分别发表于 4 月、8 月。五个数量级是报道所称功能模块尺寸缩小，不是整套设备或成本；仍需外部飞秒激光，未证明商用药品检测能力。",
+      "imageUrl": "https://news.nankai.edu.cn/pic/003/000/936/00300093639_a5b8ac78.png",
+      "tags": [
+        "太赫兹",
+        "铌酸锂",
+        "超表面"
+      ],
+      "collectedAt": "2026-12-24T02:35:55Z",
+      "updatedAt": "2026-12-25T08:10:10Z",
+      "relatedLinks": []
+    },
+    {
+      "title": "光不直接照到原子上，怎么读出它的量子状态？",
+      "url": "https://news.mit.edu/2026/physicists-use-light-to-see-atom-without-illuminating-it-1223",
+      "source": "MIT 研究团队与 Physical Review X",
+      "category": "科技产品",
+      "publishedAt": "2026-12-23",
+      "description": "光子穿过一团里德堡原子形成同时具有光与物质性质的极化激元；它与光束外另一颗里德堡原子相互作用，最后离开原子云恢复为光子。计数离开的光子即可间接读取外部原子状态，实验耗时数十微秒。拍法：两个区域分别标出探测光和目标原子，突出真正被探测的是离开原子云的光，而非目标直接发出的光。",
+      "caveat": "单原子实验，不等于通用量子计算机提速，非破坏性读出仍是测量，不代表任意叠加态不坍缩。作者称比常用检测快逾百倍，依赖比较条件。配图为 Sampson Wilcox / RLE 示意，MIT News 标注 CC BY-NC-ND，仅供原源预览，商用需另获授权。",
+      "imageUrl": "https://news.mit.edu/sites/default/files/styles/news_article__image_gallery/public/images/202612/MIT-rydberg_atom-01-press_0.jpg?itok=zfHandFZ",
+      "tags": [
+        "量子读出",
+        "里德堡原子",
+        "极化激元"
+      ],
+      "collectedAt": "2026-12-24T02:35:55Z",
+      "updatedAt": "2026-12-25T08:10:10Z",
+      "relatedLinks": []
+    },
+    {
+      "title": "私域运营｜只有 71 位邮件订阅者，第一门课能怎么开始卖？",
+      "url": "https://scrappyu.com/course-launch-case-study/",
+      "source": "Regina Anaejionu 创作者本人首课复盘",
+      "category": "社会生活",
+      "publishedAt": "",
+      "description": "Regina 回顾 2014 年首次在线付费课：先做约17篇公开文章及免费课，形成小规模自愿订阅名单；随后用详细大纲、工作表和分周交付的方式发布为期7周的课程，当时内容还未全部制作完。自述首轮净收入1350美元；她估计约11位买家是71位名单中的熟悉姓名。拍法：先发布一个可独立完成的免费练习和下一阶段大纲，明确自愿订阅；按体验课完成人数、授权订阅人数和实际付款人数分别统计，不拿浏览量当转化。",
+      "caveat": "历史经验复盘，作者承认当时没有可靠来源归因，约11/71并非精确漏斗或通用转化。实际课程启动于2014年，原复盘页面精确发布日期未确认。作者原先付费购买了课程插件，不能说原案例零成本；可用现有免费网页尝试小规模验证。",
+      "imageUrl": "https://scrappyu.com/wp-content/uploads/2016/08/Case-Study-Cheat-Sheet-Preview.webp",
+      "tags": [
+        "私域运营",
+        "知识创作者",
+        "首课",
+        "常青选题"
+      ],
+      "collectedAt": "2026-12-24T02:35:55Z",
+      "updatedAt": "2026-12-25T08:10:10Z",
+      "relatedLinks": []
+    },
+    {
+      "url": "https://www.minimax.io/blog/eda-chip-design",
+      "title": "AI 写完 RTL，怎么知道它真的能变成一块芯片？",
+      "category": "半导体",
+      "source": "MiniMax 官方工程报告",
+      "description": "MiniMax 联合华大九天、计算所 ChipGPT 团队，把七款国产 EDA 工具接入数字设计训练环境，M4 根据架构规格写 RTL、调用综合、布局布线与验证，再读报告迭代。55nm ePDK 设计约 427.5 万逻辑门，两类 FPGA 上 4920 万组激励与参考输出逐位一致。拍法：同一个注意力算子，依次展示 RTL、合成网表、版图及 FPGA 输出比对；每关都标清验收依据，而非把生成代码当完成流片。",
+      "caveat": "官方报告，硬件验证是 FPGA，不是已流片的 55nm ASIC；7.86 倍能效是特定 32K 工作负载同延迟约束下的评估，不代表全模型；最终签核仍由工程师负责。",
+      "tags": [
+        "EDA",
+        "芯片设计",
+        "FDE",
+        "Agent 验收"
+      ],
+      "publishedAt": "2026-12-22",
+      "imageUrl": "https://file.cdn.minimax.io/public/eda-chip-design-fpga-03-1797921441538.png?x-oss-process=image%2Fformat%2Cwebp",
+      "collectedAt": "2026-12-23T08:01:53Z",
+      "updatedAt": "2026-12-25T08:10:10Z"
+    },
+    {
+      "url": "https://news.mit.edu/2026/mit-engineers-use-ai-reduce-wear-and-tear-green-hydrogen-production-1222",
+      "title": "电价低就开电解槽，为什么反而可能让设备更快老化？",
+      "category": "科技产品",
+      "source": "MIT News 研究团队",
+      "description": "可再生电价随时间波动，但频繁启停和电流突变会使阴离子交换膜水电解槽材料退化。团队先测量不同工况，再用带物理信息的模型预测电压变化，强化学习每15分钟权衡制氢、电价与退化。拍法：上下两条相同电价曲线，分别驱动只看电价的开停策略与保留小待机电流的策略；展示相同预计产氢量下的电压漂移。",
+      "caveat": "200 小时对比试验，优化策略的平均槽电压增量约降60%，预计产氢量相近；这是特定装置的退化代理指标，并非实际寿命增加60%或已在工业厂量产。",
+      "tags": [
+        "电解槽",
+        "强化学习",
+        "设备寿命"
+      ],
+      "publishedAt": "2026-12-22",
+      "imageUrl": "https://news.mit.edu/sites/default/files/styles/news_article__image_gallery/public/images/202612/MIT-Hydrogen-Scheduling-01-press_0.jpg?itok=k8igAYLK",
+      "collectedAt": "2026-12-23T08:01:53Z",
+      "updatedAt": "2026-12-25T08:10:10Z"
+    },
+    {
+      "url": "https://mat.shu.edu.cn/info/1016/31958.htm",
+      "title": "芯片怎么捉住一颗稀有细胞，数完后还能让它活着离开？",
+      "category": "半导体",
+      "source": "上海大学材料学院",
+      "description": "研究团队用导电骨架和两种功能侧链构建有机混合离子电子导体电极。亲水环境减少无关细胞黏附，识别配体抓住目标细胞；细胞遮挡离子通路，电流随之变化，电刺激改变可逆结合使细胞脱离。拍法：用俯视微电极和剖面双视角展示捕获、读信号、定点释放三个步骤，再对照传统分开处理的流程。",
+      "caveat": "11月24日高校报道，特定加标样本与微电极布局最高约81%捕获效率、96%纯度，估计检出限最低1个细胞；不是临床真实筛查灵敏度或成熟医疗设备。",
+      "tags": [
+        "生物芯片",
+        "微纳加工",
+        "电化学传感"
+      ],
+      "publishedAt": "2026-11-24",
+      "noImageReason": "高校原文三张技术图公开链接未能可靠访问，不用无关图库图片冒充论文插图。",
+      "collectedAt": "2026-12-23T08:01:53Z",
+      "updatedAt": "2026-12-25T08:10:10Z"
+    },
+    {
+      "title": "微调 AI 时明明只改少量参数，为什么内存还是会爆？",
+      "url": "https://news.mit.edu/2026/to-adapt-ai-model-to-small-device-keep-training-notes-concise-1217",
+      "category": "AI",
+      "source": "MIT CSAIL / Harvard，Irene Tenison 等研究团队",
+      "publishedAt": "2026-12-17",
+      "description": "LARS 将适配器保存的逐 token 中间激活压缩到序列级低秩空间，以减少训练时的内存占用，而不只减少被更新的权重数量。论文在序列长1024的比较中，相对 LoRA 整体内存分别减少GPU 23%、CPU 47.8%。拍法：两条训练链都只改少量权重，分别在反向传播前保存逐 token 激活和聚合后的低秩表示，用储存格数显示内存差别，随后核对同一任务质量。",
+      "caveat": "论文预印本2026年4月首发、10月修订、11月会议，12月17日为机构报道。小设备测试不证明可在普通手机训练任意大模型；部分任务准确率略低于LoRA，不是推理KV缓存压缩或模型参数量下降。MIT封面为概念插图。",
+      "imageUrl": "https://news.mit.edu/sites/default/files/styles/news_article__image_gallery/public/images/202612/MIT-LARS2.png?itok=93-6E5im",
+      "relatedLinks": [
+        "https://arxiv.org/abs/2604.22783"
+      ],
+      "tags": [
+        "端侧AI",
+        "微调",
+        "LoRA",
+        "激活压缩",
+        "内存"
+      ],
+      "collectedAt": "2026-12-23T08:01:53Z",
+      "updatedAt": "2026-12-25T08:10:10Z"
+    },
+    {
+      "url": "https://www.woshipm.com/share/5907776.html",
+      "title": "私域运营｜课程目录还没写成正文，为什么能帮种子用户判断值不值得学？",
+      "category": "社会生活",
+      "source": "飞巴原创运营复盘",
+      "description": "2023 年作者自述先把专栏梳理成约10章、50个题目，正式内容更新前约40人订阅；此后更新内容、由种子用户一起打磨结构与导图，并通过创作者朋友推荐，第7天800余付费订阅。可借鉴的是先让人看到学习路径，再根据内测反馈改内容，而不是一开始录完全部视频。拍法：同一目录制作可点击的第零课样章，请自愿参加的人独立完成一次保存、修改、重新打开 HTML 的练习；记录看过样章人数、独立通过人数和7日复访人数。",
+      "caveat": "作者自述，存在合作伙伴分销、原始社群与推荐效应；缺完整触达分母，不能推导转化率或复制收益。本篇发表于2023年，不把历史平台玩法当成现行政策。",
+      "tags": [
+        "私域运营",
+        "种子用户",
+        "课程内测",
+        "样章"
+      ],
+      "publishedAt": "2023-09-22",
+      "noImageReason": "原文数据截图当前无法稳定取图，通用题图与具体案例无关。",
+      "collectedAt": "2026-12-23T08:01:53Z",
+      "updatedAt": "2026-12-25T08:10:10Z"
+    },
+    {
+      "url": "https://www.kimi.com/en/blog/kimi-k3-2-flash",
+      "title": "主 Agent 负责规划，小模型跑腿，Kimi 为什么把工作拆成两种模型？",
+      "category": "AI",
+      "source": "月之暗面 / Kimi 技术博客",
+      "publishedAt": "2026-12-22",
+      "description": "K3.2 Flash 支持原生图像、视频输入及约 100 万 token 上下文。官方建议让 K3.1 Pro 做规划和复核，Flash 并行查代码、执行测试、处理文档；它明确承认大难题仍更适合 Pro。拍法：用同一份小型项目给两组 Agent 分配同样的三个检查任务，比独立通过的检查数、最长阻塞项及模型消耗，别只看吐字速度。",
+      "caveat": "官方博客12月22日、Kimi Code更新日志标12月21日，发布时间口径不同。API和开放权重仅公布计划，未据此认定已经可用；公布的基准为厂商自测，原生视频输入不等于视频生成；官方也提示范围越界和过度思考。",
+      "tags": [
+        "Agent编排",
+        "并行验证",
+        "Kimi",
+        "多模态",
+        "上下文"
+      ],
+      "imageUrl": "https://kimi-img.kimi.ai/pub/slides/kimi-fs/managed-assets/83d3cb46-f214-4f02-9a2a-1e798fa53f31.webp",
+      "relatedLinks": [
+        "https://www.kimi.com/code/docs/en/kimi-code/whats-new.html",
+        "https://www.kimi.com/resources/kimi-k3-2-flash-pricing"
+      ],
+      "collectedAt": "2026-12-23T02:35:00Z",
+      "updatedAt": "2026-12-25T08:10:10Z"
+    },
+    {
+      "url": "https://worldlabs.ai/blog/martel",
+      "title": "同一张照片生成一座村庄，AI 怎么让你绕到房子背后还看见同一栋房子？",
+      "category": "AI",
+      "source": "World Labs / Martel 研究团队",
+      "publishedAt": "2026-12-21",
+      "description": "Martel 不逐帧重新画景色，而先在体素网格中生成几何，再生成外观；细节块可表示为 Gaussian splats 或带 PBR 材质的三角网格。作者展示约10米尺度单块与由粗布局组合细节块的世界。拍法：先固定一张乡村图，让镜头绕到树后再回起点，对比逐视角生成和固定3D场景；再单独标可编辑几何、重打光、碰撞体三个验收项。",
+      "caveat": "研究公开演示，不等于已可购买或使用的 API/开放权重。作者注明部分远景、天空和天气用于展示；单图推断看不到的几何不是实测尺寸，不能直接当工程 CAD 或仿真结果。",
+      "tags": [
+        "三维生成",
+        "体素",
+        "高斯泼溅",
+        "PBR",
+        "可编辑场景"
+      ],
+      "imageUrl": "https://wlt-ai-cdn.art/martel/assets/block-places/261216/snowy-village/thumbnail.webp",
+      "collectedAt": "2026-12-23T02:35:00Z",
+      "updatedAt": "2026-12-25T08:10:10Z"
+    },
+    {
+      "url": "https://www.mri.psu.edu/news/news/new-way-connect-ultrathin-transistors-could-fit-more-computing-power-chip",
+      "title": "晶体管只剩几个原子厚，为什么金属接点反而要从侧面接进去？",
+      "category": "半导体",
+      "source": "Penn State Materials Research Institute",
+      "publishedAt": "2026-12-17",
+      "description": "团队在蚀刻露出二维材料侧边后，用原子层沉积形成接触。报告测试200只采用TiS₂接触的MoS₂和WSe₂晶体管及20个反相器；另一独立演示用TiN共同连接三层隔离的MoS₂薄层侧边。拍法：用同尺寸剖面对比金属覆盖顶部与沿侧壁接到三层沟道，动画让电流跨接触界面，指出空间节省与接触电阻并非一回事。",
+      "caveat": "三层共享TiN接触是单独的显微结构验证，不等于三个独立工作晶体管或成熟工艺；TiS₂接触到沟道仍有明显能垒与电阻，商业可用性及可靠性未证实。",
+      "tags": [
+        "二维半导体",
+        "边缘接触",
+        "ALD",
+        "MoS2",
+        "三维集成"
+      ],
+      "imageUrl": "https://www.mri.psu.edu/sites/default/files/styles/large/public/inline-news-images/NatureElectronics02-DeviceFab_S.Das_.png?itok=Xj6A2Mf7",
+      "relatedLinks": [
+        "https://www.mip.psu.edu/news/news/new-way-connect-ultrathin-transistors-could-fit-more-computing-power-chip"
+      ],
+      "collectedAt": "2026-12-23T02:35:00Z",
+      "updatedAt": "2026-12-25T08:10:10Z"
+    },
+    {
+      "url": "https://www.cas.cn/cm/202612/t20261221_5126842.shtml",
+      "title": "碳化硅晶片硬到难加工，为什么切出来之后还要做化学机械抛光？",
+      "category": "半导体",
+      "source": "中国科学院官网转载光明网 / 物理所郭建刚研究员访谈",
+      "publishedAt": "2026-12-21",
+      "description": "物理所研究员介绍：晶锭先磨平和规整外圆，金刚石线锯切片，之后机械抛光，最后CMP改善待外延表面。硬材料切成薄片并不意味着表面已经可用于外延。拍法：用同一圆片的截面放大显示切片留下的高低起伏，再演示磨粒与化学作用结合逐步减小微观起伏，区分晶圆厚度、翘曲和局部表面粗糙度。",
+      "caveat": "这是研究员回顾加工链路，不是12月首次量产或新设备发布。访谈提及0.2纳米表面平整度，但未给测量尺度、RMS等指标定义，不可把它当整片厚度均匀性或全部产线通用规范。",
+      "tags": [
+        "SiC",
+        "CMP",
+        "晶圆加工",
+        "表面粗糙度",
+        "外延"
+      ],
+      "noImageReason": "已核文章为研究员访谈，未确认可用于解释CMP的工艺原图；不用人物照代替技术示意图。",
+      "collectedAt": "2026-12-23T02:35:00Z",
+      "updatedAt": "2026-12-25T08:10:10Z"
+    },
+    {
+      "url": "https://monicalent.com/paid-community-launch/",
+      "title": "私域运营｜首批69个付费成员，为什么只有约三成关注她的 Twitter？",
+      "category": "社会生活",
+      "source": "Monica Lent / Blogging for Devs 创作者复盘",
+      "publishedAt": "2020-11-25",
+      "description": "作者5月开7天免费邮件课，7月内部社群试运营，后转为收费；首周69名新付费会员，约72.5%来自已有邮件订阅，31%关注其Twitter，来源可重叠。首周收入约5000美元，作者另报月经常性收入516美元。拍法：画公开内容→主动订阅→完成一个可交付练习→互评/复访→自愿购买的路径。先邀请读者完成一个可独立运行的HTML小工具，再观察七天后是否仍愿意使用或主动提出需求；登记独立完成人数、留存和购买来源，而非粉丝数。",
+      "caveat": "2020年历史自述，非今天新发布。归因图是作者自报且渠道交叠；约4000邮件订阅不等于全部收到/尝试/付费，不能归因因果或算专属转化。5000美元含终身与订阅等非持续现金流，不等于利润、MRR或长期留存。图为作者原文数据图，仅作出处参考。",
+      "tags": [
+        "私域运营",
+        "自愿订阅",
+        "知识创作者",
+        "复访",
+        "常青选题",
+        "课程",
+        "社群",
+        "邮箱订阅",
+        "留存"
+      ],
+      "imageUrl": "https://monicalent.com/images/community-launch-channels.png",
+      "collectedAt": "2026-12-23T02:35:00Z",
+      "updatedAt": "2026-12-26T02:31:21Z",
+      "relatedLinks": [
+        "https://bloggingfordevs.com/"
+      ]
+    },
+    {
+      "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+      "title": "AI 不写程序只操作鼠标，为什么新模型能完成同一幅拼图？",
+      "category": "AI",
+      "source": "Anthropic 官方模型发布",
+      "publishedAt": "2026-12-21",
+      "description": "官方用同一拼图、无参考图、相同时间限制比较 Opus 5.5 和 5.6。5.6 通过界面移动并拼合块，5次均在13至17分钟完成，5.5五次未完成。拍法：将相同几何剪块交给两个模型，用正确拼合数、实际耗时和失败次数比较，最后显示拼图完成而非漂亮的视频。",
+      "caveat": "厂商小样本实验，中位数过程视频加速展示；不代表新模型在任意 GUI 上都更快。其他视觉/PCB 案例也多为仿真或代码生成，不能当实体制造。",
+      "tags": [
+        "视觉推理",
+        "Computer Use",
+        "验收"
+      ],
+      "collectedAt": "2026-12-22T10:04:24Z",
+      "updatedAt": "2026-12-25T08:10:10Z",
+      "imageUrl": "https://assets.claude.com/a39e96880e09f416deea71dc0fb832b6be3aab3a.jpg"
+    },
+    {
+      "url": "https://ic.pku.edu.cn/xwdt/373811f0356e49cd9cea8b5a99d023b4.htm",
+      "title": "为什么把降压电路做在晶圆背面，比把电送进芯片再降压有吸引力？",
+      "category": "半导体",
+      "source": "北京大学集成电路学院 / 东南大学",
+      "publishedAt": "2026-12-21",
+      "description": "北大与东南大学在 IEDM 2026 Paper 12-4 演示背面有源片上电压调节器。团队以低热预算后道集成实现三级转换，把6 V降到0.72 V，并给晶圆两面的测试电路供电。拍法：将主板降压、封装降压、晶圆背面降压三种路径并排画出，让长短互连和电流路径可以直接比较。",
+      "caveat": "与库中 Paper 6-6 双面 CMOS 不同：本条聚焦 Paper 12-4 电源管理；测试芯片不代表高端量产 SoC，图三是结构概念，未据此给出实际系统效率、成本或良率。",
+      "tags": [
+        "IEDM",
+        "背面供电",
+        "IVR",
+        "电源完整性"
+      ],
+      "collectedAt": "2026-12-22T10:04:24Z",
+      "updatedAt": "2026-12-25T08:10:10Z",
+      "imageUrl": "https://ic.pku.edu.cn/images/2026-12/eb293547a291457abadb1931f7887c33.png"
+    },
+    {
+      "url": "https://icoc.sztu.edu.cn/info/1008/2085.htm",
+      "title": "370 名学生怎样把名字从电脑上的版图做到真实硅片上？",
+      "category": "半导体",
+      "source": "深圳技术大学集成电路与光电芯片学院",
+      "publishedAt": "2026-12-20",
+      "description": "校方记录 2026 年9至11月370名本科生参与硅基 PN 结二极管实践，以三层掩膜绘图、对准、光刻、材料加工、金属化和电学测试贯通。同学名字加入金属图形。拍法：同一份版图依次切换三层图案、横截面、成品显微实拍和 I-V 曲线；让名字所在的层始终可追踪。",
+      "caveat": "这是教学样片与真实教学线环节，教师或授权人员示范高风险工序；不等于370人各自造出商业微处理器。12月20日是校方报道，实践发生在9至11月。",
+      "tags": [
+        "芯片制造",
+        "光刻",
+        "版图",
+        "半导体教学"
+      ],
+      "collectedAt": "2026-12-22T10:04:24Z",
+      "updatedAt": "2026-12-25T08:10:10Z",
+      "imageUrl": "https://icoc.sztu.edu.cn/__local/0/D9/27/E0A2D856409104A4F24C243D1FA_8D0CEF6E_D2849.png"
+    },
+    {
+      "url": "https://devin.ai/blog/neon-vs-opus",
+      "title": "能交出相似代码的两个 Agent，为什么一个更少被用户纠正？",
+      "category": "AI",
+      "source": "Cognition 产品团队",
+      "publishedAt": "2026-12-17",
+      "description": "Devin 将部分非企业任务从 Opus 5.5 路由到 Gemini 4 Neon。其内部统计中用户纠正会话减少7.5%、越界投诉减少22.1%、完成率相对提高4.8%。拍法：同一个需求给两个 Agent，保留现有文件、范围和验收脚本，对比用户为收尾多说了几次，而不是只看代码是否漂亮。",
+      "caveat": "厂商内部产品流量，最初随机后来扩大路由；部分指标来自 LLM judge，样本量未披露，不是 Opus 5.6 对照或不依赖工具的模型排行榜。",
+      "tags": [
+        "Agent",
+        "工作方式",
+        "任务范围",
+        "测试"
+      ],
+      "collectedAt": "2026-12-22T10:04:24Z",
+      "updatedAt": "2026-12-25T08:10:10Z",
+      "imageUrl": "https://devin.ai/images/blog/neon-vs-opus/working-style-profile.png"
+    },
+    {
+      "url": "https://thekarareport.com/social-media-free-launch/",
+      "title": "私域运营｜274 位邮件订阅者，为什么作者把第一批内测人数限制在15人？",
+      "category": "其他",
+      "source": "Kara / The Kara Report 作者自述",
+      "publishedAt": "2026-03-24",
+      "description": "作者先邀请旧课学员体验新会员工具，再向274人的订阅名单发布，首日9人注册，最终15个名额满。她故意控制人数以观察出席、实践和内容效果。拍法：把目标从大量售课换成小班验证，跟踪首课完成、7日后返回并独立交付实际作品的人数。",
+      "caveat": "作者2026年3月24日历史自述，名单含既有客户；首批不是盈利验证，没有全渠道归因和邮件实际送达分母，不能推广为转化率或收益承诺。",
+      "tags": [
+        "私域运营",
+        "小班内测",
+        "课程交付"
+      ],
+      "collectedAt": "2026-12-22T10:04:24Z",
+      "updatedAt": "2026-12-25T08:10:10Z",
+      "imageUrl": "https://thekarareport.com/wp-content/uploads/2026/03/behind-the-scenes-social-media-free-launch-1.jpg"
+    },
     {
       "url": "https://science.nasa.gov/directorates/smd/nasas-dragonfly-gears-up-to-probe-titan-element-by-element/",
       "title": "飞到土卫六，为什么要把探测器装在起落架上？",
@@ -326,9 +1288,9 @@
       "source": "暨南大学 / 中国科学院上海技术物理研究所",
       "publishedAt": "2026-12-18",
       "collectedAt": "2026-12-20T08:00:00Z",
-      "updatedAt": "2026-12-20T08:00:00Z",
-      "description": "团队将硒化铋直接长在铌酸锂上。光斑从器件一侧移到另一侧，输出光电流会反向；叠加不同方向的电流，可在器件端完成部分逻辑判断。拍法：固定一个器件剖面，拿同一束光从左扫到右，指针先正、过零、再负；再把紫外和红外能力放到第二幕。",
-      "caveat": "院校报道日期，不是论文首发日。4 英寸指异质结构制备，256×256 器件阵列做在 2 英寸；避障是原型验证，不是车规量产。",
+      "updatedAt": "2026-12-28T08:06:02Z",
+      "description": "团队将硒化铋直接长在铌酸锂上。光斑从器件一侧移到另一侧，输出光电流会反向；叠加不同方向的电流，可在器件端完成部分逻辑判断。拍法：固定一个器件剖面，拿同一束光从左扫到右，指针先正、过零、再负；再把紫外和红外能力放到第二幕。 论文另报告室温零偏压下覆盖 255 nm 至 9.7 μm，Bi₂Se₃ 导电层使热释电电荷输运相对对照提升 242.9 倍；LiNbO₃ 热释电掺杂使偏压敏感光响应提升 122.8 倍。",
+      "caveat": "院校报道日期，不是论文首发日。4 英寸指异质结构制备，256×256 器件阵列做在 2 英寸；避障是原型验证，不是车规量产。 论文正式在线时间为 12 月 14 日（DOI/Article in Press）；两项提升对应不同实验物理量，不能当成整片探测器综合倍率。",
       "tags": [
         "光电探测",
         "感算融合",
@@ -336,7 +1298,8 @@
       ],
       "imageUrl": "https://news.jnu.edu.cn/wap/pics/202612/18/3feeb785-9456-43ee-8e01-33750a85e0fc_l.jpg",
       "relatedLinks": [
-        "https://doi.org/10.1038/s41467-026-80842-9"
+        "https://doi.org/10.1038/s41467-026-80842-9",
+        "https://lgxy.jnu.edu.cn/2026/1217/c14993a869148/page.htm"
       ]
     },
     {
@@ -710,9 +1673,9 @@
       "publishedAt": null,
       "eventAt": null,
       "collectedAt": "2026-12-17T05:00:06Z",
-      "updatedAt": "2026-12-17T05:00:06Z",
-      "description": "中国 CiGA 的线上总站有官方加入入口，标注 Hybrid、限 18 岁以上、无报名费，开放 48 小时。可以把它当成独立小游戏原型的练手场。\n拍法：主题揭晓后从一个动作、一个结果开始，例如拖动一块纸片让桥合拢；记录从最早失败到别人独立试玩成功。",
-      "caveat": "官方总站未标注公告发布日期、具体开赛和交稿时间，登录加入之后的本地流程待核。全球活动周不能写成本站截止；免费报名不等于授权或制作零成本。",
+      "updatedAt": "2026-12-25T08:10:10Z",
+      "description": "中国 CiGA 的线上总站有官方加入入口，标注 Hybrid、限 18 岁以上、无报名费，开放 48 小时。可以把它当成独立小游戏原型的练手场。\n拍法：主题揭晓后从一个动作、一个结果开始，例如拖动一块纸片让桥合拢；记录从最早失败到别人独立试玩成功。\n另有合肥 GoldenEggs × GodotHub 站的线上路线：面向附近时区的18+创作者，免费；2027年1月22日17:00至24日17:00（北京时间）。线上加入该站及 QQ 联络群。",
+      "caveat": "官方总站未标注公告发布日期、具体开赛和交稿时间，登录加入之后的本地流程待核。全球活动周不能写成本站截止；免费报名不等于授权或制作零成本。 合肥站时间仅适用于该站；1月21日前的小程序步骤仅面向现场参加者，线上交稿细则、剩余名额待核。合肥站公告有日期海报，原图在云端响应403；未将其当总站海报。",
       "tags": [
         "创作机会",
         "小游戏",
@@ -721,8 +1684,10 @@
       ],
       "tagSource": "provided",
       "relatedLinks": [
-        "https://globalgamejam.org/policies"
-      ]
+        "https://globalgamejam.org/policies",
+        "https://globalgamejam.org/jam-sites/2027/ggj27-china-x-ciga-hefei-goldeneggs-godothub"
+      ],
+      "noImageReason": "线上总站没有独立活动海报；合肥补充站点原图云端403，保留原公告链接。"
     },
     {
       "url": "https://www.cas.cn/syky/202612/t20261207_5125768.shtml",
@@ -800,7 +1765,8 @@
         "全双工",
         "Gemini"
       ],
-      "tagSource": "provided"
+      "tagSource": "provided",
+      "imageUrl": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-live-duplex-1-and-gemini-live-1-bundle.width-1300_xoCI79j.png"
     },
     {
       "url": "https://www.iop.cas.cn/xwzx/kydt/202401/t20240111_6951990.html",
@@ -834,7 +1800,7 @@
       "publishedAt": "2026-12-15",
       "eventAt": "2026-12-14",
       "collectedAt": "2026-12-16T08:38:26.097Z",
-      "updatedAt": "2026-12-16T08:38:26.097Z",
+      "updatedAt": "2026-12-25T08:10:10Z",
       "description": "面向市民、游客；个人可用小红书发本人原创才艺视频，或发上海新春美食、年俗相关图文或视频。年味类加 #乐游上海沪动新春 和 #在上海定制你的新年。北京时间 2027 年 1 月 15 日征集截止，未列具体时刻或另设报名步骤。公告未列收费、未指定付费软件。\n低成本切口：在一个得到拍摄许可的上海年货摊，用「开摊、摆满、第一单」三段近景讲清楚一件事，不靠大场面或生成素材。",
       "caveat": "公告要求本人原创，未说明 AI、首发或一稿多投条款。投稿即同意主办方在本次活动宣传推广范围内使用作品。未列现金奖金；优秀才艺节目有展演机会，春晚录制以节目组确认为准，不等于年味类投稿就能上台。",
       "tags": [
@@ -845,7 +1811,10 @@
         "上海"
       ],
       "tagSource": "provided",
-      "relatedLinks": []
+      "relatedLinks": [
+        "https://whlyj.sh.gov.cn/gbds/20261215/0734d2acc60c46d79956a1be6e6f8ee1.html"
+      ],
+      "noImageReason": "主办方公告为纯文字，尚未核到活动专属图。"
     },
     {
       "url": "https://www.axcelis.com/wp-content/uploads/2026/11/Tkach_Purion-H6-Next-Generation-High-Current-Ion-Implanter.pdf#page=2",
@@ -948,7 +1917,7 @@
       "publishedAt": "2026-12-10",
       "eventAt": "2026-12-10",
       "collectedAt": "2026-12-13T08:38:20.430Z",
-      "updatedAt": "2026-12-13T08:38:20.430Z",
+      "updatedAt": "2026-12-25T08:10:10Z",
       "description": "个人、团队、单位均可投稿，不收费，不限创作平台。公告未另设报名截止，报名表、签署的版权承诺书、封面和成片随邮件提交，统一征集截止为北京时间 2026-12-31 24:00，以邮箱时间为准。单条 15 秒至 2 分钟，720P 或 1080P，横竖屏不限，MP4（H.264）。生成合成内容须标注；可选算力支持与获奖无关，无需参加。\n低成本切口：用一张高层住宅楼道剖面做 30 秒动画，先给无遮挡的疏散路线，再摆入一辆电动自行车，把动线受阻画清楚。只说明为什么保持通道畅通，不拍点火实验；可对照应急管理部《高层民用建筑消防安全管理规定》第三十七条。",
       "caveat": "必须原创且投稿前未公开；公告未明确同时投稿其他赛事是否允许。版权承诺书允许主办方免费、非独家播出、展示与传播，并允许为赛事相关的非商业用途作必要后期处理，未列授权期限。公告列最佳作品 1 部、优秀 2 部、优质 3 部及单项奖，称有奖金但未公布金额。表单未提交。",
       "tags": [
@@ -962,7 +1931,8 @@
       "relatedLinks": [
         "https://js.119.gov.cn/group1/M00/00/57/Ci6RgmsaCJuAUDoEAAMniHRfVN467.docx",
         "https://js.119.gov.cn/202107/jsxfww-menu-zcfg_c_bccb6f5efe6243888e0f.html"
-      ]
+      ],
+      "imageUrl": "https://js.119.gov.cn/group1/M00/00/57/Ci6RgmsaBEaAax3pAAaAbVoI0XQ955.jpg?attname=0b286867cdba6243d185bdb60f58a194.jpg"
     },
     {
       "url": "https://www.taiyo-hd.co.jp/en/news/news20261204000001/main/0/link/en20261204_01.pdf",
@@ -23095,7 +24065,7 @@
       "publishedAt": "2026-09-30",
       "eventAt": null,
       "collectedAt": "2026-10-06T17:49:20.205Z",
-      "updatedAt": "2026-10-06T17:49:20.205Z",
+      "updatedAt": "2026-12-25T08:10:10Z",
       "description": "国家统计局公布的2026年9月制造业PMI为50.1%，环比上升0.3个百分点；生产指数升至51.7%，从业人员指数却降至48.4%。总指数由多项指标加权合成，生产与用工可以不同步变化。适合解释总体景气、企业用工调查与个人求职机会为何不能画等号。",
       "caveat": "统计期为2026年9月，9月30日发布。PMI是调查扩散指数，不是招聘岗位数或失业率；48.4不代表就业人口下降1.6%。这组数据不能单独解释用工变化的原因，也不能据此归因于AI替代、裁员或断言所有行业招聘走弱。",
       "imageUrl": null,
@@ -23106,7 +24076,10 @@
         "制造业",
         "指标解读"
       ],
-      "tagSource": "provided"
+      "tagSource": "provided",
+      "archived": true,
+      "archivedAt": "2026-12-25T08:10:10Z",
+      "archiveReason": "2026年9月统计期已超过60天，官方11月新数据已发布，保留历史口径不再作为当前选题。"
     },
     {
       "url": "https://www.nist.gov/news-events/news/2026/09/draft-5g-white-paper-now-available-false-base-station",
@@ -23536,7 +24509,7 @@
       "publishedAt": "2026-10-14",
       "eventAt": null,
       "collectedAt": "2026-10-14T13:11:45.000Z",
-      "updatedAt": "2026-10-14T13:11:45.000Z",
+      "updatedAt": "2026-12-25T08:10:10Z",
       "description": "国家统计局10月14日发布：9月全国CPI同比上涨0.9%、核心CPI上涨1.0%；但数据存储设备、平板电脑、计算机、移动电话机价格同比分别上涨46.7%、23.6%、21.8%和14.9%，合计只拉动CPI同比约0.23个百分点。同月PPI同比上涨5.0%，计算机通信和其他电子设备制造业出厂价同比上涨5.8%。机制：CPI是按居民消费权重加权的“一篮子”平均，猪肉（-10.0%）、鲜菜（-8.1%）下跌抵消了电子产品上涨，所以“总体温和”和“某类东西猛涨”可以同时成立；统计局把电子产品上涨归因于“成本走高”，新华社采访的发改委价格所研究员刘方进一步指向人工智能带动算力需求快速增长和消费电子迭代——即AI数据中心抢存储芯片，成本一路传到消费者手里的硬盘、手机。反方/限定：46.7%是CPI里“数据存储设备”这一类的全国平均同比，不代表某款产品；也不能据此预测后续价格。可拍角度：①0.9% vs 46.7%两个数字对撞；②一篮子加权：为什么一项暴涨拉不动总数；③从AI服务器到你的U盘：存储芯片的成本传导链；④统计口径：同比、环比、核心CPI分别看什么。0秒开场：统计局官方CPI折线图上，红笔圈出9月0.9%，旁边弹出“存储设备 +46.7%”。",
       "caveat": "全部数字出自国家统计局10-14发布与解读；“AI驱动算力需求”的说法来自新华社所引研究员刘方，统计局原文用词是“受成本走高影响”，不要写成统计局结论。与库内Omdia“电脑卖得更贵、出货量下降”（10-09）同属存储涨价链条，但本条是国内官方物价口径，角度不同。封面为新华社稿件内转载的国家统计局官网“全国居民消费价格涨跌幅”图表。",
       "imageUrl": "https://www.xinhuanet.com/fortune/20261014/219e4dd801614aac867359235f4ff8e4/20261014219e4dd801614aac867359235f4ff8e4_XxjdzbC000053_20261014_CBMFN0A002.png",
@@ -23564,7 +24537,10 @@
         "finalScore": 98.3,
         "threshold": 70,
         "run": "2026-10-14-2040-shanghai"
-      }
+      },
+      "archived": true,
+      "archivedAt": "2026-12-25T08:10:10Z",
+      "archiveReason": "2026年9月统计期已超过60天，官方11月新数据已发布，保留历史口径不再作为当前选题。"
     },
     {
       "url": "https://arxiv.org/abs/2610.10311",
@@ -23740,7 +24716,8 @@
       "updatedAt": "2026-12-17T08:02:08Z",
       "relatedLinks": [
         "https://www.ipengtao.com/community-website-launch/"
-      ]
+      ],
+      "imageUrl": "https://www.ipengtao.com/wp-content/uploads/2025/12/640-3.jpeg"
     },
     {
       "url": "https://newsroom.lamresearch.com/2026-12-15-Lam-Research-Teams-Up-with-Arizona-State-University-to-Prepare-Future-Semiconductor-Engineers-for-the-AI-Era",
@@ -23996,6 +24973,341 @@
       "collectedAt": "2026-12-18T08:02:46Z",
       "updatedAt": "2026-12-18T08:02:46Z",
       "noImageReason": "文旅厅原公告没有活动海报或现场图片；不拿无关星空图冒充主办方素材。"
+    },
+    {
+      "url": "https://www.cas.cn/cm/202612/t20261218_5126672.shtml",
+      "title": "分子筛“吸气”时孔道里到底发生了什么，为什么以前只能猜？",
+      "category": "其他",
+      "source": "中国科学院官网转载《中国科学报》2026-12-18；论文同日上线《科学》",
+      "description": "大连化物所闫娜娜、郭鹏、刘中民团队历经10年、其中6年自研“活化—吸附—冷冻—转移”集成系统，联用三维电子衍射与等温吸附，首次在原子尺度追踪柔性分子筛吸附气体的结构演变。钾型DNL-6中，钾离子像门闩卡在孔口，压力达“开门压力”才挪位，且不同晶粒开门并不同步。钙/钾/锶三种STI分子筛吸附曲线几乎相同、均为Ⅰ型，骨架形变却显著不同，推翻“Ⅰ型曲线≈刚性骨架”的老经验。分子筛用于石油炼化、气体分离与碳捕集。拍法：把孔道做成一条走廊、钾离子是门闩，压力表一格格涨，门闩在不同晶粒里先后挪开，再切到三条几乎重合的吸附曲线与三种完全不同的骨架形变对照。",
+      "caveat": "方法为冷冻锁定的逐压力定格拼接，非工作状态实时成像；中文报道未给出压力/温度/分辨率数值。应用前景为团队展望。",
+      "tags": [
+        "中科院",
+        "大连化物所",
+        "分子筛",
+        "Science",
+        "三维电子衍射",
+        "碳捕集"
+      ],
+      "publishedAt": "2026-12-18",
+      "imageUrl": "https://www.cas.cn/cm/202612/W020261218337824272585_ORIGIN.jpg",
+      "relatedLinks": [
+        "https://doi.org/10.1126/science.aec6639"
+      ],
+      "collectedAt": "2026-12-18T12:35:22Z",
+      "updatedAt": "2026-12-18T12:35:22Z"
+    },
+    {
+      "url": "https://www.ithome.com/1/043/934.htm",
+      "title": "车载芯片为什么要为“物理AI”重做一遍架构？",
+      "category": "半导体",
+      "source": "IT之家 2026-12-18 地平线大会报道（深圳）",
+      "description": "地平线12月18日发布面向L4的征程7P，首搭第四代BPU黎曼与原生CV ISP，计划2027年推向市场。官方口径：典型模型性能提升5倍、面效比提升3倍、感知信息量提升16倍、系统总线与BPU可用带宽各提升4倍、视觉链路延时降至1/50。BPU黎曼支持2–32bit全精度，原生CV ISP支持12路摄像头全在线、延时低至400μs、12bit全链路。同场星空6P量产上车，舱驾一体方案DDR用量减30%、单车省约500美元。拍法：12路摄像头画面汇进一颗芯片，镜头沿视觉链路走一遍——传感器、ISP、BPU——在每个环节标延时，讲清为什么感知链路要原生做进芯片而不是外挂。",
+      "caveat": "全部倍数与“国内首个物理AI原生架构”为地平线大会自报，未见第三方实测；征程7P为发布加2027年计划，非量产装车。与已收HoloAgent同属一场大会，本条只讲芯片架构。 截至 2026-12-26 复核：未见地平线公布征程 7P 的峰值 TOPS、制程、功耗、价格或首搭车型；“2027 年推向市场”及各倍数指标均为发布会口径、官方代际对比，非量产实测。",
+      "tags": [
+        "地平线",
+        "征程7P",
+        "BPU黎曼",
+        "智驾芯片",
+        "物理AI",
+        "L4"
+      ],
+      "publishedAt": "2026-12-18",
+      "imageUrl": "https://img.ithome.com/newsuploadfiles/2026/12/c24ffe23-7adb-4711-9da8-1665cbaf92a2.png",
+      "collectedAt": "2026-12-18T12:35:22Z",
+      "updatedAt": "2026-12-28T01:46:44Z"
+    },
+    {
+      "url": "https://finance.sina.cn/2026-12-18/detail-inkepahy0726446.d.html",
+      "title": "小米、美团、滴滴为什么都盯上了“存算一体”芯片？",
+      "category": "半导体",
+      "source": "陆玖商业评论 2026-12-18（新浪财经转载）；融资数据引芯东西12月9日统计",
+      "description": "芯东西统计：截至12月8日，2026年国内存算一体赛道发生30起融资、涉及12家企业、已披露金额118亿元，其中亿元级15起、10亿元级6起。小米、美团、滴滴、米哈游、小鹏及长江存储、兆易创新等产业资本均出现在投资名单。后摩智能完成数十亿元B轮、微纳核芯两月累计超20亿元、九天睿芯半年累计10亿元。逻辑是推理阶段频繁搬运权重形成“存储墙”，存算一体以低功耗、低成本推理切入端侧/边缘场景。拍法：左边传统架构里权重在内存和计算单元之间来回搬、搬运耗电条涨满，右边把计算直接放进存储阵列，同一道推理题两边比功耗。",
+      "caveat": "产业分析稿，非企业公告；文中应用场景不代表已公布采购/部署计划；融资额为媒体统计、部分路线金额交叉不可相加；量产、良率、软件生态仍是门槛。 数据口径为芯东西 2026-12-09 统计、截至 12-08（30 起、12 家、118 亿元）；12-18 为产业分析转载，并非当日新增融资。截至 2026-12-26 复核，未检出更新该总数的公开新融资。",
+      "tags": [
+        "存算一体",
+        "小米",
+        "美团",
+        "滴滴",
+        "AI芯片",
+        "推理成本"
+      ],
+      "publishedAt": "2026-12-18",
+      "imageUrl": "https://k.sinaimg.cn/n/spider20261218/14/w1080h534/20261218/c47d-86d4fa6ee7fdd3f874dfce4722dd9d74.jpg/w700d1q75cms.jpg?by=cms_fixed_width",
+      "collectedAt": "2026-12-18T12:35:22Z",
+      "updatedAt": "2026-12-28T01:46:44Z"
+    },
+    {
+      "url": "https://feagine.com/",
+      "title": "换一台机器人，模型学过的动作还能直接沿用吗？",
+      "category": "AI",
+      "source": "擎羽科技官网；量子位 2026-12-17 报道 Fi-1-Preview 开放API",
+      "description": "擎羽科技（FEAGINE）开放36B参数Physical VLM Fi-1-Preview的API，申请获批后免费，并提供在线仿真Playground。团队称同一组权重可跨未见机械臂/夹爪组合、跨未见任务零样本执行，无需补采示范或更新权重（需适配底层控制接口）。其自评LIBERO-Pro 2.0扰动综合得分86.5%。单张NVIDIA H20上单任务平均52秒、推理成本0.029美元，多会话批处理后低于0.010美元。拍法：同一套模型权重依次装到三种不同机械臂上做同一个抓取任务，屏幕角落实时跳推理成本，讲清跨本体到底省掉了哪一步数据采集。",
+      "caveat": "榜单与成本均为擎羽自评/自报，无独立复现；免费API需申请审核，不等于权重开源；成本不含硬件、集成与安全校验。",
+      "tags": [
+        "擎羽科技",
+        "Fi-1",
+        "具身智能",
+        "VLA",
+        "机器人",
+        "API"
+      ],
+      "publishedAt": "2026-12-17",
+      "imageUrl": "https://feagine.com/__l5e/assets-v1/5f443445-223f-4eb4-a624-80e028599ada/v6-hero.png",
+      "collectedAt": "2026-12-18T12:35:22Z",
+      "updatedAt": "2026-12-18T12:35:22Z"
+    },
+    {
+      "url": "https://www.ithome.com/1/043/937.htm",
+      "title": "一台2599元的手机，为什么背面的“HUAWEI”标成了新闻？",
+      "category": "科技产品",
+      "source": "IT之家 2026-12-18 开售报道（产品12月3日发布）",
+      "description": "中国电信天翼终端麦芒50于12月18日正式发售，256GB版2599元（国补到手2209.15元）、512GB版3099元（国补2634.15元）。搭载麒麟8020、8800mAh电池、星辰防诈、HarmonyOS系统与双五星耐摔认证。背板重新出现“HUAWEI”标识——上一款带此标的麦芒9之后，自2021年7月麦芒10 SE起全系只用麦芒标。麦芒为中国电信2013年联合华为、腾讯推出的品牌。拍法：五代麦芒背板一字排开，镜头只追一个细节——HUAWEI标消失又回来——再讲运营商定制机与华为品牌授权的关系。",
+      "caveat": "新闻点是开售加标识回归，规格12月3日已公开，勿写成12月18日首发；国补价以渠道资格为准；防诈效果无独立实测。 麦芒 50 于 2026-12-03 发布、12-18 开售；截至 12-26 复核未见官方价调整（2599/3099 元）。2209.15 元起为国补到手价，受渠道、实名与名额条件限制，并非所有订单的成交价。",
+      "tags": [
+        "麦芒50",
+        "华为",
+        "麒麟8020",
+        "中国电信",
+        "HarmonyOS"
+      ],
+      "publishedAt": "2026-12-18",
+      "imageUrl": "https://img.ithome.com/newsuploadfiles/2026/12/dbfad327-04c9-44fb-a2e5-5aed37d87032.png",
+      "collectedAt": "2026-12-18T12:35:22Z",
+      "updatedAt": "2026-12-28T01:46:44Z"
+    },
+    {
+      "url": "https://hunyuan.tencent.com/research/hy-image35",
+      "title": "生图模型为什么开始直接交透明图和分层素材？",
+      "category": "AI",
+      "source": "腾讯混元官方发布 Hy Image 3.5 正式版（2026-12-17）",
+      "description": "腾讯混元 12月17日发布图像模型 Hy Image 3.5 正式版，在 9 月预览版基础上新增三项面向生产流程的能力：直接输出带 Alpha 通道的透明图（也能从已有图高精度抠主体，官方称发丝、羽毛、水滴、薄纱等复杂/半透明边缘保留更好）、组图生成（一张参考图加一段提示词，一次出风格与主体一致的一组画面）、视觉指代（在参考图上框选、圈选或画箭头指定改哪里，文字只说怎么改）。还能把一张成品图拆成深度图、法线图、实体遮罩与透明图等素材。腾讯云 API 只对输出收费，2K 图 0.20 元/张（透明图加价 50%），最高 2K、单次最多 5 张参考图。拍法：同一张带玻璃杯和卷发的图，左边走传统抠图看白边，右边让模型直接交透明 PNG，再把拆出的深度/法线层拖进页面做视差，讲清「交成品」和「交素材」的区别。",
+      "caveat": "功能、价格与内部盲测均为腾讯官方口径，无第三方独立复现；官方自认与顶尖闭源模型在指令遵循和画面美感上仍有差距。透明图实际加价后 2K 约 0.30 元/张，预算别只按 0.20 元算。 能力提升数据为腾讯内部盲测，未经独立评测。",
+      "tags": [
+        "Hy Image 3.5",
+        "透明图",
+        "图像模型",
+        "腾讯混元"
+      ],
+      "publishedAt": "2026-12-17",
+      "collectedAt": "2026-12-18T00:36:59Z",
+      "updatedAt": "2026-12-28T01:46:44Z",
+      "sourceReuse": "与视觉条目同源：本条讲模型发布、能力与定价，视觉条目只拆透明图/分层素材做法。",
+      "noImageReason": "官方研究页未提供 og:image 或可直链的公开原图地址。"
+    },
+    {
+      "url": "https://github.com/infinigence/EvoInf-EvoKernel",
+      "title": "国产芯片跑同一个模型，为什么要让 Agent 连夜改算子？",
+      "category": "半导体",
+      "source": "无问芯穹 EvoInf 开源社区发布（量子位 2026-12-17 报道，仓库已公开）",
+      "description": "无问芯穹 12月17日发布开源社区 EvoInf，首批开源三个 Agent 项目：EvoKernel（自主开发与优化高性能算子，在隔离工作区里写代码、在真实 GPU 上测试与 profiling）、EvoInfer（把优化扩到完整推理链路，联合调计算、通信与调度）、EvoEngine（为特定模型/硬件/任务自动构建专属推理引擎）。背景是不同国产芯片架构、存储层次、指令集与软件栈各异，同一模型同一算子往往要为每种硬件重写实现。官方称开源首日完成昇腾、沐曦、海光、摩尔线程四大国产平台适配，GLM-5.3-Flash 单并发端到端加速 2.2–4.2 倍；EvoInfer 约 40 小时自主优化中 Decode 吞吐最高提升 46%。拍法：一条算子在四块芯片上四种写法并排，镜头跟着 Agent 的循环走——写、编译、上真机测、看 profiling、改——最后用同一模型的 token 速度表收尾。",
+      "caveat": "加速倍数均为无问芯穹官方口径、特定模型与单并发场景，未经独立复现；仓库公开不等于四平台适配在普通用户手里开箱即跑，需对应硬件与软件栈。",
+      "tags": [
+        "EvoInf",
+        "算子优化",
+        "国产芯片",
+        "Agent",
+        "无问芯穹"
+      ],
+      "publishedAt": "2026-12-17",
+      "collectedAt": "2026-12-18T00:36:59Z",
+      "updatedAt": "2026-12-18T00:36:59Z",
+      "relatedLinks": [
+        "https://github.com/infinigence/EvoInf-EvoInfer",
+        "https://github.com/infinigence/EvoInf-EvoEngine"
+      ],
+      "imageUrl": "https://opengraph.githubassets.com/00164fd53b02bf6b4dd80b22dbf3c5d5089b3dd241fd97539d8a49974f36b620/infinigence/EvoInf-EvoKernel"
+    },
+    {
+      "url": "https://arxiv.org/abs/2611.41351",
+      "title": "机器人看世界，为什么不该借用现成的视觉编码器？",
+      "category": "AI",
+      "source": "清华叉院、千寻智能、MIT、北大等 E2EWAM 论文（arXiv:2611.41351，机器之心 2026-12-17 报道）",
+      "description": "多数世界动作模型直接拿冻结的视频 VAE 或 DINO、V-JEPA 等通用视觉编码器当眼睛，但那是为看懂图像/视频训练的，未必留住抓取操作需要的时序物理信息。清华叉院等团队提出 E2EWAM，把视觉潜表征与动作预测、未来状态预测端到端一起学，并系统拆了三个设计轴：动作监督怎么接、视觉目标怎么选、训练约束怎样防坍缩（发现单独用 EMA 比常规防坍缩更好，还诊断出模型爱抓静态背景等「慢特征捷径」，用静态块掩码与时序频域损失针对）。1.6B 参数、约 6400 小时机器人与第一视角人类数据预训练，团队自述 LIBERO-Plus 成功率 84.46%、RoboTwin 2.0（干净到随机）56.78%。拍法：同一段抓取视频，左边冻结编码器只认出「杯子」，右边端到端表征标出杯沿、手指接触点和下一秒的滑动方向，对比两种眼睛留下了什么。",
+      "caveat": "论文为 arXiv 预印本（2026-11-30 提交），未经同行评审；成功率、真机对比与数据扩展规律均为团队自述，无第三方独立复现，评测设置与样本量以论文为准。",
+      "tags": [
+        "E2EWAM",
+        "世界动作模型",
+        "具身智能",
+        "清华叉院"
+      ],
+      "publishedAt": "2026-11-30",
+      "collectedAt": "2026-12-18T00:36:59Z",
+      "updatedAt": "2026-12-18T00:36:59Z",
+      "relatedLinks": [
+        "https://e2ewam.github.io/"
+      ],
+      "noImageReason": "arXiv 摘要页无论文插图公开预览，仅有站点 logo，按规范不用 logo。"
+    },
+    {
+      "url": "https://www.cas.cn/cm/202612/t20261217_5126624.shtml",
+      "title": "光太强时，植物怎样把多余的能量「溢」给另一个光系统？",
+      "category": "其他",
+      "source": "中国科学院植物研究所韩广业团队《自然》论文（中国新闻网/中科院官网 2026-12-17）",
+      "description": "放氧光合生物靠光系统 I 与光系统 II 转化光能，光照忽强忽弱时靠「能量溢出」把激发能从光系统 II 调往光系统 I 维持平衡，但两个系统怎样拼在一起、能量具体走哪条路长期没看清。中科院植物所团队用冷冻电镜解析了嗜热蓝藻、莱茵衣藻、挪威云杉三种代表性光合生物的 PSI-PSII 超大复合体精细结构，论文 12月17日凌晨上线《自然》：蓝藻是核心亚基直接相连，衣藻靠捕光天线桥接，云杉两种方式都有；还追踪了激发能经外围叶绿素传递的潜在路线。拍法：把类囊体膜做成一条河道，两个光系统是两座水电站，光变强时闸门打开、多余水流改道，逐物种换三种拼法。",
+      "caveat": "这是结构解析与潜在传递路线的推断，为人工调节光能分配提供理论蓝图；不等于已能改造作物提高光能利用效率，应用还需后续验证。",
+      "tags": [
+        "光合作用",
+        "光系统",
+        "冷冻电镜",
+        "中科院植物所"
+      ],
+      "publishedAt": "2026-12-17",
+      "collectedAt": "2026-12-18T00:36:59Z",
+      "updatedAt": "2026-12-18T00:36:59Z",
+      "imageUrl": "https://www.cas.cn/cm/202612/W020261217321775103273_ORIGIN.jpg"
+    },
+    {
+      "url": "https://www.nature.com/articles/s41586-026-11536-x",
+      "title": "柔性太阳能电池的底子太粗糙，钙钛矿为什么长不匀？",
+      "category": "半导体",
+      "source": "北京理工大学、北京大学等团队《自然》论文（2026-12-17 发表）",
+      "description": "柔性钙钛矿/CIGS 叠层电池把两种吸收不同波段阳光的材料摞起来，轻便又高效，但 CIGS 底面远比玻璃粗糙，钙钛矿在上面结晶失控、长不匀。北理工等团队用实验校准的机器学习框架，按化学描述符筛 Lewis 碱添加剂，发现氮供体数与化学硬度是关键，最终选出添加剂 2Py2N 调控结晶。做出的柔性单片叠层电池冠军效率 28.09%（认证 27.05%），在标准 AM 1.5G 光照下最大功率点连续运行 1000 小时后效率保持约 100%。拍法：先放大粗糙的 CIGS 表面像一片碎石地，钙钛矿晶粒东倒西歪；加入 2Py2N 后晶粒整齐站队，再切到电池弯折点亮负载。",
+      "caveat": "实验室小面积器件结果，论文未给出组件规模与成本数据；1000 小时为标准光照下的最大功率点测试，不等于户外长期寿命。",
+      "tags": [
+        "钙钛矿",
+        "CIGS",
+        "叠层太阳能电池",
+        "柔性光伏"
+      ],
+      "publishedAt": "2026-12-17",
+      "collectedAt": "2026-12-18T00:36:59Z",
+      "updatedAt": "2026-12-18T00:36:59Z",
+      "noImageReason": "Nature 页面未抓到可直链的 og:image/论文插图地址。"
+    },
+    {
+      "url": "https://news.mydrivers.com/1/1174/1174167.htm",
+      "title": "机器狗进家之前，为什么先要立五条隐私红线？",
+      "category": "科技产品",
+      "source": "赛力斯 AIROB 四足机器人 Brio 亮相火山引擎 FORCE 大会（快科技 2026-12-17 现场报道）",
+      "description": "赛力斯旗下物理 AI 品牌 AIROB 的首款消费级四足机器人 Brio 12月17日在火山引擎 FORCE 大会首次亮相：轮足式机器狗形态，头部两块小屏显示眼睛与表情、可语音对话，搭载豆包大模型，端侧管现场感知、运动控制与状态回传，云端做多模态理解与复杂任务拆解。官方给它设了 8 种可养成性格，同时公布五条隐私原则：不偷听闲聊、不默认保存记忆、授权前置、银行卡密码等高敏信息拒绝记忆、所有记忆随时可删。拍法：一家人对机器狗说日程、改期、随口闲聊三段对照，镜头切到端/云分工图，讲清哪句话在哪一端被处理、什么不该被记住。",
+      "caveat": "发布会亮相口径：发布时间、价格与详细配置均未公布，能力与隐私原则为官方宣称，未经独立实测；人形机器人进工厂验证与 Brio 本身是两条产品线，别混为一谈。 更新（12-26 核查）：Brio 仍处于首秀展示阶段，赛力斯尚未公布售价、详细参数与开售/交付时间，目前不可购买；网传交付时间未经官方证实。",
+      "tags": [
+        "四足机器人",
+        "Brio",
+        "AIROB",
+        "端云协同",
+        "隐私"
+      ],
+      "publishedAt": "2026-12-17",
+      "collectedAt": "2026-12-18T00:36:59Z",
+      "updatedAt": "2026-12-28T01:46:44Z",
+      "imageUrl": "https://img1.mydrivers.com/img/20261217/e7809ade501b46219d329bf4f3a40d3d.png"
+    },
+    {
+      "url": "https://xiaohu.ai/en/article/seedance-2-6/",
+      "title": "五个李连杰同框打架，为什么先要拿真武打片段垫底？",
+      "category": "AI",
+      "source": "火山引擎 FORCE 2026 发布（小互整理官方发布稿与两支首发短片）",
+      "description": "12月16日火山引擎在上海 FORCE 大会发布 Seedance 2.6，分旗舰版（720p/1080p/原生4K）与 Flash 版（720p/1080p），API 近期上线。首发短片《寻找李连杰》让陈真、方世玉、张三丰、许正阳与今天的李连杰同框，做法不是只靠文字想招式，而是以经典作品的真实武打片段做动作迁移，再换场景与机位重演；另一支许宏宇《此刻》测无现实参照的原创世界。拍法：拆一招的四拍——蓄力、出招、击中停顿、器物破碎反应，对照纯文生视频的「发飘」画面，讲清参考素材锁住了什么、模型又补了什么。",
+      "caveat": "六维 Elo 全面领先 2.5 是火山引擎内部盲测，精确分数未公布；API 价格与开放时间未公布。网上流传的「45秒一镜、70个参考元素」与官方规格口径不一致，本条不采用。李连杰短片为授权共创，不等于普通用户可上传肖像生成。 更新（12-26 核查）：Seedance 2.6 标准版 API 已开放（国内火山方舟，720p 约 1.51 元/秒、4K 约 6.03 元/秒），且取消 480p 与样片模式；Flash 版定价已公布（720p 0.60 元/秒）但 API 开放状态各方口径不一，以火山方舟模型页为准。",
+      "tags": [
+        "Seedance 2.6",
+        "动作迁移",
+        "AI视频",
+        "火山引擎"
+      ],
+      "publishedAt": "2026-12-16",
+      "collectedAt": "2026-12-17T12:33:37Z",
+      "updatedAt": "2026-12-28T01:46:44Z",
+      "imageUrl": "https://pic.xiaohu.ai/jiedu-media/seedance-2-6/social/en-ef938814049b.png"
+    },
+    {
+      "url": "https://github.com/HorizonRobotics/HoloAgent",
+      "title": "机器人不换大脑，只改做事的流程，成功率为什么能涨？",
+      "category": "AI",
+      "source": "地平线机器人实验室 HoloAgent 官方仓库（项目页与技术报告已公开）",
+      "description": "地平线 12月16日发布具身智能体框架 HoloAgent-1，把导航、操作、单机执行与异构多机协作放进统一的 Robot-Use Agent 框架，大模型贯穿规划、工具调度、执行检查与改计划；还能离线复盘执行记录、定位失败、优化 Harness 再复测。官方数据：导航评测只优化 Harness，路线跟随成功率 80%→86%；操作评测不更新底层 HWM-0 权重，成功率 25.5%→39.5%。拍法：同一台机器人、同一个任务，左边只换模型，右边只改检查点与失败恢复流程，用计数器对比哪边先把活干完。",
+      "caveat": "评测均为地平线官方口径，未经独立复现；仓库显示 HoloAgent-1 代码更新尚待发布，目前公开的是项目页与技术报告，不能说已开源可跑。",
+      "tags": [
+        "具身智能",
+        "HoloAgent-1",
+        "Harness",
+        "机器人"
+      ],
+      "publishedAt": "2026-12-16",
+      "collectedAt": "2026-12-17T12:33:37Z",
+      "updatedAt": "2026-12-17T12:33:37Z",
+      "relatedLinks": [
+        "https://www.ithome.com/1/043/158.htm"
+      ],
+      "imageUrl": "https://opengraph.githubassets.com/6e6de98dd1a9db5e5f8ad563e273b2da373256a75c48da6eda8dfbc799d3afaf/HorizonRobotics/HoloAgent"
+    },
+    {
+      "url": "http://www.cas.cn/cm/202612/t20261216_5126578.shtml",
+      "title": "碳化硅晶体为什么要像养冰糖一样，从液体里慢慢提？",
+      "category": "半导体",
+      "source": "中国科学报（中国科学院官网转载，2026-12-16 第1版）",
+      "description": "行业普遍用气相法长碳化硅晶体：底部粉料受热成气、往低温上方结晶，但做不出面向万伏器件的 P 型衬底和迁移率更好的 3C 晶型。中科院物理所陈小龙团队从 2016 年探索液相法，把原料熔成上千摄氏度液体、放籽晶以每小时十几微米提拉，让晶体在熔体表面层层长厚，像从糖水里养冰糖；博士生张泽盛 2020 年创业承接，团队与企业来回迭代助溶剂与温场，做出了 6 英寸均匀晶体和 4H-p 型、3C-n 型衬底。拍法：左边气相法「蒸汽往上飘着结晶」，右边液相法「籽晶从熔体里慢慢提」，再切到晶锭滚圆、切 0.6 毫米薄片、抛光到 350 微米衬底的全过程。",
+      "caveat": "报道为人物与产业化特写，未给出良率、成本、产能与客户验证数据；「百分之百稳定」是受访者表述，指 3C 晶体稳定性试验，不等于量产良率。",
+      "tags": [
+        "碳化硅",
+        "液相法",
+        "衬底",
+        "第三代半导体"
+      ],
+      "publishedAt": "2026-12-16",
+      "collectedAt": "2026-12-17T12:33:37Z",
+      "updatedAt": "2026-12-17T12:33:37Z",
+      "imageUrl": "https://www.cas.cn/cm/202612/W020261216325071272734_ORIGIN.jpg"
+    },
+    {
+      "url": "https://www.ncsti.gov.cn/kjdt/kcrbx2024/202612/t20261217_269790.html?rid=1382613",
+      "title": "把钍原子核当钟摆，为什么能连续走 30 小时？",
+      "category": "其他",
+      "source": "北京国际科技创新中心（信息来源：中国科学技术大学）",
+      "description": "12月15日美国物理学会 Physics 公布 2026 年国际物理学八项重大进展，「核钟开始计时」入选，涵盖中科大/合肥国家实验室、清华与维也纳工业大学三支独立实现固态钍-229 核光钟的团队。中科大团队用自主研制的 148 纳米全固态连续真空紫外激光探测掺钍氟化钙晶体中的核跃迁，分辨出四条谱线，两条实现闭环运行，一条连续运行 30 小时，1万秒平均频率不稳定度 1.2×10⁻¹³，成果 11月30日发表于《物理评论快报》。拍法：先讲普通原子钟数电子跃迁，再把镜头推进晶体内部数原子核跃迁，最后用一条 30 小时不断的频率曲线收尾。",
+      "caveat": "这是实验室闭环运行与入选年度进展，不等于已做成可搬运的核钟产品；不稳定度为特定平均时间下的指标，不能直接换算成日常走时误差宣传。",
+      "tags": [
+        "核光钟",
+        "钍-229",
+        "精密测量",
+        "中国科大"
+      ],
+      "publishedAt": "2026-12-17",
+      "collectedAt": "2026-12-17T12:33:37Z",
+      "updatedAt": "2026-12-17T12:33:37Z",
+      "relatedLinks": [
+        "https://journals.aps.org/prl/abstract/10.1103/kpbs-7d6l"
+      ],
+      "noImageReason": "原出处页面 2026-12-18 晚间复查返回 404，未能取得公开原图；条目为上午已核实批次。"
+    },
+    {
+      "url": "https://www.compotech.com.cn/a/press/2026/1217/79843.html",
+      "title": "AI 写完单片机代码，为什么还要亲自烧进板子验一遍？",
+      "category": "半导体",
+      "source": "兆易创新 GD32 MCU 开发平台发布稿（CompoTech 转载）",
+      "description": "兆易创新 12月17日发布 GD32 MCU 开发平台，以 GD32 DevSuite 为工具底座，经 MCP 协议接主流 AI 客户端：经开发者授权确认后，AI 不只生成代码，还能拉工程、编译、烧录、复位擦除、读寄存器、串口交互，把编译报错和板上实测数据回传再改；生成前先检索含数据手册、勘误与例程的知识库，减少臆造接口。拍法：让 AI 给一块电机控制板加振动异常检测，镜头在代码、烧录器、示波器波形之间切，重点拍它第一次烧错、读回寄存器、自己改对的那一轮。",
+      "caveat": "厂商发布稿口径，板级操作需开发者授权确认；「数周任务压缩到单人快速完成」等效率说法无公开对照测试，价格与各工具开放范围以官方为准。 更新（12-26 核查）：GD32 DevSuite 1.0.0 已于 2026-12-18 在 GD32 官网下载页上架；支持的芯片型号、调试器与系统环境以官网最新版发布说明为准。",
+      "tags": [
+        "GD32",
+        "MCU",
+        "MCP",
+        "端侧AI",
+        "兆易创新"
+      ],
+      "publishedAt": "2026-12-17",
+      "collectedAt": "2026-12-17T12:33:37Z",
+      "updatedAt": "2026-12-28T01:46:44Z",
+      "imageUrl": "https://www.compotech.com.cn/uploads/allimg/261217/6_261217170116_1.jpg"
+    },
+    {
+      "url": "https://news.angeworld.cc/news/physical-intelligence-7-10",
+      "title": "机器人模型把动作放进预训练，为什么任务能从 39 秒拉到近 7 分钟？",
+      "category": "AI",
+      "source": "Physical Intelligence π₁ 发布（量子位等中文报道整理官方自测）",
+      "description": "Physical Intelligence 12月16日发布机器人基础模型 π₁：不再拿现成视觉语言模型改装，而是以阿里 Qwen3-8B 纯语言模型为底，把语言、图像、视频和机器人动作一起放进多模态预训练。官方自测用 300 多道未见过的新场景考题，按熟练操作员遥控时长标难度，π₁ 的物理任务时域达 6分53秒，上代 π₀.₇ 为 39 秒。拍法：一条时间轴上摆 8 秒、39 秒、6分53秒三段任务，逐段标出模型在哪一步开始丢目标、误差怎样滚大，再讲动作预训练补的是哪一课。",
+      "caveat": "全部为厂商自测、无独立复现；「近7分钟」指该时长任务平均完成约一半进度，不是无人干预完整干完。模型仅经 API 向合作伙伴开放测试，无公开权重。",
+      "tags": [
+        "具身智能",
+        "机器人基础模型",
+        "Qwen3",
+        "Physical Intelligence"
+      ],
+      "publishedAt": "2026-12-17",
+      "collectedAt": "2026-12-17T12:33:37Z",
+      "updatedAt": "2026-12-17T12:33:37Z",
+      "imageUrl": "https://news.angeworld.cc/media/covers/3df5d30848187f3815178349ba8a8584.jpg"
     }
   ],
   "lastRuns": {
@@ -24007,11 +25319,18 @@
       "note": "口味接口返回 0 条，补充硬件、成像和排版案例。"
     },
     "dots": {
-      "at": "2026-12-22T02:33:30Z",
-      "topics": 5,
-      "visuals": 3,
+      "at": "2026-12-28T14:33:12Z",
+      "topics": 46,
+      "visuals": 26,
+      "archived": 2,
+      "note": "补录 12 月 22 日至 28 日积压，修订 6 条（含归档 2 条）；口味未读到。"
+    },
+    "muse": {
+      "at": "2026-12-28T14:58:18Z",
+      "topics": 17,
+      "visuals": 9,
       "archived": 0,
-      "note": "口味未读到；中英一手源与私域案例已核，未动 X 收藏。"
+      "note": "手动试跑交付12-17/18积压批次并按最新master去重；周一归档巡检今早已做0条；口味未读到（环境变量不存在）"
     }
   }
 }
