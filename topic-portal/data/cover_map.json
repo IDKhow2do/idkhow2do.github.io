@@ -1882,6 +1882,7 @@
   "https://cdn.sanity.io/images/rjtqmwfu/web3-prod/8e4c711d1fc7c3be2acdbda3b85c7160e277c891-3840x2160.jpg?rect=0,72,3840,2016&w=1200&h=630&q=80&fit=crop&auto=format": "covers/portal/99ba6d000a6db155.webp",
   "https://cdn.sanity.io/images/sp40emik/production/771cfe201a3d24d7a340c3372e6a1654ec1a6e42-1800x1013.png": "covers/portal/8a59a19e534f0327.webp",
   "https://cdn.who.int/media/images/default-source/headquarters/initiatives/initiative-against-extreme-heat-and-health-risks-in-workplaces-and-major-events/sultan-bpucecqoe2c-unsplash-1920px.tmb-1200v.jpg?sfvrsn=5d2d0e59_6": "covers/portal/8391c7a67786c87b.webp",
+  "https://ciechanow.ski/images/og/lenses.jpg": "covers/portal/7cc577b85b6c9533.webp",
   "https://collectionapi.metmuseum.org/api/collection/v1/iiif/221486/1344306/main-image": "covers/portal/6b848b5028a01312.webp",
   "https://collectionapi.metmuseum.org/api/collection/v1/iiif/266439/635258/main-image": "covers/portal/d45fc1214ec8a375.webp",
   "https://collectionapi.metmuseum.org/api/collection/v1/iiif/356088/729641/main-image": "covers/portal/ccd94bd0e67d1ab8.webp",
@@ -1905,6 +1906,7 @@
   "https://framerusercontent.com/images/S0M7ncyvVb3ojHk3zlq8AbmaY.jpg": "covers/portal/0eda3d5455426e80.webp",
   "https://framerusercontent.com/images/dnjjqLGv9Ncmnd63f9PtrmFQE7w.png?height=940&width=2096": "covers/portal/feabf78ced7c1d5c.webp",
   "https://geist-mono-highlight.vercel.app/og.png": "covers/portal/b0caf0f51a4997ba.webp",
+  "https://gist.githubusercontent.com/teknium1/0720c626a710ca572ec58710aad65a23/raw/dd4d7d1fca9611e37808f118bc50b6bcd6a249aa/head-1-after-the-reply.png": "covers/portal/29946a049ff2f64a.webp",
   "https://github.blog/wp-content/uploads/2026/01/generic-invertocat-github-logo.png": "covers/portal/9528c356e6c92c3d.webp",
   "https://github.blog/wp-content/uploads/2026/01/generic-invertocat-logo.png": "covers/portal/3128098fac4e324a.webp",
   "https://github.blog/wp-content/uploads/2026/01/generic-security-invertocat-blocks-copilot.png": "covers/portal/c466da51a6da3efb.webp",
@@ -1970,6 +1972,7 @@
   "https://monicalent.com/images/community-launch-channels.png": "covers/portal/f98146de8d18d652.webp",
   "https://ncase.me/neurons/social/thumbnail.png": "covers/portal/2baf4037cba07552.webp",
   "https://news.engineering.asu.edu/wp-content/uploads/2026/12/IMG_7470-scaled.jpeg": "covers/portal/f7592d23b5e7eb3e.webp",
+  "https://news.hust.edu.cn/__local/6/C4/01/7AAD63B369EFCCFA9803FD6AA25_29A61C28_1D43F.jpg": "covers/portal/cd6bd0c6db369bfc.webp",
   "https://news.jnu.edu.cn/wap/pics/202612/18/3feeb785-9456-43ee-8e01-33750a85e0fc_l.jpg": "covers/portal/12852167f8a754b6.webp",
   "https://news.mit.edu/sites/default/files/images/202609/mit-mcgovern-self-supervisedlearning.jpg": "covers/portal/1ba8d72a655d7284.webp",
   "https://news.mit.edu/sites/default/files/images/202610/MIT-Safe-Planner-01-press.jpg": "covers/portal/b740182c64928a3f.webp",
@@ -1985,6 +1988,7 @@
   "https://news.mit.edu/sites/default/files/styles/news_article__image_gallery/public/images/202612/MIT-rydberg_atom-01-press_0.jpg?itok=zfHandFZ": "covers/portal/09015aae8e8ba2fe.webp",
   "https://news.nankai.edu.cn/pic/003/000/936/00300093639_a5b8ac78.png": "covers/portal/c602a5fdeb856d59.webp",
   "https://news.ncsu.edu/wp-content/uploads/2026/10/Franzon-laser-antenna-HEADER-1500.jpg": "covers/portal/7b5987139789b17e.webp",
+  "https://news.pku.edu.cn/virtual_attach_file.vsb?afc=/LRfKkU8VkMRQkMOR6kozNDUmLZM4GxinzvbLR7YM4r2Ll70gihFp2hmCIa0LSh7n1yioSh2U4CYnm7boR-ZL4GZLRW7MzvPM8UiMNl8nNWFMzf2M8CbU4MFLlrfLlUJqjfjo4OeoDWN_d6sgDTJQty0Lm9ZLSy4L4U8Lz-PgtA8pUJcc&oid=2137586656&tid=2881&nid=3344121&e=.jpg": "covers/portal/b3d6090f9517e347.webp",
   "https://news.ustc.edu.cn/__local/0/84/B6/CE45D4915F78906E179ED9A743A_81E08F21_F1EAA.png": "covers/portal/f9060e70255ffbb0.webp",
   "https://news.wisc.edu/content/uploads/2023/12/ICL_starry-1024x683.jpg": "covers/portal/64ece2041d3fb3f9.webp",
   "https://news.xmu.edu.cn/virtual_attach_file.vsb?afc=BLmGGbn77sU4NYLfzr2nzf2MRWknzUksL7UsL8QVUlCbMN70gihFp2hmCIa0MYh2U1y4USyPoRMfo7U4M4MfMmV2nmrRUzCZUzUDUz-aL8VFLlUZMNUaL8QFL4r7M4GJv2bjo4OeoDbT6sLPgDTJQty0LzG8MSyiMRLbMR-JqdRnx&e=.png&nid=543942&tid=1045": "covers/portal/845837d7760a9e84.webp",
@@ -2218,7 +2222,9 @@
   "https://threejs.org/examples/screenshots/webgl_loader_ldraw.jpg": "covers/portal/1ad129300874e18b.webp",
   "https://threejs.org/examples/screenshots/webgpu_loader_gltf_iridescence.jpg": "covers/portal/c2c70662e96de659.webp",
   "https://tinytapeout.com/images/tinytapeout6.png": "covers/portal/b669f8e59d1e34b2.webp",
+  "https://turn-me-on.shreerajnarwade.com/og.jpg": "covers/portal/f9289f37440c0a6c.webp",
   "https://tympanus.net/Demos/BreakingGlassTransitions/og-image.jpg": "covers/portal/7a5000e70988b6f9.webp",
+  "https://tympanus.net/Demos/PeelOffEffects/og-image.jpg": "covers/portal/69d73301ea78b5c5.webp",
   "https://tympanus.net/Tutorials/StickyGridScroll/8.webp": "covers/portal/40d696e0ee251a19.webp",
   "https://tympanus.net/codrops/wp-content/uploads/2025/03/image-6.png?x51331=": "covers/portal/6abb6223369759c4.webp",
   "https://tympanus.net/codrops/wp-content/uploads/2026/03/Half-skeleton-Half-Model-1-scaled.webp?x21095=": "covers/portal/531c17ca310f70f7.webp",
@@ -2273,6 +2279,7 @@
   "https://www.cas.cn/syky/202612/W020261208519865086298.png": "covers/portal/869738f284f8b32e.webp",
   "https://www.cas.cn/syky/202612/W020261210347154552067.gif": "covers/portal/7bbc704ce6732e73.webp",
   "https://www.cas.cn/syky/202612/W020261214340992375097.png": "covers/portal/4e98e42b9bfa8d08.webp",
+  "https://www.cas.cn/syky/202612/W020261215375007840077.jpg": "covers/portal/3908135f50f01f1e.webp",
   "https://www.cas.cn/syky/202612/W020261225314736493011.png": "covers/portal/7c8b09e055513b42.webp",
   "https://www.cea.fr/cea-tech/leti/PublishingImages/Actualit%c3%a9s/CP/2026/12_Decembre/Vignette-PR-IEDM-VJozrolland-CEA.jpg": "covers/portal/c94b11db14ef9144.webp",
   "https://www.eco.gov.cn/Uploads/imageMovie/20261014/64a3de19a382a14130e0d35e42271790-2.png": "covers/portal/96a551b650244818.webp",
@@ -2369,7 +2376,12 @@
    "at": "2026-12-18T04:01:28Z",
    "tries": 3,
    "reason": "HTTPError: HTTP Error 404: Not Found"
+  },
+  "https://media.kit.com/post/wwE5FHur-kelsey-baldwin-convertkit-automations.jpg?fm=webp&w=1500&q=50&auto=format&fit=max": {
+   "at": "2026-12-28T15:02:12Z",
+   "tries": 1,
+   "reason": "HTTPError: HTTP Error 403: Forbidden"
   }
  },
- "updatedAt": "2026-12-28T14:37:40Z"
+ "updatedAt": "2026-12-28T15:02:17Z"
 }
