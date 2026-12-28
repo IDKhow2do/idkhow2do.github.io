@@ -1,7 +1,111 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-28T14:33:12Z",
+  "updatedAt": "2026-12-28T15:00:12Z",
   "topics": [
+    {
+      "title": "Agent 做完一件事，怎么知道值得帮你变成定时任务？",
+      "url": "https://github.com/NousResearch/hermes-agent/releases/tag/v1.1.2",
+      "category": "AI",
+      "source": "Hermes Agent 官方发布说明及功能 PR",
+      "publishedAt": "2026-12-28",
+      "description": "Hermes v1.1.2 试验在完成工具任务后，让原模型判断是否值得重复，再用现有定时任务确认卡表达计划，用户允许才保存。功能 PR 的 DeepSeek 终端试验中，可重复任务出现卡片的次数由 1/23 变为 30/36。拍法：对照一次性查资料与每日检查，展示任务结束后建议、确认、保存和实际执行回执四个状态；拒绝或新消息到来时撤下卡片。",
+      "caveat": "发布说明标注 12 月 27 日，GitHub 发布 API 为 12 月 28 日 UTC。仅新安装且自愿分享指标的试验组一半可用；既有用户及消息平台不在试验内。作者测试评估卡片出现，不是持续执行或留存；样本数不同，连接账户的实际定时任务未验证。稳定发布有主动豁免的失败测试，未安装。",
+      "imageUrl": "https://gist.githubusercontent.com/teknium1/0720c626a710ca572ec58710aad65a23/raw/dd4d7d1fca9611e37808f118bc50b6bcd6a249aa/head-1-after-the-reply.png",
+      "relatedLinks": [
+        "https://github.com/NousResearch/hermes-agent/pull/176049",
+        "https://github.com/NousResearch/hermes-agent/pull/176381",
+        "https://github.com/NousResearch/hermes-agent/pull/176407"
+      ],
+      "tags": [
+        "Agent",
+        "定时任务",
+        "确认",
+        "主动助手"
+      ],
+      "collectedAt": "2026-12-28T15:00:12Z",
+      "updatedAt": "2026-12-28T15:00:12Z"
+    },
+    {
+      "title": "摄像头像素上直接刻一层超表面，为什么照片会更清楚？",
+      "url": "https://news.hust.edu.cn/info/1003/60299.htm",
+      "category": "半导体",
+      "source": "华中科技大学新闻网／光学与电子信息学院",
+      "publishedAt": "2026-12-09",
+      "description": "团队直接在量子点成像芯片上制造二氧化钛超表面，避免另装衬底及胶层。纳米结构的 Mie 共振增强量子点层附近的光场，器件在 400—1200 nm 的平均外量子效率从 57% 升至 82%，芯片成像 MTF50 从 153 提升到 231 LP/PH。拍法：画出传统贴合与直接集成的剖面对照，把光场增强和成像线条分開演示；比较同一目标、同曝光及尺度的清晰度，不用调高亮度代替分辨率。",
+      "caveat": "学院 12 月 9 日报道 12 月 2 日在线成果；数值来自特定实验样品和测试，尚需晶圆级与规模化验证。外量子效率和 MTF 是不同指标，不代表所有摄像头性能。图1 为院校公布结构及机理图。",
+      "imageUrl": "https://news.hust.edu.cn/__local/6/C4/01/7AAD63B369EFCCFA9803FD6AA25_29A61C28_1D43F.jpg",
+      "tags": [
+        "图像传感器",
+        "超表面",
+        "量子点",
+        "Mie共振",
+        "微纳加工"
+      ],
+      "collectedAt": "2026-12-28T15:00:12Z",
+      "updatedAt": "2026-12-28T15:00:12Z"
+    },
+    {
+      "title": "五块 FPGA 之间用光传递中间结果，为什么能减少推理等待？",
+      "url": "https://news.pku.edu.cn/info/2881/3344121.htm",
+      "category": "半导体",
+      "source": "北京大学电子学院／National Science Review",
+      "publishedAt": "2026-12-01",
+      "description": "北大团队把五层卷积去噪网络分布到五块 FPGA，400 Gb/s 硅光收发器配合 16×16 光交换芯片形成分层流水线。论文中的一千张 32×32 图像处理耗时为 105.16 μs，院校报道为所选单 GPU 基线耗时的约 1/149。拍法：用五个节点和轮换颜色的图像流，先演示逐层搬运和等待，再显示前一批进入第二层时后一批已进入第一层，区分吞吐与单张延迟。",
+      "caveat": "原论文 2026 年 5 月 19 日在线、10 月见刊，12 月 1 日学院汇总，并非今日发布。该数据为特定小型网络及硬件基线；不是大模型速度、每个图像的端到端延迟或已量产光计算芯片。运算仍由 FPGA 执行，光交换负责互连。未做独立复现。",
+      "imageUrl": "https://news.pku.edu.cn/virtual_attach_file.vsb?afc=/LRfKkU8VkMRQkMOR6kozNDUmLZM4GxinzvbLR7YM4r2Ll70gihFp2hmCIa0LSh7n1yioSh2U4CYnm7boR-ZL4GZLRW7MzvPM8UiMNl8nNWFMzf2M8CbU4MFLlrfLlUJqjfjo4OeoDWN_d6sgDTJQty0Lm9ZLSy4L4U8Lz-PgtA8pUJcc&oid=2137586656&tid=2881&nid=3344121&e=.jpg",
+      "relatedLinks": [
+        "https://doi.org/10.1093/nsr/nwag282",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC13637597/"
+      ],
+      "tags": [
+        "硅光",
+        "光交换",
+        "流水并行",
+        "FPGA",
+        "常青选题"
+      ],
+      "collectedAt": "2026-12-28T15:00:12Z",
+      "updatedAt": "2026-12-28T15:00:12Z"
+    },
+    {
+      "title": "这种海洋微生物的酶，为什么能把 PET 塑料拆回小分子？",
+      "url": "https://www.cas.cn/syky/202612/t20261215_5126524.shtml",
+      "category": "科技产品",
+      "source": "中国科学院南海海洋研究所",
+      "publishedAt": "2026-12-24",
+      "description": "团队筛选海洋来源微生物并分离出角质酶 ScCut，结构分析发现其结合区域能夹持 PET 链段，让酯键靠近催化中心。在实验条件下 65℃ 反应 20 小时使 PET 薄膜完全解聚。拍法：先画长链与重复酯键，再放大酶结合口袋，动画显示一个链段被催化；对照菌株 28 天薄膜失重与纯化酶受控实验，分别标出时间和条件。",
+      "caveat": "原文为研究机构 12 月 24 日报道，酶实验并非海洋降解速度；菌株 28 天失重 12.2% 与纯化酶实验不是同一测量。未验证混合垃圾、工业能耗、连续反应或规模化成本。",
+      "imageUrl": "https://www.cas.cn/syky/202612/W020261215375007840077.jpg",
+      "tags": [
+        "材料",
+        "PET",
+        "酶",
+        "回收",
+        "微观动画"
+      ],
+      "collectedAt": "2026-12-28T15:00:12Z",
+      "updatedAt": "2026-12-28T15:00:12Z"
+    },
+    {
+      "title": "私域运营｜用一份免费入门资料，怎样让有意愿的读者真正来试学？",
+      "url": "https://kit.com/resources/blog/kelsey-baldwin-case-study",
+      "category": "社会生活",
+      "source": "Kit 对设计师 Kelsey Baldwin 的公开访谈",
+      "publishedAt": "",
+      "description": "设计师将 InDesign 入门知识整理成一份 15 页 PDF，用独立报名页让读者自主登记；收到资料后按兴趣打标，再邀请有兴趣的人观看免费教学演示。平台采访称这份 PDF 累计带来 1800 多位订阅者。拍法：把 AI 第零课做成一个能独立完成的免费 HTML 练习，区分访问、同意订阅、开做、完成和实际付费，分别记录；不要把下载当销售。",
+      "caveat": "历史平台访谈及创作者自述，文章仅确认更新元数据为 2026 年 8 月 10 日，首次发布日期未核实。1800+ 为累计订阅数量，期间、流量和净收入未知，不是转化率。配图为采访中公开的作者流程截图。",
+      "imageUrl": "https://media.kit.com/post/wwE5FHur-kelsey-baldwin-convertkit-automations.jpg?fm=webp&w=1500&q=50&auto=format&fit=max",
+      "tags": [
+        "私域运营",
+        "自主订阅",
+        "试学",
+        "课程",
+        "漏斗",
+        "常青选题"
+      ],
+      "collectedAt": "2026-12-28T15:00:12Z",
+      "updatedAt": "2026-12-28T15:00:12Z"
+    },
     {
       "title": "为什么只跟 Agent 说一个字，输入却能花掉五万 Token？",
       "url": "https://github.com/slopus/happy-agent/releases/tag/v2026.12.6-preview.3",
@@ -24982,11 +25086,11 @@
       "note": "口味接口返回 0 条，补充硬件、成像和排版案例。"
     },
     "dots": {
-      "at": "2026-12-28T14:33:12Z",
-      "topics": 46,
-      "visuals": 26,
-      "archived": 2,
-      "note": "补录 12 月 22 日至 28 日积压，修订 6 条（含归档 2 条）；口味未读到。"
+      "at": "2026-12-28T15:00:12Z",
+      "topics": 5,
+      "visuals": 3,
+      "archived": 0,
+      "note": "手动完整试跑；口味未读到。"
     }
   }
 }
