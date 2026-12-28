@@ -1,28 +1,28 @@
 {
   "version": 1,
   "source": "x-bookmarks",
-  "updated_at": "2026-12-27T04:00:19Z",
+  "updated_at": "2026-12-28T04:00:21Z",
   "items": [
     {
-      "post_id": "2136058094501380329",
-      "author_handle": "Yooeec3",
-      "author_name": "Yooee",
-      "posted_at": "2026-12-24T11:15:10.000Z",
-      "text": "",
+      "post_id": "2136837228282450248",
+      "author_handle": "1024DevHub",
+      "author_name": "1024",
+      "posted_at": "2026-12-26T14:51:10.000Z",
+      "text": "GitHub 出现 Rust 重写的开源完整独立微信客户端，从零复刻微信原生协议\n\n\nhttps://\ngithub.com/thisnick/agent\n-wechat\n…",
       "text_truncated": false,
       "media": [
-        "https://pbs.twimg.com/media/HaTNRY6bMAAWfvz?format=jpg&name=medium"
+        "https://pbs.twimg.com/amplify_video_thumb/2136837119360507905/img/cTVRmh78aev6107I.jpg"
       ],
-      "has_video": false,
+      "has_video": true,
       "card_url": null,
       "card_image": null,
       "rank": 0,
-      "url": "https://x.com/Yooeec3/status/2136058094501380329",
-      "first_seen_at": "2026-12-27T04:00:14Z",
-      "last_seen_at": "2026-12-27T04:00:14Z",
-      "cover_key": "covers/x/2136058094501380329.webp",
-      "cover_source": "https://pbs.twimg.com/media/HaTNRY6bMAAWfvz?format=jpg&name=large",
-      "saved_after": "2026-12-26T04:00:24Z"
+      "url": "https://x.com/1024DevHub/status/2136837228282450248",
+      "first_seen_at": "2026-12-28T04:00:17Z",
+      "last_seen_at": "2026-12-28T04:00:17Z",
+      "cover_key": "covers/x/2136837228282450248.webp",
+      "cover_source": "https://pbs.twimg.com/amplify_video_thumb/2136837119360507905/img/cTVRmh78aev6107I.jpg",
+      "saved_after": "2026-12-27T04:00:14Z"
     },
     {
       "post_id": "2136065281281999073",
@@ -44,24 +44,93 @@
       "saved_after": "2026-12-22T17:00:44Z"
     },
     {
+      "post_id": "2137106258411082014",
+      "author_handle": "leaf_sanren",
+      "author_name": "Leaf Yeah!",
+      "posted_at": "2026-12-27T08:40:12.000Z",
+      "text": "难受！！😮‍💨｡°(°¯᷄◠¯᷅°)°｡\n刚在杭州antigravity开发者大会线下分享完，\n也旁听了拿融资后，OPC们各种搞钱的实践，\n你信不信？\n现在最容易的仍然是流量生意！！\n\n我现在想法也变了，\n能开发大产品当然牛逼，\n但搞流量也没啥好羞耻的！\n赚流量的钱也是钱！！",
+      "text_truncated": false,
+      "media": [
+        "https://pbs.twimg.com/media/HaiGzk4bQAA8TLW?format=jpg&name=medium",
+        "https://pbs.twimg.com/media/HaiGzk5aEAAD7gG?format=jpg&name=medium",
+        "https://pbs.twimg.com/media/HaeAFZbbQAAgwA_?format=jpg&name=medium"
+      ],
+      "has_video": false,
+      "card_url": null,
+      "card_image": null,
+      "rank": 1,
+      "url": "https://x.com/leaf_sanren/status/2137106258411082014",
+      "first_seen_at": "2026-12-28T04:00:17Z",
+      "last_seen_at": "2026-12-28T04:00:17Z",
+      "cover_key": "covers/x/2137106258411082014.webp",
+      "cover_source": "https://pbs.twimg.com/media/HaiGzk4bQAA8TLW?format=jpg&name=large",
+      "saved_after": "2026-12-27T04:00:14Z"
+    },
+    {
+      "post_id": "2137056038478319642",
+      "author_handle": "weiyux2021",
+      "author_name": "动物园园长",
+      "posted_at": "2026-12-27T05:20:38.000Z",
+      "text": "AI 短视频处女作来了！！\n\n按照下面文章一步一步操作，做了一个无间道里面的片段换脸，这种保姆级教程太适合我们这种新手小白了！",
+      "text_truncated": false,
+      "media": [
+        "https://pbs.twimg.com/media/HahYlzObgAAn6BK?format=jpg&name=small",
+        "https://pbs.twimg.com/media/HZ35NMBWwAAgfvc?format=jpg&name=medium",
+        "https://pbs.twimg.com/amplify_video_thumb/2137055429649969152/img/2wp4e42QbtYQcz2A.jpg"
+      ],
+      "has_video": true,
+      "card_url": null,
+      "card_image": null,
+      "rank": 2,
+      "url": "https://x.com/weiyux2021/status/2137056038478319642",
+      "first_seen_at": "2026-12-28T04:00:17Z",
+      "last_seen_at": "2026-12-28T04:00:17Z",
+      "cover_key": "covers/x/2137056038478319642.webp",
+      "cover_source": "https://pbs.twimg.com/media/HahYlzObgAAn6BK?format=jpg&name=large",
+      "saved_after": "2026-12-27T04:00:14Z"
+    },
+    {
+      "post_id": "2136058094501380329",
+      "author_handle": "Yooeec3",
+      "author_name": "Yooee",
+      "posted_at": "2026-12-24T11:15:10.000Z",
+      "text": "",
+      "text_truncated": false,
+      "media": [
+        "https://pbs.twimg.com/media/HaTNRY6bMAAWfvz?format=jpg&name=medium"
+      ],
+      "has_video": false,
+      "card_url": null,
+      "card_image": null,
+      "rank": 3,
+      "url": "https://x.com/Yooeec3/status/2136058094501380329",
+      "first_seen_at": "2026-12-27T04:00:14Z",
+      "last_seen_at": "2026-12-28T04:00:17Z",
+      "cover_key": "covers/x/2136058094501380329.webp",
+      "cover_source": "https://pbs.twimg.com/media/HaTNRY6bMAAWfvz?format=jpg&name=large",
+      "saved_after": "2026-12-26T04:00:24Z"
+    },
+    {
       "post_id": "2136654728155296006",
       "author_handle": "andrew_dizenzo",
       "author_name": "andy",
       "posted_at": "2026-12-26T02:45:58.000Z",
       "text": "When I say \"Opus 5.6 makes my AAA models in code\"\n\npeople literally don't believe me...\n\nthey still think I'm using Meshy/Tripo/Blender\n\nhere's the proof:",
       "text_truncated": false,
-      "media": [],
+      "media": [
+        "https://pbs.twimg.com/amplify_video_thumb/2136653026119270400/img/aMQkzCgX0Yct4tL1.jpg"
+      ],
       "has_video": true,
       "card_url": null,
       "card_image": null,
-      "rank": 1,
+      "rank": 4,
       "url": "https://x.com/andrew_dizenzo/status/2136654728155296006",
       "first_seen_at": "2026-12-27T04:00:14Z",
-      "last_seen_at": "2026-12-27T04:00:14Z",
-      "cover_key": null,
-      "cover_source": null,
+      "last_seen_at": "2026-12-28T04:00:17Z",
+      "cover_key": "covers/x/2136654728155296006.webp",
+      "cover_source": "https://pbs.twimg.com/amplify_video_thumb/2136653026119270400/img/aMQkzCgX0Yct4tL1.jpg",
       "saved_after": "2026-12-26T04:00:24Z",
-      "cover_none": true
+      "cover_none": false
     },
     {
       "post_id": "2136782103052497179",
@@ -74,10 +143,10 @@
       "has_video": false,
       "card_url": null,
       "card_image": null,
-      "rank": 2,
+      "rank": 5,
       "url": "https://x.com/Fangwenky/status/2136782103052497179",
       "first_seen_at": "2026-12-27T04:00:14Z",
-      "last_seen_at": "2026-12-27T04:00:14Z",
+      "last_seen_at": "2026-12-28T04:00:17Z",
       "cover_key": null,
       "cover_source": null,
       "saved_after": "2026-12-26T04:00:24Z",
@@ -96,76 +165,12 @@
       "has_video": false,
       "card_url": null,
       "card_image": null,
-      "rank": 3,
+      "rank": 6,
       "url": "https://x.com/maxxu33/status/2136766146883752244",
       "first_seen_at": "2026-12-27T04:00:14Z",
-      "last_seen_at": "2026-12-27T04:00:14Z",
+      "last_seen_at": "2026-12-28T04:00:17Z",
       "cover_key": "covers/x/2136766146883752244.webp",
       "cover_source": "https://pbs.twimg.com/media/HadOSeBakAA-Iwt?format=jpg&name=large",
-      "saved_after": "2026-12-26T04:00:24Z"
-    },
-    {
-      "post_id": "2136838080665645203",
-      "author_handle": "xiaoxiaodong",
-      "author_name": "小小东",
-      "posted_at": "2026-12-26T14:54:33.000Z",
-      "text": "Claude 健在建议\n\n听话，无脑冲个软路由\n这是我闭关多天后——良心建议\n\n我这些天极限测试了很多情况\n其实，有一个软路由就能让你：\n快乐、平安、健康、耐造\n是有超多证据和理由的，dddd\n\n我之前10.21 日就说，我方案中我有用软路由\n当时成本考虑，没有推荐这个玩意\n\n但是新升级的风控环境下",
-      "text_truncated": true,
-      "media": [
-        "https://pbs.twimg.com/media/HaeQ65JbYAAISr3?format=jpg&name=medium",
-        "https://pbs.twimg.com/media/HUQ4fAdawAAwYHx?format=jpg&name=medium"
-      ],
-      "has_video": false,
-      "card_url": null,
-      "card_image": null,
-      "rank": 4,
-      "url": "https://x.com/xiaoxiaodong/status/2136838080665645203",
-      "first_seen_at": "2026-12-27T04:00:14Z",
-      "last_seen_at": "2026-12-27T04:00:14Z",
-      "cover_key": "covers/x/2136838080665645203.webp",
-      "cover_source": "https://pbs.twimg.com/media/HaeQ65JbYAAISr3?format=jpg&name=large",
-      "saved_after": "2026-12-26T04:00:24Z"
-    },
-    {
-      "post_id": "2136474020480794878",
-      "author_handle": "AJamesMcCarthy",
-      "author_name": "Andrew McCarthy",
-      "posted_at": "2026-12-25T14:47:54.000Z",
-      "text": "Launch. Catch. Catch. Repeat. \n\nI set up a gopro about a mile from the launch pad to create this composite video showing the dynamics of this fully reusable rocket. \n\nCheck the replies for the high resolution still of this scene 🤓",
-      "text_truncated": false,
-      "media": [
-        "https://pbs.twimg.com/amplify_video_thumb/2136471739798528000/img/pTS1ipWD-5hzPVMb.jpg"
-      ],
-      "has_video": true,
-      "card_url": null,
-      "card_image": null,
-      "rank": 5,
-      "url": "https://x.com/AJamesMcCarthy/status/2136474020480794878",
-      "first_seen_at": "2026-12-27T04:00:14Z",
-      "last_seen_at": "2026-12-27T04:00:14Z",
-      "cover_key": "covers/x/2136474020480794878.webp",
-      "cover_source": "https://pbs.twimg.com/amplify_video_thumb/2136471739798528000/img/pTS1ipWD-5hzPVMb.jpg",
-      "saved_after": "2026-12-26T04:00:24Z"
-    },
-    {
-      "post_id": "2136622937528823947",
-      "author_handle": "DLKFZWilliam2",
-      "author_name": "独立开发者William",
-      "posted_at": "2026-12-26T00:39:39.000Z",
-      "text": "高性能的布料模拟几乎已经解决了。\n全部实时计算。\nOne Shot， Astra 6.3（未路由Luna版）",
-      "text_truncated": false,
-      "media": [
-        "https://pbs.twimg.com/amplify_video_thumb/2136622389031256064/img/E_n8yqoDPhBaYdNZ.jpg"
-      ],
-      "has_video": true,
-      "card_url": null,
-      "card_image": null,
-      "rank": 6,
-      "url": "https://x.com/DLKFZWilliam2/status/2136622937528823947",
-      "first_seen_at": "2026-12-27T04:00:14Z",
-      "last_seen_at": "2026-12-27T04:00:14Z",
-      "cover_key": "covers/x/2136622937528823947.webp",
-      "cover_source": "https://pbs.twimg.com/amplify_video_thumb/2136622389031256064/img/E_n8yqoDPhBaYdNZ.jpg",
       "saved_after": "2026-12-26T04:00:24Z"
     },
     {
@@ -189,24 +194,26 @@
       "cover_none": true
     },
     {
-      "post_id": "2136648193702342891",
-      "author_handle": "EianLu",
-      "author_name": "Eian",
-      "posted_at": "2026-12-26T02:20:01.000Z",
-      "text": "如果你觉得自己做的视频画面平淡、缺乏张力，试试在提示词最后加上这句：\n\n具备多机位、多角度的动态镜头控制与专业导演调度，结合景别切换、流畅运镜和电影感构图，增强画面叙事张力。",
-      "text_truncated": false,
-      "media": [],
+      "post_id": "2136838080665645203",
+      "author_handle": "xiaoxiaodong",
+      "author_name": "小小东",
+      "posted_at": "2026-12-26T14:54:33.000Z",
+      "text": "Claude 健在建议\n\n听话，无脑冲个软路由\n这是我闭关多天后——良心建议\n\n我这些天极限测试了很多情况\n其实，有一个软路由就能让你：\n快乐、平安、健康、耐造\n是有超多证据和理由的，dddd\n\n我之前10.21 日就说，我方案中我有用软路由\n当时成本考虑，没有推荐这个玩意\n\n但是新升级的风控环境下",
+      "text_truncated": true,
+      "media": [
+        "https://pbs.twimg.com/media/HaeQ65JbYAAISr3?format=jpg&name=medium",
+        "https://pbs.twimg.com/media/HUQ4fAdawAAwYHx?format=jpg&name=medium"
+      ],
       "has_video": false,
       "card_url": null,
       "card_image": null,
       "rank": 7,
-      "url": "https://x.com/EianLu/status/2136648193702342891",
+      "url": "https://x.com/xiaoxiaodong/status/2136838080665645203",
       "first_seen_at": "2026-12-27T04:00:14Z",
-      "last_seen_at": "2026-12-27T04:00:14Z",
-      "cover_key": null,
-      "cover_source": null,
-      "saved_after": "2026-12-26T04:00:24Z",
-      "cover_none": true
+      "last_seen_at": "2026-12-28T04:00:17Z",
+      "cover_key": "covers/x/2136838080665645203.webp",
+      "cover_source": "https://pbs.twimg.com/media/HaeQ65JbYAAISr3?format=jpg&name=large",
+      "saved_after": "2026-12-26T04:00:24Z"
     },
     {
       "post_id": "1539390192980590592",
@@ -347,6 +354,27 @@
       "last_seen_at": "2026-12-27T04:00:14Z",
       "cover_key": "covers/x/2136450391244169533.webp",
       "cover_source": "https://pbs.twimg.com/card_img/2136029712027615232/ydcixtNd?format=jpg&name=medium",
+      "saved_after": "2026-12-26T04:00:24Z"
+    },
+    {
+      "post_id": "2136474020480794878",
+      "author_handle": "AJamesMcCarthy",
+      "author_name": "Andrew McCarthy",
+      "posted_at": "2026-12-25T14:47:54.000Z",
+      "text": "Launch. Catch. Catch. Repeat. \n\nI set up a gopro about a mile from the launch pad to create this composite video showing the dynamics of this fully reusable rocket. \n\nCheck the replies for the high resolution still of this scene 🤓",
+      "text_truncated": false,
+      "media": [
+        "https://pbs.twimg.com/amplify_video_thumb/2136471739798528000/img/pTS1ipWD-5hzPVMb.jpg"
+      ],
+      "has_video": true,
+      "card_url": null,
+      "card_image": null,
+      "rank": 8,
+      "url": "https://x.com/AJamesMcCarthy/status/2136474020480794878",
+      "first_seen_at": "2026-12-27T04:00:14Z",
+      "last_seen_at": "2026-12-28T04:00:17Z",
+      "cover_key": "covers/x/2136474020480794878.webp",
+      "cover_source": "https://pbs.twimg.com/amplify_video_thumb/2136471739798528000/img/pTS1ipWD-5hzPVMb.jpg",
       "saved_after": "2026-12-26T04:00:24Z"
     },
     {
@@ -517,6 +545,27 @@
       "cover_key": "covers/x/2136136034127958101.webp",
       "cover_source": "https://pbs.twimg.com/media/HaUUZdnbIAQSuaS?format=jpg&name=large",
       "saved_after": "2026-12-25T03:15:52Z"
+    },
+    {
+      "post_id": "2136622937528823947",
+      "author_handle": "DLKFZWilliam2",
+      "author_name": "独立开发者William",
+      "posted_at": "2026-12-26T00:39:39.000Z",
+      "text": "高性能的布料模拟几乎已经解决了。\n全部实时计算。\nOne Shot， Astra 6.3（未路由Luna版）",
+      "text_truncated": false,
+      "media": [
+        "https://pbs.twimg.com/amplify_video_thumb/2136622389031256064/img/E_n8yqoDPhBaYdNZ.jpg"
+      ],
+      "has_video": true,
+      "card_url": null,
+      "card_image": null,
+      "rank": 9,
+      "url": "https://x.com/DLKFZWilliam2/status/2136622937528823947",
+      "first_seen_at": "2026-12-27T04:00:14Z",
+      "last_seen_at": "2026-12-28T04:00:17Z",
+      "cover_key": "covers/x/2136622937528823947.webp",
+      "cover_source": "https://pbs.twimg.com/amplify_video_thumb/2136622389031256064/img/E_n8yqoDPhBaYdNZ.jpg",
+      "saved_after": "2026-12-26T04:00:24Z"
     },
     {
       "post_id": "2136635608369963252",
@@ -700,6 +749,26 @@
       "cover_key": "covers/x/2136341171571974243.webp",
       "cover_source": "https://pbs.twimg.com/amplify_video_thumb/2136083198933139456/img/3ns6uo9XaXivHHCq.jpg",
       "saved_after": "2026-12-25T03:15:52Z"
+    },
+    {
+      "post_id": "2136648193702342891",
+      "author_handle": "EianLu",
+      "author_name": "Eian",
+      "posted_at": "2026-12-26T02:20:01.000Z",
+      "text": "如果你觉得自己做的视频画面平淡、缺乏张力，试试在提示词最后加上这句：\n\n具备多机位、多角度的动态镜头控制与专业导演调度，结合景别切换、流畅运镜和电影感构图，增强画面叙事张力。",
+      "text_truncated": false,
+      "media": [],
+      "has_video": false,
+      "card_url": null,
+      "card_image": null,
+      "rank": 10,
+      "url": "https://x.com/EianLu/status/2136648193702342891",
+      "first_seen_at": "2026-12-27T04:00:14Z",
+      "last_seen_at": "2026-12-28T04:00:17Z",
+      "cover_key": null,
+      "cover_source": null,
+      "saved_after": "2026-12-26T04:00:24Z",
+      "cover_none": true
     },
     {
       "post_id": "2132012099203453112",
@@ -9662,5 +9731,5 @@
       "cover_source": "https://pbs.twimg.com/media/HW8T4jcbcAA8lSS?format=jpg&name=large"
     }
   ],
-  "last_run_at": "2026-12-27T04:00:14Z"
+  "last_run_at": "2026-12-28T04:00:17Z"
 }
