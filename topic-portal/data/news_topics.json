@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-29T02:36:47Z",
+  "updatedAt": "2026-12-29T08:07:51Z",
   "topics": [
     {
       "title": "Agent 做完一件事，怎么知道值得帮你变成定时任务？",
@@ -25188,6 +25188,112 @@
       ],
       "collectedAt": "2026-12-29T02:36:47Z",
       "updatedAt": "2026-12-29T02:36:47Z"
+    },
+    {
+      "title": "Agent 还没开始调用模型，为什么已经卡了几秒？",
+      "url": "https://github.com/vercel/eve/releases/tag/eve@1.30.0",
+      "category": "AI",
+      "source": "Vercel Eve 官方 release 与合并 PR",
+      "publishedAt": "2026-12-28",
+      "description": "Eve 1.30.0 把实验性 Harness 的上下文快照改为按需异步读取，并在步骤开始并行准备模型、工具、指令与公告；另一个 PR 将动态工具状态写入批处理，避免反复复制随工具数量平方增长的集合。拍法：画两条等长时间轴，旧版依次整理历史、工具、指令，新版让独立工作并行、有依赖的工作等待；单独标出模型推理阶段，避免把所有等待都算给模型。",
+      "caveat": "官方 release 与 PR #8332/#8378 确认机制，未提供可泛化的端到端延迟数字；实验性 Harness 有接口变更，不能直接假定现有工作流兼容。未运行项目。",
+      "noImageReason": "该版发布及实现 PR 以代码和文字说明为主，未发现对应测试截图或原始测量图；不使用通用 GitHub 分享图。",
+      "relatedLinks": [
+        "https://github.com/vercel/eve/pull/8332",
+        "https://github.com/vercel/eve/pull/8378"
+      ],
+      "tags": [
+        "Agent",
+        "Harness",
+        "并发",
+        "延迟",
+        "上下文"
+      ],
+      "collectedAt": "2026-12-29T08:07:51Z",
+      "updatedAt": "2026-12-29T08:07:51Z"
+    },
+    {
+      "title": "激光器很短、脉冲却很密，怎么在芯片里面挑出想要的脉冲？",
+      "url": "https://semi.cas.cn/xwdt/kyjz/202612/t20261208_8322963.html",
+      "category": "半导体",
+      "source": "中科院半导体所 陆丹团队",
+      "publishedAt": "2026-12-08",
+      "description": "团队把增益区、脉冲选择器和可饱和吸收区集成进4.25毫米腔长。浅偏置从稳态脉冲列选出次谐波，频率由10.2 GHz降至102 MHz时平均功率只降0.20 dB；深偏置则由外部门控种子控制重复频率，在5 MHz至3.4 GHz连续调谐。拍法：画同一条往返光路，先显示每隔固定时间一个短脉冲，再每隔若干个脉冲仅选出一个，最后切换为门控种子模式。",
+      "caveat": "研究所12月8日通报；同一器件两种偏置模式并非同时达到各自性能。平均功率接近不意味着峰值直接等于该数值，未核商用可靠性。",
+      "imageUrl": "https://semi.cas.cn/xwdt/kyjz/202612/W020261208775375375168_ORIGIN.png",
+      "relatedLinks": [
+        "https://doi.org/10.1002/lpor.71965"
+      ],
+      "tags": [
+        "半导体激光器",
+        "锁模",
+        "光电子",
+        "脉冲选择"
+      ],
+      "collectedAt": "2026-12-29T08:07:51Z",
+      "updatedAt": "2026-12-29T08:07:51Z"
+    },
+    {
+      "title": "为什么要让射频氮化镓长在普通硅晶圆上，而不是碳化硅上？",
+      "url": "https://www.imec-int.com/en/press/imecs-rf-gan-silicon-hemts-demonstrate-record-power-density-6g-infrastructure-applications",
+      "category": "半导体",
+      "source": "imec IEDM 2026 官方新闻稿",
+      "publishedAt": "2026-12-15",
+      "description": "imec 在200毫米硅基氮化镓 HEMT 上报告28 V、13 GHz连续波输出功率密度5.9 W/mm、功率附加效率46.5%。硅基制造与集成具吸引力，但散热和电场管理比碳化硅基路线困难；团队用场板、钝化及低损耗互连改善器件。拍法：同一组简化器件剖面先比较衬底，再画电场集中区与场板分担电场的概念示意，最后区分每毫米栅宽输出与整机功率。",
+      "caveat": "数字为实验器件在指定频率、偏置及连续波条件下的结果；不是整台基站指标或商用6G性能。官方称下一步整合无源器件、开发PDK及验证可靠性。",
+      "imageUrl": "https://drupal.imec-int.com/sites/default/files/2026-12/28V%20GaN%20HEMTs%20on%20200mm%20Si%20Substrate%20for%206G%2000001.jpg",
+      "relatedLinks": [
+        "https://www.imec-int.com/en/events/iedm"
+      ],
+      "tags": [
+        "GaN-on-Si",
+        "射频",
+        "HEMT",
+        "IEDM",
+        "6G"
+      ],
+      "collectedAt": "2026-12-29T08:07:51Z",
+      "updatedAt": "2026-12-29T08:07:51Z"
+    },
+    {
+      "title": "量子比特纠错后能存住信息，怎么让它真正参与计算？",
+      "url": "https://www.cas.cn/syky/202612/t20261206_5125722.shtml",
+      "category": "科技产品",
+      "source": "中国科学技术大学 / 中国科学院科研动态",
+      "publishedAt": "2026-12-07",
+      "description": "团队在107比特超导处理器祖冲之3.2号上用码距3的表面码，建立可复用的逻辑态制备测量、码块合并拆分及形变等原语，并演示逻辑 CNOT、Hadamard、相位门组成的克利福德生成门集。拍法：先把一个逻辑比特画成一组小格，再用邻接码块移动、连接、拆分的动画解释为什么保护信息和操作信息是两道不同的关。",
+      "caveat": "研究单位原始通报，逻辑态路由解码后保真度0.84至0.91，仅为该操作范围；不是107个逻辑比特，完整通用量子计算还需要非Clifford操作等能力。论文页面要求cookie，本轮未读全文。",
+      "imageUrl": "https://www.cas.cn/syky/202612/W020261206527610165158.png",
+      "relatedLinks": [
+        "https://doi.org/10.1126/science.aek2102"
+      ],
+      "tags": [
+        "量子纠错",
+        "表面码",
+        "超导量子",
+        "逻辑门"
+      ],
+      "collectedAt": "2026-12-29T08:07:51Z",
+      "updatedAt": "2026-12-29T08:07:51Z"
+    },
+    {
+      "title": "私域运营｜读者点过课程介绍却没买，应该用什么问题问他们？",
+      "url": "https://kit.com/resources/blog/abbey-ashley-case-study",
+      "category": "社会生活",
+      "source": "Kit 对 The Virtual Savvy 创始人 Abbey Ashley 的访谈",
+      "publishedAt": "",
+      "description": "Abbey 先花近一年积累首批1000位邮件订阅者，问他们想学什么才设计课程。后来她把点击过课程介绍却没有购买的人区分开，邀请自愿参加的读者交流原因，从反馈反推课程和内容。拍法：做一张免费试用、点击详情、未购买、反馈、改课的流程图；选一个具体卡点如课前基础或作业耗时，验证是否调整课程，而不是把未买的人都当成不够努力。",
+      "caveat": "平台与创作者历史自述；页面仅显示更新于2024-09-10，初发日未核实，故留空。首批1000人是累计订阅者，不代表购买率；访谈所述后续规模与收入不是同一批次的转化数据。建议只向自愿反馈者了解原因，不制造推销压力。",
+      "imageUrl": "https://media.kit.com/post/abbey-ashley-playbook-08.jpg?auto=format&fit=max&fm=webp&q=50&w=1600",
+      "tags": [
+        "私域运营",
+        "课程",
+        "需求验证",
+        "非购买者反馈",
+        "常青选题"
+      ],
+      "collectedAt": "2026-12-29T08:07:51Z",
+      "updatedAt": "2026-12-29T08:07:51Z"
     }
   ],
   "lastRuns": {
@@ -25199,11 +25305,11 @@
       "note": "口味接口返回 0 条，补充硬件、成像和排版案例。"
     },
     "dots": {
-      "at": "2026-12-29T02:36:47Z",
+      "at": "2026-12-29T08:07:51Z",
       "topics": 5,
       "visuals": 3,
       "archived": 0,
-      "note": "口味未读到；中英文一手来源，补充私域运营。"
+      "note": "口味未读到；英文国际源与中文科研一手通报，补充私域运营和常青视觉教程。"
     }
   }
 }
