@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-28T15:00:12Z",
+  "updatedAt": "2026-12-29T02:36:47Z",
   "topics": [
     {
       "title": "Agent 做完一件事，怎么知道值得帮你变成定时任务？",
@@ -25075,6 +25075,119 @@
       "collectedAt": "2026-12-18T08:02:46Z",
       "updatedAt": "2026-12-18T08:02:46Z",
       "noImageReason": "文旅厅原公告没有活动海报或现场图片；不拿无关星空图冒充主办方素材。"
+    },
+    {
+      "url": "https://github.com/zachgrayio/freehands/releases/tag/v0.2.0",
+      "title": "两个 Agent 同时修改一个仓库，能不能在写入前拦住过期的修改？",
+      "category": "AI",
+      "source": "Freehands · Zach Gray",
+      "publishedAt": "2026-12-28",
+      "description": "Freehands v0.2.0 已发布；项目的 Peering 设计让不同会话在同一工作区声明将要修改的文件，预留路径并用变更代次判断计划是否过期。如果两个 Agent 都读了同一个文件，A 写完而 B 仍拿旧版本准备写，B 的工具调用先被拦下、重新读文件；不同路径则能并行。拍法：画同一个 parser.rs 的两条时间轴，标出读版本、持锁、提交代次和拒绝过期写入，再对照互不相干的两个文件。",
+      "caveat": "版本日期来自 GitHub Release；机制依据作者 Peering 文档，不代表全部是本版本新功能。协作锁不是操作系统沙箱，未声明写入和外部程序仍可能绕开；独立工作树仍可用于隔离。未安装或验证并行性能，不把作者方案说成彻底消除冲突。",
+      "imageUrl": "https://raw.githubusercontent.com/zachgrayio/freehands/main/docs/images/peers.png",
+      "relatedLinks": [
+        {
+          "label": "作者机制文档",
+          "url": "https://github.com/zachgrayio/freehands/blob/main/docs/peering.md"
+        }
+      ],
+      "tags": [
+        "Agent协作",
+        "路径预留",
+        "并发写入",
+        "Harness"
+      ],
+      "collectedAt": "2026-12-29T02:36:47Z",
+      "updatedAt": "2026-12-29T02:36:47Z"
+    },
+    {
+      "url": "https://www.tsinghua.edu.cn/info/1175/129948.htm",
+      "title": "为什么临时植入的电子器件，可以只剩一根可降解纤维？",
+      "category": "科技产品",
+      "source": "清华大学新闻网 / 北京清华长庚医院",
+      "publishedAt": "2026-12-16",
+      "description": "研究团队把可编程电刺激的信号调控留在体外，植入端是一根可吸收纤维，通过非谐振无线耦合复现电脉冲。在动物模型中经静脉植入后实现约一个月稳定起搏，且大鼠体内纤维约四个月接近完全降解。拍法：分镜从传统临时器件的结构需求切到体外调控与轻量植入部件的拆分，再用不同颜色时间线区分工作周期与降解周期。",
+      "caveat": "论文发表于12月2日；这里日期为学校原报道。仅动物实验、临床转化研究基础，不是已获批人体器件或治疗建议；没有自行复现或估计人体降解时间。",
+      "imageUrl": "https://www.tsinghua.edu.cn/__local/2/D0/49/783D776E8F0F0E4081F975E5F36_640487BF_2B8F6.jpg",
+      "relatedLinks": [
+        {
+          "label": "Science Advances 原论文",
+          "url": "https://www.science.org/doi/10.1126/sciadv.aei1803"
+        }
+      ],
+      "tags": [
+        "生物电子",
+        "无线耦合",
+        "可降解材料",
+        "动物实验"
+      ],
+      "collectedAt": "2026-12-29T02:36:47Z",
+      "updatedAt": "2026-12-29T02:36:47Z"
+    },
+    {
+      "url": "https://ic.cas.cn/news/ttxw/202612/t20261208_8322862.html",
+      "title": "锂离子电池为什么一到低温就变慢，怎样改变离子周围的分子？",
+      "category": "科技产品",
+      "source": "中国科学院化学研究所",
+      "publishedAt": "2026-12-08",
+      "description": "低温下，锂离子在界面需要脱去溶剂壳层，太难脱会降低反应速率，但削弱溶剂作用又可能使离子传输变差。团队报道双阳离子核壳式溶剂化结构，并用变温原位液体 SIMS 表征；实验室电池可在零下50°C运行，另有零下10°C的48V/30Ah电动两轮车道路测试。拍法：把自由移动、抵达界面、脱去壳层三个过程分开画，对照普通电解液与新结构，并用温度对应容量图说明取舍。",
+      "caveat": "机构原文及 Nature Nanotechnology 论文链接；零下50°C是电池实验工况，零下10°C才是模组道路测试，不能混成同一承诺；未证明消费者车型或所有倍率适用。",
+      "imageUrl": "https://ic.cas.cn/news/ttxw/202612/W020261208606664616294.jpg",
+      "relatedLinks": [
+        {
+          "label": "原论文",
+          "url": "https://doi.org/10.1038/s41565-026-02339-2"
+        }
+      ],
+      "tags": [
+        "锂离子电池",
+        "溶剂化",
+        "低温",
+        "原位SIMS"
+      ],
+      "collectedAt": "2026-12-29T02:36:47Z",
+      "updatedAt": "2026-12-29T02:36:47Z"
+    },
+    {
+      "url": "https://www.cas.cn/syky/202612/t20261208_5125881.shtml",
+      "title": "用盐湖硅藻做电池负极，为什么要留下它原来的孔洞？",
+      "category": "科技产品",
+      "source": "中国科学院青海盐湖研究所",
+      "publishedAt": "2026-12-10",
+      "description": "研究者利用硅藻的天然孔道构造多孔硅氧碳骨架，在表面生长锡氧化物纳米团簇；界面设计降低代表性锂离子迁移能垒从0.98eV到0.36eV，孔隙则缓冲动态变化的锡基组分。与NCM811组装全电池后，0.5C循环100次比容量仍为115mAh/g。拍法：固定同一个截面，从硅藻的孔道骨架切到纳米组分，再对比无空间缓冲与多孔支撑的体积变化。",
+      "caveat": "由机构新闻所述的材料与全电池实验，不等于商用电池整包能量密度或量产成本；0.98/0.36 eV 是代表性迁移能垒，不是所有离子的实测平均值。",
+      "imageUrl": "https://www.cas.cn/syky/202612/W020261208359806529606.jpg",
+      "tags": [
+        "储能材料",
+        "多孔骨架",
+        "硅藻",
+        "界面工程"
+      ],
+      "collectedAt": "2026-12-29T02:36:47Z",
+      "updatedAt": "2026-12-29T02:36:47Z"
+    },
+    {
+      "url": "https://kit.com/resources/blog/danny-gregory-case-study",
+      "title": "私域运营｜同一个创作者，免费内容和付费内容究竟该怎么区别？",
+      "category": "社会生活",
+      "source": "Kit 对 Danny Gregory 的创作者访谈",
+      "description": "Danny Gregory 把既有文章改编成视频吸引读者，再通过免费邮件建立长期联系。付费 Studio Notebook 不只是多发几篇，而是更深入地谈创作过程，偶尔向免费读者开放完整一篇作为样本。访谈称免费名单约2万、付费约600、不到两年累计约4.5万美元。拍法：挑一个真的做过的 AI 小作品，公开展示成果和一段完整可复现的免费练习，付费部分提供拆解、失败过程和验收方法；单独记录免费完成、主动要下一课、真实购买。",
+      "caveat": "平台采访的历史自述，页面标注2026-09-30更新，首次发表日期不明；2万、600及累计收入不一定同一统计窗口，不能算转化率、净利润或今日价格。没有建议购买或自动导流。",
+      "imageUrl": "https://media.kit.com/post/danny-gregory-04.jpg?fm=webp&w=1500&q=50&auto=format&fit=max",
+      "relatedLinks": [
+        {
+          "label": "创作者自己的邮件主页",
+          "url": "https://dannysessays.com/"
+        }
+      ],
+      "tags": [
+        "私域运营",
+        "免费试学",
+        "创作者变现",
+        "内容产品"
+      ],
+      "collectedAt": "2026-12-29T02:36:47Z",
+      "updatedAt": "2026-12-29T02:36:47Z"
     }
   ],
   "lastRuns": {
@@ -25086,11 +25199,11 @@
       "note": "口味接口返回 0 条，补充硬件、成像和排版案例。"
     },
     "dots": {
-      "at": "2026-12-28T15:00:12Z",
+      "at": "2026-12-29T02:36:47Z",
       "topics": 5,
       "visuals": 3,
       "archived": 0,
-      "note": "手动完整试跑；口味未读到。"
+      "note": "口味未读到；中英文一手来源，补充私域运营。"
     }
   }
 }
