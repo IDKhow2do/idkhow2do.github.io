@@ -1,28 +1,27 @@
 {
   "version": 1,
   "source": "x-bookmarks",
-  "updated_at": "2026-12-28T04:00:21Z",
+  "updated_at": "2026-12-29T04:00:28Z",
   "items": [
     {
-      "post_id": "2136837228282450248",
-      "author_handle": "1024DevHub",
-      "author_name": "1024",
-      "posted_at": "2026-12-26T14:51:10.000Z",
-      "text": "GitHub 出现 Rust 重写的开源完整独立微信客户端，从零复刻微信原生协议\n\n\nhttps://\ngithub.com/thisnick/agent\n-wechat\n…",
+      "post_id": "2137525228427522289",
+      "author_handle": "ludamn513",
+      "author_name": "Ludamn",
+      "posted_at": "2026-12-28T12:25:02.000Z",
+      "text": "这篇调研+写花了我一天半的时间，很多之前想不明白的问题，Claude 团队都替我想明白了，收获很大！",
       "text_truncated": false,
-      "media": [
-        "https://pbs.twimg.com/amplify_video_thumb/2136837119360507905/img/cTVRmh78aev6107I.jpg"
-      ],
-      "has_video": true,
+      "media": [],
+      "has_video": false,
       "card_url": null,
       "card_image": null,
       "rank": 0,
-      "url": "https://x.com/1024DevHub/status/2136837228282450248",
-      "first_seen_at": "2026-12-28T04:00:17Z",
-      "last_seen_at": "2026-12-28T04:00:17Z",
-      "cover_key": "covers/x/2136837228282450248.webp",
-      "cover_source": "https://pbs.twimg.com/amplify_video_thumb/2136837119360507905/img/cTVRmh78aev6107I.jpg",
-      "saved_after": "2026-12-27T04:00:14Z"
+      "url": "https://x.com/ludamn513/status/2137525228427522289",
+      "first_seen_at": "2026-12-29T04:00:24Z",
+      "last_seen_at": "2026-12-29T04:00:24Z",
+      "cover_key": null,
+      "cover_source": null,
+      "saved_after": "2026-12-28T04:00:17Z",
+      "cover_none": true
     },
     {
       "post_id": "2136065281281999073",
@@ -44,134 +43,135 @@
       "saved_after": "2026-12-22T17:00:44Z"
     },
     {
-      "post_id": "2137106258411082014",
-      "author_handle": "leaf_sanren",
-      "author_name": "Leaf Yeah!",
-      "posted_at": "2026-12-27T08:40:12.000Z",
-      "text": "难受！！😮‍💨｡°(°¯᷄◠¯᷅°)°｡\n刚在杭州antigravity开发者大会线下分享完，\n也旁听了拿融资后，OPC们各种搞钱的实践，\n你信不信？\n现在最容易的仍然是流量生意！！\n\n我现在想法也变了，\n能开发大产品当然牛逼，\n但搞流量也没啥好羞耻的！\n赚流量的钱也是钱！！",
+      "post_id": "2137415507427135620",
+      "author_handle": "JasperDai999",
+      "author_name": "贾斯泊Jasper",
+      "posted_at": "2026-12-28T05:09:02.000Z",
+      "text": "看见评论区挺多人在说Muse访问不了𝕏。\n\n解决办法就是安装muse-xkit，或者使用搜索API，搜索API我推荐大家使用Keenable，每个月免费10万次，可以抓取𝕏，Reddit,Youtube等平台，很方便。\n\n（非广告，就是单纯觉得好用，免费额度多）",
       "text_truncated": false,
       "media": [
-        "https://pbs.twimg.com/media/HaiGzk4bQAA8TLW?format=jpg&name=medium",
-        "https://pbs.twimg.com/media/HaiGzk5aEAAD7gG?format=jpg&name=medium",
-        "https://pbs.twimg.com/media/HaeAFZbbQAAgwA_?format=jpg&name=medium"
+        "https://pbs.twimg.com/media/HaIARtFakAApKNL?format=jpg&name=large"
       ],
       "has_video": false,
       "card_url": null,
       "card_image": null,
       "rank": 1,
-      "url": "https://x.com/leaf_sanren/status/2137106258411082014",
-      "first_seen_at": "2026-12-28T04:00:17Z",
-      "last_seen_at": "2026-12-28T04:00:17Z",
-      "cover_key": "covers/x/2137106258411082014.webp",
-      "cover_source": "https://pbs.twimg.com/media/HaiGzk4bQAA8TLW?format=jpg&name=large",
-      "saved_after": "2026-12-27T04:00:14Z"
+      "url": "https://x.com/JasperDai999/status/2137415507427135620",
+      "first_seen_at": "2026-12-29T04:00:24Z",
+      "last_seen_at": "2026-12-29T04:00:24Z",
+      "cover_key": "covers/x/2137415507427135620.webp",
+      "cover_source": "https://pbs.twimg.com/media/HaIARtFakAApKNL?format=jpg&name=large",
+      "saved_after": "2026-12-28T04:00:17Z"
     },
     {
-      "post_id": "2137056038478319642",
-      "author_handle": "weiyux2021",
-      "author_name": "动物园园长",
-      "posted_at": "2026-12-27T05:20:38.000Z",
-      "text": "AI 短视频处女作来了！！\n\n按照下面文章一步一步操作，做了一个无间道里面的片段换脸，这种保姆级教程太适合我们这种新手小白了！",
+      "post_id": "2137508357301064077",
+      "author_handle": "AdrianPunk115",
+      "author_name": "Adrian Punk",
+      "posted_at": "2026-12-28T11:18:00.000Z",
+      "text": "想知道为什么你自己用blender做出来的东西不能看吗\n\n我一用篇文章给你讲清楚，3D建模的底层架构",
       "text_truncated": false,
       "media": [
-        "https://pbs.twimg.com/media/HahYlzObgAAn6BK?format=jpg&name=small",
-        "https://pbs.twimg.com/media/HZ35NMBWwAAgfvc?format=jpg&name=medium",
-        "https://pbs.twimg.com/amplify_video_thumb/2137055429649969152/img/2wp4e42QbtYQcz2A.jpg"
+        "https://pbs.twimg.com/media/HakMHt6bUAAO8G9?format=jpg&name=medium"
       ],
-      "has_video": true,
+      "has_video": false,
       "card_url": null,
       "card_image": null,
       "rank": 2,
-      "url": "https://x.com/weiyux2021/status/2137056038478319642",
-      "first_seen_at": "2026-12-28T04:00:17Z",
-      "last_seen_at": "2026-12-28T04:00:17Z",
-      "cover_key": "covers/x/2137056038478319642.webp",
-      "cover_source": "https://pbs.twimg.com/media/HahYlzObgAAn6BK?format=jpg&name=large",
-      "saved_after": "2026-12-27T04:00:14Z"
+      "url": "https://x.com/AdrianPunk115/status/2137508357301064077",
+      "first_seen_at": "2026-12-29T04:00:24Z",
+      "last_seen_at": "2026-12-29T04:00:24Z",
+      "cover_key": "covers/x/2137508357301064077.webp",
+      "cover_source": "https://pbs.twimg.com/media/HakMHt6bUAAO8G9?format=jpg&name=large",
+      "saved_after": "2026-12-28T04:00:17Z"
     },
     {
-      "post_id": "2136058094501380329",
-      "author_handle": "Yooeec3",
-      "author_name": "Yooee",
-      "posted_at": "2026-12-24T11:15:10.000Z",
-      "text": "",
+      "post_id": "2136398224428859744",
+      "author_handle": "JasperDai999",
+      "author_name": "贾斯泊Jasper",
+      "posted_at": "2026-12-25T09:46:43.000Z",
+      "text": "把这篇文章发给你的Muse，让它自己刷X进化。",
       "text_truncated": false,
       "media": [
-        "https://pbs.twimg.com/media/HaTNRY6bMAAWfvz?format=jpg&name=medium"
+        "https://pbs.twimg.com/media/HaXxVrUaoAA-XWJ?format=jpg&name=medium"
       ],
       "has_video": false,
       "card_url": null,
       "card_image": null,
       "rank": 3,
-      "url": "https://x.com/Yooeec3/status/2136058094501380329",
-      "first_seen_at": "2026-12-27T04:00:14Z",
-      "last_seen_at": "2026-12-28T04:00:17Z",
-      "cover_key": "covers/x/2136058094501380329.webp",
-      "cover_source": "https://pbs.twimg.com/media/HaTNRY6bMAAWfvz?format=jpg&name=large",
-      "saved_after": "2026-12-26T04:00:24Z"
+      "url": "https://x.com/JasperDai999/status/2136398224428859744",
+      "first_seen_at": "2026-12-29T04:00:24Z",
+      "last_seen_at": "2026-12-29T04:00:24Z",
+      "cover_key": "covers/x/2136398224428859744.webp",
+      "cover_source": "https://pbs.twimg.com/media/HaXxVrUaoAA-XWJ?format=jpg&name=large",
+      "saved_after": "2026-12-28T04:00:17Z"
     },
     {
-      "post_id": "2136654728155296006",
-      "author_handle": "andrew_dizenzo",
-      "author_name": "andy",
-      "posted_at": "2026-12-26T02:45:58.000Z",
-      "text": "When I say \"Opus 5.6 makes my AAA models in code\"\n\npeople literally don't believe me...\n\nthey still think I'm using Meshy/Tripo/Blender\n\nhere's the proof:",
+      "post_id": "2137357866621104215",
+      "author_handle": "arui_kisi",
+      "author_name": "Jiang",
+      "posted_at": "2026-12-28T01:20:00.000Z",
+      "text": "最近读了 Thinking with external representations，比较有共鸣的是「将外部媒介作为思考发生的场所，而不是存储信息的地方」，这两种思路会带来完全不同的设计方向。\n\n前者让工具适应人脑的思维速度，后者则更多把注意力放在存储和检索上。",
       "text_truncated": false,
       "media": [
-        "https://pbs.twimg.com/amplify_video_thumb/2136653026119270400/img/aMQkzCgX0Yct4tL1.jpg"
+        "https://pbs.twimg.com/media/HakLpCYbAAAdQit?format=jpg&name=medium"
       ],
-      "has_video": true,
+      "has_video": false,
       "card_url": null,
       "card_image": null,
       "rank": 4,
-      "url": "https://x.com/andrew_dizenzo/status/2136654728155296006",
-      "first_seen_at": "2026-12-27T04:00:14Z",
-      "last_seen_at": "2026-12-28T04:00:17Z",
-      "cover_key": "covers/x/2136654728155296006.webp",
-      "cover_source": "https://pbs.twimg.com/amplify_video_thumb/2136653026119270400/img/aMQkzCgX0Yct4tL1.jpg",
-      "saved_after": "2026-12-26T04:00:24Z",
-      "cover_none": false
+      "url": "https://x.com/arui_kisi/status/2137357866621104215",
+      "first_seen_at": "2026-12-29T04:00:24Z",
+      "last_seen_at": "2026-12-29T04:00:24Z",
+      "cover_key": "covers/x/2137357866621104215.webp",
+      "cover_source": "https://pbs.twimg.com/media/HakLpCYbAAAdQit?format=jpg&name=large",
+      "saved_after": "2026-12-28T04:00:17Z"
     },
     {
-      "post_id": "2136782103052497179",
-      "author_handle": "Fangwenky",
-      "author_name": "Wenky Fang",
-      "posted_at": "2026-12-26T11:12:07.000Z",
-      "text": "一个优秀的项目可能并不脱胎于庞大的团队与资金，而是来自一群优秀的开发者不断的发掘问题并推进开发的精神。\n很久之前就关注到了 LayerFS 这个项目，后来看到 yifan 老师的推文才知道竟然是一直在 6",
-      "text_truncated": true,
-      "media": [],
+      "post_id": "2137450981604405489",
+      "author_handle": "pxxxxxzzzz",
+      "author_name": "山人",
+      "posted_at": "2026-12-28T07:30:00.000Z",
+      "text": "疑似高智ADHD在评论区泄露天才生存经验！",
+      "text_truncated": false,
+      "media": [
+        "https://pbs.twimg.com/media/HajF-GxaQAAYc70?format=jpg&name=900x900",
+        "https://pbs.twimg.com/media/HajF-GxbQAA3fs6?format=jpg&name=900x900",
+        "https://pbs.twimg.com/media/HajF-GubIAAczwZ?format=jpg&name=900x900",
+        "https://pbs.twimg.com/media/HajF-GubQAAU932?format=jpg&name=900x900",
+        "https://pbs.twimg.com/media/HajF-HDbcAAZ8yf?format=jpg&name=900x900",
+        "https://pbs.twimg.com/media/HajF-GvbUAEAyFR?format=jpg&name=medium"
+      ],
       "has_video": false,
       "card_url": null,
       "card_image": null,
       "rank": 5,
-      "url": "https://x.com/Fangwenky/status/2136782103052497179",
-      "first_seen_at": "2026-12-27T04:00:14Z",
-      "last_seen_at": "2026-12-28T04:00:17Z",
-      "cover_key": null,
-      "cover_source": null,
-      "saved_after": "2026-12-26T04:00:24Z",
-      "cover_none": true
+      "url": "https://x.com/pxxxxxzzzz/status/2137450981604405489",
+      "first_seen_at": "2026-12-29T04:00:24Z",
+      "last_seen_at": "2026-12-29T04:00:24Z",
+      "cover_key": "covers/x/2137450981604405489.webp",
+      "cover_source": "https://pbs.twimg.com/media/HajF-GxaQAAYc70?format=jpg&name=large",
+      "saved_after": "2026-12-28T04:00:17Z"
     },
     {
-      "post_id": "2136766146883752244",
-      "author_handle": "maxxu33",
-      "author_name": "Max Xu",
-      "posted_at": "2026-12-26T10:08:43.000Z",
-      "text": "最近越来越觉得，File System 应该是 Agent State 的一部分。顺着这个思路，又生出了一些关于 Agent Sandbox 的想法。\n\n不知道是否正确，希望能和大家多多交流。",
-      "text_truncated": false,
+      "post_id": "2137116424388960504",
+      "author_handle": "siqileo",
+      "author_name": "吴思齐 Leo",
+      "posted_at": "2026-12-27T09:20:35.000Z",
+      "text": "这个图把 AI 的现状解释得太透彻了。\n\n《没有银弹》的作者 Brooks 很早就把软件开发中的困难分为两类：本质复杂性与偶然复杂性。",
+      "text_truncated": true,
       "media": [
-        "https://pbs.twimg.com/media/HadOSeBakAA-Iwt?format=jpg&name=medium"
+        "https://pbs.twimg.com/media/Hah3zOxaoAAAcgc?format=jpg&name=medium"
       ],
       "has_video": false,
       "card_url": null,
       "card_image": null,
       "rank": 6,
-      "url": "https://x.com/maxxu33/status/2136766146883752244",
-      "first_seen_at": "2026-12-27T04:00:14Z",
-      "last_seen_at": "2026-12-28T04:00:17Z",
-      "cover_key": "covers/x/2136766146883752244.webp",
-      "cover_source": "https://pbs.twimg.com/media/HadOSeBakAA-Iwt?format=jpg&name=large",
-      "saved_after": "2026-12-26T04:00:24Z"
+      "url": "https://x.com/siqileo/status/2137116424388960504",
+      "first_seen_at": "2026-12-29T04:00:24Z",
+      "last_seen_at": "2026-12-29T04:00:24Z",
+      "cover_key": "covers/x/2137116424388960504.webp",
+      "cover_source": "https://pbs.twimg.com/media/Hah3zOxaoAAAcgc?format=jpg&name=large",
+      "saved_after": "2026-12-28T04:00:17Z"
     },
     {
       "post_id": "2133426743910539649",
@@ -194,26 +194,25 @@
       "cover_none": true
     },
     {
-      "post_id": "2136838080665645203",
-      "author_handle": "xiaoxiaodong",
-      "author_name": "小小东",
-      "posted_at": "2026-12-26T14:54:33.000Z",
-      "text": "Claude 健在建议\n\n听话，无脑冲个软路由\n这是我闭关多天后——良心建议\n\n我这些天极限测试了很多情况\n其实，有一个软路由就能让你：\n快乐、平安、健康、耐造\n是有超多证据和理由的，dddd\n\n我之前10.21 日就说，我方案中我有用软路由\n当时成本考虑，没有推荐这个玩意\n\n但是新升级的风控环境下",
-      "text_truncated": true,
+      "post_id": "2137183809544319305",
+      "author_handle": "tutuMochi",
+      "author_name": "tutu",
+      "posted_at": "2026-12-27T13:48:21.000Z",
+      "text": "首先恭喜自己达成了 1 万粉！非常感谢一路关注和支持的各位。\n\n趁着这个节点，写了一篇一直想聊透的长文：为什么很多作品一眼就能看出AI 味？\n\n感谢各位一路关注，希望这篇能帮你在用 AI 做东西时少走点弯路",
+      "text_truncated": false,
       "media": [
-        "https://pbs.twimg.com/media/HaeQ65JbYAAISr3?format=jpg&name=medium",
-        "https://pbs.twimg.com/media/HUQ4fAdawAAwYHx?format=jpg&name=medium"
+        "https://pbs.twimg.com/media/HajL78PaQAAAqhG?format=jpg&name=medium"
       ],
       "has_video": false,
       "card_url": null,
       "card_image": null,
       "rank": 7,
-      "url": "https://x.com/xiaoxiaodong/status/2136838080665645203",
-      "first_seen_at": "2026-12-27T04:00:14Z",
-      "last_seen_at": "2026-12-28T04:00:17Z",
-      "cover_key": "covers/x/2136838080665645203.webp",
-      "cover_source": "https://pbs.twimg.com/media/HaeQ65JbYAAISr3?format=jpg&name=large",
-      "saved_after": "2026-12-26T04:00:24Z"
+      "url": "https://x.com/tutuMochi/status/2137183809544319305",
+      "first_seen_at": "2026-12-29T04:00:24Z",
+      "last_seen_at": "2026-12-29T04:00:24Z",
+      "cover_key": "covers/x/2137183809544319305.webp",
+      "cover_source": "https://pbs.twimg.com/media/HajL78PaQAAAqhG?format=jpg&name=large",
+      "saved_after": "2026-12-28T04:00:17Z"
     },
     {
       "post_id": "1539390192980590592",
@@ -376,6 +375,28 @@
       "cover_key": "covers/x/2136474020480794878.webp",
       "cover_source": "https://pbs.twimg.com/amplify_video_thumb/2136471739798528000/img/pTS1ipWD-5hzPVMb.jpg",
       "saved_after": "2026-12-26T04:00:24Z"
+    },
+    {
+      "post_id": "2137035275918594250",
+      "author_handle": "gengdaJ",
+      "author_name": "逸尘",
+      "posted_at": "2026-12-27T03:58:08.000Z",
+      "text": "我真是快把家底都掏出来开源了...再来个超级内容归档系统Yichen Content Archive（有配套Skill）！！！\n\n把三方面的能力彻底补齐：\n1️⃣X书签、抖音收藏、小红书收藏，一次性全部免费导出到本地，不用再担心好文在收藏夹吃灰，全部能让Agent调用。",
+      "text_truncated": true,
+      "media": [
+        "https://pbs.twimg.com/media/HahBODlbAAAdy7B?format=jpg&name=medium",
+        "https://pbs.twimg.com/media/HZyx3CJasAAlJLu?format=jpg&name=360x360"
+      ],
+      "has_video": false,
+      "card_url": null,
+      "card_image": null,
+      "rank": 8,
+      "url": "https://x.com/gengdaJ/status/2137035275918594250",
+      "first_seen_at": "2026-12-29T04:00:24Z",
+      "last_seen_at": "2026-12-29T04:00:24Z",
+      "cover_key": "covers/x/2137035275918594250.webp",
+      "cover_source": "https://pbs.twimg.com/media/HahBODlbAAAdy7B?format=jpg&name=large",
+      "saved_after": "2026-12-28T04:00:17Z"
     },
     {
       "post_id": "2132373737974743108",
@@ -587,6 +608,27 @@
       "saved_after": "2026-12-26T04:00:24Z"
     },
     {
+      "post_id": "2136837228282450248",
+      "author_handle": "1024DevHub",
+      "author_name": "1024",
+      "posted_at": "2026-12-26T14:51:10.000Z",
+      "text": "GitHub 出现 Rust 重写的开源完整独立微信客户端，从零复刻微信原生协议\n\n\nhttps://\ngithub.com/thisnick/agent\n-wechat\n…",
+      "text_truncated": false,
+      "media": [
+        "https://pbs.twimg.com/amplify_video_thumb/2136837119360507905/img/cTVRmh78aev6107I.jpg"
+      ],
+      "has_video": true,
+      "card_url": null,
+      "card_image": null,
+      "rank": 9,
+      "url": "https://x.com/1024DevHub/status/2136837228282450248",
+      "first_seen_at": "2026-12-28T04:00:17Z",
+      "last_seen_at": "2026-12-29T04:00:24Z",
+      "cover_key": "covers/x/2136837228282450248.webp",
+      "cover_source": "https://pbs.twimg.com/amplify_video_thumb/2136837119360507905/img/cTVRmh78aev6107I.jpg",
+      "saved_after": "2026-12-27T04:00:14Z"
+    },
+    {
       "post_id": "2132075700492398850",
       "author_handle": "antiAIvo",
       "author_name": "纳米AI",
@@ -771,6 +813,29 @@
       "cover_none": true
     },
     {
+      "post_id": "2137106258411082014",
+      "author_handle": "leaf_sanren",
+      "author_name": "Leaf Yeah!",
+      "posted_at": "2026-12-27T08:40:12.000Z",
+      "text": "难受！！😮‍💨｡°(°¯᷄◠¯᷅°)°｡\n刚在杭州antigravity开发者大会线下分享完，\n也旁听了拿融资后，OPC们各种搞钱的实践，\n你信不信？\n现在最容易的仍然是流量生意！！\n\n我现在想法也变了，\n能开发大产品当然牛逼，\n但搞流量也没啥好羞耻的！\n赚流量的钱也是钱！！",
+      "text_truncated": false,
+      "media": [
+        "https://pbs.twimg.com/media/HaiGzk4bQAA8TLW?format=jpg&name=medium",
+        "https://pbs.twimg.com/media/HaiGzk5aEAAD7gG?format=jpg&name=medium",
+        "https://pbs.twimg.com/media/HaeAFZbbQAAgwA_?format=jpg&name=medium"
+      ],
+      "has_video": false,
+      "card_url": null,
+      "card_image": null,
+      "rank": 10,
+      "url": "https://x.com/leaf_sanren/status/2137106258411082014",
+      "first_seen_at": "2026-12-28T04:00:17Z",
+      "last_seen_at": "2026-12-29T04:00:24Z",
+      "cover_key": "covers/x/2137106258411082014.webp",
+      "cover_source": "https://pbs.twimg.com/media/HaiGzk4bQAA8TLW?format=jpg&name=large",
+      "saved_after": "2026-12-27T04:00:14Z"
+    },
+    {
       "post_id": "2132012099203453112",
       "author_handle": "_yuchanns_",
       "author_name": "Hanchin Hsieh",
@@ -941,6 +1006,29 @@
       "saved_after": "2026-12-25T03:15:52Z"
     },
     {
+      "post_id": "2137056038478319642",
+      "author_handle": "weiyux2021",
+      "author_name": "动物园园长",
+      "posted_at": "2026-12-27T05:20:38.000Z",
+      "text": "AI 短视频处女作来了！！\n\n按照下面文章一步一步操作，做了一个无间道里面的片段换脸，这种保姆级教程太适合我们这种新手小白了！",
+      "text_truncated": false,
+      "media": [
+        "https://pbs.twimg.com/media/HahYlzObgAAn6BK?format=jpg&name=small",
+        "https://pbs.twimg.com/media/HZ35NMBWwAAgfvc?format=jpg&name=medium",
+        "https://pbs.twimg.com/amplify_video_thumb/2137055429649969152/img/2wp4e42QbtYQcz2A.jpg"
+      ],
+      "has_video": true,
+      "card_url": null,
+      "card_image": null,
+      "rank": 11,
+      "url": "https://x.com/weiyux2021/status/2137056038478319642",
+      "first_seen_at": "2026-12-28T04:00:17Z",
+      "last_seen_at": "2026-12-29T04:00:24Z",
+      "cover_key": "covers/x/2137056038478319642.webp",
+      "cover_source": "https://pbs.twimg.com/media/HahYlzObgAAn6BK?format=jpg&name=large",
+      "saved_after": "2026-12-27T04:00:14Z"
+    },
+    {
       "post_id": "2131893759206178859",
       "author_handle": "satellitedown",
       "author_name": "Nerv",
@@ -1087,6 +1175,27 @@
       "cover_source": null,
       "saved_after": "2026-12-25T03:15:52Z",
       "cover_none": true
+    },
+    {
+      "post_id": "2136058094501380329",
+      "author_handle": "Yooeec3",
+      "author_name": "Yooee",
+      "posted_at": "2026-12-24T11:15:10.000Z",
+      "text": "",
+      "text_truncated": false,
+      "media": [
+        "https://pbs.twimg.com/media/HaTNRY6bMAAWfvz?format=jpg&name=medium"
+      ],
+      "has_video": false,
+      "card_url": null,
+      "card_image": null,
+      "rank": 12,
+      "url": "https://x.com/Yooeec3/status/2136058094501380329",
+      "first_seen_at": "2026-12-27T04:00:14Z",
+      "last_seen_at": "2026-12-29T04:00:24Z",
+      "cover_key": "covers/x/2136058094501380329.webp",
+      "cover_source": "https://pbs.twimg.com/media/HaTNRY6bMAAWfvz?format=jpg&name=large",
+      "saved_after": "2026-12-26T04:00:24Z"
     },
     {
       "post_id": "2136145719719571545",
@@ -1280,6 +1389,28 @@
       "cover_none": true
     },
     {
+      "post_id": "2136654728155296006",
+      "author_handle": "andrew_dizenzo",
+      "author_name": "andy",
+      "posted_at": "2026-12-26T02:45:58.000Z",
+      "text": "When I say \"Opus 5.6 makes my AAA models in code\"\n\npeople literally don't believe me...\n\nthey still think I'm using Meshy/Tripo/Blender\n\nhere's the proof:",
+      "text_truncated": false,
+      "media": [
+        "https://pbs.twimg.com/amplify_video_thumb/2136653026119270400/img/aMQkzCgX0Yct4tL1.jpg"
+      ],
+      "has_video": true,
+      "card_url": null,
+      "card_image": null,
+      "rank": 13,
+      "url": "https://x.com/andrew_dizenzo/status/2136654728155296006",
+      "first_seen_at": "2026-12-27T04:00:14Z",
+      "last_seen_at": "2026-12-29T04:00:24Z",
+      "cover_key": "covers/x/2136654728155296006.webp",
+      "cover_source": "https://pbs.twimg.com/amplify_video_thumb/2136653026119270400/img/aMQkzCgX0Yct4tL1.jpg",
+      "saved_after": "2026-12-26T04:00:24Z",
+      "cover_none": false
+    },
+    {
       "post_id": "2131632746955210886",
       "author_handle": "CrazyKaomei",
       "author_name": "疯狂的烤妹儿 🩵",
@@ -1421,6 +1552,26 @@
       "cover_key": null,
       "cover_source": null,
       "saved_after": "2026-12-25T03:15:52Z",
+      "cover_none": true
+    },
+    {
+      "post_id": "2136782103052497179",
+      "author_handle": "Fangwenky",
+      "author_name": "Wenky Fang",
+      "posted_at": "2026-12-26T11:12:07.000Z",
+      "text": "一个优秀的项目可能并不脱胎于庞大的团队与资金，而是来自一群优秀的开发者不断的发掘问题并推进开发的精神。\n很久之前就关注到了 LayerFS 这个项目，后来看到 yifan 老师的推文才知道竟然是一直在 6",
+      "text_truncated": true,
+      "media": [],
+      "has_video": false,
+      "card_url": null,
+      "card_image": null,
+      "rank": 14,
+      "url": "https://x.com/Fangwenky/status/2136782103052497179",
+      "first_seen_at": "2026-12-27T04:00:14Z",
+      "last_seen_at": "2026-12-29T04:00:24Z",
+      "cover_key": null,
+      "cover_source": null,
+      "saved_after": "2026-12-26T04:00:24Z",
       "cover_none": true
     },
     {
@@ -1566,6 +1717,27 @@
       "cover_source": null,
       "saved_after": "2026-12-25T03:15:52Z",
       "cover_none": true
+    },
+    {
+      "post_id": "2136766146883752244",
+      "author_handle": "maxxu33",
+      "author_name": "Max Xu",
+      "posted_at": "2026-12-26T10:08:43.000Z",
+      "text": "最近越来越觉得，File System 应该是 Agent State 的一部分。顺着这个思路，又生出了一些关于 Agent Sandbox 的想法。\n\n不知道是否正确，希望能和大家多多交流。",
+      "text_truncated": false,
+      "media": [
+        "https://pbs.twimg.com/media/HadOSeBakAA-Iwt?format=jpg&name=medium"
+      ],
+      "has_video": false,
+      "card_url": null,
+      "card_image": null,
+      "rank": 15,
+      "url": "https://x.com/maxxu33/status/2136766146883752244",
+      "first_seen_at": "2026-12-27T04:00:14Z",
+      "last_seen_at": "2026-12-29T04:00:24Z",
+      "cover_key": "covers/x/2136766146883752244.webp",
+      "cover_source": "https://pbs.twimg.com/media/HadOSeBakAA-Iwt?format=jpg&name=large",
+      "saved_after": "2026-12-26T04:00:24Z"
     },
     {
       "post_id": "2131397624494538842",
@@ -1718,6 +1890,28 @@
       "cover_key": "covers/x/2136407390379782603.webp",
       "cover_source": "https://pbs.twimg.com/media/HaRrMT2bMAACl6v?format=jpg&name=large",
       "saved_after": "2026-12-25T03:15:52Z"
+    },
+    {
+      "post_id": "2136838080665645203",
+      "author_handle": "xiaoxiaodong",
+      "author_name": "小小东",
+      "posted_at": "2026-12-26T14:54:33.000Z",
+      "text": "Claude 健在建议\n\n听话，无脑冲个软路由\n这是我闭关多天后——良心建议\n\n我这些天极限测试了很多情况\n其实，有一个软路由就能让你：\n快乐、平安、健康、耐造\n是有超多证据和理由的，dddd\n\n我之前10.21 日就说，我方案中我有用软路由\n当时成本考虑，没有推荐这个玩意\n\n但是新升级的风控环境下",
+      "text_truncated": true,
+      "media": [
+        "https://pbs.twimg.com/media/HaeQ65JbYAAISr3?format=jpg&name=medium",
+        "https://pbs.twimg.com/media/HUQ4fAdawAAwYHx?format=jpg&name=medium"
+      ],
+      "has_video": false,
+      "card_url": null,
+      "card_image": null,
+      "rank": 16,
+      "url": "https://x.com/xiaoxiaodong/status/2136838080665645203",
+      "first_seen_at": "2026-12-27T04:00:14Z",
+      "last_seen_at": "2026-12-29T04:00:24Z",
+      "cover_key": "covers/x/2136838080665645203.webp",
+      "cover_source": "https://pbs.twimg.com/media/HaeQ65JbYAAISr3?format=jpg&name=large",
+      "saved_after": "2026-12-26T04:00:24Z"
     },
     {
       "post_id": "2114542280535318557",
@@ -9731,5 +9925,5 @@
       "cover_source": "https://pbs.twimg.com/media/HW8T4jcbcAA8lSS?format=jpg&name=large"
     }
   ],
-  "last_run_at": "2026-12-28T04:00:17Z"
+  "last_run_at": "2026-12-29T04:00:24Z"
 }
