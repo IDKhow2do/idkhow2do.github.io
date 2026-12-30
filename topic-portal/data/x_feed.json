@@ -1,27 +1,28 @@
 {
   "version": 1,
   "source": "x-bookmarks",
-  "updated_at": "2026-12-29T04:00:28Z",
+  "updated_at": "2026-12-29T12:21:10Z",
   "items": [
     {
-      "post_id": "2137525228427522289",
-      "author_handle": "ludamn513",
-      "author_name": "Ludamn",
-      "posted_at": "2026-12-28T12:25:02.000Z",
-      "text": "这篇调研+写花了我一天半的时间，很多之前想不明白的问题，Claude 团队都替我想明白了，收获很大！",
+      "post_id": "2137549427598627253",
+      "author_handle": "FishWoWaterA",
+      "author_name": "我喜欢秋天",
+      "posted_at": "2026-12-28T14:01:11.000Z",
+      "text": "接上期 RSI-01-Prompt 自进化，这期讲讲 Memory 自进化。\n\n1. 理清 Memory 本身、Memory 自进化、Context Engineering 的边界\n2. 还是从 CC/Codex/Pi/Openclaw 等 Tier0 Agent 入手进行拆解学习，包括最近很火的 Dreaming\n3. 关于共性方法论、 PA memory 构建的小思考",
       "text_truncated": false,
-      "media": [],
+      "media": [
+        "https://pbs.twimg.com/media/HamThfubcAIGT-E?format=jpg&name=medium"
+      ],
       "has_video": false,
       "card_url": null,
       "card_image": null,
       "rank": 0,
-      "url": "https://x.com/ludamn513/status/2137525228427522289",
-      "first_seen_at": "2026-12-29T04:00:24Z",
-      "last_seen_at": "2026-12-29T04:00:24Z",
-      "cover_key": null,
-      "cover_source": null,
-      "saved_after": "2026-12-28T04:00:17Z",
-      "cover_none": true
+      "url": "https://x.com/FishWoWaterA/status/2137549427598627253",
+      "first_seen_at": "2026-12-29T12:21:07Z",
+      "last_seen_at": "2026-12-29T12:21:07Z",
+      "cover_key": "covers/x/2137549427598627253.webp",
+      "cover_source": "https://pbs.twimg.com/media/HamThfubcAIGT-E?format=jpg&name=large",
+      "saved_after": "2026-12-29T04:00:24Z"
     },
     {
       "post_id": "2136065281281999073",
@@ -43,6 +44,87 @@
       "saved_after": "2026-12-22T17:00:44Z"
     },
     {
+      "post_id": "2137751711074943433",
+      "author_handle": "Hamburgerai",
+      "author_name": "蛋黄堡",
+      "posted_at": "2026-12-29T03:25:00.000Z",
+      "text": "把「爆款钩子」扒得最透的实战手册来了！\n\n一个只有 2,200 粉的创作者，靠这篇在 X 上硬生生干出 25 万+ 阅读、3,500+ 收藏（收藏点赞比高达 3.3 倍）。从 3C 心理学、8,977 次标题实验，到 15 套常青文字模板和 5 大视觉狠招，全是能直接抄作业的干货。",
+      "text_truncated": false,
+      "media": [
+        "https://pbs.twimg.com/media/HarPlznaMAEVHWJ?format=jpg&name=medium"
+      ],
+      "has_video": false,
+      "card_url": null,
+      "card_image": null,
+      "rank": 1,
+      "url": "https://x.com/Hamburgerai/status/2137751711074943433",
+      "first_seen_at": "2026-12-29T12:21:07Z",
+      "last_seen_at": "2026-12-29T12:21:07Z",
+      "cover_key": "covers/x/2137751711074943433.webp",
+      "cover_source": "https://pbs.twimg.com/media/HarPlznaMAEVHWJ?format=jpg&name=large",
+      "saved_after": "2026-12-29T04:00:24Z"
+    },
+    {
+      "post_id": "2137781752714432810",
+      "author_handle": "chunxiangai",
+      "author_name": "赵纯想",
+      "posted_at": "2026-12-29T05:24:22.000Z",
+      "text": "微信竭尽全力禁止、防止 AI 生态操作微信软件。这背后的原因非常简单：一旦有人成功这样做了，并带起了风气。就会逐渐瓦解微信赖以为生的 “hand-on 共识”。\n\n这个共识，是熟人、或半熟人社会关系 IM",
+      "text_truncated": true,
+      "media": [],
+      "has_video": false,
+      "card_url": null,
+      "card_image": null,
+      "rank": 2,
+      "url": "https://x.com/chunxiangai/status/2137781752714432810",
+      "first_seen_at": "2026-12-29T12:21:07Z",
+      "last_seen_at": "2026-12-29T12:21:07Z",
+      "cover_key": null,
+      "cover_source": null,
+      "saved_after": "2026-12-29T04:00:24Z",
+      "cover_none": true
+    },
+    {
+      "post_id": "2137524128374784121",
+      "author_handle": "ludamn513",
+      "author_name": "Ludamn",
+      "posted_at": "2026-12-28T12:20:40.000Z",
+      "text": "模型在不断进化，任务并发数在上升，人类的注意力却始终有限。\n\n如何定义下一代人与 Agent 的交互范式，是 AI 产品的重要命题。\n\nClaude Project 是 Anthropic 给出的答卷。结合社区逆向资料，我拆解了它的设计。他们对 Harness 的理解之深令我震惊，堪称巅峰之作。",
+      "text_truncated": false,
+      "media": [],
+      "has_video": false,
+      "card_url": null,
+      "card_image": null,
+      "rank": 3,
+      "url": "https://x.com/ludamn513/status/2137524128374784121",
+      "first_seen_at": "2026-12-29T12:21:07Z",
+      "last_seen_at": "2026-12-29T12:21:07Z",
+      "cover_key": null,
+      "cover_source": null,
+      "saved_after": "2026-12-29T04:00:24Z",
+      "cover_none": true
+    },
+    {
+      "post_id": "2137525228427522289",
+      "author_handle": "ludamn513",
+      "author_name": "Ludamn",
+      "posted_at": "2026-12-28T12:25:02.000Z",
+      "text": "这篇调研+写花了我一天半的时间，很多之前想不明白的问题，Claude 团队都替我想明白了，收获很大！",
+      "text_truncated": false,
+      "media": [],
+      "has_video": false,
+      "card_url": null,
+      "card_image": null,
+      "rank": 4,
+      "url": "https://x.com/ludamn513/status/2137525228427522289",
+      "first_seen_at": "2026-12-29T04:00:24Z",
+      "last_seen_at": "2026-12-29T12:21:07Z",
+      "cover_key": null,
+      "cover_source": null,
+      "saved_after": "2026-12-28T04:00:17Z",
+      "cover_none": true
+    },
+    {
       "post_id": "2137415507427135620",
       "author_handle": "JasperDai999",
       "author_name": "贾斯泊Jasper",
@@ -55,10 +137,10 @@
       "has_video": false,
       "card_url": null,
       "card_image": null,
-      "rank": 1,
+      "rank": 5,
       "url": "https://x.com/JasperDai999/status/2137415507427135620",
       "first_seen_at": "2026-12-29T04:00:24Z",
-      "last_seen_at": "2026-12-29T04:00:24Z",
+      "last_seen_at": "2026-12-29T12:21:07Z",
       "cover_key": "covers/x/2137415507427135620.webp",
       "cover_source": "https://pbs.twimg.com/media/HaIARtFakAApKNL?format=jpg&name=large",
       "saved_after": "2026-12-28T04:00:17Z"
@@ -76,101 +158,12 @@
       "has_video": false,
       "card_url": null,
       "card_image": null,
-      "rank": 2,
+      "rank": 6,
       "url": "https://x.com/AdrianPunk115/status/2137508357301064077",
       "first_seen_at": "2026-12-29T04:00:24Z",
-      "last_seen_at": "2026-12-29T04:00:24Z",
+      "last_seen_at": "2026-12-29T12:21:07Z",
       "cover_key": "covers/x/2137508357301064077.webp",
       "cover_source": "https://pbs.twimg.com/media/HakMHt6bUAAO8G9?format=jpg&name=large",
-      "saved_after": "2026-12-28T04:00:17Z"
-    },
-    {
-      "post_id": "2136398224428859744",
-      "author_handle": "JasperDai999",
-      "author_name": "贾斯泊Jasper",
-      "posted_at": "2026-12-25T09:46:43.000Z",
-      "text": "把这篇文章发给你的Muse，让它自己刷X进化。",
-      "text_truncated": false,
-      "media": [
-        "https://pbs.twimg.com/media/HaXxVrUaoAA-XWJ?format=jpg&name=medium"
-      ],
-      "has_video": false,
-      "card_url": null,
-      "card_image": null,
-      "rank": 3,
-      "url": "https://x.com/JasperDai999/status/2136398224428859744",
-      "first_seen_at": "2026-12-29T04:00:24Z",
-      "last_seen_at": "2026-12-29T04:00:24Z",
-      "cover_key": "covers/x/2136398224428859744.webp",
-      "cover_source": "https://pbs.twimg.com/media/HaXxVrUaoAA-XWJ?format=jpg&name=large",
-      "saved_after": "2026-12-28T04:00:17Z"
-    },
-    {
-      "post_id": "2137357866621104215",
-      "author_handle": "arui_kisi",
-      "author_name": "Jiang",
-      "posted_at": "2026-12-28T01:20:00.000Z",
-      "text": "最近读了 Thinking with external representations，比较有共鸣的是「将外部媒介作为思考发生的场所，而不是存储信息的地方」，这两种思路会带来完全不同的设计方向。\n\n前者让工具适应人脑的思维速度，后者则更多把注意力放在存储和检索上。",
-      "text_truncated": false,
-      "media": [
-        "https://pbs.twimg.com/media/HakLpCYbAAAdQit?format=jpg&name=medium"
-      ],
-      "has_video": false,
-      "card_url": null,
-      "card_image": null,
-      "rank": 4,
-      "url": "https://x.com/arui_kisi/status/2137357866621104215",
-      "first_seen_at": "2026-12-29T04:00:24Z",
-      "last_seen_at": "2026-12-29T04:00:24Z",
-      "cover_key": "covers/x/2137357866621104215.webp",
-      "cover_source": "https://pbs.twimg.com/media/HakLpCYbAAAdQit?format=jpg&name=large",
-      "saved_after": "2026-12-28T04:00:17Z"
-    },
-    {
-      "post_id": "2137450981604405489",
-      "author_handle": "pxxxxxzzzz",
-      "author_name": "山人",
-      "posted_at": "2026-12-28T07:30:00.000Z",
-      "text": "疑似高智ADHD在评论区泄露天才生存经验！",
-      "text_truncated": false,
-      "media": [
-        "https://pbs.twimg.com/media/HajF-GxaQAAYc70?format=jpg&name=900x900",
-        "https://pbs.twimg.com/media/HajF-GxbQAA3fs6?format=jpg&name=900x900",
-        "https://pbs.twimg.com/media/HajF-GubIAAczwZ?format=jpg&name=900x900",
-        "https://pbs.twimg.com/media/HajF-GubQAAU932?format=jpg&name=900x900",
-        "https://pbs.twimg.com/media/HajF-HDbcAAZ8yf?format=jpg&name=900x900",
-        "https://pbs.twimg.com/media/HajF-GvbUAEAyFR?format=jpg&name=medium"
-      ],
-      "has_video": false,
-      "card_url": null,
-      "card_image": null,
-      "rank": 5,
-      "url": "https://x.com/pxxxxxzzzz/status/2137450981604405489",
-      "first_seen_at": "2026-12-29T04:00:24Z",
-      "last_seen_at": "2026-12-29T04:00:24Z",
-      "cover_key": "covers/x/2137450981604405489.webp",
-      "cover_source": "https://pbs.twimg.com/media/HajF-GxaQAAYc70?format=jpg&name=large",
-      "saved_after": "2026-12-28T04:00:17Z"
-    },
-    {
-      "post_id": "2137116424388960504",
-      "author_handle": "siqileo",
-      "author_name": "吴思齐 Leo",
-      "posted_at": "2026-12-27T09:20:35.000Z",
-      "text": "这个图把 AI 的现状解释得太透彻了。\n\n《没有银弹》的作者 Brooks 很早就把软件开发中的困难分为两类：本质复杂性与偶然复杂性。",
-      "text_truncated": true,
-      "media": [
-        "https://pbs.twimg.com/media/Hah3zOxaoAAAcgc?format=jpg&name=medium"
-      ],
-      "has_video": false,
-      "card_url": null,
-      "card_image": null,
-      "rank": 6,
-      "url": "https://x.com/siqileo/status/2137116424388960504",
-      "first_seen_at": "2026-12-29T04:00:24Z",
-      "last_seen_at": "2026-12-29T04:00:24Z",
-      "cover_key": "covers/x/2137116424388960504.webp",
-      "cover_source": "https://pbs.twimg.com/media/Hah3zOxaoAAAcgc?format=jpg&name=large",
       "saved_after": "2026-12-28T04:00:17Z"
     },
     {
@@ -194,24 +187,24 @@
       "cover_none": true
     },
     {
-      "post_id": "2137183809544319305",
-      "author_handle": "tutuMochi",
-      "author_name": "tutu",
-      "posted_at": "2026-12-27T13:48:21.000Z",
-      "text": "首先恭喜自己达成了 1 万粉！非常感谢一路关注和支持的各位。\n\n趁着这个节点，写了一篇一直想聊透的长文：为什么很多作品一眼就能看出AI 味？\n\n感谢各位一路关注，希望这篇能帮你在用 AI 做东西时少走点弯路",
+      "post_id": "2136398224428859744",
+      "author_handle": "JasperDai999",
+      "author_name": "贾斯泊Jasper",
+      "posted_at": "2026-12-25T09:46:43.000Z",
+      "text": "把这篇文章发给你的Muse，让它自己刷X进化。",
       "text_truncated": false,
       "media": [
-        "https://pbs.twimg.com/media/HajL78PaQAAAqhG?format=jpg&name=medium"
+        "https://pbs.twimg.com/media/HaXxVrUaoAA-XWJ?format=jpg&name=medium"
       ],
       "has_video": false,
       "card_url": null,
       "card_image": null,
       "rank": 7,
-      "url": "https://x.com/tutuMochi/status/2137183809544319305",
+      "url": "https://x.com/JasperDai999/status/2136398224428859744",
       "first_seen_at": "2026-12-29T04:00:24Z",
-      "last_seen_at": "2026-12-29T04:00:24Z",
-      "cover_key": "covers/x/2137183809544319305.webp",
-      "cover_source": "https://pbs.twimg.com/media/HajL78PaQAAAqhG?format=jpg&name=large",
+      "last_seen_at": "2026-12-29T12:21:07Z",
+      "cover_key": "covers/x/2136398224428859744.webp",
+      "cover_source": "https://pbs.twimg.com/media/HaXxVrUaoAA-XWJ?format=jpg&name=large",
       "saved_after": "2026-12-28T04:00:17Z"
     },
     {
@@ -396,6 +389,27 @@
       "last_seen_at": "2026-12-29T04:00:24Z",
       "cover_key": "covers/x/2137035275918594250.webp",
       "cover_source": "https://pbs.twimg.com/media/HahBODlbAAAdy7B?format=jpg&name=large",
+      "saved_after": "2026-12-28T04:00:17Z"
+    },
+    {
+      "post_id": "2137357866621104215",
+      "author_handle": "arui_kisi",
+      "author_name": "Jiang",
+      "posted_at": "2026-12-28T01:20:00.000Z",
+      "text": "最近读了 Thinking with external representations，比较有共鸣的是「将外部媒介作为思考发生的场所，而不是存储信息的地方」，这两种思路会带来完全不同的设计方向。\n\n前者让工具适应人脑的思维速度，后者则更多把注意力放在存储和检索上。",
+      "text_truncated": false,
+      "media": [
+        "https://pbs.twimg.com/media/HakLpCYbAAAdQit?format=jpg&name=medium"
+      ],
+      "has_video": false,
+      "card_url": null,
+      "card_image": null,
+      "rank": 8,
+      "url": "https://x.com/arui_kisi/status/2137357866621104215",
+      "first_seen_at": "2026-12-29T04:00:24Z",
+      "last_seen_at": "2026-12-29T12:21:07Z",
+      "cover_key": "covers/x/2137357866621104215.webp",
+      "cover_source": "https://pbs.twimg.com/media/HakLpCYbAAAdQit?format=jpg&name=large",
       "saved_after": "2026-12-28T04:00:17Z"
     },
     {
@@ -629,6 +643,32 @@
       "saved_after": "2026-12-27T04:00:14Z"
     },
     {
+      "post_id": "2137450981604405489",
+      "author_handle": "pxxxxxzzzz",
+      "author_name": "山人",
+      "posted_at": "2026-12-28T07:30:00.000Z",
+      "text": "疑似高智ADHD在评论区泄露天才生存经验！",
+      "text_truncated": false,
+      "media": [
+        "https://pbs.twimg.com/media/HajF-GxaQAAYc70?format=jpg&name=900x900",
+        "https://pbs.twimg.com/media/HajF-GxbQAA3fs6?format=jpg&name=900x900",
+        "https://pbs.twimg.com/media/HajF-GubIAAczwZ?format=jpg&name=900x900",
+        "https://pbs.twimg.com/media/HajF-GubQAAU932?format=jpg&name=900x900",
+        "https://pbs.twimg.com/media/HajF-HDbcAAZ8yf?format=jpg&name=900x900",
+        "https://pbs.twimg.com/media/HajF-GvbUAEAyFR?format=jpg&name=medium"
+      ],
+      "has_video": false,
+      "card_url": null,
+      "card_image": null,
+      "rank": 9,
+      "url": "https://x.com/pxxxxxzzzz/status/2137450981604405489",
+      "first_seen_at": "2026-12-29T04:00:24Z",
+      "last_seen_at": "2026-12-29T12:21:07Z",
+      "cover_key": "covers/x/2137450981604405489.webp",
+      "cover_source": "https://pbs.twimg.com/media/HajF-GxaQAAYc70?format=jpg&name=large",
+      "saved_after": "2026-12-28T04:00:17Z"
+    },
+    {
       "post_id": "2132075700492398850",
       "author_handle": "antiAIvo",
       "author_name": "纳米AI",
@@ -836,6 +876,27 @@
       "saved_after": "2026-12-27T04:00:14Z"
     },
     {
+      "post_id": "2137116424388960504",
+      "author_handle": "siqileo",
+      "author_name": "吴思齐 Leo",
+      "posted_at": "2026-12-27T09:20:35.000Z",
+      "text": "这个图把 AI 的现状解释得太透彻了。\n\n《没有银弹》的作者 Brooks 很早就把软件开发中的困难分为两类：本质复杂性与偶然复杂性。",
+      "text_truncated": true,
+      "media": [
+        "https://pbs.twimg.com/media/Hah3zOxaoAAAcgc?format=jpg&name=medium"
+      ],
+      "has_video": false,
+      "card_url": null,
+      "card_image": null,
+      "rank": 10,
+      "url": "https://x.com/siqileo/status/2137116424388960504",
+      "first_seen_at": "2026-12-29T04:00:24Z",
+      "last_seen_at": "2026-12-29T12:21:07Z",
+      "cover_key": "covers/x/2137116424388960504.webp",
+      "cover_source": "https://pbs.twimg.com/media/Hah3zOxaoAAAcgc?format=jpg&name=large",
+      "saved_after": "2026-12-28T04:00:17Z"
+    },
+    {
       "post_id": "2132012099203453112",
       "author_handle": "_yuchanns_",
       "author_name": "Hanchin Hsieh",
@@ -1027,6 +1088,27 @@
       "cover_key": "covers/x/2137056038478319642.webp",
       "cover_source": "https://pbs.twimg.com/media/HahYlzObgAAn6BK?format=jpg&name=large",
       "saved_after": "2026-12-27T04:00:14Z"
+    },
+    {
+      "post_id": "2137183809544319305",
+      "author_handle": "tutuMochi",
+      "author_name": "tutu",
+      "posted_at": "2026-12-27T13:48:21.000Z",
+      "text": "首先恭喜自己达成了 1 万粉！非常感谢一路关注和支持的各位。\n\n趁着这个节点，写了一篇一直想聊透的长文：为什么很多作品一眼就能看出AI 味？\n\n感谢各位一路关注，希望这篇能帮你在用 AI 做东西时少走点弯路",
+      "text_truncated": false,
+      "media": [
+        "https://pbs.twimg.com/media/HajL78PaQAAAqhG?format=jpg&name=medium"
+      ],
+      "has_video": false,
+      "card_url": null,
+      "card_image": null,
+      "rank": 11,
+      "url": "https://x.com/tutuMochi/status/2137183809544319305",
+      "first_seen_at": "2026-12-29T04:00:24Z",
+      "last_seen_at": "2026-12-29T12:21:07Z",
+      "cover_key": "covers/x/2137183809544319305.webp",
+      "cover_source": "https://pbs.twimg.com/media/HajL78PaQAAAqhG?format=jpg&name=large",
+      "saved_after": "2026-12-28T04:00:17Z"
     },
     {
       "post_id": "2131893759206178859",
@@ -9925,5 +10007,5 @@
       "cover_source": "https://pbs.twimg.com/media/HW8T4jcbcAA8lSS?format=jpg&name=large"
     }
   ],
-  "last_run_at": "2026-12-29T04:00:24Z"
+  "last_run_at": "2026-12-29T12:21:07Z"
 }
