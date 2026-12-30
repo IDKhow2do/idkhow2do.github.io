@@ -1,6 +1,7 @@
 {
  "origin": "https://topic-portal-covers.a1486266477.workers.dev",
  "map": {
+  "https://actu.epfl.ch/public/upload/fckeditorimage/06/32/4d89a088.jpg": "covers/portal/7ccbf6d3f74cad47.webp",
   "https://akella.github.io/codevember-2026/30/notes/hero.jpg": "covers/portal/5bb1354412bb6065.webp",
   "https://amber.isma.uy/cover.jpg": "covers/portal/582bb4110ca8edac.webp",
   "https://amkormarcomexternal.blob.core.windows.net/amkordotcom/wp-content/uploads/2026/12/K5T-Grand-Opening-3-scaled.jpg": "covers/portal/03b587ff39e0bcca.webp",
@@ -1958,6 +1959,7 @@
   "https://lincyailab.com/assets/0925/works/02.jpg": "covers/portal/81f7174fd9f21635.webp",
   "https://linum.ai/field-notes/pyramid-jit/opengraph-image/card?67ee6b6af80a4a6f": "covers/portal/c3fdbf641236548d.webp",
   "https://littleprince.dev/keyart.031aa305131370a0e08c9cb92d1b1aaa.jpg": "covers/portal/9ad1a7d785656112.webp",
+  "https://mat.shu.edu.cn/__local/4/52/84/F3357167B07EC721DE878AD7D43_17007369_16D77.jpg": "covers/portal/47f58e30387e0919.webp",
   "https://med.stanford.edu/news/all-news/2026/10/deisseroth-nobel-prize/_jcr_content/cq:socialfeaturedimage.coreimg.jpg/1791476683075/20261004_Karl_Deisseroth_Nobel_95A2306.jpg": "covers/portal/d82ebaad437b3b3f.webp",
   "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/29b0ed22-1450-4b7e-b0af-0ad0f970da0c/Screen_Shot_2024-03-22_at_3.56.18_PM.png?t=1711137453": "covers/portal/d6552a086c9640ae.webp",
   "https://media.datacenterdynamics.com/media/images/DayOne_Cortical_Labs.2e16d0ba.fill-1200x630.jpg": "covers/portal/1ccccd9ebd169ac4.webp",
@@ -2174,6 +2176,7 @@
   "https://raw.githubusercontent.com/codrops/LocationBlinds/main/og-image.jpg": "covers/portal/6f56494ccff055ae.webp",
   "https://raw.githubusercontent.com/felixpy/tailfin/main/public/assets/atlas/north-america/new-york-manhattan.webp": "covers/portal/6161f6b828bc3f34.webp",
   "https://raw.githubusercontent.com/franky-adl/watercolor-reveal-effect/main/preview.webp": "covers/portal/0bd4de1ac0eb7cc7.webp",
+  "https://raw.githubusercontent.com/hannesgao/Origamio/main/tests/shots/folded.png": "covers/portal/e96af13ca43ac100.webp",
   "https://raw.githubusercontent.com/jamez-bondos/awesome-gpt4o-images/main/cases/56/example_miniature_starbucks_cup_building.png": "covers/portal/adaad545c17beabf.webp",
   "https://raw.githubusercontent.com/klaboukes/Landskip/main/pictures/maple-season.jpg": "covers/portal/fcdc31f567005037.webp",
   "https://raw.githubusercontent.com/lemomo-ai/lemo-opuscar/b65efe6ea393fdc71212898ea4c57c754cfefa46/docs/frames/art-deco.jpg": "covers/portal/d85e73a2c6abdeec.webp",
@@ -2204,8 +2207,10 @@
   "https://research-website-prod-cms-uploads.s3.us.cloud-object-storage.appdomain.cloud/hardware_green_d92a166da5.png": "covers/portal/a2ebb1ffc5e39c2a.webp",
   "https://research.ibm.com/_next/image?q=85&url=https%3A%2F%2Fresearch-website-prod-cms-uploads.s3.us.cloud-object-storage.appdomain.cloud%2Fblog_Art_round_Wafer_ee7c4c9011.png&w=3840": "covers/portal/5213589ce5d8cd19.webp",
   "https://research.ibm.com/_next/image?url=https%3A%2F%2Fresearch-website-prod-cms-uploads.s3.us.cloud-object-storage.appdomain.cloud%2Fblog_Art_nanostack_PDK_Release_5731f3eaf2.png&w=1200&q=85": "covers/portal/6152a39e56f076e6.webp",
+  "https://resource.xiaobot.net/help/5b9c9d01-e9f5-43bb-80d2-8466e55059be.png": "covers/portal/a6ad6c35ede83d88.webp",
   "https://rocm.blogs.amd.com/_images/software-tools-optimization-di-kimi-k3-mxfp4-images-kimi-k3-thumbnail.webp": "covers/portal/605b16dd4baaa5c2.webp",
   "https://scrappyu.com/wp-content/uploads/2016/08/Case-Study-Cheat-Sheet-Preview.webp": "covers/portal/acb5437d4bad5fb4.webp",
+  "https://semi.cas.cn/xwdt/kyjz/202611/W020261130561243548338.png": "covers/portal/e55c48e25f99ead2.webp",
   "https://semi.cas.cn/xwdt/kyjz/202612/W020261208775375375168_ORIGIN.png": "covers/portal/21cd48e0c49e6cd3.webp",
   "https://showheyohtaki.github.io/motion-prompt/assets/og.png": "covers/portal/2b81c1cd8ddb5985.webp",
   "https://sim.cas.cn/xwzx2016/kyjz/202612/W020261216406642959849_ORIGIN.jpg": "covers/portal/0294f1c2e0763edf.webp",
@@ -2227,7 +2232,9 @@
   "https://threejs.org/examples/screenshots/webgl_animation_skinning_morph.jpg": "covers/portal/6d8514c34e6129ce.webp",
   "https://threejs.org/examples/screenshots/webgl_clipping_intersection.jpg": "covers/portal/d1f0bf16c0bef4f9.webp",
   "https://threejs.org/examples/screenshots/webgl_gpgpu_birds.jpg": "covers/portal/8ff49ca1e98818fb.webp",
+  "https://threejs.org/examples/screenshots/webgl_lights_rectarealight.jpg": "covers/portal/38ce140e1588ffa8.webp",
   "https://threejs.org/examples/screenshots/webgl_loader_ldraw.jpg": "covers/portal/1ad129300874e18b.webp",
+  "https://threejs.org/examples/screenshots/webgl_shadow_contact.jpg": "covers/portal/eaef5f0f9b1f3dbf.webp",
   "https://threejs.org/examples/screenshots/webgpu_loader_gltf_iridescence.jpg": "covers/portal/c2c70662e96de659.webp",
   "https://tinytapeout.com/images/tinytapeout6.png": "covers/portal/b669f8e59d1e34b2.webp",
   "https://turn-me-on.shreerajnarwade.com/og.jpg": "covers/portal/f9289f37440c0a6c.webp",
@@ -2313,6 +2320,7 @@
   "https://www.nist.gov/sites/default/files/styles/960_x_960_limit/public/images/2026/10/02/ncwm.evse_.field_.training.colorado.division.oil_.public.safety-2026.09.jpeg.webp?itok=ja79mKdV": "covers/portal/f4df7fb750acece3.webp",
   "https://www.nist.gov/sites/default/files/styles/social/public/images/2026/08/25/_DSC2788%20%281%29.png?itok=FX_vcbeC": "covers/portal/ab78209cd24d26fb.webp",
   "https://www.nist.gov/themes/custom/nist_www/img/homepage/nist_mark.png": "covers/portal/d4348e90494ac518.webp",
+  "https://www.ntu.edu.sg/media/images/librariesprovider108/hub-stories/photonic-chip.jpg": "covers/portal/7f10bdd70569b9e8.webp",
   "https://www.nuvoton.com/export/sites/nuvoton/images/figure1_KA85010UAEN.png": "covers/portal/4c39802a7af7cc13.webp",
   "https://www.ovt.com/wp-content/uploads/2026/10/OG12S10-OLGA-MARKED-RGB-scaled.png": "covers/portal/3e01a665775ab3c7.webp",
   "https://www.primeintellect.ai/blog/porting-prime-agent-to-rust/parity-frame-diff.png": "covers/portal/f06feb4702ef6346.webp",
@@ -2392,15 +2400,20 @@
    "reason": "HTTPError: HTTP Error 404: Not Found"
   },
   "https://media.kit.com/post/wwE5FHur-kelsey-baldwin-convertkit-automations.jpg?fm=webp&w=1500&q=50&auto=format&fit=max": {
-   "at": "2026-12-28T15:02:12Z",
-   "tries": 1,
+   "at": "2026-12-30T02:37:20Z",
+   "tries": 2,
    "reason": "HTTPError: HTTP Error 403: Forbidden"
   },
   "https://media.kit.com/post/danny-gregory-04.jpg?fm=webp&w=1500&q=50&auto=format&fit=max": {
    "at": "2026-12-29T02:38:40Z",
    "tries": 1,
    "reason": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  "https://media.kit.com/post/1-1-1.jpg?auto=format&fit=max&fm=webp&q=50&w=1447": {
+   "at": "2026-12-30T02:37:20Z",
+   "tries": 1,
+   "reason": "HTTPError: HTTP Error 403: Forbidden"
   }
  },
- "updatedAt": "2026-12-29T08:09:36Z"
+ "updatedAt": "2026-12-30T02:37:21Z"
 }
