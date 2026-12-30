@@ -2405,8 +2405,8 @@
    "reason": "HTTPError: HTTP Error 403: Forbidden"
   },
   "https://media.kit.com/post/danny-gregory-04.jpg?fm=webp&w=1500&q=50&auto=format&fit=max": {
-   "at": "2026-12-29T02:38:40Z",
-   "tries": 1,
+   "at": "2026-12-30T08:04:46Z",
+   "tries": 2,
    "reason": "HTTPError: HTTP Error 403: Forbidden"
   },
   "https://media.kit.com/post/1-1-1.jpg?auto=format&fit=max&fm=webp&q=50&w=1447": {
@@ -2415,5 +2415,5 @@
    "reason": "HTTPError: HTTP Error 403: Forbidden"
   }
  },
- "updatedAt": "2026-12-30T02:37:21Z"
+ "updatedAt": "2026-12-30T08:04:46Z"
 }
