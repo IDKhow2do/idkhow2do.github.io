@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-30T02:35:06Z",
+  "updatedAt": "2026-12-30T08:03:48Z",
   "topics": [
     {
       "title": "Agent 做完一件事，怎么知道值得帮你变成定时任务？",
@@ -1238,15 +1238,15 @@
       "source": "于利希研究中心 / NTT 基础研究实验室",
       "publishedAt": "2026-12-10",
       "collectedAt": "2026-12-21T08:00:00Z",
-      "updatedAt": "2026-12-21T08:00:00Z",
+      "updatedAt": "2026-12-30T08:03:48Z",
       "description": "团队在硅晶圆上生长掺少量碳的锗锡合金。低温且强磁场与电流同向时，掺碳样品的纵向电阻下降，未掺碳对照则上升。拍法：并列两条示意曲线，再让磁场箭头转向，交代测量条件。",
-      "caveat": "组分和测量条件来自研究机构。输运信号提示可能的机制，不等于已确证拓扑起源，也不是室温或量产表现。",
+      "caveat": "组分和测量条件来自研究机构。输运信号提示可能的机制，不等于已确证拓扑起源，也不是室温或量产表现。 配图为机构原文晶圆实物，摄影 Jenö Gellinek / Forschungszentrum Jülich，不是磁输运曲线；商业再使用待核。",
       "tags": [
         "材料",
         "磁输运",
         "锗锡"
       ],
-      "noImageReason": "研究机构的下载页有实物图，但这轮未验证其图片直链可用。"
+      "imageUrl": "https://www.fz-juelich.de/de/aktuelles/news/pressemitteilungen/2026/siliziumverwandter-halbleiter-zeigt-ungewoehnliche-quanteneffekte/fzj-dan-buca-2025-july-8344-c.jpg/@@images/image/great"
     },
     {
       "url": "https://www.anthropic.com/research/economic-index-data-release-december-2026",
@@ -25326,10 +25326,11 @@
       "source": "南洋理工大学 NTU Singapore 研究新闻",
       "publishedAt": "2026-12-23",
       "description": "研究把超薄铁电 NbOBr₂ 与氮化硅光子谐振器结合，电压翻转内建极化，改变材料与电极界面势垒，影响电荷注入和光吸收，进而调节二次谐波输出。撤去编程电压后材料还能保留极化状态，获得多个可选转换强度。拍法：左侧展示同一个输入光进入环形谐振器，右侧输出频率翻倍的光；先调强度再撤掉控制线，区分「记住配置」与「不需要输入光」。",
-      "caveat": "12 月 23 日学校官方稿，论文 11 月发表于 Nature Nanotechnology（本轮论文页未读通）。几十微米为转换元件尺度，并非整颗芯片；不是倍频过程零能耗，也不是已经量产的 AI 光互联。团队仍需改进效率和大阵列稳定性。配图 NTU Singapore 官方实物与显微图，商业再使用待核。",
+      "caveat": "12月23日学校官方稿；论文11月9日 Nature Nanotechnology 摘要已核。20–40 nm为NbOBr₂厚度；归一化倍频效率158% W⁻¹不是158%的光功率转换效率；53%为调制深度。保存配置不代表倍频零能耗，实际保持时长和大阵列稳定性未确认。配图NTU官方实物与显微图，商业再使用待核。",
       "imageUrl": "https://www.ntu.edu.sg/media/images/librariesprovider108/hub-stories/photonic-chip.jpg",
       "relatedLinks": [
-        "https://doi.org/10.1038/s41565-026-02331-w"
+        "https://doi.org/10.1038/s41565-026-02331-w",
+        "https://pubmed.ncbi.nlm.nih.gov/43003924/"
       ],
       "tags": [
         "硅光",
@@ -25339,7 +25340,7 @@
         "非易失"
       ],
       "collectedAt": "2026-12-30T02:35:06Z",
-      "updatedAt": "2026-12-30T02:35:06Z"
+      "updatedAt": "2026-12-30T08:03:48Z"
     },
     {
       "title": "一圈光在铌酸锂里多跑几遍，为什么能自己写出一条光栅？",
@@ -25410,6 +25411,117 @@
       ],
       "collectedAt": "2026-12-30T02:35:06Z",
       "updatedAt": "2026-12-30T02:35:06Z"
+    },
+    {
+      "title": "Agent 流程明明显示完成，为什么还要拒绝少一项的返回结果？",
+      "url": "https://github.com/microsoft/conductor/releases/tag/v0.1.58",
+      "category": "AI",
+      "source": "Microsoft Conductor v0.1.58 官方发布",
+      "publishedAt": "2026-12-29",
+      "description": "新版在输出 schema 中支持数组数量的上下界，包括嵌套数组；越界结果会被拒绝而不是截断。还可按 run ID 查找和恢复该轮 checkpoint；此前未生效的 MCP stdio 超时现在真正执行。拍法：要求交付三个检查结果，一次只给两个，一次给四个，流程都不放行；再演示用指定运行编号恢复，而不是拿另一轮记录冒充。与工程 Agent 的验收门禁直接相关。",
+      "caveat": "版本说明及相关 PR 可查；数量检查不能证明内容正确或三项都对应当前版本，仍需校验输入和产物。超时配置单位毫秒，旧值可能从未生效。封面是该版本仓库工作流面板示例，不是本轮测试实录，未实际运行。",
+      "relatedLinks": [
+        "https://github.com/microsoft/conductor/pull/759",
+        "https://github.com/microsoft/conductor/pull/762",
+        "https://github.com/microsoft/conductor/pull/733"
+      ],
+      "tags": [
+        "Agent",
+        "工作流",
+        "断点验收",
+        "结构化输出",
+        "MCP"
+      ],
+      "collectedAt": "2026-12-30T08:03:48Z",
+      "updatedAt": "2026-12-30T08:03:48Z",
+      "imageUrl": "https://raw.githubusercontent.com/microsoft/conductor/v0.1.58/docs/img/web-dashboard.png"
+    },
+    {
+      "title": "把电极贴在人身上，为什么要同时让电子和离子导电？",
+      "url": "https://sinano.cas.cn/news/kyjz/202612/t20261201_8318617.html",
+      "category": "半导体",
+      "source": "中科院苏州纳米所 / 东京大学 Advanced Materials 研究",
+      "publishedAt": "2026-12-01",
+      "description": "传统水凝胶靠离子传导，金属网络靠电子传导。团队将银纳米线网络嵌入超薄中含水 PVA 凝胶，使电极兼具两种传导机制；通过受限脱水和溶剂交换抑制再次吸水引起的膨胀，厚度约 0.6 μm，材料电导率超过 10⁶ S/m。拍法：放大皮肤粗糙表面，将金属硬片、厚凝胶和超薄凝胶并排贴合，再沿电荷传导路径画离子与电子两类示意。",
+      "caveat": "研究机构公布实验图和 12 小时连续心电记录；30 天为室温储存稳定性，不是连续佩戴时间，也不是临床产品或医疗建议。原始论文全文未独立读通，封面为机构图1。",
+      "relatedLinks": [
+        "https://doi.org/10.1002/adma.75831"
+      ],
+      "tags": [
+        "柔性电子",
+        "导电水凝胶",
+        "纳米线",
+        "薄膜",
+        "材料"
+      ],
+      "collectedAt": "2026-12-30T08:03:48Z",
+      "updatedAt": "2026-12-30T08:03:48Z",
+      "imageUrl": "https://sinano.cas.cn/news/kyjz/202612/W020261201582266797050_ORIGIN.png"
+    },
+    {
+      "title": "为什么中红外探测器能把颜色和偏振同时编码到一个电流信号里？",
+      "url": "https://sinano.cas.cn/news/kyjz/202612/t20261204_8321602.html",
+      "category": "半导体",
+      "source": "中科院苏州纳米所 / 上海技术物理研究所 Advanced Functional Materials",
+      "publishedAt": "2026-12-04",
+      "description": "把 WS₂ 超表面、hBN、黑磷与 MoS₂ 垂直叠合。上层光学谐振随入射角和偏振变化，下层异质结将光转成电流；角分辨光电流谱包含波长和偏振信息，再由算法解码。拍法：锁定器件几何，先转入射光角度，再旋转偏振方向，用同一个传感器的响应曲线展示两类信息是如何分开的。",
+      "caveat": "研究机构报告室温零偏压下 3.3 μm 处峰值响应度125 mA/W，实验解码光谱分辨率25 nm、全斯托克斯重建整体误差低于1%。这些数值限定于论文实验条件，并非所有入射状态均达到该指标，也不是单个固定角电流就能无歧义恢复全部信息。图1为原文原理及性能图，论文全文未独立读通。",
+      "relatedLinks": [],
+      "tags": [
+        "超表面",
+        "范德华异质结",
+        "中红外",
+        "偏振",
+        "光电探测"
+      ],
+      "collectedAt": "2026-12-30T08:03:48Z",
+      "updatedAt": "2026-12-30T08:03:48Z",
+      "imageUrl": "https://sinano.cas.cn/news/kyjz/202612/W020261204621148045956_ORIGIN.png"
+    },
+    {
+      "title": "禁带宽到像绝缘体，为什么还能做出受栅极控制的晶体管？",
+      "url": "https://news.cornell.edu/stories/2026/11/cornell-semiconductor-sets-record-widest-bandgap",
+      "category": "半导体",
+      "source": "Cornell Chronicle / Nature 原始论文",
+      "publishedAt": "2026-11-03",
+      "description": "康奈尔团队报道硅掺杂的 α 相铝镓氧薄膜禁带超过7 eV；通过在蓝宝石上外延与施主掺杂使薄膜可导电，并展示初步二极管和 AlphaFET，栅极调制电流超过四个数量级。拍法：先画更宽的价带和导带分隔，再画掺杂引入可移动电子以及栅极控制通道的剖视，把材料能导电与能开关分开。",
+      "caveat": "原论文 10 月7日发表，11 月3日学校报道；这是研究回看，不是今日发布。宽禁带不等于器件已达到理论耐压，缺陷和工程可靠性仍待研究，学校报告与论文摘要可核、完整图表未读通。",
+      "relatedLinks": [
+        "https://doi.org/10.1038/s41586-026-11085-3",
+        "https://pubmed.ncbi.nlm.nih.gov/42844482/"
+      ],
+      "tags": [
+        "常青选题",
+        "宽禁带",
+        "氧化物半导体",
+        "掺杂",
+        "晶体管"
+      ],
+      "collectedAt": "2026-12-30T08:03:48Z",
+      "updatedAt": "2026-12-30T08:03:48Z",
+      "noImageReason": "学校 OG 为金属方块配磁力线的泛概念插画，非本研究器件；论文图尚未读通，不以不相关图片冒充。"
+    },
+    {
+      "title": "私域运营｜首发前的等候名单，应该怎样衡量真实购买意向？",
+      "url": "https://creatorscience.com/podcast/creatorhq-recap/",
+      "category": "社会生活",
+      "source": "Jay Clouse / Creator Science 作者本人复盘",
+      "publishedAt": "2024-04-30",
+      "description": "Jay Clouse 在正式发售 CreatorHQ 前，让现有成员先试用约两周以上，再把主动表示兴趣的读者加入等候名单；2024年4月的四日首发自述286笔销售，其中能辨认来自等候名单的113笔，等候名单约2,400人、总邮件名单约58,000人。拍法：把公开内容→自愿预约→试用完成→实际购买画成四层漏斗，注明不同分母。可借鉴：课程发布之前，邀请少量读者亲手完成一节小课，收集卡点；预约只是意向，不是购买。",
+      "caveat": "2024历史案例，作者公开复盘为自报，非审计；其口述约一半销售来自名单与前述可识别113/286口径不一致，不直接当作转化率。封面是作者当前公开产品演示界面，不是当年收入证明；不建议制造虚假紧迫或购买工具。",
+      "relatedLinks": [
+        "https://hq.creatorscience.com/"
+      ],
+      "tags": [
+        "私域运营",
+        "常青选题",
+        "预约名单",
+        "课程试用",
+        "真实需求"
+      ],
+      "collectedAt": "2026-12-30T08:03:48Z",
+      "updatedAt": "2026-12-30T08:03:48Z",
+      "imageUrl": "https://hq.creatorscience.com/creatorhq/mockups/tutorial.webp"
     }
   ],
   "lastRuns": {
@@ -25421,11 +25533,11 @@
       "note": "口味接口返回 0 条，补充硬件、成像和排版案例。"
     },
     "dots": {
-      "at": "2026-12-30T02:35:06Z",
+      "at": "2026-12-30T08:03:48Z",
       "topics": 5,
       "visuals": 3,
       "archived": 0,
-      "note": "口味未读到；国际及中文科研一手来源、私域运营历史案例、三项可视化教程；补2条旧图、校准1条激光选题。"
+      "note": "口味未读到；中英文科研与Agent一手来源、私域历史复盘；补1旧图、核正1条倍频指标。"
     }
   }
 }
