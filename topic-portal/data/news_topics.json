@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-31T02:30:31Z",
+  "updatedAt": "2026-12-31T08:08:52Z",
   "topics": [
     {
       "title": "Agent 做完一件事，怎么知道值得帮你变成定时任务？",
@@ -3752,9 +3752,9 @@
       "publishedAt": "2026-11-25",
       "eventAt": "2026-12-06",
       "collectedAt": "2026-12-07T12:38:55.356Z",
-      "updatedAt": "2026-12-31T02:30:31Z",
-      "description": "12月31日复核官方赛事页：报名→创作→交作品，公开投稿截止已改为北京时间 2027 年 1 月 7 日 23:59（原12月28日）；评审1月8—19日、颁奖1月20日。全国个人或团队均可，公开通道不收报名费，线上交作品；围绕邯郸新创1–10分钟作品，须用AIGC，工具不限。官网要求报名登记与作品递交，发布到视频号并带指定话题。一等奖1名10万元、单项奖10名各1万元。切入建议：一门手艺或一道工序，用人物故事和原创结构动画讲清楚。",
-      "caveat": "旧成片、参加过其他比赛的作品不符合要求。版权归作者，赛事宣传与展播可用，商业开发另议；素材须有授权。官方页面对登记流程有不同表述，最终提交以官网作品递交表为准。 12月31日主办方竞赛页面显示新截止时间；旧海报（12.27）和旧报道（12.28）与最新页面不一致，封面仅为历史宣传图，请以赛事官网实时规则为准。",
+      "updatedAt": "2026-12-31T08:08:52Z",
+      "description": "12月31日复核官方赛事页：报名→创作→交作品，公开投稿截止已改为北京时间 2027 年 1 月 7 日 23:59（原12月28日）；评审1月8—19日、颁奖1月20日。团队可以共同制作，但以一名自然人实名参赛（团队负责人），公开通道不收报名费，线上交作品；围绕邯郸新创1–10分钟作品，须用AIGC，工具不限。报名登记建议用于接收通知；未先登记也可递交作品。成片发到视频号，正文带可点击的 #和氏璧AIGC大赛，随后在截止前提交官网《作品递交表》。一等奖1名10万元、单项奖10名各1万元。切入建议：一门手艺或一道工序，用人物故事和原创结构动画讲清楚。",
+      "caveat": "旧成片、参加过其他比赛的作品不符合要求。版权归作者，赛事宣传与展播可用，商业开发另议；素材须有授权。官网参赛身份及问答明确单一自然人实名提交，团队创作可署名；资格在评审阶段审核，先报名不是交作品的硬前置。提交作品表才完成参赛。 12月31日主办方竞赛页面显示新截止时间；旧海报（12.27）和旧报道（12.28）与最新页面不一致，封面仅为历史宣传图，请以赛事官网实时规则为准。",
       "tags": [
         "创作机会",
         "文旅",
@@ -25557,11 +25557,12 @@
       "category": "半导体",
       "source": "Soydan 等 / Nature 论文（CC BY 4.0）",
       "publishedAt": "2026-12-09",
-      "description": "研究把18×18×2 µm 的 GaN microLED 分散在液体里，让微小芯片遇到熔融焊料受体时被润湿、捕获并靠界面能降低实现自对准。论文60秒基线的最高组装良率99.77%，每分钟组装速率超过1.2万颗；延长至75秒，最高99.92%（均值99.89%）。拍法：先放大一颗芯片与焊点的接近、润湿、转正，再拉远为阵列，标出未占位的空点；解释为什么不是机械爪逐颗找位置。",
-      "caveat": "原始论文与 Fig.1 核实，最高组装占位/接收良率不是显示产品端到端成品率；12,700受体实验及封装/接触验证不代表量产线良率或节拍。图为 Soydan 等 Fig.1，许可见原文 CC BY 4.0，未改图。",
+      "description": "研究把18×18×2 µm 的 GaN microLED 分散在液体里，让微小芯片遇到熔融焊料受体时被润湿、捕获并靠界面能降低实现自对准。论文60秒基线的最高组装良率99.77%，每分钟组装速率超过1.2万颗；延长至75秒，最高99.92%（均值99.89%）。拍法：先放大一颗芯片与焊点的接近、润湿、转正，再拉远为阵列，标出未占位的空点；解释为什么不是机械爪逐颗找位置。 同样60秒、同样受体设计，未抑制气相与溶解氧的组装平均89.41%，只抑制气相氧98.88%，两者均抑制99.65%；焊料氧化妨碍润湿捕获，空位对照比最高良率更能说明机制。",
+      "caveat": "原始论文与 Fig.1 核实，最高组装占位/接收良率不是显示产品端到端成品率；12,700受体实验及封装/接触验证不代表量产线良率或节拍。图为 Soydan 等 Fig.1，许可见原文 CC BY 4.0，未改图。 Fig.2/Extended Data Fig.4 每种条件 n=5，60秒平均值与75秒最高值不能混比；不是显示器成品率。",
       "relatedLinks": [
         "https://pubmed.ncbi.nlm.nih.gov/43161484/",
-        "https://creativecommons.org/licenses/by/4.0/"
+        "https://creativecommons.org/licenses/by/4.0/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC13877492/"
       ],
       "tags": [
         "MicroLED",
@@ -25571,7 +25572,7 @@
         "常青选题"
       ],
       "collectedAt": "2026-12-31T02:30:31Z",
-      "updatedAt": "2026-12-31T02:30:31Z",
+      "updatedAt": "2026-12-31T08:08:52Z",
       "imageUrl": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41586-026-11402-w/MediaObjects/41586_2026_11402_Fig1_HTML.png"
     },
     {
@@ -25642,6 +25643,116 @@
       "collectedAt": "2026-12-31T02:30:31Z",
       "updatedAt": "2026-12-31T02:30:31Z",
       "imageUrl": "https://media.kit.com/post/Wi8uM5FQ-little-coffee-fox-forever-funnel.jpg?fm=webp&w=1500&q=50&auto=format&fit=max"
+    },
+    {
+      "title": "Agent 的复盘怎么知道是真正改成功了，而不是刚刚执行过一条命令？",
+      "url": "https://github.com/NousResearch/hermes-agent/releases/tag/canary.20261231T064742Z-v1.1.2",
+      "category": "AI",
+      "source": "Nous Research / Hermes Agent 12月31日 canary、修复提交",
+      "publishedAt": "2026-12-31",
+      "description": "本次预览版将真实用户消息、实际写文件和失败后恢复区分为复盘信号；失败的 Codex apply_patch 和 error 前缀计入失败证据，输出到 /dev/null、不带原地修改参数的 sed 等不再轻易被认成写文件。生成可重复技能时增加禁止嵌入凭据的提示。拍法：三条外观看似相同的执行记录并排：只读、真正写入、失败补丁；分别看复盘能不能提取可复用经验，并测试用户真实纠正与系统补充消息的区别。",
+      "caveat": "12月31日 canary，非稳定正式版。提交 diff 证明这些具体识别逻辑变更；正则只是启发式，不保证识别每一种真实写入，更非授权、验收或安全边界。未安装或运行该 Agent。此条与此前 v1.1.2 定时任务推荐是不同复盘机制。",
+      "relatedLinks": [
+        "https://github.com/NousResearch/hermes-agent/commit/a921c6a32537f3eb4515f68f3fc890f9d043770d",
+        "https://github.com/NousResearch/hermes-agent/commit/7df388915128a4ad8d9ec9302c7beb2d7bf0999b"
+      ],
+      "tags": [
+        "Agent",
+        "自动复盘",
+        "证据",
+        "技能",
+        "常青选题"
+      ],
+      "noImageReason": "发布说明、实际代码差异与测试可核，但无该复盘识别变更的实拍界面或图示；不拿仓库logo充数。",
+      "collectedAt": "2026-12-31T08:08:52Z",
+      "updatedAt": "2026-12-31T08:08:52Z",
+      "imageUrl": ""
+    },
+    {
+      "title": "光模块每条通道为什么标400G，实验室里的锗探测器却要跑到448G甚至520G？",
+      "url": "https://www.nature.com/articles/s41586-026-11314-9",
+      "category": "半导体",
+      "source": "GlobalFoundries 等 / Bian 等 Nature 原始论文",
+      "publishedAt": "2026-12-16",
+      "description": "在300 mm SOI 硅光平台上，团队让光通过硅波导进入横向PIN锗吸收区，兼顾吸收、载流子传输、寄生电容和电阻；PAM4接收超过448 Gbps（含纠错开销的400G级通道），PAM6达520 Gbps，约2 mA光电流。拍法：先画一条光的数据通道，展示光吸收生成电子空穴对、再从电极读出；以两级和四级电平的眼图解释码率与符号率，再拉远到晶圆、CMOS及光耦合一体化截面。",
+      "caveat": "原论文摘要、Fig.1、Fig.3及Methods；215 GHz为模型提取的3 dB带宽，超过448/520 Gbps为独立光子芯片大信号眼图实验（未集成TIA，预加重，32次采集平均）；不能等同整条商用链路吞吐或量产良率。图为原论文Fig.1的晶圆实物、STEM与结构图；保留来源署名，出版图再利用许可需单独核对。",
+      "relatedLinks": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC13877495/",
+        "https://pubmed.ncbi.nlm.nih.gov/43199645/"
+      ],
+      "tags": [
+        "硅光",
+        "Ge-on-Si",
+        "光探测器",
+        "PAM4",
+        "CPO"
+      ],
+      "imageUrl": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41586-026-11314-9/MediaObjects/41586_2026_11314_Fig1_HTML.png",
+      "collectedAt": "2026-12-31T08:08:52Z",
+      "updatedAt": "2026-12-31T08:08:52Z"
+    },
+    {
+      "title": "氧化物晶体管的沟道越薄越难导电，为什么要叠两层不同的氧化物？",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13579180/",
+      "category": "半导体",
+      "source": "新加坡国立大学 SHINE / Chen 等 Advanced Materials",
+      "publishedAt": "2026-07-31",
+      "description": "超薄IGZO沟道载流子不足、表面散射增加；论文对比超薄单层ITO约30 cm²/(V·s) 与ITO–IGZO双层约75 cm²/(V·s) 的迁移率（Fig.3e），双层可缓解缺陷、改善载流子与接触。团队也演示铁电存储晶体管，超过10^7次写入循环、180 ns写后读延迟。拍法：用完全相同的截面，通过单层与双层通道的对照显示栅控、载流和缺陷，再单独演示铁电状态改变阈值，说明逻辑与存储为什么可能嵌入互连层。",
+      "caveat": "论文原始上线2026-07-31，NUS SHINE于12月10日重新介绍，属常青技术案例。NUS列表的DOI链接与论文不符，以论文10.1002/adma.74279为准；75是超薄样本，不混用摘要的>100或不同厚度条件。缺陷补偿机理含TCAD解释，器件实验不等于量产3D逻辑存储。图为NUS SHINE研究结构示意，非晶圆实物。",
+      "relatedLinks": [
+        "https://advanced.onlinelibrary.wiley.com/doi/10.1002/adma.74279",
+        "https://shine.nus.edu.sg/2026/"
+      ],
+      "tags": [
+        "氧化物半导体",
+        "IGZO",
+        "ITO",
+        "FeFET",
+        "BEOL",
+        "常青选题"
+      ],
+      "imageUrl": "https://shine.nus.edu.sg/wp-content/uploads/sites/10/2026/12/20261210_High-Mobility-and-Reliability-Ultra-Thin-Channel-Oxide-Semiconductor-Field-Effect-Transistors-for-Chip-Interconnect-Embedded-Logic-and-Ferroelectric-Memory-1.png",
+      "collectedAt": "2026-12-31T08:08:52Z",
+      "updatedAt": "2026-12-31T08:08:52Z"
+    },
+    {
+      "title": "AI 给出的半导体仿真公式很漂亮，为什么科研团队还要用物理和实验把它卡住？",
+      "url": "https://semi.cas.cn/xwdt/zhxw/202612/t20261203_8319641.html",
+      "category": "AI",
+      "source": "中科院半导体所 / 中国科学报对游经碧团队专访",
+      "publishedAt": "2026-12-02",
+      "description": "团队从光电材料器件实验数据出发，做带物理约束的模型OPTO-X；原始采访说他们建立光谱、电流电压、微观图像等带标注的数据集，并让模型方案经过实验检验，结果再进入下一轮训练。拍法：选一个民用光电器件假想示例，让看似合理却不满足物理边界的方案无法进入验证，另一条满足约束的候选进入仿真与实测；最后画实验数据回流的闭环。",
+      "caveat": "中国科学报12月2日原采访，半导体所12月3日转载。阶段性能力和初步闭环来自研究团队自述，不是已公布全自主系统的独立基准；无公开数据足以量化省时比例。示例为教学模拟，不声称复现该团队实际实验。",
+      "tags": [
+        "科研Agent",
+        "OPTO-X",
+        "光电",
+        "实验闭环",
+        "FDE"
+      ],
+      "noImageReason": "原采访配报纸版面，未发现对应OPTO-X工作流的公开实物或技术示意图；不把版面截图当系统能力证据。",
+      "collectedAt": "2026-12-31T08:08:52Z",
+      "updatedAt": "2026-12-31T08:08:52Z",
+      "imageUrl": ""
+    },
+    {
+      "title": "私域运营｜一门课卖完之后，为什么要组织老学员再练一遍，而不是继续卖新课？",
+      "url": "https://thefocuscourse.com/life-after-launch-focus-course-case-study-part-two/",
+      "category": "社会生活",
+      "source": "The Focus Course 创作者一手复盘",
+      "publishedAt": "2016-07-20",
+      "description": "The Focus Course 创作者2016年组织了六周的Focus Camp，约500人报名参加，其中约375人为老学员；各周实际一起练习、论坛交流和线上答疑。作者将复学看成帮停在半路的学员重新开始的机会。拍法：用一个已买课程但没做完练习的人作为抽象案例，画购买→卡住→同伴答疑→交可核查作业的路径；对比只发新课销售通知与一次复学活动的价值。",
+      "caveat": "2016年7月20日原文历史自述，报名人数不代表实际完成或复购，效果不可外推。建议先做免费的小范围复学与一项真实作业，不必照搬六周活动。图为文章所附Focus Camp报名页面。",
+      "tags": [
+        "私域运营",
+        "常青选题",
+        "老学员",
+        "课程完课",
+        "复学"
+      ],
+      "imageUrl": "https://thefocuscourse.com/wp-content/uploads/2016/07/focus-camp-optin.jpg",
+      "collectedAt": "2026-12-31T08:08:52Z",
+      "updatedAt": "2026-12-31T08:08:52Z"
     }
   ],
   "lastRuns": {
@@ -25653,11 +25764,11 @@
       "note": "口味接口返回 0 条，补充硬件、成像和排版案例。"
     },
     "dots": {
-      "at": "2026-12-31T02:30:31Z",
+      "at": "2026-12-31T08:08:52Z",
       "topics": 5,
       "visuals": 3,
-      "archived": 1,
-      "note": "口味未读到；中英文一手来源、私域常青案例；周四归档1条，核正1项赛事截止日期。"
+      "archived": 0,
+      "note": "口味未读到；中英文一手资料、私域复学案例；补充MicroLED同条件机制数据及邯郸递交流程。周四归档早轮已完成。"
     }
   }
 }
