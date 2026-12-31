@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-30T08:03:48Z",
+  "updatedAt": "2026-12-31T02:30:31Z",
   "topics": [
     {
       "title": "Agent 做完一件事，怎么知道值得帮你变成定时任务？",
@@ -3752,9 +3752,9 @@
       "publishedAt": "2026-11-25",
       "eventAt": "2026-12-06",
       "collectedAt": "2026-12-07T12:38:55.356Z",
-      "updatedAt": "2026-12-08T00:44:14.000Z",
-      "description": "公开投稿截至北京时间 2026 年 12 月 28 日 23:59。全国个人或团队均可，公开通道不收报名费，线上交作品，不必到现场拍摄。征集围绕邯郸新创的 1–10 分钟作品，须用 AIGC，工具不限，纯 AI 或 AI 与实拍结合均可。一等奖 1 名 10 万元，单项奖 10 名各 1 万元。切入建议：查透一件邯郸在地手艺或产业工序，用一段人物故事和一段结构动画讲清楚。",
-      "caveat": "旧成片、参加过其他比赛的作品不符合要求。版权归作者，赛事宣传与展播可用，商业开发另议；素材须有授权。官方页面对登记流程有不同表述，最终提交以官网作品递交表为准。",
+      "updatedAt": "2026-12-31T02:30:31Z",
+      "description": "12月31日复核官方赛事页：报名→创作→交作品，公开投稿截止已改为北京时间 2027 年 1 月 7 日 23:59（原12月28日）；评审1月8—19日、颁奖1月20日。全国个人或团队均可，公开通道不收报名费，线上交作品；围绕邯郸新创1–10分钟作品，须用AIGC，工具不限。官网要求报名登记与作品递交，发布到视频号并带指定话题。一等奖1名10万元、单项奖10名各1万元。切入建议：一门手艺或一道工序，用人物故事和原创结构动画讲清楚。",
+      "caveat": "旧成片、参加过其他比赛的作品不符合要求。版权归作者，赛事宣传与展播可用，商业开发另议；素材须有授权。官方页面对登记流程有不同表述，最终提交以官网作品递交表为准。 12月31日主办方竞赛页面显示新截止时间；旧海报（12.27）和旧报道（12.28）与最新页面不一致，封面仅为历史宣传图，请以赛事官网实时规则为准。",
       "tags": [
         "创作机会",
         "文旅",
@@ -3768,7 +3768,7 @@
       ],
       "imageUrl": "https://blog.maequeen.top/topic-portal/covers/20261208a-hdopc-heshibi.jpg",
       "previewUrl": "https://blog.maequeen.top/topic-portal/covers/20261208a-hdopc-heshibi.jpg",
-      "imageAlt": "深绿色海报上半部：大字「2026 AIGC 和氏璧奖 短视频创作大赛·作品征集」，下方「11 月 17 日 启动发布会·现场公布」与赛事时间 11.17、12.27、01.03、01.12（官网 og:image 裁切）"
+      "imageAlt": "历史宣传海报（所印旧赛期已失效），最新作品截止为2027-01-07 23:59，以官网实时公告为准。"
     },
     {
       "url": "https://hd3.jstv.com/zijinaigc/index.html",
@@ -24574,7 +24574,7 @@
       "publishedAt": "2026-10-08",
       "eventAt": null,
       "collectedAt": "2026-10-14T13:11:45.000Z",
-      "updatedAt": "2026-10-14T13:11:45.000Z",
+      "updatedAt": "2026-12-31T02:30:31Z",
       "description": "人社部10月8日发布《新就业形态劳动者权益保障办法（征求意见稿）》，征求意见至11月8日；新华社称这是首次以规章形式，把企业实施劳动管理、但不完全符合确立劳动关系情形的新就业形态劳动者纳入劳动法律制度保障。机制：征求意见稿把用工分三类——符合劳动关系的签劳动合同；不符合劳动关系但平台通过规则、指令组织劳动的签用工协议（与第三方共同管理的签三方协议）；个人依托平台自主经营、自由职业的不适用。具体底线：扣除劳动者自备生产资料成本后的工资不得低于当地最低工资；按约定周期提取报酬不得收手续费，结算周期最长不超过1个月；法定节假日应付高于正常工作时间的报酬；连续工作4小时应保障适当休息；停止派单、封禁账号等重大决定不得仅由算法自动作出；对封禁账号等异议48小时内人工答复。反方/限定：这是征求意见稿，不是已生效规章；“三类”之外的称谓以原文为准。可拍角度：①骑手工资条“少了一行字”——自备电动车成本怎么算进最低工资；②三类人分区动画；③1个月结算+提现免手续费；④还能提意见：截止11月8日。0秒开场：新华社外卖员送餐照片上叠“¥最低工资=？”。",
       "caveat": "人社部官网征求意见稿原文本轮仍未直接打开（短名单所列人民网页面本轮curl超时），条款内容依据新华社稿件；制作前应以人社部官网全文为准。与库内人民日报10-09“把异常快的一单当成日常标准”条目相邻，本条主讲分类与报酬底线，算法部分一笔带过。封面为新华社发、徐宏星摄（9月25日河南温县外卖员送餐），版权归新华社，商用需授权。",
       "imageUrl": "https://www.xinhuanet.com/20261008/ebd03a5fc71a421e88d46f5cab519763/20261008ebd03a5fc71a421e88d46f5cab519763_61ab92479ae24cea9b5dfe877035dd27.JPG",
@@ -24602,7 +24602,13 @@
         "finalScore": 80.3,
         "threshold": 70,
         "run": "2026-10-14-2040-shanghai"
-      }
+      },
+      "archived": true,
+      "archivedAt": "2026-12-31T02:30:31Z",
+      "archiveReason": "10月征求意见稿的公开征求已于11月8日截止；未核实正式规章，不作为当前参加意见征集的选题。保留历史资料。",
+      "relatedLinks": [
+        "https://chinajob.mohrss.gov.cn/c/2026-11-18/644763.shtml"
+      ]
     },
     {
       "url": "https://www.stats.gov.cn/sj/sjjd/202610/t20261014_1965475.html",
@@ -25522,6 +25528,120 @@
       "collectedAt": "2026-12-30T08:03:48Z",
       "updatedAt": "2026-12-30T08:03:48Z",
       "imageUrl": "https://hq.creatorscience.com/creatorhq/mockups/tutorial.webp"
+    },
+    {
+      "title": "一条 Agent 消息排在队尾，为什么还应该允许用户把它变成当前任务的插话？",
+      "url": "https://github.com/modelscope/ms-agent/releases/tag/v1.7.1",
+      "category": "AI",
+      "source": "ModelScope MS-Agent v1.7.1 官方发布",
+      "publishedAt": "2026-12-29",
+      "description": "新版支持拖拽消息队列排序，也能把一条排队消息主动 Steer 到正在执行的任务；待审批和待回答会话在侧栏单独突出。技能管理记录任务期间的本地改动，保留来源关系和上一版备份；官方文档还说明运行期间不更新待执行技能。拍法：同一个工作区让 A 正在做、B/C 排队，让人拖动 C 并选择插话，展示它是改变优先级还是进入 A 的上下文；取消、重开与待确认状态各做一个对照。",
+      "caveat": "官方 release 和版本化文档，不是独立实测。Steer 不应默认推断已执行工具调用被回滚或取消；恢复上一版仅保留一步备份。版本移除了技能安装等环节原有静态扫描确认，仍有包校验和运行时防护，不能当成无需审计。",
+      "relatedLinks": [
+        "https://github.com/modelscope/ms-agent/blob/v1.7.1/docs/en/user-guide/skill-management.md"
+      ],
+      "tags": [
+        "Agent Harness",
+        "消息队列",
+        "Steer",
+        "技能版本",
+        "工程验收"
+      ],
+      "collectedAt": "2026-12-31T02:30:31Z",
+      "updatedAt": "2026-12-31T02:30:31Z",
+      "noImageReason": "发布与版本化文档未见对应队列排序、插话及等待状态的实际静态截图，不用通用项目 logo。"
+    },
+    {
+      "title": "不靠机械手逐颗摆放，18 微米 LED 怎么在液体里自己接上焊点？",
+      "url": "https://www.nature.com/articles/s41586-026-11402-w",
+      "category": "半导体",
+      "source": "Soydan 等 / Nature 论文（CC BY 4.0）",
+      "publishedAt": "2026-12-09",
+      "description": "研究把18×18×2 µm 的 GaN microLED 分散在液体里，让微小芯片遇到熔融焊料受体时被润湿、捕获并靠界面能降低实现自对准。论文60秒基线的最高组装良率99.77%，每分钟组装速率超过1.2万颗；延长至75秒，最高99.92%（均值99.89%）。拍法：先放大一颗芯片与焊点的接近、润湿、转正，再拉远为阵列，标出未占位的空点；解释为什么不是机械爪逐颗找位置。",
+      "caveat": "原始论文与 Fig.1 核实，最高组装占位/接收良率不是显示产品端到端成品率；12,700受体实验及封装/接触验证不代表量产线良率或节拍。图为 Soydan 等 Fig.1，许可见原文 CC BY 4.0，未改图。",
+      "relatedLinks": [
+        "https://pubmed.ncbi.nlm.nih.gov/43161484/",
+        "https://creativecommons.org/licenses/by/4.0/"
+      ],
+      "tags": [
+        "MicroLED",
+        "巨量转移",
+        "流体自组装",
+        "焊料润湿",
+        "常青选题"
+      ],
+      "collectedAt": "2026-12-31T02:30:31Z",
+      "updatedAt": "2026-12-31T02:30:31Z",
+      "imageUrl": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41586-026-11402-w/MediaObjects/41586_2026_11402_Fig1_HTML.png"
+    },
+    {
+      "title": "二维半导体薄得像一层原子，机械臂怎么知道什么时候该松手？",
+      "url": "https://www.nature.com/articles/s41928-026-01747-5",
+      "category": "半导体",
+      "source": "东南大学团队 / Nature Electronics 论文摘要及学院报道",
+      "publishedAt": "2026-12-17",
+      "description": "东南大学等团队的 ATS-02 自动干法转移平台将聚乙烯醇/柠檬酸界面层、机械臂、视觉与实时力反馈结合，利用可调压力和黏附状态完成拾取、剥离与释放。论文摘要报告2英寸晶圆界面 RMS 粗糙度小于0.2nm、力反馈分辨率0.1mN；学校报道720个 MoS₂ 场效应晶体管良率超过95%。拍法：同一张薄膜对照手工粘取与有力反馈的机械臂，画出拾取→揭离→释放，避免把薄膜褶皱或气泡画成自动消失。",
+      "caveat": "论文摘要与东南大学发布索引核对；此次正文直接请求受限，不宣称阅读全文或复现。实验晶圆2英寸、720器件良率，不等于先进制程晶圆厂的产线良率；其他材料、多层与大尺寸进一步验证仍必要。",
+      "relatedLinks": [
+        "https://physics.seu.edu.cn/2026/1217/c23138a594701/pagem.htm",
+        "https://news.seu.edu.cn/2026/1218/c5527a594716/page.htm"
+      ],
+      "tags": [
+        "二维材料",
+        "晶圆转移",
+        "自动化",
+        "力反馈",
+        "FDE"
+      ],
+      "collectedAt": "2026-12-31T02:30:31Z",
+      "updatedAt": "2026-12-31T02:30:31Z",
+      "noImageReason": "学校两个页面的直接读取暂返回410，期刊直接读取受限；原始摘要可核，实际设备图未取得可靠公开地址。"
+    },
+    {
+      "title": "做好的氮化镓射频小芯片，为什么要一颗颗键合到300毫米硅晶圆上？",
+      "url": "https://www.cea.fr/cea-tech/leti/english/Pages/What%27s-On/Press%20release/PR_HybridBondingST.aspx",
+      "category": "半导体",
+      "source": "CEA-Leti 与 STMicroelectronics 官方新闻稿",
+      "publishedAt": "2026-12-15",
+      "description": "在 IEDM 2026，CEA-Leti 展示把预先测试的有源 GaN 小芯片逐颗混合键合到 ST 的300毫米硅 BiCMOS 后段互连测试晶圆。研究对照传统铜柱连接，报告更小的键合连接占用面积；4356个连接的串联测试链平均每个87mΩ，说明芯片之间的电连接也有可量测的质量。拍法：用原创剖面将预先测好的小块逐颗叠到硅底板，放大直接键合界面，再把测试链拉亮；解释为什么选择已知良品，而不是用整片晶圆对整片。",
+      "caveat": "官方新闻稿发布12月15，新闻稿原始发稿12月14，底片是只有顶部五层金属的短流程演示晶圆，不是完整量产混合集成芯片。声学检测无可检缺陷、测试链电阻等为样品结果，不推导量产成品率。图为 C.Brunet-Manquat/CEA 官方演示芯片照片。",
+      "relatedLinks": [
+        "https://www.cea.fr/cea-tech/leti/english/Documents/Press/IEDM_2026_NR_GaN_Hybrid_Bonding_FINAL_14-12-26.pdf"
+      ],
+      "tags": [
+        "混合键合",
+        "异质集成",
+        "GaN",
+        "芯粒",
+        "已知良品"
+      ],
+      "collectedAt": "2026-12-31T02:30:31Z",
+      "updatedAt": "2026-12-31T02:30:31Z",
+      "imageUrl": "https://www.cea.fr/cea-tech/leti/PublishingImages/Actualit%C3%A9s/CP/2026/12_Decembre/Vignette-PR-C-Brunet-Manquat-CEA.jpg"
+    },
+    {
+      "title": "私域运营｜每天做新内容之前，为什么先让新人看到以前最有用的几篇？",
+      "url": "https://kit.com/resources/blog/shelby-abrahamsen-case-study",
+      "category": "社会生活",
+      "source": "Little Coffee Fox 创作者 Shelby、Jon Abrahamsen / Kit 公开采访",
+      "publishedAt": "",
+      "description": "艺术教程作者把免费课程、直播回放与素材库作为不同入口。新人先按兴趣接收欢迎内容，此后按学习顺序接收经整理的旧教程，而不是一律按发布时间；对已经买过的产品停止重复销售邮件。采访自述常青邮件序列曾有68封，每周六发送。拍法：画出两位初学者选不同入口→各得到一份可执行练习→只在主动表现兴趣时进入对应后续内容；把发布先后和教学先后并排对照。",
+      "caveat": "Kit 平台采访最近更新于2026-09-30，首次发布日期未核；名单及邮件序列数量均为历史自述而非今日实测或转化承诺。作者官网目前可读资源库、免费小课入口；不要直接复制68封邮件或默认跟踪/营销读者，中文场景先用获同意的少量自有教程整理。图为采访中作者的常青邮件序列截图（原文图注，HEAD 200，未独立验证后台）。",
+      "relatedLinks": [
+        "https://littlecoffeefox.com/resource-library-sign/",
+        "https://littlecoffeefox.com/free-webinars/",
+        "https://littlecoffeefox.com/lettering-guide-sign-up/"
+      ],
+      "tags": [
+        "私域运营",
+        "常青选题",
+        "课程顺序",
+        "欢迎序列",
+        "受众分组"
+      ],
+      "collectedAt": "2026-12-31T02:30:31Z",
+      "updatedAt": "2026-12-31T02:30:31Z",
+      "imageUrl": "https://media.kit.com/post/Wi8uM5FQ-little-coffee-fox-forever-funnel.jpg?fm=webp&w=1500&q=50&auto=format&fit=max"
     }
   ],
   "lastRuns": {
@@ -25533,11 +25653,11 @@
       "note": "口味接口返回 0 条，补充硬件、成像和排版案例。"
     },
     "dots": {
-      "at": "2026-12-30T08:03:48Z",
+      "at": "2026-12-31T02:30:31Z",
       "topics": 5,
       "visuals": 3,
-      "archived": 0,
-      "note": "口味未读到；中英文科研与Agent一手来源、私域历史复盘；补1旧图、核正1条倍频指标。"
+      "archived": 1,
+      "note": "口味未读到；中英文一手来源、私域常青案例；周四归档1条，核正1项赛事截止日期。"
     }
   }
 }
