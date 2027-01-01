@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-31T08:08:52Z",
+  "updatedAt": "2027-01-01T02:30:42Z",
   "topics": [
     {
       "title": "Agent 做完一件事，怎么知道值得帮你变成定时任务？",
@@ -25753,6 +25753,108 @@
       "imageUrl": "https://thefocuscourse.com/wp-content/uploads/2016/07/focus-camp-optin.jpg",
       "collectedAt": "2026-12-31T08:08:52Z",
       "updatedAt": "2026-12-31T08:08:52Z"
+    },
+    {
+      "title": "手机上正在用的 Agent 应用，为什么有些新功能不用重新装 App 就能生效？",
+      "url": "https://github.com/stablyai/orca/releases/tag/v1.4.329",
+      "category": "AI",
+      "source": "Orca 官方 v1.4.329 发布说明",
+      "publishedAt": "2026-12-31",
+      "description": "Orca 发布说明区分配对电脑提供的会话、任务等界面与手机原生页面。前者随电脑端版本更新交付，手机已有对应承载能力时可以 OTA 生效；后者（例如这次旧版 Home 新外观）仍需升级手机 App。拍法：一部手机画成两层，配对主机发来会话页面的新版本，原生首页仍保持不变，直到安装新版；用版本标记验证，不能只看聊天消息。",
+      "caveat": "发布说明描述产品行为，未做真机或跨网测试，不意味着任意 Swift/Rust 原生代码都可在线替换。图像附件返回 application/octet-stream，不满足中转图片类型要求。",
+      "tags": [
+        "Agent",
+        "OTA",
+        "移动端",
+        "软件架构",
+        "常青选题"
+      ],
+      "collectedAt": "2027-01-01T02:30:42Z",
+      "updatedAt": "2027-01-01T02:30:42Z",
+      "imageUrl": "",
+      "relatedLinks": [
+        "https://github.com/stablyai/orca/blob/main/docs/site/content/docs/remote-servers.mdx"
+      ],
+      "noImageReason": "该版原始移动端截图附件未返回 image/*；无可核验的热更新机制示意图，不用通用分享图。"
+    },
+    {
+      "title": "给二维晶体管的源极留一道原子间隙，为什么反而能提高模拟放大能力？",
+      "url": "https://www.nature.com/articles/s41467-026-81301-1",
+      "category": "半导体",
+      "source": "Nature Communications / Cao 等，原始论文",
+      "publishedAt": "2026-12-21",
+      "description": "在超薄 WSe₂ 器件的源接触中引入 HfO₂/范德华间隙，削弱电荷转移并调节肖特基势垒与隧穿。研究利用深亚阈值工作区提高输出阻抗，报告器件本征增益 162 dB、饱和电压约 0.04 V，并演示二维电流镜。拍法：并列普通接触和加间隙接触，画势垒与载流子注入，再对照输出特性曲线斜率。",
+      "caveat": "期刊提前发布的已接受论文。162 dB 是特定深亚阈值器件的本征增益，不是通用放大器的闭环增益、带宽或产线良率；Fig.1 是论文接触机制示意。",
+      "tags": [
+        "WSe2",
+        "肖特基势垒",
+        "模拟电路",
+        "二维材料"
+      ],
+      "collectedAt": "2027-01-01T02:30:42Z",
+      "updatedAt": "2027-01-01T02:30:42Z",
+      "imageUrl": "https://media.springernature.com/lw685/springer-static/image/art%3A10.1038%2Fs41467-026-81301-1/MediaObjects/41467_2026_81301_Fig1_HTML.png"
+    },
+    {
+      "title": "氮化硅波导把光传得很远，为什么光子芯片还要在它上面键合另一种半导体？",
+      "url": "https://www.nature.com/articles/s41586-026-11355-0",
+      "category": "半导体",
+      "source": "Nature 原始论文 / III–V-on-SiN 平台研究团队",
+      "publishedAt": "2026-12-02",
+      "description": "SiN 波导损耗低，但自身缺乏光学增益，非线性也较弱。团队把 III–V 材料直接键合到已有低损耗氮化硅光路上，用 InGaP 微环做频率转换与光子对产生，并开发上下两层的渐变耦合结构；论文报告 1560 nm 附近低至约 0.02 dB 的单次层间耦合损耗。拍法：俯视光从下层 SiN 进入渐变耦合器，再切剖面看光场逐渐转到上层。",
+      "caveat": "组件在共同平台上分开制作和测试，多个异质外延同时共处理是未来方案；并非一颗完整量子收发芯片已量产。Fig.1 是论文平台结构及工艺流程，不是完整系统实物。",
+      "tags": [
+        "SiN",
+        "InGaP",
+        "异质集成",
+        "光子芯片",
+        "常青选题"
+      ],
+      "collectedAt": "2027-01-01T02:30:42Z",
+      "updatedAt": "2027-01-01T02:30:42Z",
+      "imageUrl": "https://media.springernature.com/lw685/springer-static/image/art%3A10.1038%2Fs41586-026-11355-0/MediaObjects/41586_2026_11355_Fig1_HTML.png"
+    },
+    {
+      "title": "GaN 功率器件一加电就出现阈值漂移，为什么等停下来再测会漏掉问题？",
+      "url": "https://www.sim.cas.cn/xwzx2016/kyjz/202612/t20261230_8332351.html",
+      "category": "半导体",
+      "source": "中国科学院上海微系统所 12月30日科研进展",
+      "publishedAt": "2026-12-30",
+      "description": "团队把漏端应力脉冲和瞬态电流采集同步进行，观察部分原先不活跃的缺陷被电场激活，以及不同温度下缺陷之间的动态竞争。另用带物理约束的陷阱响应字典分解多温度瞬态电流。拍法：同一应力脉冲下画两条时间线：应力过程中连续采集与应力结束后才采集，突出已经恢复的瞬态信号为何不会出现在后者。",
+      "caveat": "机构原始发布全文可核，直接页面请求返回503，尚未取到图2原图；只说明诊断思路，未取得论文完整实验参数，不能据此推断器件寿命或失效率。",
+      "tags": [
+        "GaN",
+        "可靠性",
+        "陷阱",
+        "瞬态测量"
+      ],
+      "collectedAt": "2027-01-01T02:30:42Z",
+      "updatedAt": "2027-01-01T02:30:42Z",
+      "imageUrl": "",
+      "relatedLinks": [
+        "https://doi.org/10.1109/TPEL.2026.3666365",
+        "https://doi.org/10.1109/ted.2026.3758789"
+      ],
+      "noImageReason": "原文有测试示意图，但本轮直接获取返回503，未核对图片地址及内容，不用无关配图。"
+    },
+    {
+      "title": "私域运营｜低价产品交付之后，怎样自然地让学员发现下一门课？",
+      "url": "https://kit.com/resources/blog/jack-butcher-case-study",
+      "category": "社会生活",
+      "source": "Kit 对 Visualize Value / Jack Butcher 的案例采访",
+      "publishedAt": "2026-08-10",
+      "description": "Visualize Value 把入门产品 Daily Manifest 的交付邮件与后续课程介绍串起来：先把购买者承诺的数字内容交付，再给有进一步学习需求的人一个可选入口，并利用购买记录排除已经买过的人。拍法：用三张真实业务卡演示购买→交付→自愿了解下一产品；用交付成功率、后续点击率、退款率分别判断，而非只看打开率。",
+      "caveat": "历史营销平台案例，作者访谈和自动化示意图可核，不是2027年新业绩；没有独立对照实验，不能把邮件打开率当成课程购买率。迁移到微信私域可先用用户自愿选择，不需购买工具。",
+      "tags": [
+        "私域运营",
+        "数字产品",
+        "交付",
+        "复购",
+        "常青选题"
+      ],
+      "collectedAt": "2027-01-01T02:30:42Z",
+      "updatedAt": "2027-01-01T02:30:42Z",
+      "imageUrl": "https://media.kit.com/post/jack-butcher-visualise-value-01.jpg"
     }
   ],
   "lastRuns": {
@@ -25764,11 +25866,11 @@
       "note": "口味接口返回 0 条，补充硬件、成像和排版案例。"
     },
     "dots": {
-      "at": "2026-12-31T08:08:52Z",
+      "at": "2027-01-01T02:30:42Z",
       "topics": 5,
       "visuals": 3,
       "archived": 0,
-      "note": "口味未读到；中英文一手资料、私域复学案例；补充MicroLED同条件机制数据及邯郸递交流程。周四归档早轮已完成。"
+      "note": "口味未读到；中英文原始发布及论文、私域产品交付案例；封面仅使用原始公开图。"
     }
   }
 }
