@@ -3,6 +3,7 @@
  "map": {
   "https://actu.epfl.ch/public/upload/fckeditorimage/06/32/4d89a088.jpg": "covers/portal/7ccbf6d3f74cad47.webp",
   "https://akella.github.io/codevember-2026/30/notes/hero.jpg": "covers/portal/5bb1354412bb6065.webp",
+  "https://alcide.dev/_astro/poster-alcide.C_fd6OpT_Z208Tm5.webp": "covers/portal/ff6f78027d6f97a5.webp",
   "https://amber.isma.uy/cover.jpg": "covers/portal/582bb4110ca8edac.webp",
   "https://amkormarcomexternal.blob.core.windows.net/amkordotcom/wp-content/uploads/2026/12/K5T-Grand-Opening-3-scaled.jpg": "covers/portal/03b587ff39e0bcca.webp",
   "https://arxiv.org/html/2610.10311v1/fig_temp.png": "covers/portal/48143f0b8e1ba4de.webp",
@@ -1883,6 +1884,7 @@
   "https://cdn.sanity.io/images/rjtqmwfu/web3-prod/8e4c711d1fc7c3be2acdbda3b85c7160e277c891-3840x2160.jpg?rect=0,72,3840,2016&w=1200&h=630&q=80&fit=crop&auto=format": "covers/portal/99ba6d000a6db155.webp",
   "https://cdn.sanity.io/images/sp40emik/production/771cfe201a3d24d7a340c3372e6a1654ec1a6e42-1800x1013.png": "covers/portal/8a59a19e534f0327.webp",
   "https://cdn.who.int/media/images/default-source/headquarters/initiatives/initiative-against-extreme-heat-and-health-risks-in-workplaces-and-major-events/sultan-bpucecqoe2c-unsplash-1920px.tmb-1200v.jpg?sfvrsn=5d2d0e59_6": "covers/portal/8391c7a67786c87b.webp",
+  "https://cdn.wtzliv26kus2rdck.joyco.studio/v1/social/og-landing.jpg": "covers/portal/a520f2ec2609ec00.webp",
   "https://ciechanow.ski/images/og/lenses.jpg": "covers/portal/7cc577b85b6c9533.webp",
   "https://collectionapi.metmuseum.org/api/collection/v1/iiif/221486/1344306/main-image": "covers/portal/6b848b5028a01312.webp",
   "https://collectionapi.metmuseum.org/api/collection/v1/iiif/266439/635258/main-image": "covers/portal/d45fc1214ec8a375.webp",
@@ -1971,7 +1973,9 @@
   "https://media.kit.com/post/lawrence-yeo-case-study-05.jpg?auto=format&fit=max&fm=webp&q=50&w=1500": "covers/portal/f2adbb0705046380.webp",
   "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41378-026-01448-1/MediaObjects/41378_2026_1448_Figa_HTML.png": "covers/portal/10f60e9b16d26c41.webp",
   "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs43588-026-01057-y/MediaObjects/43588_2026_1057_Fig1_HTML.png": "covers/portal/816ee27997dd9b56.webp",
+  "https://media.springernature.com/lw685/springer-static/image/art%3A10.1038%2Fs41467-026-81301-1/MediaObjects/41467_2026_81301_Fig1_HTML.png": "covers/portal/700b4ff22711f8fd.webp",
   "https://media.springernature.com/lw685/springer-static/image/art%3A10.1038%2Fs41586-026-11095-1/MediaObjects/41586_2026_11095_Fig1_HTML.png": "covers/portal/bb7a0c4c1a5f2323.webp",
+  "https://media.springernature.com/lw685/springer-static/image/art%3A10.1038%2Fs41586-026-11355-0/MediaObjects/41586_2026_11355_Fig1_HTML.png": "covers/portal/20b886aeb8eaf0ae.webp",
   "https://media.springernature.com/m312/springer-static/image/art%3A10.1038%2Fs41565-026-02347-2/MediaObjects/41565_2026_2347_Fig1_HTML.png": "covers/portal/5de1cf64cbfb1dc7.webp",
   "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41586-026-11314-9/MediaObjects/41586_2026_11314_Fig1_HTML.png": "covers/portal/df1566249e601ec4.webp",
   "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41586-026-11402-w/MediaObjects/41586_2026_11402_Fig1_HTML.png": "covers/portal/32a5757972449e72.webp",
@@ -2307,6 +2311,7 @@
   "https://www.1101.com/n/s/wp-content/uploads/2024/08/12-4-720x1280.png": "covers/portal/62b9ea1b404f879e.webp",
   "https://www.anthropic.com/api/opengraph-illustration?name=Hand%20Lock&backgroundColor=heather": "covers/portal/06afd9914c7eba0b.webp",
   "https://www.asteralabs.com/wp-content/uploads/2026/10/Aries-PCIe-Smart-Signal-Conditioners-PR.jpg": "covers/portal/991a3c6203d5f96b.webp",
+  "https://www.blendedwebartists.org/thumbnails/products/blended-export/00-editor.jpg": "covers/portal/534f2a80fec865e7.webp",
   "https://www.cas.cn/syky/202609/W020260930470727846660.png": "covers/portal/443e31a24d607988.webp",
   "https://www.cas.cn/syky/202610/W020261008613452609044.png": "covers/portal/da40acd4b2fdc17e.webp",
   "https://www.cas.cn/syky/202612/W020261206527610165158.png": "covers/portal/e82042d9c6c23087.webp",
@@ -2434,10 +2439,15 @@
    "reason": "HTTPError: HTTP Error 403: Forbidden"
   },
   "https://media.kit.com/post/Wi8uM5FQ-little-coffee-fox-forever-funnel.jpg?fm=webp&w=1500&q=50&auto=format&fit=max": {
-   "at": "2026-12-31T02:32:06Z",
+   "at": "2027-01-01T02:32:18Z",
+   "tries": 2,
+   "reason": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  "https://media.kit.com/post/jack-butcher-visualise-value-01.jpg": {
+   "at": "2027-01-01T02:32:18Z",
    "tries": 1,
    "reason": "HTTPError: HTTP Error 403: Forbidden"
   }
  },
- "updatedAt": "2026-12-31T08:10:29Z"
+ "updatedAt": "2027-01-01T02:32:18Z"
 }
