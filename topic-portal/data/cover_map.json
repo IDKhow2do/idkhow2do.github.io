@@ -1945,6 +1945,7 @@
   "https://img.itch.zone/aW1nLzM0MDUxODY0LnBuZw==/original/zeHOvp.png": "covers/portal/55c63fe787c3751e.webp",
   "https://img.itch.zone/aW1nLzMwNzczNTY2LnBuZw==/original/%2BL18nX.png": "covers/portal/66a5114a4361f799.webp",
   "https://img.trendforce.com/blog/wp-content/uploads/2026/09/02120418/TSMC-CoWoS-20260902-624x416.jpg": "covers/portal/073f7dea1e2e4cdf.webp",
+  "https://img.youtube.com/vi/x9zgcaW0gUk/maxresdefault.jpg": "covers/portal/d681010e058fbffc.webp",
   "https://ioa.cas.cn/kychg/kyjz/202612/W020261222399343438998_ORIGIN.gif": "covers/portal/d243e03461b2acd1.webp",
   "https://iop.cas.cn/xwzx/kydt/202612/W020261222326856191562_ORIGIN.jpg": "covers/portal/e7431f07104d7942.webp",
   "https://is.cas.cn/xwdt/kyjz/202612/W020261225343515439520_ORIGIN.png": "covers/portal/9a982be76930092b.webp",
@@ -1970,6 +1971,7 @@
   "https://media.datacenterdynamics.com/media/images/DayOne_Cortical_Labs.2e16d0ba.fill-1200x630.jpg": "covers/portal/1ccccd9ebd169ac4.webp",
   "https://media.githubusercontent.com/media/heygen-com/hyperframes-launches/main/codex-five-hour-limit-replica/contact-sheet.jpg": "covers/portal/a3195add5b032b76.webp",
   "https://media.kit.com/post/abbey-ashley-playbook-08.jpg?auto=format&fit=max&fm=webp&q=50&w=1600": "covers/portal/3a4b40a9c8d9f1ed.webp",
+  "https://media.kit.com/post/lauren-kay-05.jpg": "covers/portal/e58b1b7db8936f73.webp",
   "https://media.kit.com/post/lawrence-yeo-case-study-05.jpg?auto=format&fit=max&fm=webp&q=50&w=1500": "covers/portal/f2adbb0705046380.webp",
   "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41378-026-01448-1/MediaObjects/41378_2026_1448_Figa_HTML.png": "covers/portal/10f60e9b16d26c41.webp",
   "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs43588-026-01057-y/MediaObjects/43588_2026_1057_Fig1_HTML.png": "covers/portal/816ee27997dd9b56.webp",
@@ -2162,6 +2164,7 @@
   "https://qianwen-res.oss-cn-beijing.aliyuncs.com/Qwen-Image/layered/layered.JPG": "covers/portal/e3884f551d34e4bc.webp",
   "https://quantum.uchicago.edu/sites/default/files/styles/wide/public/2026-12/Large-scale%20first-principle%20simulations%20of%20amorphous%20indium%20oxide.png.webp?itok=cmVaW_cP": "covers/portal/b592709f6d6bead9.webp",
   "https://raw.githubusercontent.com/1kkaku-KJ/Codrops-Pixel-Voxel-Drop/main/cover.jpg": "covers/portal/9f880dd6a40108d8.webp",
+  "https://raw.githubusercontent.com/AntoineW/Codrops-GSAP-Scroll/main/dist/og-image.jpg": "covers/portal/3a44084ccc9dac1b.webp",
   "https://raw.githubusercontent.com/BertovDev/cursor-shader-trail/main/article/assets/00-hero.jpg": "covers/portal/9b13048ebe0ee101.webp",
   "https://raw.githubusercontent.com/Kai-Jungsthoefel/SOMA/HEAD/docs/images/explode.png": "covers/portal/777e05641179af91.webp",
   "https://raw.githubusercontent.com/RRRick-code/threejs-study-room/main/public/images/screenrecord.webp": "covers/portal/79bafcb820a458c6.webp",
@@ -2207,10 +2210,12 @@
   "https://raw.githubusercontent.com/lemomo-ai/lemo-opuscar/b65efe6ea393fdc71212898ea4c57c754cfefa46/docs/frames/ukiyoe.jpg": "covers/portal/bc2de84404104a28.webp",
   "https://raw.githubusercontent.com/lemomo-ai/lemo-opuscar/b65efe6ea393fdc71212898ea4c57c754cfefa46/docs/frames/woodcut.jpg": "covers/portal/b4ce59b52e6ed499.webp",
   "https://raw.githubusercontent.com/lovisdotio/cloud-lab/main/preview.jpg": "covers/portal/1290fc5458b8c6d7.webp",
+  "https://raw.githubusercontent.com/madblade/brush-renderer/master/img/capture1.jpg": "covers/portal/c52ea077291b4b8a.webp",
   "https://raw.githubusercontent.com/microsoft/HarnessMinusMinus/main/docs/assets/readme/guarded-reuse.png": "covers/portal/7a8c652f5c7d8cee.webp",
   "https://raw.githubusercontent.com/microsoft/conductor/v0.1.58/docs/img/web-dashboard.png": "covers/portal/9df32688fe580ce3.webp",
   "https://raw.githubusercontent.com/nvkudva/m-wardrobe/main/docs/demo.gif": "covers/portal/cdfa0972e0dacc7f.webp",
   "https://raw.githubusercontent.com/pablostanley/3d-icons/main/preview.jpg": "covers/portal/061e681dcac009ad.webp",
+  "https://raw.githubusercontent.com/paper-design/shaders/main/docs/public/shaders/paper-texture.webp": "covers/portal/1a9154bba3b8972b.webp",
   "https://raw.githubusercontent.com/qiao/openpiano/fd63b7a01c65d2092565641944ad454b2d78f7a4/docs/media/treble.jpg": "covers/portal/0428777a0037a4c4.webp",
   "https://raw.githubusercontent.com/uuuulala/Threejs-folding-cardboard-box-tutorial/master/preview/box-preview.gif": "covers/portal/6d04b5367e36bea1.webp",
   "https://raw.githubusercontent.com/zachgrayio/freehands/main/docs/images/peers.png": "covers/portal/a2dc6d4d5a85108c.webp",
@@ -2449,5 +2454,5 @@
    "reason": "HTTPError: HTTP Error 403: Forbidden"
   }
  },
- "updatedAt": "2027-01-01T04:01:15Z"
+ "updatedAt": "2027-01-01T08:02:57Z"
 }
