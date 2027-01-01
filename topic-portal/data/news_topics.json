@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2027-01-01T02:30:42Z",
+  "updatedAt": "2027-01-01T08:01:17Z",
   "topics": [
     {
       "title": "Agent 做完一件事，怎么知道值得帮你变成定时任务？",
@@ -25760,8 +25760,8 @@
       "category": "AI",
       "source": "Orca 官方 v1.4.329 发布说明",
       "publishedAt": "2026-12-31",
-      "description": "Orca 发布说明区分配对电脑提供的会话、任务等界面与手机原生页面。前者随电脑端版本更新交付，手机已有对应承载能力时可以 OTA 生效；后者（例如这次旧版 Home 新外观）仍需升级手机 App。拍法：一部手机画成两层，配对主机发来会话页面的新版本，原生首页仍保持不变，直到安装新版；用版本标记验证，不能只看聊天消息。",
-      "caveat": "发布说明描述产品行为，未做真机或跨网测试，不意味着任意 Swift/Rust 原生代码都可在线替换。图像附件返回 application/octet-stream，不满足中转图片类型要求。",
+      "description": "Orca 发布说明区分配对电脑提供的会话、任务等界面与手机原生页面。前者随电脑端版本更新交付，手机已有对应承载能力时可以 OTA 生效；后者（例如这次旧版 Home 新外观）仍需升级手机 App。拍法：一部手机画成两层，配对主机发来会话页面的新版本，原生首页仍保持不变，直到安装新版；用版本标记验证，不能只看聊天消息。 补充已修复的真实历史案例：旧手机壳能显示关闭会话按钮，但写入持久化状态被拒绝，冷启动后已关闭的59条会话重新出现。12月11日的修复复用原本已开放的设备存储桥，加入写入确认、版本与迁移机制，作者通过桌面OTA交付修复。验收要分别验证界面出现、真正落盘、冷启动后的状态和原生版本。",
+      "caveat": "发布说明描述产品行为，未做真机或跨网测试，不意味着任意 Swift/Rust 原生代码都可在线替换。图像附件返回 application/octet-stream，不满足中转图片类型要求。 #61688为旧版报告，#64593已合并修复，不能称当前版本仍有此故障；该PR报告Linux测试，未独立真机验证。v1.4.329源码明确未使用expo-updates。",
       "tags": [
         "Agent",
         "OTA",
@@ -25770,10 +25770,14 @@
         "常青选题"
       ],
       "collectedAt": "2027-01-01T02:30:42Z",
-      "updatedAt": "2027-01-01T02:30:42Z",
+      "updatedAt": "2027-01-01T08:01:17Z",
       "imageUrl": "",
       "relatedLinks": [
-        "https://github.com/stablyai/orca/blob/main/docs/site/content/docs/remote-servers.mdx"
+        "https://github.com/stablyai/orca/blob/main/docs/site/content/docs/remote-servers.mdx",
+        "https://github.com/stablyai/orca/blob/v1.4.329/mobile/src/app-update/app-update-runtime.ts",
+        "https://github.com/stablyai/orca/pull/59606",
+        "https://github.com/stablyai/orca/issues/61688",
+        "https://github.com/stablyai/orca/pull/64593"
       ],
       "noImageReason": "该版原始移动端截图附件未返回 image/*；无可核验的热更新机制示意图，不用通用分享图。"
     },
@@ -25855,6 +25859,118 @@
       "collectedAt": "2027-01-01T02:30:42Z",
       "updatedAt": "2027-01-01T02:30:42Z",
       "imageUrl": "https://media.kit.com/post/jack-butcher-visualise-value-01.jpg"
+    },
+    {
+      "title": "本地语音转录为什么遇到半导体术语就容易听错，长录音切段又会让时间戳漂移？",
+      "url": "https://github.com/soniqo/speech-swift/releases/tag/v0.0.31",
+      "category": "AI",
+      "source": "Soniqo speech-swift 官方 v0.0.31",
+      "publishedAt": "2026-12-29",
+      "description": "开源 Apple Silicon 语音工具库新增 Qwen3-ASR 热词文件和可复用词表上下文，修复流式强制分段后的时间戳对齐；iOS 单条转录可使用抛出错误的接口，区分模型失败与真的无声。拍法：用自己录制的一小段混合中文/英文工艺术语，展示词表、音频波形与时间轴；在同一音频上对比识别错误、切段偏移和点击字幕定位。",
+      "caveat": "发布说明和源码文档可核，未运行模型或真机测试；热词非保证正确。MOSS 联合说话人分离为离线整段推理，生成时间戳不能直接当逐词强制对齐。封面是作者库介绍视频的原始静态预览，不是 v0.0.31 新功能截图。",
+      "tags": [
+        "本地AI",
+        "语音转录",
+        "Qwen3-ASR",
+        "对齐",
+        "常青选题"
+      ],
+      "collectedAt": "2027-01-01T08:01:17Z",
+      "updatedAt": "2027-01-01T08:01:17Z",
+      "imageUrl": "https://img.youtube.com/vi/x9zgcaW0gUk/maxresdefault.jpg",
+      "relatedLinks": [
+        "https://github.com/soniqo/speech-swift/tree/v0.0.31",
+        "https://github.com/soniqo/speech-swift/blob/main/docs/models/moss-transcribe-diarize.md",
+        "https://github.com/OpenMOSS/MOSS-Transcribe-Diarize/issues/51"
+      ]
+    },
+    {
+      "title": "互连线之间要塞一层绝缘材料，为什么研究者尝试在室温用等离子体长氮化硼？",
+      "url": "https://www.nature.com/articles/s41467-026-80097-4",
+      "category": "半导体",
+      "source": "UT Austin / Tokyo Electron 等团队，Nature Communications",
+      "publishedAt": "2026-12-08",
+      "description": "低介电常数材料能降低金属互连间的寄生电容；高温沉积则给后段器件带来热预算限制。研究用硼嗪作前驱体，在25°C等离子体辅助生长1–50nm的非晶氮化硼；约19.5nm薄膜的金属-绝缘体-金属电容测得介电常数约2.78，击穿场约4.4MV/cm，延长等离子体处理样品室温储存两个月后仍保持介电表现。拍法：从两根金属线间电场动画切到表面吸附、等离子体活化与电容测量，分开讲介电常数与击穿场。",
+      "caveat": "期刊已接受稿摘要与原文PDF可核，非量产互连验证，未核实整套BEOL可靠性、铜扩散及大规模良率。论文图片许可含非商业、禁止演绎条件，不转存。",
+      "tags": [
+        "半导体工艺",
+        "PECVD",
+        "低k",
+        "BEOL",
+        "绝缘薄膜"
+      ],
+      "collectedAt": "2027-01-01T08:01:17Z",
+      "updatedAt": "2027-01-01T08:01:17Z",
+      "imageUrl": "",
+      "relatedLinks": [
+        "https://www.nature.com/articles/s41467-026-80097-4_reference.pdf"
+      ],
+      "noImageReason": "接受稿网页未提供独立原图，PDF图示许可有限，不以无关图或二次加工图充数。"
+    },
+    {
+      "title": "二维晶体管已经能做 n 型了，为什么要在晶圆上稳定长出 p 型 WSe₂ 才能做 CMOS？",
+      "url": "https://www.nature.com/articles/s41467-026-79353-4",
+      "category": "半导体",
+      "source": "北京航空航天大学、中科院北京纳米能源与系统研究所、复旦等团队，Nature Communications",
+      "publishedAt": "2026-12-23",
+      "description": "双通量调控生长让含钨前驱体与富硒环境在基片附近同时存在，减少与硒空位相关的缺陷迹象，使单层WSe₂在晶圆尺度表现出可重复的p型输运。研究报告背栅器件两端场效应迁移率中位数约20.1cm²/V·s（接触校正值61.2），开关比10⁸；选择性n掺杂后做出同材料顶栅互补逻辑，4V供电反相器峰值增益约28V/V。拍法：用两种气体通量与晶圆不同位置的示意，接到同材料n/p反相器电路和电压转移曲线。",
+      "caveat": "接受稿摘要可核；中位数不等于接触校正后的迁移率，反相器实验不等于量产CMOS或先进逻辑PPA；未取得可转存的独立原图。",
+      "tags": [
+        "二维半导体",
+        "WSe2",
+        "CMOS",
+        "薄膜生长",
+        "硒空位"
+      ],
+      "collectedAt": "2027-01-01T08:01:17Z",
+      "updatedAt": "2027-01-01T08:01:17Z",
+      "imageUrl": "",
+      "relatedLinks": [],
+      "noImageReason": "期刊接受稿无独立 HTML 插图，CC BY-NC-ND 许可限制二次加工转存，不用通用分享图。"
+    },
+    {
+      "title": "芯片厂还没开始光刻，为什么一张12英寸硅片就要先经历切割、抛光甚至外延？",
+      "url": "https://file.finance.sina.com.cn/211.154.219.97:9494/MRGG/CNSESZ_STOCK/2026/2026-12/2026-12-30/9178ACBFF9-D1EB578F773ECED5E36287689E71BB21.PDF",
+      "category": "半导体",
+      "source": "TCL中环董事会公告2026-077（原始公告PDF，新浪公告档案镜像）",
+      "publishedAt": "2026-12-30",
+      "description": "中环领先拟在合肥建设约82亿元的大硅片项目，规划每月40万片抛光片和20万片外延片，包含成型、线切割、研磨、热处理、抛光、清洗与外延。抛光片把单晶表面加工成高平整度基底，外延片则在这个基础上生长所需掺杂类型、厚度与电阻率的晶体层。拍法：建模一根硅锭变成一片片晶圆，放大表面从粗糙到平滑，再显示外延层；以此解释硅片制造与芯片制造不是一回事。",
+      "caveat": "2026-12-29签署日期、12-30披露的原始8页公告，第2页可核规划产能；项目拟实施，尚须股东会审议，不是现有产量或已建成产线。官网产品图本轮直接获取失败，不假装是合肥新厂现场。",
+      "tags": [
+        "晶圆制造",
+        "抛光",
+        "外延",
+        "产业链",
+        "12英寸"
+      ],
+      "collectedAt": "2027-01-01T08:01:17Z",
+      "updatedAt": "2027-01-01T08:01:17Z",
+      "imageUrl": "",
+      "relatedLinks": [
+        "https://www.zhlxsemicon.com/product.html",
+        "https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?CompanyCode=80093127&gather=1&id=12792298"
+      ],
+      "noImageReason": "原始公告为文字PDF，官方产品图直链返回567，未取得可核验的图像响应。"
+    },
+    {
+      "title": "私域运营｜爆款视频之前，为什么先做一份观众真的会用的免费材料？",
+      "url": "https://kit.com/resources/blog/lauren-kay-case-study",
+      "category": "社会生活",
+      "source": "Kit 对作者 Lauren Kay 的案例访谈",
+      "publishedAt": "",
+      "description": "Lauren 早期猜测受众喜欢练习表却不奏效，后来从真实搜索需求发现写作者想要情节计算表，并做成可直接使用的免费素材。先搭好自主领取和后续欢迎内容，再拍短视频说明使用方法。她自述在不到一年间订阅列表从约500增至2.5万。拍法：把视频→观众自愿领取一份AI实操模板→完成练习→选择接收后续教程画成流程，并对照下载量、真实完成率和复访率，不用观看量替代学习效果。",
+      "caveat": "历史平台营销案例，页面2026-08-10更新，首次发布日期不明；人数为案例自述，不是可复制转化率，不能归因于单一工具或一次视频。借鉴的是先验证素材需求和自愿入口，不建议跨平台违规导流、自动骚扰或购买工具。",
+      "tags": [
+        "私域运营",
+        "需求验证",
+        "免费资料",
+        "课程",
+        "常青选题"
+      ],
+      "collectedAt": "2027-01-01T08:01:17Z",
+      "updatedAt": "2027-01-01T08:01:17Z",
+      "imageUrl": "https://media.kit.com/post/lauren-kay-05.jpg",
+      "relatedLinks": []
     }
   ],
   "lastRuns": {
@@ -25866,11 +25982,11 @@
       "note": "口味接口返回 0 条，补充硬件、成像和排版案例。"
     },
     "dots": {
-      "at": "2027-01-01T02:30:42Z",
+      "at": "2027-01-01T08:01:17Z",
       "topics": 5,
       "visuals": 3,
       "archived": 0,
-      "note": "口味未读到；中英文原始发布及论文、私域产品交付案例；封面仅使用原始公开图。"
+      "note": "口味未读到；中英文原始论文、公司公告、开源发布与私域需求验证案例；补充 Orca 旧版状态持久化修复证据。"
     }
   }
 }
