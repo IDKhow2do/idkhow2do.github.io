@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2027-01-01T08:01:17Z",
+  "updatedAt": "2027-01-02T02:30:45Z",
   "topics": [
     {
       "title": "Agent 做完一件事，怎么知道值得帮你变成定时任务？",
@@ -24793,7 +24793,7 @@
       "title": "为什么把超导探测器做成 112 个像素，才能一秒数到 117 亿次？",
       "category": "半导体",
       "source": "中国科学院上海微系统所",
-      "description": "单条超导纳米线触发后要恢复，不能无限加快。团队让不同像素都覆盖光斑明暗区域，减轻中心先饱和的问题，并降低低温互连热负载。拍法：用同一束点雨打两张网格，左边中心格排队，右边各通道并行，最后同时显示计数与效率。",
+      "description": "单条超导纳米线触发后要恢复，不能无限加快。团队让不同像素都覆盖光斑明暗区域，减轻中心先饱和的问题，并降低低温互连热负载。拍法：用同一束点雨打两张网格，左边中心格排队，右边各通道并行，最后同时显示计数与效率。 研究所英文原始介绍补充：多芯微带线使每通道热泄漏降至传统低温同轴线约1/21，并支持0.83K下112路独立偏置与读出；低温布线和光学均匀性同样是扩展瓶颈。",
       "caveat": "112 像素中 106 个有效，1550 nm 实验中 11.7 Gcps 对应 46.3% 探测效率；83.5% 是另一工作点的峰值，约 60% 时仍超过 10 Gcps。计数率不是通信速率，不是已部署的链路。",
       "tags": [
         "单光子探测",
@@ -24802,10 +24802,12 @@
       ],
       "publishedAt": "2026-12-16",
       "collectedAt": "2026-12-17T08:02:08Z",
-      "updatedAt": "2026-12-17T08:02:08Z",
+      "updatedAt": "2027-01-02T02:30:45Z",
       "imageUrl": "https://sim.cas.cn/xwzx2016/kyjz/202612/W020261216406642959849_ORIGIN.jpg",
       "relatedLinks": [
-        "https://doi.org/10.1364/OPTICA.608434"
+        "https://doi.org/10.1364/OPTICA.608434",
+        "https://english.sim.cas.cn/AA/202612/t20261217_1243898.html",
+        "https://english.sitp.cas.cn/Research/rp/202612/t20261221_1251521.html"
       ]
     },
     {
@@ -25971,6 +25973,126 @@
       "updatedAt": "2027-01-01T08:01:17Z",
       "imageUrl": "https://media.kit.com/post/lauren-kay-05.jpg",
       "relatedLinks": []
+    },
+    {
+      "title": "手机 App 不用退出就能换一套界面和业务逻辑，为什么新增 Rust 原生能力还得重新安装？",
+      "url": "https://github.com/longbridge/nsh/releases/tag/v0.12.0",
+      "category": "AI",
+      "source": "Native Shell v0.12.0 官方发布 / OTA 文档",
+      "publishedAt": "2026-12-30",
+      "description": "NSH 0.12.0 在 iOS 和 Android 开放原地 restartToPackage：已安装的宿主下载签名包，停止旧引擎并落盘状态，再校验和试运行新 TSX、图片、字体；宿主进程和视图不需要退出。拍法：左边画原生壳、右边画可替换的包，用同一手机的两个版本号演示 UI 动作变化而 native build 不变，再展示旧草稿如何恢复。",
+      "caveat": "与此前 Orca 特定应用的热更新是不同项目、不同实现。需要事先支持该运行时、可信签名和已授予能力，内存状态不会自然保留，新的 Rust 模块、系统权限和原生资源仍需要新 App；试运行失败在下次启动回退。上游报告模拟器与测试结果，并非真机复现或 App Store 审核豁免。",
+      "tags": [
+        "Agent",
+        "NSH",
+        "OTA",
+        "软件架构",
+        "常青选题"
+      ],
+      "collectedAt": "2027-01-02T02:30:45Z",
+      "updatedAt": "2027-01-02T02:30:45Z",
+      "imageUrl": "",
+      "relatedLinks": [
+        "https://nsh.dev/docs/ota-updates/",
+        "https://github.com/longbridge/nsh/pull/8357",
+        "https://github.com/longbridge/nsh/pull/8560",
+        "https://github.com/longbridge/nsh/pull/7538"
+      ],
+      "noImageReason": "官方 PR 的对照以演示媒体和测试文字为主，未核实可单独中转的静态原图；不使用仓库 logo。"
+    },
+    {
+      "title": "Agent 明明没遵守禁用工具或最大调用次数，为什么验收测试还能显示通过？",
+      "url": "https://github.com/microsoft/waza/releases/tag/v0.43.0",
+      "category": "AI",
+      "source": "Microsoft Waza v0.43.0 官方发布 / 合并 PR #1509",
+      "publishedAt": "2026-12-30",
+      "description": "Waza 是面向 Agent/Skill 的评测 CLI。旧版本曾读入任务 expected.behavior 约束，却未在评分路径执行这些检查，单有行为约束的任务可能空通过。合并修复将必须/禁止工具和调用次数、token、耗时等限制转为独立评分结果。拍法：同一个任务，一个输出好看却调用禁用工具，另一个结果正确且行为合规；让观众看到有约束、检查约束、通过约束是三回事。",
+      "caveat": "官方变更记录及 #1509 的回归测试描述；未安装或独立测量，不意味模型评委的理解一定正确。封面为官方通用评分面板截图，不是该修复的实测结果。",
+      "tags": [
+        "Agent",
+        "评测",
+        "约束",
+        "验收",
+        "常青选题"
+      ],
+      "collectedAt": "2027-01-02T02:30:45Z",
+      "updatedAt": "2027-01-02T02:30:45Z",
+      "imageUrl": "https://raw.githubusercontent.com/microsoft/waza/v0.43.0/docs/images/explore/task-grader-expansion.png",
+      "relatedLinks": [
+        "https://github.com/microsoft/waza/pull/1509",
+        "https://github.com/microsoft/waza"
+      ]
+    },
+    {
+      "title": "不用逐个枚举 2 的45次方种可能，为什么让电路振荡也能寻找优化问题的好解？",
+      "url": "https://www.nature.com/articles/s41928-026-01744-8",
+      "category": "半导体",
+      "source": "Nature Electronics / 明尼苏达大学电机与计算机工程系",
+      "publishedAt": "2026-12-17",
+      "description": "COBIFIVE 把45个变量的二值优化编码为耦合振荡器的相位与权重，使用中等精度模拟计算搜索，再以数字计算细化，在28nm CMOS做出五个核。论文报告随机45-spin问题约0.3ms，校方说明每核功耗24mW、四芯片PCIe卡测得约0.342ms。拍法：先把四个节点的正负关系和目标能量画成可互动图，再把节点换成两种相位的振荡器，展示能量下降与数字校正。",
+      "caveat": "不是量子计算机，也不保证任意 NP-hard 问题全局最优；耗时受成功概率、问题分布、精度及开销影响。0.024W为单核条件，不能当整卡功耗。论文出版日期由 Crossref 核对；正文索引和校方报道支持上述数据。",
+      "tags": [
+        "模拟计算",
+        "CMOS",
+        "伊辛模型",
+        "组合优化",
+        "常青选题"
+      ],
+      "collectedAt": "2027-01-02T02:30:45Z",
+      "updatedAt": "2027-01-02T02:30:45Z",
+      "imageUrl": "",
+      "relatedLinks": [
+        "https://cse.umn.edu/ece/news/five-core-coupled-oscillator-based-computing-chip-combines-best-analog-and-digital",
+        "https://chriskim.umn.edu/publications"
+      ],
+      "noImageReason": "校方四芯片PCIe实物图可见，但图片服务器向中转环境返回403；不重复请求，不用无关通用图。"
+    },
+    {
+      "title": "n 型和 p 型晶体管不必选同一种材料，为什么把二维 MoS₂ 和一维碳纳米管做在一起？",
+      "url": "https://www.nature.com/articles/s41928-026-01737-7",
+      "category": "半导体",
+      "source": "Nature Electronics / 南京大学集成电路学院",
+      "publishedAt": "2026-11-16",
+      "description": "南京大学和合作团队利用 n 型单晶 MoS₂ 与 p 型定向碳纳米管的互补特性，用氧化钇硬掩模和预退火减少异质工艺互扰，集成反相器、环振、4位加法器与 SRAM。校方报道反相器峰值静态功耗小于1pW、环振超过5GHz；不同类型材料不再因共用工艺相互拖累是关键。拍法：画两条材料工艺线在同一晶圆汇合，从反相器切到环振、存储单元，解释互补开关如何降低静态功耗。",
+      "caveat": "11月16日论文、11月17日校方发布，为常青原理选题；分器件指标不代表大规模逻辑同一工作点，也不是先进硅制程的量产替代。南京大学图1的原图入口返回403，不重复取图。",
+      "tags": [
+        "低维半导体",
+        "MoS2",
+        "CNT",
+        "CMOS",
+        "常青选题"
+      ],
+      "collectedAt": "2027-01-02T02:30:45Z",
+      "updatedAt": "2027-01-02T02:30:45Z",
+      "imageUrl": "",
+      "relatedLinks": [
+        "https://njusz.nju.edu.cn/f4/92/c52372a849042/page.htm",
+        "https://doi.org/10.1038/s41928-026-01737-7"
+      ],
+      "noImageReason": "校方原示意图入口返回403；论文图独立再分发条件未核实，保留文字封面。"
+    },
+    {
+      "title": "私域运营｜试学的人只会说“挺好的”，为什么把反馈分成五个入口更容易改善课程？",
+      "url": "https://jvns.ca/blog/2023/03/31/zine-feedback-site/",
+      "category": "社会生活",
+      "source": "Julia Evans 作者复盘 / Wizard Zines",
+      "publishedAt": "2023-03-31",
+      "description": "作者发现邮寄 PDF 再人工整理反馈难以扩展，于是让自愿试读者在对应页面选择学到了、喜欢、疑问、困惑、建议等类别，再记录具体位置；优先处理目标读者的真实困惑而非专家替代设计。拍法：演示一页免费的 AI 入门练习，分别记录学会了什么、哪一步卡住；按卡点重写再找另一位读者不提示独立完成。看真实完成、复访和未解决问题数量，不拿点赞代替学习。",
+      "caveat": "常青作者复盘，工具非公开源码，不是转化率或营收数据。适合自愿小样本试学，尊重读者信息、国内平台规则，不鼓励违规跳转、自动联系或强制订阅。封面来自作者公开反馈类别截图，无个人评论。",
+      "tags": [
+        "私域运营",
+        "试学",
+        "用户反馈",
+        "课程设计",
+        "常青选题"
+      ],
+      "collectedAt": "2027-01-02T02:30:45Z",
+      "updatedAt": "2027-01-02T02:30:45Z",
+      "imageUrl": "https://jvns.ca/images/feedback-categories.png",
+      "relatedLinks": [
+        "https://jvns.ca/blog/2020/11/07/a-new-way-i-m-getting-feedback-on-my-zines--beta-readers-/",
+        "https://css-examples.wizardzines.com/"
+      ]
     }
   ],
   "lastRuns": {
@@ -25982,11 +26104,11 @@
       "note": "口味接口返回 0 条，补充硬件、成像和排版案例。"
     },
     "dots": {
-      "at": "2027-01-01T08:01:17Z",
+      "at": "2027-01-02T02:30:45Z",
       "topics": 5,
       "visuals": 3,
       "archived": 0,
-      "note": "口味未读到；中英文原始论文、公司公告、开源发布与私域需求验证案例；补充 Orca 旧版状态持久化修复证据。"
+      "note": "口味未读到；中英文原始发布、研究论文与创作者复盘；补充已有单光子阵列低温互连证据。"
     }
   }
 }
