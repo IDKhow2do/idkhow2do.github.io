@@ -1951,6 +1951,7 @@
   "https://is.cas.cn/xwdt/kyjz/202612/W020261225343515439520_ORIGIN.png": "covers/portal/9a982be76930092b.webp",
   "https://js.119.gov.cn/group1/M00/00/57/Ci6RgmsaBEaAax3pAAaAbVoI0XQ955.jpg?attname=0b286867cdba6243d185bdb60f58a194.jpg": "covers/portal/b5a8d2939b2b0426.webp",
   "https://juliasaxena.com/wp-content/uploads/2020/11/MVV-Total-Student-Enrollment.png": "covers/portal/5dfaa27b23c861ec.webp",
+  "https://jvns.ca/images/feedback-categories.png": "covers/portal/99b7e7700b6f8318.webp",
   "https://kimi-img.kimi.ai/pub/slides/kimi-fs/managed-assets/83d3cb46-f214-4f02-9a2a-1e798fa53f31.webp": "covers/portal/3c828dbb0fbbb7e4.webp",
   "https://lemomo-ai.github.io/lemo-opuscar/img/dataviz_0.jpg": "covers/portal/6734d44741129d49.webp",
   "https://lemomo-ai.github.io/lemo-opuscar/img/engraving_0.jpg": "covers/portal/e1abebb5a823ff05.webp",
@@ -2166,6 +2167,7 @@
   "https://raw.githubusercontent.com/1kkaku-KJ/Codrops-Pixel-Voxel-Drop/main/cover.jpg": "covers/portal/9f880dd6a40108d8.webp",
   "https://raw.githubusercontent.com/AntoineW/Codrops-GSAP-Scroll/main/dist/og-image.jpg": "covers/portal/3a44084ccc9dac1b.webp",
   "https://raw.githubusercontent.com/BertovDev/cursor-shader-trail/main/article/assets/00-hero.jpg": "covers/portal/9b13048ebe0ee101.webp",
+  "https://raw.githubusercontent.com/BurakErdemci/gamachine/main/docs/media/readme/playtest-fix.webp": "covers/portal/0e53fbd8685d4769.webp",
   "https://raw.githubusercontent.com/Kai-Jungsthoefel/SOMA/HEAD/docs/images/explode.png": "covers/portal/777e05641179af91.webp",
   "https://raw.githubusercontent.com/RRRick-code/threejs-study-room/main/public/images/screenrecord.webp": "covers/portal/79bafcb820a458c6.webp",
   "https://raw.githubusercontent.com/Vincentwei1021/mg-styles-15/49052d80bfaf9fa8412cc9710530e5e95a3b8d8c/videos/01-flat-vector.jpg": "covers/portal/f570674445a83bda.webp",
@@ -2213,11 +2215,13 @@
   "https://raw.githubusercontent.com/madblade/brush-renderer/master/img/capture1.jpg": "covers/portal/c52ea077291b4b8a.webp",
   "https://raw.githubusercontent.com/microsoft/HarnessMinusMinus/main/docs/assets/readme/guarded-reuse.png": "covers/portal/7a8c652f5c7d8cee.webp",
   "https://raw.githubusercontent.com/microsoft/conductor/v0.1.58/docs/img/web-dashboard.png": "covers/portal/9df32688fe580ce3.webp",
+  "https://raw.githubusercontent.com/microsoft/waza/v0.43.0/docs/images/explore/task-grader-expansion.png": "covers/portal/e43385646b15eff2.webp",
   "https://raw.githubusercontent.com/nvkudva/m-wardrobe/main/docs/demo.gif": "covers/portal/cdfa0972e0dacc7f.webp",
   "https://raw.githubusercontent.com/pablostanley/3d-icons/main/preview.jpg": "covers/portal/061e681dcac009ad.webp",
   "https://raw.githubusercontent.com/paper-design/shaders/main/docs/public/shaders/paper-texture.webp": "covers/portal/1a9154bba3b8972b.webp",
   "https://raw.githubusercontent.com/qiao/openpiano/fd63b7a01c65d2092565641944ad454b2d78f7a4/docs/media/treble.jpg": "covers/portal/0428777a0037a4c4.webp",
   "https://raw.githubusercontent.com/uuuulala/Threejs-folding-cardboard-box-tutorial/master/preview/box-preview.gif": "covers/portal/6d04b5367e36bea1.webp",
+  "https://raw.githubusercontent.com/xymeow/three-anime-style/main/docs/rendering-comparison.png": "covers/portal/f33ba24b529c6f32.webp",
   "https://raw.githubusercontent.com/zachgrayio/freehands/main/docs/images/peers.png": "covers/portal/a2dc6d4d5a85108c.webp",
   "https://raw.githubusercontent.com/zwhy149/bead-grid-studio/main/docs/assets/app-desktop-en.png": "covers/portal/1d06a76790f6053a.webp",
   "https://research-website-prod-cms-uploads.s3.us.cloud-object-storage.appdomain.cloud/3_paths_to_qiskit_363a5c15e7.gif": "covers/portal/7df5bf3333e3b04f.webp",
@@ -2258,6 +2262,7 @@
   "https://threejs.org/examples/screenshots/webgl_lights_rectarealight.jpg": "covers/portal/38ce140e1588ffa8.webp",
   "https://threejs.org/examples/screenshots/webgl_lines_fat_raycasting.jpg": "covers/portal/b330d81b51b6fb4a.webp",
   "https://threejs.org/examples/screenshots/webgl_loader_ldraw.jpg": "covers/portal/1ad129300874e18b.webp",
+  "https://threejs.org/examples/screenshots/webgl_postprocessing_outline.jpg": "covers/portal/15c84f767e7ad40a.webp",
   "https://threejs.org/examples/screenshots/webgl_shadow_contact.jpg": "covers/portal/eaef5f0f9b1f3dbf.webp",
   "https://threejs.org/examples/screenshots/webgpu_loader_gltf_iridescence.jpg": "covers/portal/c2c70662e96de659.webp",
   "https://tinytapeout.com/images/tinytapeout6.png": "covers/portal/b669f8e59d1e34b2.webp",
@@ -2454,5 +2459,5 @@
    "reason": "HTTPError: HTTP Error 403: Forbidden"
   }
  },
- "updatedAt": "2027-01-01T08:02:57Z"
+ "updatedAt": "2027-01-02T02:32:18Z"
 }
