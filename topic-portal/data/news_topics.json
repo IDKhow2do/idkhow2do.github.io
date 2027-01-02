@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2027-01-02T02:30:45Z",
+  "updatedAt": "2027-01-02T08:00:53Z",
   "topics": [
     {
       "title": "Agent 做完一件事，怎么知道值得帮你变成定时任务？",
@@ -26093,6 +26093,120 @@
         "https://jvns.ca/blog/2020/11/07/a-new-way-i-m-getting-feedback-on-my-zines--beta-readers-/",
         "https://css-examples.wizardzines.com/"
       ]
+    },
+    {
+      "title": "管理员派 Agent 去干活，为什么不能把管理员权限也一起交给它？",
+      "url": "https://github.com/Abilityai/trinity/releases/tag/v1.1.2",
+      "category": "AI",
+      "source": "Ability AI Trinity v1.1.2 / 官方合并 PR",
+      "publishedAt": "2026-12-29",
+      "description": "Trinity 把结果发送到角色席位而非写死某个人，新版同时修复权限跨任务传播：管理员身份不应通过 Agent 交办任意继承，文件提及与对话范围取决于发起者、本轮权限以及被授权能力。拍法：用三列画同一任务从人到角色再到执行者，先展示错误继承导致审批形同虚设，再展示最小权限、等待审批、结果回执三个不同状态。",
+      "caveat": "官方 v1.1.2 描述及合并 #5482/#5485；审批图是公开的产品演示，不证明漏洞修复在任意部署环境成立。部分组织角色相关能力可能属于 Enterprise，未安装、授权或开通服务，不建议绕过批准。",
+      "tags": [
+        "Agent",
+        "角色",
+        "权限边界",
+        "企业工作流",
+        "常青选题"
+      ],
+      "collectedAt": "2027-01-02T08:00:53Z",
+      "updatedAt": "2027-01-02T08:00:53Z",
+      "imageUrl": "https://raw.githubusercontent.com/Abilityai/trinity/v1.1.2/docs/screenshots/workspace-inbox-approval.webp",
+      "relatedLinks": [
+        "https://github.com/Abilityai/trinity/pull/5482",
+        "https://github.com/Abilityai/trinity/pull/5485",
+        "https://github.com/Abilityai/trinity"
+      ]
+    },
+    {
+      "title": "给芯片的沸腾冷却液换个出口方向，为什么散热上限能接近翻倍？",
+      "url": "https://www.nature.com/articles/s41928-026-01724-y",
+      "category": "半导体",
+      "source": "Nature Electronics / 北京大学宋柏、王玮研究团队",
+      "publishedAt": "2026-10-07",
+      "description": "芯片内两相微流冷却不只取决于液体能吸多少热，还要让气泡快速排走。北大团队将供液与排汽路径分开：水平补液经歧管进入并行微通道，气液混合物沿逐级变宽的垂直出口离开，减少互相堵塞。相同60 mL/min下，介电液测试的临界热流密度约1200对640 W/cm²，压降低于对照的14%；120 mL/min下达1570 W/cm²。拍法：做两个同尺寸透明通道的气泡动画，以相同流速比较干涸区域、热阻和压力，再讲临界热流密度。",
+      "caveat": "2026-10-07论文、10-10校方新闻，为常青原理选题。1570 W/cm²为试验芯片局部临界热流密度，不是整芯片功率或日常安全运行值；该极限时最高温升约130K；10分钟稳态试验不能代表量产可靠性。结构图来自校方。",
+      "tags": [
+        "芯片散热",
+        "两相流",
+        "MEMS",
+        "微流控",
+        "常青选题"
+      ],
+      "collectedAt": "2027-01-02T08:00:53Z",
+      "updatedAt": "2027-01-02T08:00:53Z",
+      "imageUrl": "https://pkunews.pku.edu.cn/virtual_attach_file.vsb?afc=3U49BsMz7YM4LsLGR7aMR-PU4Qkol-fDLmA7LRl4nm-YLNl0gihFp2hmCIa0UYysL1ybUSyZMN-ZL7QRUz6VM4fkL8UZoRffnRvbMl-4U4nFL77an7lDL7QFL4viUzNJv2bjo4OeoDWN_d6sgDTJQty0Lm9ZLSy4L4GsL4LPgtA8pUkcc&e=.png&nid=3307331&oid=2137586656&tid=2881",
+      "relatedLinks": [
+        "https://pkunews.pku.edu.cn/info/2881/3307331.htm",
+        "https://www.nature.com/articles/s44286-026-00516-7"
+      ]
+    },
+    {
+      "title": "同样一闪光的能量，为什么拆成五个小脉冲就能减少大面积钙钛矿薄膜的缺陷？",
+      "url": "https://www.cas.cn/syky/202612/t20261228_5127470.shtml",
+      "category": "半导体",
+      "source": "中科院宁波材料技术与工程研究所 / 中国科大合作研究",
+      "publishedAt": "2026-12-29",
+      "description": "光退火中同样的名义单次能量密度，不代表相同的温度轨迹。团队把2500微秒连续脉冲改成五段500微秒，中间间隔1000微秒，使材料有时间热弛豫，降低峰值温度、残余应力和副相；报道15秒以内完成退火，10.2cm²模组孔径面积效率21.51%，相对小面积器件损失6.3%。拍法：两条等面积能量脉冲曲线，下面画温度响应与晶粒生长，最后从小电池拉到模组，不把总能量和热损伤画成同一个量。",
+      "caveat": "12月29日中科院发布称论文发表于 Matter & Light；未独立核实论文 DOI 或商业量产，6.3%是器件到模组相对效率损失，不是绝对百分点；小面积冠军22.96%，模组孔径效率21.51%和活性面积效率21.95%不能混用。",
+      "tags": [
+        "钙钛矿",
+        "退火",
+        "热轨迹",
+        "光伏",
+        "薄膜"
+      ],
+      "collectedAt": "2027-01-02T08:00:53Z",
+      "updatedAt": "2027-01-02T08:00:53Z",
+      "imageUrl": "https://www.cas.cn/syky/202612/W020261228469586642816.png",
+      "relatedLinks": [
+        "https://www.nimte.cas.cn/news/progress/"
+      ]
+    },
+    {
+      "title": "创作机会｜北京南海子“兴光”AIGC大赛已延期，怎样用一条短片还原一处古苑？",
+      "url": "https://chanye.bjdx.gov.cn/chanye/qyfw8/cydt/2424314/index.html",
+      "category": "社会生活",
+      "source": "北京市大兴区政府产业服务区融媒体中心公告",
+      "publishedAt": "2026-12-30",
+      "description": "官方12月30日公告将作品征集从2026年12月31日延至2027年1月31日。主题是我眼中的南海子，要求原创 AI 生成或深度辅助作品，1–5分钟、至少1080P、MP4/MOV及200字以内创作说明；公告给出投稿邮箱和报名资料要求。拍法：选团河行宫或德寿寺的一个具体空间，以史料+现状为锚，做一段有来路的过去到现在变化，清楚标注推测复原。",
+      "caveat": "截止日已明确，未确认具体截止时刻、奖项金额、完整资格和使用权条款；应在参赛前核对活动页完整规则，不假定任何人可报、不报名或发邮件。获奖不保证，需原创并取得素材授权。",
+      "tags": [
+        "创作机会",
+        "文旅",
+        "AIGC",
+        "截止 2027-01-31"
+      ],
+      "collectedAt": "2027-01-02T08:00:53Z",
+      "updatedAt": "2027-01-02T08:00:53Z",
+      "imageUrl": "",
+      "relatedLinks": [
+        "https://item.btime.com/f6o27us4cb28ojbjbgs330pntse",
+        "https://chanye.bjdx.gov.cn/chanye/qyfw8/cydt/2420918/index.html"
+      ],
+      "noImageReason": "延期公告配图的原地址返回503；不重复请求或采用旧赛期图，保留文字封面。",
+      "eventAt": "2027-01-31"
+    },
+    {
+      "title": "私域运营｜第一门课程还没录完，为什么先做一个免费工作坊反而更有价值？",
+      "url": "https://curiouslionlearning.com/my-course-creator-journey/",
+      "category": "社会生活",
+      "source": "Andrew Barry / Curious Lion 作者长期复盘",
+      "publishedAt": "2021-07-20",
+      "description": "作者先写自己亲历的学习方法、讨论长文，再做免费小工作坊；现场既解决听众的问题，也记录真实卡点，带回后续课程和公开内容。后续与教育平台合作加速首期正式交付。拍法：把一次公开分享改成不超过30分钟的自愿实操课，先看五位真实学习者能否完成一个动作，再问哪里最卡，把共性问题重写进下一版。分别记录到场、完成、再次使用和自愿购买意愿。",
+      "caveat": "2021年作者自述的历史案例，有合作方与已有专业经验，不按其高收入标题推算结果；此处不推荐购买或承诺收益。原工作坊笔记含参与者内容，不复制；国内平台优先原生互动与合规商业入口、保留自愿选择。",
+      "tags": [
+        "私域运营",
+        "工作坊",
+        "课程冷启动",
+        "真实使用",
+        "常青选题"
+      ],
+      "collectedAt": "2027-01-02T08:00:53Z",
+      "updatedAt": "2027-01-02T08:00:53Z",
+      "imageUrl": "",
+      "relatedLinks": [],
+      "noImageReason": "作者公开图可见，但图片服务对直接请求返回202 HTML；不重复取图或复制含读者记录的工作坊笔记。"
     }
   ],
   "lastRuns": {
@@ -26104,11 +26218,11 @@
       "note": "口味接口返回 0 条，补充硬件、成像和排版案例。"
     },
     "dots": {
-      "at": "2027-01-02T02:30:45Z",
+      "at": "2027-01-02T08:00:53Z",
       "topics": 5,
       "visuals": 3,
       "archived": 0,
-      "note": "口味未读到；中英文原始发布、研究论文与创作者复盘；补充已有单光子阵列低温互连证据。"
+      "note": "口味未读到；公开中英文原始材料、Agent 权限、工艺物理、文旅延期及创作者工作坊。"
     }
   }
 }
