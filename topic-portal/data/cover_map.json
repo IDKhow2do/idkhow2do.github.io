@@ -2449,15 +2449,15 @@
    "reason": "HTTPError: HTTP Error 403: Forbidden"
   },
   "https://media.kit.com/post/Wi8uM5FQ-little-coffee-fox-forever-funnel.jpg?fm=webp&w=1500&q=50&auto=format&fit=max": {
-   "at": "2027-01-01T02:32:18Z",
-   "tries": 2,
+   "at": "2027-01-02T04:01:03Z",
+   "tries": 3,
    "reason": "HTTPError: HTTP Error 403: Forbidden"
   },
   "https://media.kit.com/post/jack-butcher-visualise-value-01.jpg": {
-   "at": "2027-01-01T02:32:18Z",
-   "tries": 1,
+   "at": "2027-01-02T04:01:03Z",
+   "tries": 2,
    "reason": "HTTPError: HTTP Error 403: Forbidden"
   }
  },
- "updatedAt": "2027-01-02T02:32:18Z"
+ "updatedAt": "2027-01-02T04:01:03Z"
 }
